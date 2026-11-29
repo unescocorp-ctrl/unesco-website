@@ -1,9 +1,24 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-11-29 11:56",
+ "lap_luc": "2026-11-30 05:09",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD274",
+   "ngay": "30/11/2026",
+   "luc": "2026-11-30 05:09",
+   "ghi_chu": [
+    "GD274: Tinh gia von ban hang BQ - xoa va lap lai phieu GV cung mot giao dich + them MaTKTCNo/MaTKTCCo (mat no 632 Vinh Truong Phat 2026)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47611977,
+   "co_exe": true,
+   "exe_sha256": "e4c0a52c944d4a3141347367ea65523652a79b5bceacee496a4f9f2a15b6c70c",
+   "tep": "GD274.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD272",
    "ngay": "29/11/2026",

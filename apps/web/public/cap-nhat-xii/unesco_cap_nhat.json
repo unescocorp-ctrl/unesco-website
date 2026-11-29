@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD273",
-    "goi":  "GD273",
-    "ngay":  "29/11/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261129_GD273.zip",
-    "sha256":  "cd5d34201b9009c1d3c491bff192c1e58bb7f9dbbacf5a2e51defa40252bb41d",
-    "kich_thuoc":  47612232,
+    "ten":  "GD274",
+    "goi":  "GD274",
+    "ngay":  "30/11/2026",
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261130_GD274.zip",
+    "sha256":  "1a46758cd6e35784f603843c092ca46b3dd57adc38e503d2e7ef9757c920846f",
+    "kich_thuoc":  47611977,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Trích lương không còn chờ tải hoá đơn điện tử (chủ DN miễn chốt cho lương: hoá đơn đến T9 đã đủ, có sổ nhập tay),Trích lương: tháng chưa có tỷ lệ bảo hiểm trước đó thì dùng tỷ lệ của chính tháng hoặc tháng gần nhất trong năm"
+                    "GD274: Tinh gia von ban hang BQ - xoa va lap lai phieu GV cung mot giao dich + them MaTKTCNo/MaTKTCCo (mat no 632 Vinh Truong Phat 2026)"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "c11809084d3060280704551f566103f49a49a92ec1ad2d26c8c82b81114fc064"
+                              "sha256":  "253e4a306500b5628ac2fca442ca7855a91bf98611063ce10dd84e3159f7c009"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35080704,
-                              "sha256":  "caf598116c56dc088c998e62a336b5859f0717d7e29755e7b62a4c25359374eb"
+                              "kich_thuoc":  35081216,
+                              "sha256":  "e4c0a52c944d4a3141347367ea65523652a79b5bceacee496a4f9f2a15b6c70c"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
