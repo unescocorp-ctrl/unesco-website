@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD271",
-    "goi":  "GD271",
-    "ngay":  "28/11/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261128_GD271.zip",
-    "sha256":  "720d95a4d93141db76349008a5f559d66fe2ed1761571a2b2833268825c1fe75",
-    "kich_thuoc":  47595641,
+    "ten":  "GD272",
+    "goi":  "GD272",
+    "ngay":  "29/11/2026",
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261129_GD272.zip",
+    "sha256":  "fa79b6c9eb76c662b5359b08a477b73334ecb6dcdf63975818a2c3d4eb59332c",
+    "kich_thuoc":  47611911,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Đối soát trả lương: giữ chức năng «Chi lương tiền mặt nhiều lần dưới 5 triệu», chỉ cảnh báo khi một lần chi lương tiền mặt từ 5 triệu."
+                    "Sửa lỗi tràn số khi ghi chứng từ tiền mặt trên 2,1 tỷ (ví dụ thu tăng vốn 12 tỷ),Số hiệu chứng từ và mã vật tư tăng từ 20 lên 30 ký tự; tên, địa chỉ, email, điện thoại, diễn giải, mặt hàng được nới rộng,Ô số tiền / giá / tồn kho / nguyên giá nhập được số từ 1 tỷ trở lên; giá bán theo khách có số lẻ,Trích lương: tự lập chứng từ thuế TNCN (Nợ 334 / Có 3335); thêm hình thức trả lương theo nhân viên (tiền mặt / chuyển khoản / hỗn hợp)"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "319b3b40ded1effaefae4f6824908e8a0857d1dd347618179304913a7c8056b4"
+                              "sha256":  "0c05948b0598ba238faba13d11ffb483521f4686727e6cfaf64725df9b320957"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35028992,
-                              "sha256":  "514ef91f445fcce3b907e1a0ebb2472a8eb39f5ce37c33e854fcd2d9552c7a0d"
+                              "kich_thuoc":  35080192,
+                              "sha256":  "1a6413b41438d9742a85c7efac0871df3ee7236523ef0136440b1d2689f0293c"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
