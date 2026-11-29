@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD272",
-    "goi":  "GD272",
+    "ten":  "GD273",
+    "goi":  "GD273",
     "ngay":  "29/11/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261129_GD272.zip",
-    "sha256":  "fa79b6c9eb76c662b5359b08a477b73334ecb6dcdf63975818a2c3d4eb59332c",
-    "kich_thuoc":  47611911,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261129_GD273.zip",
+    "sha256":  "cd5d34201b9009c1d3c491bff192c1e58bb7f9dbbacf5a2e51defa40252bb41d",
+    "kich_thuoc":  47612232,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Sửa lỗi tràn số khi ghi chứng từ tiền mặt trên 2,1 tỷ (ví dụ thu tăng vốn 12 tỷ),Số hiệu chứng từ và mã vật tư tăng từ 20 lên 30 ký tự; tên, địa chỉ, email, điện thoại, diễn giải, mặt hàng được nới rộng,Ô số tiền / giá / tồn kho / nguyên giá nhập được số từ 1 tỷ trở lên; giá bán theo khách có số lẻ,Trích lương: tự lập chứng từ thuế TNCN (Nợ 334 / Có 3335); thêm hình thức trả lương theo nhân viên (tiền mặt / chuyển khoản / hỗn hợp)"
+                    "Trích lương không còn chờ tải hoá đơn điện tử (chủ DN miễn chốt cho lương: hoá đơn đến T9 đã đủ, có sổ nhập tay),Trích lương: tháng chưa có tỷ lệ bảo hiểm trước đó thì dùng tỷ lệ của chính tháng hoặc tháng gần nhất trong năm"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "0c05948b0598ba238faba13d11ffb483521f4686727e6cfaf64725df9b320957"
+                              "sha256":  "c11809084d3060280704551f566103f49a49a92ec1ad2d26c8c82b81114fc064"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35080192,
-                              "sha256":  "1a6413b41438d9742a85c7efac0871df3ee7236523ef0136440b1d2689f0293c"
+                              "kich_thuoc":  35080704,
+                              "sha256":  "caf598116c56dc088c998e62a336b5859f0717d7e29755e7b62a4c25359374eb"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
