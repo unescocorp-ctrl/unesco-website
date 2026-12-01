@@ -1,9 +1,26 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-01 20:15",
+ "lap_luc": "2026-12-01 20:19",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD282",
+   "ngay": "01/12/2026",
+   "luc": "2026-12-01 20:19",
+   "ghi_chu": [
+    "Thay GD281 (GD281 lo dong goi exe cu): hoa don mua vao TSCD / CCDC / chi phi tra truoc 242 lam nhu XI - AI tu dien dong thue GTGT (moi thue suat, ca KCT), dong Co 331/1111, dong No 242 va kiem No = Co tren man chung tu",
+    "Sua hang loat dong hang cung ten: luoi khong con trong sau khi Ap dung (hien ten da ap dung nen xanh la), nut va ket qua dua len tren",
+    "Thue GTGT mua TSCD giu 1332; chan lap hang loat them TK 213 / 142; kiem the phan bo 242 sau khi Ghi"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47615262,
+   "co_exe": true,
+   "exe_sha256": "1a71ae5e8c9e92d62bcaeeb197d28ba92400b0ceacfbf103f12d89d699c3537d",
+   "tep": "GD282.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD281",
    "ngay": "01/12/2026",
