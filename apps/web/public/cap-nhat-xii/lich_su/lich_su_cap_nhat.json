@@ -1,9 +1,24 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-01 10:09",
+ "lap_luc": "2026-12-01 10:20",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD276",
+   "ngay": "01/12/2026",
+   "luc": "2026-12-01 10:20",
+   "ghi_chu": [
+    "Luoi danh sach: sau khi bam chuot, cac vong doc nhieu dong (xoa, luu, cong, in, tim, chon tat ca) doc dung tung dong nhu XI - 99 cho / 47 man (dau ky vat tu, cong no, chuyen kho, don vi tinh, cham cong, BHXH, in hoa don, phan bo chi phi...)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47612173,
+   "co_exe": true,
+   "exe_sha256": "dbd55bfe7c51bd858ebe62357e6888d1f7ce46e211eb5ce8624409ab8f1209b2",
+   "tep": "GD276.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD275",
    "ngay": "01/12/2026",
