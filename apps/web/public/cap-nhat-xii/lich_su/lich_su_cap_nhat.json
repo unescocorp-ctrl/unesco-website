@@ -1,9 +1,24 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-01 10:27",
+ "lap_luc": "2026-12-01 10:36",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD278",
+   "ngay": "01/12/2026",
+   "luc": "2026-12-01 10:36",
+   "ghi_chu": [
+    "Ke toan full quyen xu ly du lieu: doi ma / gop ma vat tu, gop kho, doi so hieu nguon / loai hoa don / hop dong, so du 154 dau ky, bat tat thu mua, ky chung tu may lap (chi tai khoan chi xem bi chan). Khoa so thang, xoa so lieu thang, phuc hoi du lieu, nguoi dung van chi quan tri."
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47612506,
+   "co_exe": true,
+   "exe_sha256": "e65d99c9ab7dbe32bfd7b54bc711f5d765709fd633d8206c5c72e3f922c03342",
+   "tep": "GD278.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD277",
    "ngay": "01/12/2026",
