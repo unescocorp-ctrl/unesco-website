@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD276",
-    "goi":  "GD276",
+    "ten":  "GD277",
+    "goi":  "GD277",
     "ngay":  "01/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261201_GD276.zip",
-    "sha256":  "08efabb4fc333303d3d2d8a6e8cf66775e0d24b278121eeb0c65feecd5a8a7cd",
-    "kich_thuoc":  47612173,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261201_GD277.zip",
+    "sha256":  "cfb759f57e282843714533ea7e277774409d2ae6dbe48ec3d8ec89e6d217e69d",
+    "kich_thuoc":  47612562,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Luoi danh sach: sau khi bam chuot, cac vong doc nhieu dong (xoa, luu, cong, in, tim, chon tat ca) doc dung tung dong nhu XI - 99 cho / 47 man (dau ky vat tu, cong no, chuyen kho, don vi tinh, cham cong, BHXH, in hoa don, phan bo chi phi...)"
+                    "Mo chung tu (vd CPNV04 Thien Phat Inox) khong con loi Column MaPhanLoai1 does not belong to table o 12 so 2026 chep tu XI thieu cot (doi tuong gia thanh 154)"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "4c798afc86b03f3202b069e44efdf632eba7a2d6d816aaade0adee7d8972745b"
+                              "sha256":  "7257be2b3f3547bd14db9a03a6b16b6e475e81eb4c3caa76568d7cca8797edfa"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35082752,
-                              "sha256":  "dbd55bfe7c51bd858ebe62357e6888d1f7ce46e211eb5ce8624409ab8f1209b2"
+                              "kich_thuoc":  35083776,
+                              "sha256":  "7f1daaf34cc1df07aad173e268ca5998463ef1f1a70f20ae6818fdfe33167473"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",

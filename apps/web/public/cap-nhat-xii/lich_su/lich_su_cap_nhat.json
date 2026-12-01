@@ -1,9 +1,24 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-01 10:20",
+ "lap_luc": "2026-12-01 10:27",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD277",
+   "ngay": "01/12/2026",
+   "luc": "2026-12-01 10:27",
+   "ghi_chu": [
+    "Mo chung tu (vd CPNV04 Thien Phat Inox) khong con loi Column MaPhanLoai1 does not belong to table o 12 so 2026 chep tu XI thieu cot (doi tuong gia thanh 154)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47612562,
+   "co_exe": true,
+   "exe_sha256": "7f1daaf34cc1df07aad173e268ca5998463ef1f1a70f20ae6818fdfe33167473",
+   "tep": "GD277.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD276",
    "ngay": "01/12/2026",
