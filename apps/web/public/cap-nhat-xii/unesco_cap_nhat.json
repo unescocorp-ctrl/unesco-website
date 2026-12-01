@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD280",
-    "goi":  "GD280",
+    "ten":  "GD281",
+    "goi":  "GD281",
     "ngay":  "01/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261201_GD280.zip",
-    "sha256":  "cb30cd4d8494efcccf27cd5ed053bdcb585ca0613f0ce376c8e1cf0f61ff97f3",
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261201_GD281.zip",
+    "sha256":  "479666c859236468f9f8aff6ec47159a5ad4a94d6b6d52189eddd76558002cb7",
     "kich_thuoc":  47612927,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "GD280: cong hoa don thang doc ThangCT bang TRY_CAST - 7 so co gia tri cu 01/2025 (SON_THANH_HAI...) khong con bao thang chua co hoa don sau khi da nhap"
+                    "Hoa don mua vao TSCD / CCDC / chi phi tra truoc 242 lam nhu XI: AI tu dien dong thue GTGT (moi thue suat, ca KCT), dong Co 331/1111, dong No 242 va kiem No = Co tren man chung tu,Sua hang loat dong hang cung ten: luoi khong con trong sau khi Ap dung (hien ten da ap dung nen xanh la), nut va ket qua dua len tren,Thue GTGT mua TSCD giu 1332; chan lap hang loat them TK 213 / 142; kiem the phan bo 242 sau khi Ghi"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "65d7bb94421d3e75bc1c7642cd475870d98c0105b2e6e3bfd89ce3236e400840"
+                              "sha256":  "b43a4ec070afc57ee5014d00056edd5945b2f8e691c29f65215c067cbb93d8ef"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
