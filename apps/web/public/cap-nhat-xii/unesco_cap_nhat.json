@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD283",
-    "goi":  "GD283",
+    "ten":  "GD284",
+    "goi":  "GD284",
     "ngay":  "02/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261202_GD283.zip",
-    "sha256":  "885ff09d4ab366cddce8a23700f78109d4bc5f61a0c0a42c4b280184ee1425a1",
-    "kich_thuoc":  47616246,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261202_GD284.zip",
+    "sha256":  "f73c0dca6bd1ae75b6b8530460ee4b6431754a85b7e36e4453b331e0aba14269",
+    "kich_thuoc":  47623325,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "HD mua TSCD: phu kien, phu tung, phan mem di kem, lap dat cong vao nguyen gia tai san chinh (1 the); hang doc lap tach rieng xet nguong 30 trieu (chu DN 02/12, TT45/2013 Dieu 3-4, VAS 03/04),AI phan tich: dong phu kien / phan mem tren HD co TSCD tu ve TSCD cung TK tai san chinh; bo luu dien xep CCDC,Dong CCDC hach toan thang TK 242/142 di buoc chi phi tra truoc 242 (phan bo), khong qua the 153"
+                    "Danh sach chung tu: ke toan khong phai Administrator co nut De xuat xoa chung tu hien thi (ghi ly do),Administrator: nut Duyet de xuat xoa (n) - Duyet / Tu choi,De xuat da duyet: nut Xoa ... chung tu da duyet (1 lan), xoa dung danh sach da duyet, sao luu truoc, luu vet HDDT_NhatKy + HDDT_ThamSo"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "f133e6f138bb5c0d83a0bf8c7e3c3f2d6d24ca4bd86a71e0289e02a310602d26"
+                              "sha256":  "20d7179fe9df27a631411d8e7915bd2eb8623e14e36499da45d53f5fe2f4b631"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35092992,
-                              "sha256":  "5467082c1939f83ddab13d193639797fe63aee5f07c14acfbec98bf7f1e4b560"
+                              "kich_thuoc":  35107840,
+                              "sha256":  "5e5426c338d5f0eebbd3e064cf712c7f48e3e2ad9910c4f782d661b870441256"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
