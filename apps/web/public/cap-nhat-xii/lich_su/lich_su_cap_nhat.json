@@ -1,9 +1,25 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-02 08:54",
+ "lap_luc": "2026-12-02 11:16",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD285",
+   "ngay": "02/12/2026",
+   "luc": "2026-12-02 11:16",
+   "ghi_chu": [
+    "Mau 01/PLI Bao cao tinh hinh su dung lao dong theo CV 28771/SNV-VLATLD TP.HCM (10/11/2026): ten bao cao dung mau, Kinh gui So Noi vu theo tinh + co quan BHXH",
+    "Sheet Huong dan nop: Cong DVC quoc gia / Google Form So Noi vu TP.HCM kem PDF ky dong dau + Excel, han truoc 05/12"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47624838,
+   "co_exe": true,
+   "exe_sha256": "29703f602a9889efe8d478e337161796ebfb57830969153da276e1146ca0ebf8",
+   "tep": "GD285.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD284",
    "ngay": "02/12/2026",
