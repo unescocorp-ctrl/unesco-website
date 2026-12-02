@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD289",
-    "goi":  "GD289",
+    "ten":  "GD290",
+    "goi":  "GD290",
     "ngay":  "02/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261202_GD289.zip",
-    "sha256":  "164a0833a06e7c15a30de148901c0746fe2a65ce4bf63b0d3cbe457f4da3773d",
-    "kich_thuoc":  47628013,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261202_GD290.zip",
+    "sha256":  "b5ac01abe29737e6521531b6afa72763ca3ff0428a284665876fce66c3698902",
+    "kich_thuoc":  47630866,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "AI tu dong: thang co chi phi san xuat ma chua co phieu nhap thanh pham thi may TU LAP phieu ket chuyen thanh pham truoc buoc gia xuat kho (sao luu truoc, doc lai sau khi ghi) - khong con dung Can nguoi,San luong nhap thanh pham theo DIEN: kWh co trong so chia theo dinh muc dien va luong ban tung ma (theo muc chat che cua Ho so dinh muc); khong du dieu kien thi theo bang nhap xuat ton,San luong May gia thanh da duyet tren so ban cu (lech qua 1%) khong con duoc dung"
+                    "Hoa don co chiet khau thuong mai: phan bo dung ca tien hang va thue GTGT (truoc day tien hang ghi thieu, thue ghi thua dung phan thue cua chiet khau); hoa don chua ghi so tu duoc sua lai, chiet khau khong khop tong tien thi khong tu phan bo,Buoc Hach toan hoa don cua tram / Host: co hoa don lap chung tu loi thi bao Can nguoi (khong con bao Xong), kem so hoa don chua ghi duoc,28 so muc tuong thich SQL 100 (co Vinh Truong Phat): het loi khi khop hoa don trong so phu, de xuat ma vat tu, tim hoa don goc"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "5542314deb2dbfc2d7fea5daba41a6fd3045b407731aa6c4507dca630dd6e859"
+                              "sha256":  "e061cd6db5362f329a8e9cfc4c77c545602e40feaa9d6843a630d71eaed699f9"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35119104,
-                              "sha256":  "756d4fedd27dc7b7903ef2aa2572c3889f97d366037129f555943311bd8b5b3f"
+                              "kich_thuoc":  35130368,
+                              "sha256":  "49f098fa9524ab4fbb876190536bd16528133d867c9f67284922892ee71fbb49"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",

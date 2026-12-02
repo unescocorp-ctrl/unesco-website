@@ -1,9 +1,26 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-02 19:50",
+ "lap_luc": "2026-12-02 21:14",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD290",
+   "ngay": "02/12/2026",
+   "luc": "2026-12-02 21:14",
+   "ghi_chu": [
+    "Hoa don co chiet khau thuong mai: phan bo dung ca tien hang va thue GTGT (truoc day tien hang ghi thieu, thue ghi thua dung phan thue cua chiet khau); hoa don chua ghi so tu duoc sua lai, chiet khau khong khop tong tien thi khong tu phan bo",
+    "Buoc Hach toan hoa don cua tram / Host: co hoa don lap chung tu loi thi bao Can nguoi (khong con bao Xong), kem so hoa don chua ghi duoc",
+    "28 so muc tuong thich SQL 100 (co Vinh Truong Phat): het loi khi khop hoa don trong so phu, de xuat ma vat tu, tim hoa don goc"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47630866,
+   "co_exe": true,
+   "exe_sha256": "49f098fa9524ab4fbb876190536bd16528133d867c9f67284922892ee71fbb49",
+   "tep": "GD290.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD289",
    "ngay": "02/12/2026",
