@@ -1,9 +1,24 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-02 15:23",
+ "lap_luc": "2026-12-02 17:11",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD287",
+   "ngay": "02/12/2026",
+   "luc": "2026-12-02 17:11",
+   "ghi_chu": [
+    "Ket chuyen thanh pham: phieu xuat NVL xuat DIEN dung luong co trong so (ton dau + nhap - xuat khac), chia cho thanh pham theo dinh muc dien (he so dien) - het am dien khi dinh muc x san luong vuot luong nhap; chua co dien trong so thi van theo dinh muc"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47625317,
+   "co_exe": true,
+   "exe_sha256": "cd43e711cdd631212bac847c58d4d1caaa341c99a0f0ded9524000a9c393ebcd",
+   "tep": "GD287.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD286",
    "ngay": "02/12/2026",

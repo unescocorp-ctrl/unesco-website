@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD286",
-    "goi":  "GD286",
+    "ten":  "GD287",
+    "goi":  "GD287",
     "ngay":  "02/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261202_GD286.zip",
-    "sha256":  "e7dd4022b267b8fd7da6cf8412d15fcda66ac8380f581288cf656d980b1c4012",
-    "kich_thuoc":  47625058,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261202_GD287.zip",
+    "sha256":  "38ba53f1ac6183861390e536305439be5050005df3b40722c6a4ae78f54e4adb",
+    "kich_thuoc":  47625317,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Danh sach chung tu: nut Duyet de xuat xoa va nut Xoa toan bo xep sau nut Tra ve, khong de nut Chon / Tra ve; nut De xuat xoa cua ke toan cung vay,Ket noi BHXH: ten muc 01/PLI va ghi chu theo CV 28771 TP.HCM"
+                    "Ket chuyen thanh pham: phieu xuat NVL xuat DIEN dung luong co trong so (ton dau + nhap - xuat khac), chia cho thanh pham theo dinh muc dien (he so dien) - het am dien khi dinh muc x san luong vuot luong nhap; chua co dien trong so thi van theo dinh muc"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "5ceef83b6b0f006181a0e42b44a5756fec164d36ff3ff79264ebad9c5fd4eb23"
+                              "sha256":  "968a482861b51c01e0503bd517a7dbb36172514e96b62e16f5a9f31408c3a57c"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35108864,
-                              "sha256":  "cf38cfe32a5a68979a54ceb0ab20d672c46902ce2cc881dd76e494d15ed274c6"
+                              "kich_thuoc":  35110400,
+                              "sha256":  "cd43e711cdd631212bac847c58d4d1caaa341c99a0f0ded9524000a9c393ebcd"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
