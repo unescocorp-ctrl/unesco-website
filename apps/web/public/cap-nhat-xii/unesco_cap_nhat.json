@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD285",
-    "goi":  "GD285",
+    "ten":  "GD286",
+    "goi":  "GD286",
     "ngay":  "02/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261202_GD285.zip",
-    "sha256":  "dcf8233e9c58452113f4d4e07ff96d6ef2166123b208773048125cad041a608d",
-    "kich_thuoc":  47624838,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261202_GD286.zip",
+    "sha256":  "e7dd4022b267b8fd7da6cf8412d15fcda66ac8380f581288cf656d980b1c4012",
+    "kich_thuoc":  47625058,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Mau 01/PLI Bao cao tinh hinh su dung lao dong theo CV 28771/SNV-VLATLD TP.HCM (10/11/2026): ten bao cao dung mau, Kinh gui So Noi vu theo tinh + co quan BHXH,Sheet Huong dan nop: Cong DVC quoc gia / Google Form So Noi vu TP.HCM kem PDF ky dong dau + Excel, han truoc 05/12"
+                    "Danh sach chung tu: nut Duyet de xuat xoa va nut Xoa toan bo xep sau nut Tra ve, khong de nut Chon / Tra ve; nut De xuat xoa cua ke toan cung vay,Ket noi BHXH: ten muc 01/PLI va ghi chu theo CV 28771 TP.HCM"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -92,8 +92,8 @@
                           },
                           {
                               "duong_dan":  "AIHoaDon/bhxh_unesco.py",
-                              "kich_thuoc":  52555,
-                              "sha256":  "fa580c5746c49ee07692cd050064c2f736b716d6e5add341ab9d3de79db2df00"
+                              "kich_thuoc":  52605,
+                              "sha256":  "47c5b58f52ed5042ee693d8d75e0b2388432044cf959f18a51cc366e19a36ee4"
                           },
                           {
                               "duong_dan":  "AIHoaDon/but_toan_de_xuat.py",
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "8358a67dc606433aaaad7c63a5b9112358b86296fc2a52c47480213545ce15c7"
+                              "sha256":  "5ceef83b6b0f006181a0e42b44a5756fec164d36ff3ff79264ebad9c5fd4eb23"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35107840,
-                              "sha256":  "29703f602a9889efe8d478e337161796ebfb57830969153da276e1146ca0ebf8"
+                              "kich_thuoc":  35108864,
+                              "sha256":  "cf38cfe32a5a68979a54ceb0ab20d672c46902ce2cc881dd76e494d15ed274c6"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
