@@ -1,9 +1,26 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-02 19:19",
+ "lap_luc": "2026-12-02 19:50",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD289",
+   "ngay": "02/12/2026",
+   "luc": "2026-12-02 19:50",
+   "ghi_chu": [
+    "AI tu dong: thang co chi phi san xuat ma chua co phieu nhap thanh pham thi may TU LAP phieu ket chuyen thanh pham truoc buoc gia xuat kho (sao luu truoc, doc lai sau khi ghi) - khong con dung Can nguoi",
+    "San luong nhap thanh pham theo DIEN: kWh co trong so chia theo dinh muc dien va luong ban tung ma (theo muc chat che cua Ho so dinh muc); khong du dieu kien thi theo bang nhap xuat ton",
+    "San luong May gia thanh da duyet tren so ban cu (lech qua 1%) khong con duoc dung"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47628013,
+   "co_exe": true,
+   "exe_sha256": "756d4fedd27dc7b7903ef2aa2572c3889f97d366037129f555943311bd8b5b3f",
+   "tep": "GD289.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD288",
    "ngay": "02/12/2026",
