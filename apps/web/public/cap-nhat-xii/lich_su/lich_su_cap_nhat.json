@@ -1,9 +1,26 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-02 21:14",
+ "lap_luc": "2026-12-02 21:53",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD291",
+   "ngay": "02/12/2026",
+   "luc": "2026-12-02 21:53",
+   "ghi_chu": [
+    "AI tu dong: thang da co phieu nhap thanh pham ma cuoi thang con ma thanh pham ton AM (ban nhieu hon ton dau + san xuat, ma moi chua nhap) thi may lap lai phieu co bo sung dung phan con thieu - khong con dung Can nguoi",
+    "Ma chua co dinh muc: may chay Dinh muc tu dong truoc; nguyen vat lieu khong du thi may giu nguyen phieu va neu ro ma thieu",
+    "Sao luu truoc khi lap lai; lap lai khong duoc thi lap lai phieu nhu cu"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47630508,
+   "co_exe": true,
+   "exe_sha256": "1d730a083b3b6990181d76464ea3d44eeff2d3738ca814c38e26183af6daf873",
+   "tep": "GD291.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD290",
    "ngay": "02/12/2026",
