@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD292",
-    "goi":  "GD292",
+    "ten":  "GD293",
+    "goi":  "GD293",
     "ngay":  "02/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261202_GD292.zip",
-    "sha256":  "e1a7247bddff0c23eb40f77c6aced6a8e57c904b6638f352a11cc145f4ee0ceb",
-    "kich_thuoc":  47631094,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261202_GD293.zip",
+    "sha256":  "c30d3d20cd4b24cd04adbd6f115c83aa877825f971ce02ca2af7d8b5498030a9",
+    "kich_thuoc":  47631895,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Gop GD290 (chiet khau thuong mai giam ca thue GTGT, tu chua hoa don chua ghi, buoc hach toan bao Can nguoi khi co hoa don ghi loi) va GD291 (may bo sung phieu nhap thanh pham khi thanh pham ton am) - GD291 dung thieu 8 tep cua GD290"
+                    "AI tu dong, muc 3 Chinh sach can xac nhan: them o Bang ke thue da nhap du hoa don - thang thieu HD dien tu thi doi chieu theo bang ke (nguoi tu danh dau, hoi lai mot lan, ghi ten nguoi va gio); khong con phai vao lenh May AI dieu phoi gia thanh de xac nhan"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "cb407604b02b4c308a125451da01e8c1cde51e2d849a20af283ed0e6abb18df2"
+                              "sha256":  "426c0fea5c7ae48f28d74359465a5e9ccac7797902f878f04d0d4053abc9bfca"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35139584,
-                              "sha256":  "5f0257b476614ee973f915852213b604619e3b7d6d0e7e22d71d8d3036a62010"
+                              "kich_thuoc":  35141632,
+                              "sha256":  "81781b5f37db50ed11f9177ae5aa2d53b2a69ea48672d234abdb7f2fd30c5e8e"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",

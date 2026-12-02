@@ -1,9 +1,24 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-02 21:57",
+ "lap_luc": "2026-12-02 22:13",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD293",
+   "ngay": "02/12/2026",
+   "luc": "2026-12-02 22:12",
+   "ghi_chu": [
+    "AI tu dong, muc 3 Chinh sach can xac nhan: them o Bang ke thue da nhap du hoa don - thang thieu HD dien tu thi doi chieu theo bang ke (nguoi tu danh dau, hoi lai mot lan, ghi ten nguoi va gio); khong con phai vao lenh May AI dieu phoi gia thanh de xac nhan"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47631895,
+   "co_exe": true,
+   "exe_sha256": "81781b5f37db50ed11f9177ae5aa2d53b2a69ea48672d234abdb7f2fd30c5e8e",
+   "tep": "GD293.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD292",
    "ngay": "02/12/2026",
