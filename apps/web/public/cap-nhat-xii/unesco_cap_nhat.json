@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD298",
-    "goi":  "GD298",
+    "ten":  "GD299",
+    "goi":  "GD299",
     "ngay":  "03/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261203_GD298.zip",
-    "sha256":  "b0bde0b2203e38e7242b9620406663022886ea338341f13946c36f1a02a3b85f",
-    "kich_thuoc":  47679358,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261203_GD299.zip",
+    "sha256":  "126a2112d4a8950eaba9181778b842924ae7bb77ba48c2b7ae0f68c7e5388eb4",
+    "kich_thuoc":  47685683,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Luong noi bo (AI TU DONG): cham cong / nhan vien / chuc danh / phu cap cua thang doi sau khi may trich thi may tu trich lai, thay dung chung tu luong do may lap (CPNV, BHDN, BHNV, TNCN), ghi so cu - so moi; trich lai ra so cu thi giu nguyen,Luong, khau hao, phan bo: chung tu do nguoi lap, hoac chung tu cua may da duoc sua tay, thi may khong dung; thang da ket chuyen 911 thi may khong trich lai, bao nguoi"
+                    "Thuc hien nghiep vu dinh ky: nut Da xong / Khong phat sinh ghi duoc cho viec dinh ky (viec nay, ca thang, KPS luon luon), co nut Huy xac nhan; viec da xac nhan an tren XII, ERP, BOT TONG, bao cao (bang HDDT_CV_XacNhan),Thang hoan thanh = khoa so, hoac co ket chuyen 911 va so du TK dau 5-9 bang 0; thang co 911 ma con du 5-9 nay hien lai viec Ket chuyen lai lo (can xem),So hoa don con viec va loi nhac trang dau bo thang da hoan thanh / da xac nhan"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "a985f5c9d69bdbe6099044c67cfbfd2d78e85952c65661f9d8c386ef1fd17f22"
+                              "sha256":  "a2e67836a2cc8eff2fa1a898ad1c9e438d7206adb5576d96db271ad3cd6207d2"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35271168,
-                              "sha256":  "2846c7196646a6eb208e7830381984566934070bb56a96b22d2ec891e864586e"
+                              "kich_thuoc":  35289088,
+                              "sha256":  "88a9bbcf594bc760e94949d2eb4d5f02230fb857474424b160e69dccc7e8ec75"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
