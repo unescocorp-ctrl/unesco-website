@@ -1,9 +1,27 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-03 17:19",
+ "lap_luc": "2026-12-03 18:20",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD296",
+   "ngay": "03/12/2026",
+   "luc": "2026-12-03 18:20",
+   "ghi_chu": [
+    "So phu NH: sao ke khong doc duoc so tai khoan thi cho chon tai khoan ngan hang da dang ky; them lenh Gan tai khoan NH cho dong chua co so tai khoan; cot Ngay rong hon",
+    "So phu NH: Xuat Excel ra tep xlsx giong luoi (dinh dang ngay, tien, danh sach Nhom); them nut Nhap lai tu Excel - ghep theo khoa dong, khong dung dong da hach toan",
+    "AI TU DONG: buoc can nguoi thi TAM DUNG tai do (Cho bo sung), neu chi tiet phan thieu tung ma kem so luong, moi dong co nut mo man hinh xu ly",
+    "AI TU DONG: nut Da bo sung - chay tiep (ra lai thang, chay tiep den het ky, buoc da xong khong lam lai) va Bo qua - dung (lan sau chay tiep tu buoc do)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47666738,
+   "co_exe": true,
+   "exe_sha256": "42e6e5fbe931181ce0feb49a94d4430cad4015e75c67a540085b4de24e5e36cd",
+   "tep": "GD296.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD295",
    "ngay": "03/12/2026",

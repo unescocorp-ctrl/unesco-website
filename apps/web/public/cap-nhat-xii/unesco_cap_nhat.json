@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD295",
-    "goi":  "GD295",
+    "ten":  "GD296",
+    "goi":  "GD296",
     "ngay":  "03/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261203_GD295.zip",
-    "sha256":  "d8ac1257a90027f7122736470bd758f370a8b1f52a24d9c62cebf1b8fdbdd252",
-    "kich_thuoc":  47643174,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261203_GD296.zip",
+    "sha256":  "478910999316b603961d6f2ad461825658c119e9d6c4b3dce2991409893f79e7",
+    "kich_thuoc":  47666738,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "BOT TONG - Ket chuyen: Host giu ket qua tung buoc theo so + ky nen viec Ket chuyen khong con bi bo qua vi buoc truoc chua chay khi cac viec truoc da xong (kiem toan AUTO 03/12, loi B1),Thang da co but toan ket chuyen 911 do ke toan lap: may khong ghi them, khong ket chuyen lai; co chung tu ghi sau lan ket chuyen do thi bao Can nguoi,Thang do may ket chuyen: chi ghi them khi dot co viec Ket chuyen, roi ket chuyen lai (khong trung)"
+                    "So phu NH: sao ke khong doc duoc so tai khoan thi cho chon tai khoan ngan hang da dang ky; them lenh Gan tai khoan NH cho dong chua co so tai khoan; cot Ngay rong hon,So phu NH: Xuat Excel ra tep xlsx giong luoi (dinh dang ngay, tien, danh sach Nhom); them nut Nhap lai tu Excel - ghep theo khoa dong, khong dung dong da hach toan,AI TU DONG: buoc can nguoi thi TAM DUNG tai do (Cho bo sung), neu chi tiet phan thieu tung ma kem so luong, moi dong co nut mo man hinh xu ly,AI TU DONG: nut Da bo sung - chay tiep (ra lai thang, chay tiep den het ky, buoc da xong khong lam lai) va Bo qua - dung (lan sau chay tiep tu buoc do)"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "6a728ed5803cee1297acb7de80c2ef58198700d7d50c389730ff735545e827c4"
+                              "sha256":  "b7a8ba731ca98a32fe3b24d3b93fcce8617708d2a1f9d2733704c2de003b5068"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35166720,
-                              "sha256":  "69ce7ee89f1e6e9f2940241001c1ae9eef9684a6b64365e30eed8f41cd8cf84f"
+                              "kich_thuoc":  35243008,
+                              "sha256":  "42e6e5fbe931181ce0feb49a94d4430cad4015e75c67a540085b4de24e5e36cd"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
