@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD296",
-    "goi":  "GD296",
+    "ten":  "GD297",
+    "goi":  "GD297",
     "ngay":  "03/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261203_GD296.zip",
-    "sha256":  "478910999316b603961d6f2ad461825658c119e9d6c4b3dce2991409893f79e7",
-    "kich_thuoc":  47666738,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261203_GD297.zip",
+    "sha256":  "1eaf8fc9c87b346618c87514221b8b201061d94d337fbb55f090178d11ed5ca9",
+    "kich_thuoc":  47673764,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "So phu NH: sao ke khong doc duoc so tai khoan thi cho chon tai khoan ngan hang da dang ky; them lenh Gan tai khoan NH cho dong chua co so tai khoan; cot Ngay rong hon,So phu NH: Xuat Excel ra tep xlsx giong luoi (dinh dang ngay, tien, danh sach Nhom); them nut Nhap lai tu Excel - ghep theo khoa dong, khong dung dong da hach toan,AI TU DONG: buoc can nguoi thi TAM DUNG tai do (Cho bo sung), neu chi tiet phan thieu tung ma kem so luong, moi dong co nut mo man hinh xu ly,AI TU DONG: nut Da bo sung - chay tiep (ra lai thang, chay tiep den het ky, buoc da xong khong lam lai) va Bo qua - dung (lan sau chay tiep tu buoc do)"
+                    "Gia thanh (AI TU DONG): may KHONG con tu cong them san luong vao phieu nhap thanh pham; thanh pham am thi dung Cho bo sung, neu tung ma va so am,Gia thanh (AI TU DONG): so lieu nguon cua thang doi (dinh muc, NVL xuat, chi phi san xuat) thi may tu ghi lai phieu nhap thanh pham - so phieu va san luong giu nguyen, nhat ky ghi du phieu cu va so cu - so moi,Gia thanh: sau khi may dieu chinh dinh muc, may tu ghi lai phieu nhap thanh pham cua thang (khong phai bam Ghi tung phieu); thang khoa so / da ket chuyen 911 thi may khong dung, bao nguoi,Khau hao, phan bo: the tai san / cong cu doi thi may cap nhat lai chung tu do may lap; chung tu do nguoi lap khong sua, chi bao lech"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "b7a8ba731ca98a32fe3b24d3b93fcce8617708d2a1f9d2733704c2de003b5068"
+                              "sha256":  "258cc2fa22374efed9f0d21a5335e0c0307072374d3ef2fef7fb6ff44ecf064a"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35243008,
-                              "sha256":  "42e6e5fbe931181ce0feb49a94d4430cad4015e75c67a540085b4de24e5e36cd"
+                              "kich_thuoc":  35259904,
+                              "sha256":  "dcd2370da36e52f0bc5de0e4a15d70c1f59dcac45c36c6a13731c7af366ef23f"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",

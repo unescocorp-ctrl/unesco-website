@@ -1,9 +1,27 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-03 18:20",
+ "lap_luc": "2026-12-03 19:20",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD297",
+   "ngay": "03/12/2026",
+   "luc": "2026-12-03 19:20",
+   "ghi_chu": [
+    "Gia thanh (AI TU DONG): may KHONG con tu cong them san luong vao phieu nhap thanh pham; thanh pham am thi dung Cho bo sung, neu tung ma va so am",
+    "Gia thanh (AI TU DONG): so lieu nguon cua thang doi (dinh muc, NVL xuat, chi phi san xuat) thi may tu ghi lai phieu nhap thanh pham - so phieu va san luong giu nguyen, nhat ky ghi du phieu cu va so cu - so moi",
+    "Gia thanh: sau khi may dieu chinh dinh muc, may tu ghi lai phieu nhap thanh pham cua thang (khong phai bam Ghi tung phieu); thang khoa so / da ket chuyen 911 thi may khong dung, bao nguoi",
+    "Khau hao, phan bo: the tai san / cong cu doi thi may cap nhat lai chung tu do may lap; chung tu do nguoi lap khong sua, chi bao lech"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47673764,
+   "co_exe": true,
+   "exe_sha256": "dcd2370da36e52f0bc5de0e4a15d70c1f59dcac45c36c6a13731c7af366ef23f",
+   "tep": "GD297.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD296",
    "ngay": "03/12/2026",
