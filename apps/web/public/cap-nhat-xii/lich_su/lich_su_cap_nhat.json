@@ -1,9 +1,26 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-03 21:36",
+ "lap_luc": "2026-12-03 22:31",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD302",
+   "ngay": "03/12/2026",
+   "luc": "2026-12-03 22:30",
+   "ghi_chu": [
+    "Man nhap chung tu (chi phi - thu chi - nhap xuat - mua ban - ket chuyen): hang nut Ghi / Them / Xem In / Xoa / Tro ve doi xuong DUOI CUNG BEN PHAI; nut in phieu ben trai cung hang; luoi cao them (bo dai trong duoi luoi)",
+    "Danh sach nhan vien: bo o Tinh / Quan / Phuong (chi con So nha ten duong; so lieu cu van giu trong so); nhan va o tich du rong khong con bi cat chu; man xep gon vua du; hang duoi cung hien tron",
+    "AI TU DONG: bam vao dong Can nguoi cua bang de xem viec phai lam va mo man hinh xu ly; bam Thoat luc luot chay dang cho thi hoi dung roi thoat - het canh man trang va treo khi thoat"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47689773,
+   "co_exe": true,
+   "exe_sha256": "e30ccf11fd9e7876391fa4554a858578502ba8e1fb71348d6656687c6cb0153d",
+   "tep": "GD302.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD301",
    "ngay": "03/12/2026",
