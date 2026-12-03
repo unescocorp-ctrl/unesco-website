@@ -1,9 +1,26 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-03 14:40",
+ "lap_luc": "2026-12-03 17:19",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD295",
+   "ngay": "03/12/2026",
+   "luc": "2026-12-03 17:19",
+   "ghi_chu": [
+    "BOT TONG - Ket chuyen: Host giu ket qua tung buoc theo so + ky nen viec Ket chuyen khong con bi bo qua vi buoc truoc chua chay khi cac viec truoc da xong (kiem toan AUTO 03/12, loi B1)",
+    "Thang da co but toan ket chuyen 911 do ke toan lap: may khong ghi them, khong ket chuyen lai; co chung tu ghi sau lan ket chuyen do thi bao Can nguoi",
+    "Thang do may ket chuyen: chi ghi them khi dot co viec Ket chuyen, roi ket chuyen lai (khong trung)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47643174,
+   "co_exe": true,
+   "exe_sha256": "69ce7ee89f1e6e9f2940241001c1ae9eef9684a6b64365e30eed8f41cd8cf84f",
+   "tep": "GD295.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD294",
    "ngay": "03/12/2026",

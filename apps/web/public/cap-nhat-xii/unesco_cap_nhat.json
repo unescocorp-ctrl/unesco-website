@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD294",
-    "goi":  "GD294",
+    "ten":  "GD295",
+    "goi":  "GD295",
     "ngay":  "03/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261203_GD294.zip",
-    "sha256":  "538c45850bdd604982fde694065f822fc5f6fd2766430954e6c23f6fef3a9494",
-    "kich_thuoc":  47639504,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261203_GD295.zip",
+    "sha256":  "d8ac1257a90027f7122736470bd758f370a8b1f52a24d9c62cebf1b8fdbdd252",
+    "kich_thuoc":  47643174,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "GĐ294: màn Danh sách nhân viên thêm nút «Cập nhật từ Excel» – nhận lại danh sách nhân viên khách đã bổ sung (mẫu Xuất Excel), cập nhật CCCD, ngày cấp, nơi cấp, địa chỉ, điện thoại, mã BHXH, số thẻ BHYT, MST, chức vụ, loại HĐ, ngày bắt đầu HĐ cho nhân viên đã có.,Xem trước từng ô (CCCD chỉ hiện 4 số cuối); Có = điền ô trống và sửa ô khác, Không = chỉ điền ô trống, Huỷ = không ghi. Không đổi mã, họ tên, bộ phận, lương, đóng BH, nghỉ việc."
+                    "BOT TONG - Ket chuyen: Host giu ket qua tung buoc theo so + ky nen viec Ket chuyen khong con bi bo qua vi buoc truoc chua chay khi cac viec truoc da xong (kiem toan AUTO 03/12, loi B1),Thang da co but toan ket chuyen 911 do ke toan lap: may khong ghi them, khong ket chuyen lai; co chung tu ghi sau lan ket chuyen do thi bao Can nguoi,Thang do may ket chuyen: chi ghi them khi dot co viec Ket chuyen, roi ket chuyen lai (khong trung)"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "092f76a14322259af346065df1e2938a389bde09bda4d091b21271a5eaef3759"
+                              "sha256":  "6a728ed5803cee1297acb7de80c2ef58198700d7d50c389730ff735545e827c4"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35159552,
-                              "sha256":  "a7c9d5fea8173ff30f6016b3881f6d5880f5348d45f3072c63bb707db253b453"
+                              "kich_thuoc":  35166720,
+                              "sha256":  "69ce7ee89f1e6e9f2940241001c1ae9eef9684a6b64365e30eed8f41cd8cf84f"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
