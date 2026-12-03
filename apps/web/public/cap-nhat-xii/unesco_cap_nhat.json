@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD304",
-    "goi":  "GD304",
+    "ten":  "GD305",
+    "goi":  "GD305",
     "ngay":  "04/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261204_GD304.zip",
-    "sha256":  "09fe63e93bdc3bbb107024c6ffc1603c38d9516ddfda63b97d37b70a93bba68d",
-    "kich_thuoc":  47717354,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261204_GD305.zip",
+    "sha256":  "6d2288c5690409b820c0cc3a694fe61eac368233e8293e02c8d791b2e91d1fbc",
+    "kich_thuoc":  47722096,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Bo sung quy tac con thieu (chu DN 04/12): danh sach MST rui ro dung chung moi so, co ngay rui ro - nhap tu tep Excel co quan thue hoac nhap tay; hoa don mua lap tu ngay rui ro thi may khong tu lap chung tu va bao CHAN khau tru | Bang hoa don bat hop phap 5 dau hieu, co bang chung va de xuat 3 phan (giam khau tru GTGT, loai chi phi TNDN, ky khai bo sung) - chi doc so, may khong tu khai | Hoa don mua tu nguong khong dung tien mat (theo ngay hoa don) de hinh thuc thanh toan TM: may khong tu lap chung tu; man Giai trinh dung nguong theo ngay hoa don thay 20 trieu co dinh | Man Kiem soat khoa so them 3 phep kiem khong chan: cau noi GTGT so cai 133 / 33311 voi bang ke (V13), kiem thue GTGT / TNDN va kiem TNCN theo bo quy tac | Tham so TNDN_MOC_CHI_KHONG_TM: 5 trieu tu 15/12/2025 (ND 320/2025), truoc do 20 trieu; canh bao thue suat 8 phan tram doc tham so GTGT_GIAM_2PT"
+                    "Host: buoc Bao cao khong con phu thuoc HTKK - lap can doi so phat sinh, ket qua kinh doanh va bang so lieu to khai 01/GTGT, bao XONG khi may khong co HTKK | Buoc rieng to_khai (To khai - XML HTKK): may chua co HTKK / mau to khai thi BO_QUA kem chi so cho_mau_htkk, khong con bao Loi | Ghi trong nguong: lo hoa don dung truoc khi ghi (so nhieu kho chua chon kho, thang da ket chuyen) bao Can nguoi kem ly do va tung hoa don dang cho, khong con bao Loi | Trich luong: thang khong co nhan vien phai cham cong bao BO_QUA (khong phat sinh) | Trich luong: nhan chung tu luong may lap truoc khi co bien nhan - tinh lai ra dung cac dong dang co moi dong dau nguon, khong sua chung tu; lech thi tra viec cho ke toan kem dong lech"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "9c62f9f2ac5de397f4d5057c54b180a70ce8e9a354deb4a56c74ac957b213f3f"
+                              "sha256":  "6b06991a1fa134676d9b7fe33254ed48b3d31aa9f5605f36c8b88b414dfc11f1"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35387904,
-                              "sha256":  "910100a57a5dfd12ee576c553a9b4b27fec7fc3d8742ca33618e52223807bfcd"
+                              "kich_thuoc":  35403264,
+                              "sha256":  "129a2ed23eea61ad8c13cec2838d00e80b15fa113ac9099ef411dd1f80632ca7"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",

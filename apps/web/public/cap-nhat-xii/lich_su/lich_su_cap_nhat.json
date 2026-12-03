@@ -1,9 +1,28 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-04 03:52",
+ "lap_luc": "2026-12-04 04:35",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD305",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 04:35",
+   "ghi_chu": [
+    "Host: buoc Bao cao khong con phu thuoc HTKK - lap can doi so phat sinh, ket qua kinh doanh va bang so lieu to khai 01/GTGT, bao XONG khi may khong co HTKK",
+    "Buoc rieng to_khai (To khai - XML HTKK): may chua co HTKK / mau to khai thi BO_QUA kem chi so cho_mau_htkk, khong con bao Loi",
+    "Ghi trong nguong: lo hoa don dung truoc khi ghi (so nhieu kho chua chon kho, thang da ket chuyen) bao Can nguoi kem ly do va tung hoa don dang cho, khong con bao Loi",
+    "Trich luong: thang khong co nhan vien phai cham cong bao BO_QUA (khong phat sinh)",
+    "Trich luong: nhan chung tu luong may lap truoc khi co bien nhan - tinh lai ra dung cac dong dang co moi dong dau nguon, khong sua chung tu; lech thi tra viec cho ke toan kem dong lech"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47722096,
+   "co_exe": true,
+   "exe_sha256": "129a2ed23eea61ad8c13cec2838d00e80b15fa113ac9099ef411dd1f80632ca7",
+   "tep": "GD305.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD304",
    "ngay": "04/12/2026",
