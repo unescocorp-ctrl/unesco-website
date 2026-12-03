@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD305",
-    "goi":  "GD305",
+    "ten":  "GD306",
+    "goi":  "GD306",
     "ngay":  "04/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261204_GD305.zip",
-    "sha256":  "6d2288c5690409b820c0cc3a694fe61eac368233e8293e02c8d791b2e91d1fbc",
-    "kich_thuoc":  47722096,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261204_GD306.zip",
+    "sha256":  "892a40c7b33d2fe1da2f83cd7e25b4de664defd3f1de36ec550b09d24a307aeb",
+    "kich_thuoc":  47729071,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Host: buoc Bao cao khong con phu thuoc HTKK - lap can doi so phat sinh, ket qua kinh doanh va bang so lieu to khai 01/GTGT, bao XONG khi may khong co HTKK | Buoc rieng to_khai (To khai - XML HTKK): may chua co HTKK / mau to khai thi BO_QUA kem chi so cho_mau_htkk, khong con bao Loi | Ghi trong nguong: lo hoa don dung truoc khi ghi (so nhieu kho chua chon kho, thang da ket chuyen) bao Can nguoi kem ly do va tung hoa don dang cho, khong con bao Loi | Trich luong: thang khong co nhan vien phai cham cong bao BO_QUA (khong phat sinh) | Trich luong: nhan chung tu luong may lap truoc khi co bien nhan - tinh lai ra dung cac dong dang co moi dong dau nguon, khong sua chung tu; lech thi tra viec cho ke toan kem dong lech"
+                    "Theo quyet dinh chu DN 04/12: vat lieu, hang hoa am cuoi thang - may KHONG con tu lap phieu nhap kho tam tinh; buoc Gia xuat kho dung, neu tung ma (kho, so thieu, ngay bat dau am, phieu mua thang sau, cach xu ly); nguoi chon thi may moi lap | Dinh muc: may chi DE XUAT dieu chinh, nguoi xem va duyet tung de xuat roi may moi ghi; lenh May lam ca ky theo muc tieu hoi duyet rieng buoc ghi dinh muc | Ton am trong ngay (so binh quan cuoi ky): canh bao kem phuong an xu ly, khong chan; da xem thi khong nhac lai khi but toan lien quan khong doi; so binh quan di dong van chan nhu truoc | AI TU DONG: them nut Lap phieu nhap kho tam tinh tu phieu mua thang sau va nut Xem va duyet de xuat dieu chinh dinh muc o man Cho bo sung | Nhap thanh pham theo dien: cau bao neu them luong ban, ton dau, ton cuoi tung ma (cach tinh chua doi)"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "6b06991a1fa134676d9b7fe33254ed48b3d31aa9f5605f36c8b88b414dfc11f1"
+                              "sha256":  "bc7591c3b7c8eb57cda36fffaadb659a72f6d2a116b4137941a4800669915963"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35403264,
-                              "sha256":  "129a2ed23eea61ad8c13cec2838d00e80b15fa113ac9099ef411dd1f80632ca7"
+                              "kich_thuoc":  35421184,
+                              "sha256":  "1522e39097f9826487dbbc8895a885dc3f36b0484b0bdfaaecd42c13ee32bc10"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",

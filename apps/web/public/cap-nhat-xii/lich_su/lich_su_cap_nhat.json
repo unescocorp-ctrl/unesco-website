@@ -1,9 +1,28 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-04 04:35",
+ "lap_luc": "2026-12-04 05:43",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD306",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 05:43",
+   "ghi_chu": [
+    "Theo quyet dinh chu DN 04/12: vat lieu, hang hoa am cuoi thang - may KHONG con tu lap phieu nhap kho tam tinh; buoc Gia xuat kho dung, neu tung ma (kho, so thieu, ngay bat dau am, phieu mua thang sau, cach xu ly); nguoi chon thi may moi lap",
+    "Dinh muc: may chi DE XUAT dieu chinh, nguoi xem va duyet tung de xuat roi may moi ghi; lenh May lam ca ky theo muc tieu hoi duyet rieng buoc ghi dinh muc",
+    "Ton am trong ngay (so binh quan cuoi ky): canh bao kem phuong an xu ly, khong chan; da xem thi khong nhac lai khi but toan lien quan khong doi; so binh quan di dong van chan nhu truoc",
+    "AI TU DONG: them nut Lap phieu nhap kho tam tinh tu phieu mua thang sau va nut Xem va duyet de xuat dieu chinh dinh muc o man Cho bo sung",
+    "Nhap thanh pham theo dien: cau bao neu them luong ban, ton dau, ton cuoi tung ma (cach tinh chua doi)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47729071,
+   "co_exe": true,
+   "exe_sha256": "1522e39097f9826487dbbc8895a885dc3f36b0484b0bdfaaecd42c13ee32bc10",
+   "tep": "GD306.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD305",
    "ngay": "04/12/2026",
