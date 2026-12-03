@@ -1,9 +1,25 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-03 19:20",
+ "lap_luc": "2026-12-03 19:56",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD298",
+   "ngay": "03/12/2026",
+   "luc": "2026-12-03 19:56",
+   "ghi_chu": [
+    "Luong noi bo (AI TU DONG): cham cong / nhan vien / chuc danh / phu cap cua thang doi sau khi may trich thi may tu trich lai, thay dung chung tu luong do may lap (CPNV, BHDN, BHNV, TNCN), ghi so cu - so moi; trich lai ra so cu thi giu nguyen",
+    "Luong, khau hao, phan bo: chung tu do nguoi lap, hoac chung tu cua may da duoc sua tay, thi may khong dung; thang da ket chuyen 911 thi may khong trich lai, bao nguoi"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47679358,
+   "co_exe": true,
+   "exe_sha256": "2846c7196646a6eb208e7830381984566934070bb56a96b22d2ec891e864586e",
+   "tep": "GD298.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD297",
    "ngay": "03/12/2026",
