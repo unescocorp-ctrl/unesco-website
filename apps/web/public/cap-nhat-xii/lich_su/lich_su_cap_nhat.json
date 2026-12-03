@@ -1,9 +1,25 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-02 22:13",
+ "lap_luc": "2026-12-03 14:40",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD294",
+   "ngay": "03/12/2026",
+   "luc": "2026-12-03 14:39",
+   "ghi_chu": [
+    "GĐ294: màn Danh sách nhân viên thêm nút «Cập nhật từ Excel» – nhận lại danh sách nhân viên khách đã bổ sung (mẫu Xuất Excel), cập nhật CCCD, ngày cấp, nơi cấp, địa chỉ, điện thoại, mã BHXH, số thẻ BHYT, MST, chức vụ, loại HĐ, ngày bắt đầu HĐ cho nhân viên đã có.",
+    "Xem trước từng ô (CCCD chỉ hiện 4 số cuối); Có = điền ô trống và sửa ô khác, Không = chỉ điền ô trống, Huỷ = không ghi. Không đổi mã, họ tên, bộ phận, lương, đóng BH, nghỉ việc."
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47639504,
+   "co_exe": true,
+   "exe_sha256": "a7c9d5fea8173ff30f6016b3881f6d5880f5348d45f3072c63bb707db253b453",
+   "tep": "GD294.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD293",
    "ngay": "02/12/2026",
