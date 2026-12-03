@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD303",
-    "goi":  "GD303",
-    "ngay":  "03/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261203_GD303.zip",
-    "sha256":  "3da52d58b26582700013c262839b92d183b25fe70ef83628375d6ed17f733480",
-    "kich_thuoc":  47690631,
+    "ten":  "GD304",
+    "goi":  "GD304",
+    "ngay":  "04/12/2026",
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261204_GD304.zip",
+    "sha256":  "09fe63e93bdc3bbb107024c6ffc1603c38d9516ddfda63b97d37b70a93bba68d",
+    "kich_thuoc":  47717354,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "AI TU DONG - Dieu phoi ca ky: an dai tieu de (ten man + dong mo ta) de bang ke hoach va khung ben phai cao len; vua mot trang o man hinh thuong dung - khong con phai cuon moi thay Nhat ky luc chay | Cac khung co gian theo cua so: ba the Cong viec / Thoi gian / Chinh sach chia ngang theo be rong; bang ke hoach nhan het phan cao them; Nhat ky co thanh keo de cao thap tuy y; cau dai trong the tu xuong dong - khong con bi cat chu | Cua so AI mo phong to ngay tu dau; cua so hep thi nut va the dung ten ngan de khong bi cat"
+                    "Bo sung quy tac con thieu (chu DN 04/12): danh sach MST rui ro dung chung moi so, co ngay rui ro - nhap tu tep Excel co quan thue hoac nhap tay; hoa don mua lap tu ngay rui ro thi may khong tu lap chung tu va bao CHAN khau tru | Bang hoa don bat hop phap 5 dau hieu, co bang chung va de xuat 3 phan (giam khau tru GTGT, loai chi phi TNDN, ky khai bo sung) - chi doc so, may khong tu khai | Hoa don mua tu nguong khong dung tien mat (theo ngay hoa don) de hinh thuc thanh toan TM: may khong tu lap chung tu; man Giai trinh dung nguong theo ngay hoa don thay 20 trieu co dinh | Man Kiem soat khoa so them 3 phep kiem khong chan: cau noi GTGT so cai 133 / 33311 voi bang ke (V13), kiem thue GTGT / TNDN va kiem TNCN theo bo quy tac | Tham so TNDN_MOC_CHI_KHONG_TM: 5 trieu tu 15/12/2025 (ND 320/2025), truoc do 20 trieu; canh bao thue suat 8 phan tram doc tham so GTGT_GIAM_2PT"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "ca49cf406b1356448bc8da86ee094c8181b25b2999da124ee53c23784116e953"
+                              "sha256":  "9c62f9f2ac5de397f4d5057c54b180a70ce8e9a354deb4a56c74ac957b213f3f"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -3952,8 +3952,8 @@
                           },
                           {
                               "duong_dan":  "AIHoaDon/tham_so_nam.txt",
-                              "kich_thuoc":  8782,
-                              "sha256":  "1b41206bada5ba4e9b28fabffb8bbf1401f08dbf341df61fd615af9bbe790808"
+                              "kich_thuoc":  9282,
+                              "sha256":  "643a3a9e5f4ad3c5df9c4d3052d29dac76d1795e91ea0e54b76a764f016e9d5c"
                           },
                           {
                               "duong_dan":  "AIHoaDon/thu_mua_tu_ban.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35306496,
-                              "sha256":  "2537232d748f3d78b1112309adf90c9d6ead8fd596841cb8e166e735b538992f"
+                              "kich_thuoc":  35387904,
+                              "sha256":  "910100a57a5dfd12ee576c553a9b4b27fec7fc3d8742ca33618e52223807bfcd"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",

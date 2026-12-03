@@ -1,9 +1,28 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-03 22:56",
+ "lap_luc": "2026-12-04 03:52",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD304",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 03:52",
+   "ghi_chu": [
+    "Bo sung quy tac con thieu (chu DN 04/12): danh sach MST rui ro dung chung moi so, co ngay rui ro - nhap tu tep Excel co quan thue hoac nhap tay; hoa don mua lap tu ngay rui ro thi may khong tu lap chung tu va bao CHAN khau tru",
+    "Bang hoa don bat hop phap 5 dau hieu, co bang chung va de xuat 3 phan (giam khau tru GTGT, loai chi phi TNDN, ky khai bo sung) - chi doc so, may khong tu khai",
+    "Hoa don mua tu nguong khong dung tien mat (theo ngay hoa don) de hinh thuc thanh toan TM: may khong tu lap chung tu; man Giai trinh dung nguong theo ngay hoa don thay 20 trieu co dinh",
+    "Man Kiem soat khoa so them 3 phep kiem khong chan: cau noi GTGT so cai 133 / 33311 voi bang ke (V13), kiem thue GTGT / TNDN va kiem TNCN theo bo quy tac",
+    "Tham so TNDN_MOC_CHI_KHONG_TM: 5 trieu tu 15/12/2025 (ND 320/2025), truoc do 20 trieu; canh bao thue suat 8 phan tram doc tham so GTGT_GIAM_2PT"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47717354,
+   "co_exe": true,
+   "exe_sha256": "910100a57a5dfd12ee576c553a9b4b27fec7fc3d8742ca33618e52223807bfcd",
+   "tep": "GD304.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD303",
    "ngay": "03/12/2026",
