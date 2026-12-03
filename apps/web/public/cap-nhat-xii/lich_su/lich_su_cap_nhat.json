@@ -1,9 +1,26 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-03 22:31",
+ "lap_luc": "2026-12-03 22:56",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD303",
+   "ngay": "03/12/2026",
+   "luc": "2026-12-03 22:56",
+   "ghi_chu": [
+    "AI TU DONG - Dieu phoi ca ky: an dai tieu de (ten man + dong mo ta) de bang ke hoach va khung ben phai cao len; vua mot trang o man hinh thuong dung - khong con phai cuon moi thay Nhat ky luc chay",
+    "Cac khung co gian theo cua so: ba the Cong viec / Thoi gian / Chinh sach chia ngang theo be rong; bang ke hoach nhan het phan cao them; Nhat ky co thanh keo de cao thap tuy y; cau dai trong the tu xuong dong - khong con bi cat chu",
+    "Cua so AI mo phong to ngay tu dau; cua so hep thi nut va the dung ten ngan de khong bi cat"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47690631,
+   "co_exe": true,
+   "exe_sha256": "2537232d748f3d78b1112309adf90c9d6ead8fd596841cb8e166e735b538992f",
+   "tep": "GD303.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD302",
    "ngay": "03/12/2026",

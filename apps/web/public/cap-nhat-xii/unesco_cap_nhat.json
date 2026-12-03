@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD302",
-    "goi":  "GD302",
+    "ten":  "GD303",
+    "goi":  "GD303",
     "ngay":  "03/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261203_GD302.zip",
-    "sha256":  "2ff8a30e0886e0a5e6a48376828ac4449d60d30f3a1060e901f7b693da9767c6",
-    "kich_thuoc":  47689773,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261203_GD303.zip",
+    "sha256":  "3da52d58b26582700013c262839b92d183b25fe70ef83628375d6ed17f733480",
+    "kich_thuoc":  47690631,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Man nhap chung tu (chi phi - thu chi - nhap xuat - mua ban - ket chuyen): hang nut Ghi / Them / Xem In / Xoa / Tro ve doi xuong DUOI CUNG BEN PHAI; nut in phieu ben trai cung hang; luoi cao them (bo dai trong duoi luoi) | Danh sach nhan vien: bo o Tinh / Quan / Phuong (chi con So nha ten duong; so lieu cu van giu trong so); nhan va o tich du rong khong con bi cat chu; man xep gon vua du; hang duoi cung hien tron | AI TU DONG: bam vao dong Can nguoi cua bang de xem viec phai lam va mo man hinh xu ly; bam Thoat luc luot chay dang cho thi hoi dung roi thoat - het canh man trang va treo khi thoat"
+                    "AI TU DONG - Dieu phoi ca ky: an dai tieu de (ten man + dong mo ta) de bang ke hoach va khung ben phai cao len; vua mot trang o man hinh thuong dung - khong con phai cuon moi thay Nhat ky luc chay | Cac khung co gian theo cua so: ba the Cong viec / Thoi gian / Chinh sach chia ngang theo be rong; bang ke hoach nhan het phan cao them; Nhat ky co thanh keo de cao thap tuy y; cau dai trong the tu xuong dong - khong con bi cat chu | Cua so AI mo phong to ngay tu dau; cua so hep thi nut va the dung ten ngan de khong bi cat"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "23c42b4da0119521600687ac11460d002c51d0d6d32874cfcfc6edbd22b7b607"
+                              "sha256":  "ca49cf406b1356448bc8da86ee094c8181b25b2999da124ee53c23784116e953"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35304448,
-                              "sha256":  "e30ccf11fd9e7876391fa4554a858578502ba8e1fb71348d6656687c6cb0153d"
+                              "kich_thuoc":  35306496,
+                              "sha256":  "2537232d748f3d78b1112309adf90c9d6ead8fd596841cb8e166e735b538992f"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
