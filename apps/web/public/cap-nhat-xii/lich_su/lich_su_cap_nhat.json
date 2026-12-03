@@ -1,9 +1,27 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-03 21:32",
+ "lap_luc": "2026-12-03 21:36",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD301",
+   "ngay": "03/12/2026",
+   "luc": "2026-12-03 21:36",
+   "ghi_chu": [
+    "THAY goi GD300 (goi GD300 mang nham tep chuong trinh cu cua GD299 - chua co cac thay doi duoi day)",
+    "Dinh muc tu dong: nhap, sua dinh muc ngay tren luoi nguyen vat lieu (sua so, go ma de them nguyen vat lieu, chuot phai de bo dong); ma chua co de xuat thi hien dinh muc dang co de sua; bo khung Tro ly AI cho man hinh rong",
+    "Danh sach chung tu - Xoa toan bo chung tu hien thi: xoa duoc chung tu trich khau hao va trich phan bo; chung tu tang / giam tai san, cong cu van xoa tren man chung tu",
+    "Hop Nhac chot so thang tu dong sau 10 giay; cau hoi cai bang AI bo chu tieng Anh"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47686422,
+   "co_exe": true,
+   "exe_sha256": "4a82062d0c477211f18fbc40323ee7132ffea7d1e22d8810b4468af280904a2e",
+   "tep": "GD301.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD300",
    "ngay": "03/12/2026",
