@@ -1,9 +1,26 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-04 10:44",
+ "lap_luc": "2026-12-04 11:38",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD312",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 11:38",
+   "ghi_chu": [
+    "Man hinh moi: Doi chieu quyet toan nam - cau noi thue GTGT ca nam (Tien ich - Man hinh AI; danh muc bao cao thue)",
+    "So cai 133 / 33311 - bang ke - to khai 01/GTGT tung ky - hoa don dien tu da tai; chuyen ky [22] - [43]; so du cuoi ky; xuat Excel / PDF co cho ky",
+    "Chi doc so: khong ghi but toan, khong tu khai bo sung; thieu so thi de trong, khong coi la 0; chenh giu nguyen dau"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47801811,
+   "co_exe": true,
+   "exe_sha256": "88b2346f8b5cb8b4492e7061962cc72a41359cf86d3725640b6e9dba8e05da1a",
+   "tep": "GD312.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD311",
    "ngay": "04/12/2026",
