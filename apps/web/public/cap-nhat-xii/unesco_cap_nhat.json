@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD313",
-    "goi":  "GD313",
+    "ten":  "GD314",
+    "goi":  "GD314",
     "ngay":  "04/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261204_GD313.zip",
-    "sha256":  "99e1d832d92511748fc735888b6b9d4cfecc042472d5946de34a031e3ac8c319",
-    "kich_thuoc":  47808313,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261204_GD314.zip",
+    "sha256":  "a983566033289949da3542132cb8efdbbe3a94279009c1c6572b017e7b3e6bfa",
+    "kich_thuoc":  47811972,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Doi chieu quyet toan nam: them bang Quyet toan thue TNDN (to khai 03/TNDN - man Quyet toan thue TNDN - so ke toan; thue - so cai 821 / 3334) | Bang dieu chinh tung khoan chi co the khong duoc tru (may ra tren so - de xuat): chi tien mat tu nguong, luong tien mat, hoa don co dau hieu bat hop phap, tien phat / cham nop o 811 | Chi doc so; danh sach de xuat chua du, ke toan quyet dinh tung khoan; may khong tu dieu chinh to khai"
+                    "Doi chieu quyet toan nam: them bang Thue TNCN ca nam (bang luong - so cai 334 / 3335 - to khai 05/KK-TNCN tung ky - to quyet toan 05/QTT-TNCN) | Ma chi tieu chon theo mau to khai (Thong tu 80 / Thong tu 89) theo ky; so du 3335 dau nam + phat sinh = cuoi nam | Chi doc so; chua doi chieu tung nguoi voi ho so BHXH / hop dong lao dong"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "2ddebd2c981e831ec2fa06f87a004607cae2982df79275444050d255b58cc7b3"
+                              "sha256":  "2c6f4ed8d1653ad92da2b56998a7ea0e16fa595485d0f15cc490dcf6fde97918"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35669504,
-                              "sha256":  "44fb236b43d7766b92158d006fdd6a984e4c4f1558d9f183e6e6232ead33f8f8"
+                              "kich_thuoc":  35688960,
+                              "sha256":  "c017251a36053f43d7fa89559befa357f7eb721686442ad6c3b2b63afec41db3"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",

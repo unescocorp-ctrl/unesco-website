@@ -1,9 +1,26 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-04 12:12",
+ "lap_luc": "2026-12-04 12:46",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD314",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 12:46",
+   "ghi_chu": [
+    "Doi chieu quyet toan nam: them bang Thue TNCN ca nam (bang luong - so cai 334 / 3335 - to khai 05/KK-TNCN tung ky - to quyet toan 05/QTT-TNCN)",
+    "Ma chi tieu chon theo mau to khai (Thong tu 80 / Thong tu 89) theo ky; so du 3335 dau nam + phat sinh = cuoi nam",
+    "Chi doc so; chua doi chieu tung nguoi voi ho so BHXH / hop dong lao dong"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47811972,
+   "co_exe": true,
+   "exe_sha256": "c017251a36053f43d7fa89559befa357f7eb721686442ad6c3b2b63afec41db3",
+   "tep": "GD314.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD313",
    "ngay": "04/12/2026",
