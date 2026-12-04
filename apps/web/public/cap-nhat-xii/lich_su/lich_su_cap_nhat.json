@@ -1,9 +1,26 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-04 09:44",
+ "lap_luc": "2026-12-04 10:24",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD310",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 10:24",
+   "ghi_chu": [
+    "Giao dien: nhan / o tich / lua chon o cac man cu khong con bi cat chu (Danh sach khach hang, Bao cao va so ke toan, Bao cao cong no, Vat tu, Phu cap, Cham cong, Tuy chon, Chung tu chi phi...): do dung le Windows can, khong vua thi noi o vao cho trong ben canh, giu phong goc hoac co 7",
+    "5 truoc khi chiu cat",
+    "Tuy chon: nut Cho sua so / Khoa so hien du chu; khung Tuy chon them xep lai khi doi phong (het o tich de len nhau). O Chon nhanh ky khong tran mep cua so"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47780760,
+   "co_exe": true,
+   "exe_sha256": "0c3056d06f70a6a1d0a7e4d867e155a1e007f083091a1215006e5ddde4ee5123",
+   "tep": "GD310.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD309",
    "ngay": "04/12/2026",
