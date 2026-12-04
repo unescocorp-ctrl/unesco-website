@@ -1,9 +1,26 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-04 11:38",
+ "lap_luc": "2026-12-04 12:12",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD313",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 12:12",
+   "ghi_chu": [
+    "Doi chieu quyet toan nam: them bang Quyet toan thue TNDN (to khai 03/TNDN - man Quyet toan thue TNDN - so ke toan; thue - so cai 821 / 3334)",
+    "Bang dieu chinh tung khoan chi co the khong duoc tru (may ra tren so - de xuat): chi tien mat tu nguong, luong tien mat, hoa don co dau hieu bat hop phap, tien phat / cham nop o 811",
+    "Chi doc so; danh sach de xuat chua du, ke toan quyet dinh tung khoan; may khong tu dieu chinh to khai"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47808313,
+   "co_exe": true,
+   "exe_sha256": "44fb236b43d7766b92158d006fdd6a984e4c4f1558d9f183e6e6232ead33f8f8",
+   "tep": "GD313.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD312",
    "ngay": "04/12/2026",
