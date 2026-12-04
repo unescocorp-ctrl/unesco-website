@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD318",
-    "goi":  "GD318",
-    "ngay":  "04/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261204_GD318.zip",
-    "sha256":  "54e62f54740b48882dca08ff3d49c0d7f14b3aa7becfa7e6306afc6209a2156c",
-    "kich_thuoc":  47836982,
+    "ten":  "GD319",
+    "goi":  "GD319",
+    "ngay":  "05/12/2026",
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261205_GD319.zip",
+    "sha256":  "8414740078e9f9b3a0f791440bf875f5fa1e14f79715d78aee8f0295089ede70",
+    "kich_thuoc":  47846787,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "GD318: dien KW; ton muc tieu/don hang theo thang truoc; HD chi chiet khau TT99 (con ton 1561/da ban 632); AI TU DONG so nhap tay, phan_bo khong qua cong, chu HDDT"
+                    "GD319 gia thanh: tinh theo dien chi nganh nhua / dang ky rieng (nut); so khac san luong theo NXT + hoc dinh muc tu du lieu cu (chi de xuat)"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "94c48a095be147f6927564873a1bfe746c3f24d9a3313be49a6bf108dee925e1"
+                              "sha256":  "69f72e248643349c0f64678f2c8f27b1af026dbd208358e1abeacf242c47843e"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35759104,
-                              "sha256":  "5c3a27ed1db9d9bd716b55741487f7759b939718d384e0f9fac16d8791d409a0"
+                              "kich_thuoc":  35807232,
+                              "sha256":  "4c1b97e6857e624babc22c1b2fcfade8cc473aae17f356e5f4da213655ba434b"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
