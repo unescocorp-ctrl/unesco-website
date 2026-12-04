@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD307",
-    "goi":  "GD307",
+    "ten":  "GD308",
+    "goi":  "GD308",
     "ngay":  "04/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261204_GD307.zip",
-    "sha256":  "15326a8ea2248af9755384902098d6588ff27e1474d0e120b50dd2c14a876b2d",
-    "kich_thuoc":  47762781,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261204_GD308.zip",
+    "sha256":  "eaa700b370eccdc3e667e8d90ff808a72cb8b5d5419a700c43b904c44c569a1a",
+    "kich_thuoc":  47764455,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Dot 2 - So theo doi to khai: moi so co bang ghi tung to khai (so lieu, XML, cho duyet, da duyet so), tep XML luu trong so kem SHA-256 | Kiem truoc khi trinh va luc duyet: sai MST / ky / co quan thue, so trong tep khac so da ghi nhan, [22] khac [43] ky truoc thi CHAN; so doi sau khi lap thi to khai lui ve «So lieu da xac dinh» | Duyet so: chi Administrator hoac vai Ke toan truong; nguoi lap, nguoi trinh khong tu duyet duoc (bi chan, co ghi lai) | Ky da co to chinh thuc duoc chap nhan thi chi nhan to khai bo sung | Lich han nop theo ky ke khai cua so, tham so theo ngay hieu luc; trang dau nhac truoc 5 / 3 / 1 ngay | Man moi: Tien ich - Man hinh AI - To khai cho duyet / cho ky. Phan mem KHONG ky, KHONG nop, khong giu PIN / mat khau | Trich luong: loi bao rieng khi chung tu luong chi khac lo san xuat (cung tai khoan, cung tien)"
+                    "Trich luong: trich lai luong theo PHIEU DUYET cua dung so + ky (chu DN duyet tung truong hop; khong phai luat chung) | Co phieu hop le: may sao luu, bo chung tu luong cu va lap lai trong mot giao dich, ghi bien nhan + dau nguon, tra so cu - so moi; dung xong phieu duoc doi ten | Thang da khoa so hoac da ket chuyen 911, phieu sai so / sai ky / thieu nguoi duyet: khong trich lai, neu ro ly do | Khong co phieu: nhu cu - tinh lai ra khac thi khong sua, tra viec cho ke toan"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "422dfdceb457613df8b64329afbf50cbbb94c78845d5e89c43a1ada1503055d7"
+                              "sha256":  "7b230934fd52429eedad44578c1d74e303eabb5e9d3d54a8ecfe21cadf3b8af9"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35521024,
-                              "sha256":  "ed3aa1a92ca467dea9e3bace79da816955eafb7fe5ce8053ff67ecf6303aaeac"
+                              "kich_thuoc":  35528192,
+                              "sha256":  "33e5807ff16d3b29f10f2af435fac019f3d626c0506b0c334fef7cf3de26b676"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
