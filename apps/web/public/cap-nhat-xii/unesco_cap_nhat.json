@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD310",
-    "goi":  "GD310",
+    "ten":  "GD311",
+    "goi":  "GD311",
     "ngay":  "04/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261204_GD310.zip",
-    "sha256":  "631b3364a53b35cb6e394a33e75f33d8953eeaa277d03d63d45f22720695edfc",
-    "kich_thuoc":  47780760,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261204_GD311.zip",
+    "sha256":  "8561e061d3124c6f95fc0517b8183cc58a733971eaf206fcc6c8683bca47369b",
+    "kich_thuoc":  47783937,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Giao dien: nhan / o tich / lua chon o cac man cu khong con bi cat chu (Danh sach khach hang, Bao cao va so ke toan, Bao cao cong no, Vat tu, Phu cap, Cham cong, Tuy chon, Chung tu chi phi...): do dung le Windows can, khong vua thi noi o vao cho trong ben canh, giu phong goc hoac co 7,5 truoc khi chiu cat,Tuy chon: nut Cho sua so / Khoa so hien du chu; khung Tuy chon them xep lai khi doi phong (het o tich de len nhau). O Chon nhanh ky khong tran mep cua so"
+                    "Nhap thanh pham theo dien (so co dinh muc dien): dien cua thang la dien MUA trong thang, khong cong dien ton cu; dien ton cu may khong tinh, khong tu xuat, phieu ghi ro so kWh ton de ke toan xu ly | Bo nguong can doi 5%: luon theo dien; giu muc toi thieu de kho thanh pham khong am, dien khong du thi phieu ghi ro vuot bao nhieu kWh | Thang chua co hoa don dien: tam theo bang nhap xuat ton va ghi ro | Kich ban thang cua tram va May lam ca ky theo muc tieu cung theo dien | Cai dat bang AI: khong con hop hoi Co / Khong - nguoi co quyen mo chuc nang AI thi may tu sao luu co kiem tra roi cai; van chan nguoi khong co quyen, van bao loi khi cai hong | Sua buoc noi cot chu (B533) bi ket o so co chi muc tren cot dien giai doi tuong: go chi muc, noi, dung lai nhu cu - cac buoc sau chay tiep | Buoc dang ket khong con bi sao luu va chay lai moi lan mo chuc nang AI; man Trang thai AI noi ro buoc nao ket | Tai hoa don: mac dinh Huvisoft, hien ten cong ty + MST de chon dung tai khoan; may canh thu muc Tai ve, tep dung MST cua so thi tu nhap vao cong AI Hoa don | Man chung tu: an o nguon nhap xuat; chung tu may lap khong co nguon thi lay dong dau, khong con bao thieu nguon | Gom ca phan sua nhan bi cat chu cua GD310"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "e1b6611f7fb935d64c275de52eeda6ce73428cbd05086eb7227e39a3e0f320ea"
+                              "sha256":  "c997b8dcc2de3a854a4247d87ed5ac4c8c5058ef5ca0f8f1b0001ec6f9535b16"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35588096,
-                              "sha256":  "0c3056d06f70a6a1d0a7e4d867e155a1e007f083091a1215006e5ddde4ee5123"
+                              "kich_thuoc":  35596800,
+                              "sha256":  "8ea31579c3991f565963c6117b414ee8ff969845fd0509cd23309994ce214fd4"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",

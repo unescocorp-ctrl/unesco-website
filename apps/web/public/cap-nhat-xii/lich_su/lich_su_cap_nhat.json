@@ -1,9 +1,33 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-04 10:24",
+ "lap_luc": "2026-12-04 10:44",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD311",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 10:44",
+   "ghi_chu": [
+    "Nhap thanh pham theo dien (so co dinh muc dien): dien cua thang la dien MUA trong thang, khong cong dien ton cu; dien ton cu may khong tinh, khong tu xuat, phieu ghi ro so kWh ton de ke toan xu ly",
+    "Bo nguong can doi 5%: luon theo dien; giu muc toi thieu de kho thanh pham khong am, dien khong du thi phieu ghi ro vuot bao nhieu kWh",
+    "Thang chua co hoa don dien: tam theo bang nhap xuat ton va ghi ro",
+    "Kich ban thang cua tram va May lam ca ky theo muc tieu cung theo dien",
+    "Cai dat bang AI: khong con hop hoi Co / Khong - nguoi co quyen mo chuc nang AI thi may tu sao luu co kiem tra roi cai; van chan nguoi khong co quyen, van bao loi khi cai hong",
+    "Sua buoc noi cot chu (B533) bi ket o so co chi muc tren cot dien giai doi tuong: go chi muc, noi, dung lai nhu cu - cac buoc sau chay tiep",
+    "Buoc dang ket khong con bi sao luu va chay lai moi lan mo chuc nang AI; man Trang thai AI noi ro buoc nao ket",
+    "Tai hoa don: mac dinh Huvisoft, hien ten cong ty + MST de chon dung tai khoan; may canh thu muc Tai ve, tep dung MST cua so thi tu nhap vao cong AI Hoa don",
+    "Man chung tu: an o nguon nhap xuat; chung tu may lap khong co nguon thi lay dong dau, khong con bao thieu nguon",
+    "Gom ca phan sua nhan bi cat chu cua GD310"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47783937,
+   "co_exe": true,
+   "exe_sha256": "8ea31579c3991f565963c6117b414ee8ff969845fd0509cd23309994ce214fd4",
+   "tep": "GD311.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD310",
    "ngay": "04/12/2026",
