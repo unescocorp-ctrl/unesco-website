@@ -1,9 +1,32 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-04 08:08",
+ "lap_luc": "2026-12-04 09:44",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD309",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 09:44",
+   "ghi_chu": [
+    "To khai - Dot 3 ky so: man To khai cho duyet / cho ky them Chuan bi ky (may dua dung ban da duyet ra thu muc cho ky), Nhan tep da ky (may kiem chu ky, chung thu con han, dung ma so thue cua so, du lieu y ban da duyet), Bo tep da ky",
+    "Phan mem KHONG ky thay, khong giu PIN / mat khau, khong tu nop, khong tu dang nhap cong thue",
+    "Hai cach to chuc ky dat theo tung so: ke toan cua so tu ky (mac dinh) hoac mot nguoi chuyen ky (vai moi Nguoi ky to khai, chi xem so)",
+    "Cot Lo ky xep 10 so mot luot",
+    "Trang dau nhac to khai da duyet dang cho ky",
+    "Cap nhat ket qua da nop va Doi chieu ngoai quy trinh theo du lieu ho so da nop ma nguoi da doc tu Cong dich vu cong: ho so khong co trong so theo doi, nop khi chua duyet, so khac ban da duyet, chua nhan tep ky; canh bao to bo sung, nop sat han, lech ky truoc, chung thu sap het han",
+    "Ngay ap dung quy trinh dat theo tung so",
+    "Buoc To khai cua may tu cap nhat va doi chieu",
+    "Cac so cua toi: khong con bao 0 so khi may chu ban (cho lau hon, khong do duoc thi van hien so dang mo va noi ro)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47778407,
+   "co_exe": true,
+   "exe_sha256": "bec289906b2f41bab7cc6b2da88fabb54457228d77fbfc92fd6f8e58b736b7e9",
+   "tep": "GD309.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD308",
    "ngay": "04/12/2026",

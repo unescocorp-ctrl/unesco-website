@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD308",
-    "goi":  "GD308",
+    "ten":  "GD309",
+    "goi":  "GD309",
     "ngay":  "04/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261204_GD308.zip",
-    "sha256":  "eaa700b370eccdc3e667e8d90ff808a72cb8b5d5419a700c43b904c44c569a1a",
-    "kich_thuoc":  47764455,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261204_GD309.zip",
+    "sha256":  "ba195ea1049f7c2b0f823c261d081fcfc86d391afd2065f1ec8c07df3bbce160",
+    "kich_thuoc":  47778407,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Trich luong: trich lai luong theo PHIEU DUYET cua dung so + ky (chu DN duyet tung truong hop; khong phai luat chung) | Co phieu hop le: may sao luu, bo chung tu luong cu va lap lai trong mot giao dich, ghi bien nhan + dau nguon, tra so cu - so moi; dung xong phieu duoc doi ten | Thang da khoa so hoac da ket chuyen 911, phieu sai so / sai ky / thieu nguoi duyet: khong trich lai, neu ro ly do | Khong co phieu: nhu cu - tinh lai ra khac thi khong sua, tra viec cho ke toan"
+                    "To khai - Dot 3 ky so: man To khai cho duyet / cho ky them Chuan bi ky (may dua dung ban da duyet ra thu muc cho ky), Nhan tep da ky (may kiem chu ky, chung thu con han, dung ma so thue cua so, du lieu y ban da duyet), Bo tep da ky | Phan mem KHONG ky thay, khong giu PIN / mat khau, khong tu nop, khong tu dang nhap cong thue | Hai cach to chuc ky dat theo tung so: ke toan cua so tu ky (mac dinh) hoac mot nguoi chuyen ky (vai moi Nguoi ky to khai, chi xem so) | Cot Lo ky xep 10 so mot luot | Trang dau nhac to khai da duyet dang cho ky | Cap nhat ket qua da nop va Doi chieu ngoai quy trinh theo du lieu ho so da nop ma nguoi da doc tu Cong dich vu cong: ho so khong co trong so theo doi, nop khi chua duyet, so khac ban da duyet, chua nhan tep ky; canh bao to bo sung, nop sat han, lech ky truoc, chung thu sap het han | Ngay ap dung quy trinh dat theo tung so | Buoc To khai cua may tu cap nhat va doi chieu | Cac so cua toi: khong con bao 0 so khi may chu ban (cho lau hon, khong do duoc thi van hien so dang mo va noi ro)"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "7b230934fd52429eedad44578c1d74e303eabb5e9d3d54a8ecfe21cadf3b8af9"
+                              "sha256":  "9e1e70b6879db72faf518a6c88135509f54d41190123aa8ed1bfa33356bebb6b"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35528192,
-                              "sha256":  "33e5807ff16d3b29f10f2af435fac019f3d626c0506b0c334fef7cf3de26b676"
+                              "kich_thuoc":  35584000,
+                              "sha256":  "bec289906b2f41bab7cc6b2da88fabb54457228d77fbfc92fd6f8e58b736b7e9"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
