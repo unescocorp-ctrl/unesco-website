@@ -1,9 +1,24 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-04 20:40",
+ "lap_luc": "2026-12-04 21:53",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD318",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 21:53",
+   "ghi_chu": [
+    "GD318: dien KW; ton muc tieu/don hang theo thang truoc; HD chi chiet khau TT99 (con ton 1561/da ban 632); AI TU DONG so nhap tay, phan_bo khong qua cong, chu HDDT"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47836982,
+   "co_exe": true,
+   "exe_sha256": "5c3a27ed1db9d9bd716b55741487f7759b939718d384e0f9fac16d8791d409a0",
+   "tep": "GD318.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD316",
    "ngay": "04/12/2026",
