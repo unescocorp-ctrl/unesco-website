@@ -1,9 +1,24 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-04 13:44",
+ "lap_luc": "2026-12-04 20:40",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD316",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 20:40",
+   "ghi_chu": [
+    "GD316: gia_thanh so thuong mai / xuat ban vuot ton / ma chi canh bao; man Lap phuong an gia thanh thang dang gon (mot nut AI, cau dung mot nut)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47825899,
+   "co_exe": true,
+   "exe_sha256": "bbe35fe0bdd1d20ece0ac81c586589094aa3fec27bc731fb7cf86aedabba19f0",
+   "tep": "GD316.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD315",
    "ngay": "04/12/2026",

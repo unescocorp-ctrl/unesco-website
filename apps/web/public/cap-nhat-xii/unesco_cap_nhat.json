@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD315",
-    "goi":  "GD315",
+    "ten":  "GD316",
+    "goi":  "GD316",
     "ngay":  "04/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261204_GD315.zip",
-    "sha256":  "8b830cb76078f4f7dd59ee188b7a340edfbeffc37c22905f1d85f85c49d71eda",
-    "kich_thuoc":  47816151,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261204_GD316.zip",
+    "sha256":  "56ece1a9aff009a7be3eccc42d171757fa11ce16d579c38a42fae196b0219342",
+    "kich_thuoc":  47825899,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Doi chieu quyet toan nam: tu doc to khai HTKK luu o Z:\\HTKK\\DataFiles\\\u003cMST\u003e (chi doc; ban lap trong HTKK, chua chac da nop) | Bang dieu chinh TNDN ra them: khau hao o to vuot muc, lai vay vuot EBITDA, chi khong thay hoa don, trich truoc con du, phuc loi vuot muc (deu la de xuat) | Phan moi chua chay bo thu tu dong vi Windows Defender chan tep thu; chu DN chon phat hanh"
+                    "GD316: gia_thanh so thuong mai / xuat ban vuot ton / ma chi canh bao; man Lap phuong an gia thanh thang dang gon (mot nut AI, cau dung mot nut)"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3562,8 +3562,8 @@
                           },
                           {
                               "duong_dan":  "AIHoaDon/mau_excel_hd.json",
-                              "kich_thuoc":  3172,
-                              "sha256":  "abb4f4164b8e4e9b5b906a09faf7852064fd7b336cfed423ab0814cd02400fcd"
+                              "kich_thuoc":  3176,
+                              "sha256":  "1dfac0725990e43192285bc9c3eafa5805bfcfac336b28e1296bccac5c78473a"
                           },
                           {
                               "duong_dan":  "AIHoaDon/mo_phong_gt133.py",
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "643aff6c10a4c541580ac6cb6a1f6028429f672f54f0a6cfb4c5cfbe95aa0579"
+                              "sha256":  "272089c0bc6b79c8b55f936d12e184c3d7a561f989aea26f6e7c31c59e3ef532"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35709440,
-                              "sha256":  "ba46ff83695fe2b0915bdf0dc721794b097f42968cfbd76be9e82bcf032e9307"
+                              "kich_thuoc":  35737600,
+                              "sha256":  "bbe35fe0bdd1d20ece0ac81c586589094aa3fec27bc731fb7cf86aedabba19f0"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
