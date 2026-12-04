@@ -1,9 +1,30 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-04 05:43",
+ "lap_luc": "2026-12-04 07:37",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD307",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 07:37",
+   "ghi_chu": [
+    "Dot 2 - So theo doi to khai: moi so co bang ghi tung to khai (so lieu, XML, cho duyet, da duyet so), tep XML luu trong so kem SHA-256",
+    "Kiem truoc khi trinh va luc duyet: sai MST / ky / co quan thue, so trong tep khac so da ghi nhan, [22] khac [43] ky truoc thi CHAN; so doi sau khi lap thi to khai lui ve «So lieu da xac dinh»",
+    "Duyet so: chi Administrator hoac vai Ke toan truong; nguoi lap, nguoi trinh khong tu duyet duoc (bi chan, co ghi lai)",
+    "Ky da co to chinh thuc duoc chap nhan thi chi nhan to khai bo sung",
+    "Lich han nop theo ky ke khai cua so, tham so theo ngay hieu luc; trang dau nhac truoc 5 / 3 / 1 ngay",
+    "Man moi: Tien ich - Man hinh AI - To khai cho duyet / cho ky. Phan mem KHONG ky, KHONG nop, khong giu PIN / mat khau",
+    "Trich luong: loi bao rieng khi chung tu luong chi khac lo san xuat (cung tai khoan, cung tien)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47762781,
+   "co_exe": true,
+   "exe_sha256": "ed3aa1a92ca467dea9e3bace79da816955eafb7fe5ce8053ff67ecf6303aaeac",
+   "tep": "GD307.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD306",
    "ngay": "04/12/2026",

@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD306",
-    "goi":  "GD306",
+    "ten":  "GD307",
+    "goi":  "GD307",
     "ngay":  "04/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261204_GD306.zip",
-    "sha256":  "892a40c7b33d2fe1da2f83cd7e25b4de664defd3f1de36ec550b09d24a307aeb",
-    "kich_thuoc":  47729071,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261204_GD307.zip",
+    "sha256":  "15326a8ea2248af9755384902098d6588ff27e1474d0e120b50dd2c14a876b2d",
+    "kich_thuoc":  47762781,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Theo quyet dinh chu DN 04/12: vat lieu, hang hoa am cuoi thang - may KHONG con tu lap phieu nhap kho tam tinh; buoc Gia xuat kho dung, neu tung ma (kho, so thieu, ngay bat dau am, phieu mua thang sau, cach xu ly); nguoi chon thi may moi lap | Dinh muc: may chi DE XUAT dieu chinh, nguoi xem va duyet tung de xuat roi may moi ghi; lenh May lam ca ky theo muc tieu hoi duyet rieng buoc ghi dinh muc | Ton am trong ngay (so binh quan cuoi ky): canh bao kem phuong an xu ly, khong chan; da xem thi khong nhac lai khi but toan lien quan khong doi; so binh quan di dong van chan nhu truoc | AI TU DONG: them nut Lap phieu nhap kho tam tinh tu phieu mua thang sau va nut Xem va duyet de xuat dieu chinh dinh muc o man Cho bo sung | Nhap thanh pham theo dien: cau bao neu them luong ban, ton dau, ton cuoi tung ma (cach tinh chua doi)"
+                    "Dot 2 - So theo doi to khai: moi so co bang ghi tung to khai (so lieu, XML, cho duyet, da duyet so), tep XML luu trong so kem SHA-256 | Kiem truoc khi trinh va luc duyet: sai MST / ky / co quan thue, so trong tep khac so da ghi nhan, [22] khac [43] ky truoc thi CHAN; so doi sau khi lap thi to khai lui ve «So lieu da xac dinh» | Duyet so: chi Administrator hoac vai Ke toan truong; nguoi lap, nguoi trinh khong tu duyet duoc (bi chan, co ghi lai) | Ky da co to chinh thuc duoc chap nhan thi chi nhan to khai bo sung | Lich han nop theo ky ke khai cua so, tham so theo ngay hieu luc; trang dau nhac truoc 5 / 3 / 1 ngay | Man moi: Tien ich - Man hinh AI - To khai cho duyet / cho ky. Phan mem KHONG ky, KHONG nop, khong giu PIN / mat khau | Trich luong: loi bao rieng khi chung tu luong chi khac lo san xuat (cung tai khoan, cung tien)"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "bc7591c3b7c8eb57cda36fffaadb659a72f6d2a116b4137941a4800669915963"
+                              "sha256":  "422dfdceb457613df8b64329afbf50cbbb94c78845d5e89c43a1ada1503055d7"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -3952,8 +3952,8 @@
                           },
                           {
                               "duong_dan":  "AIHoaDon/tham_so_nam.txt",
-                              "kich_thuoc":  9282,
-                              "sha256":  "643a3a9e5f4ad3c5df9c4d3052d29dac76d1795e91ea0e54b76a764f016e9d5c"
+                              "kich_thuoc":  11532,
+                              "sha256":  "79c40f4984a874e14f0ea551ba2f7f422a3852aa86c51e4f9c473af6aadcf115"
                           },
                           {
                               "duong_dan":  "AIHoaDon/thu_mua_tu_ban.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35421184,
-                              "sha256":  "1522e39097f9826487dbbc8895a885dc3f36b0484b0bdfaaecd42c13ee32bc10"
+                              "kich_thuoc":  35521024,
+                              "sha256":  "ed3aa1a92ca467dea9e3bace79da816955eafb7fe5ce8053ff67ecf6303aaeac"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
