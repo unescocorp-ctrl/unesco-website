@@ -1,9 +1,24 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-05 16:50",
+ "lap_luc": "2026-12-05 17:29",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD328",
+   "ngay": "05/12/2026",
+   "luc": "2026-12-05 17:29",
+   "ghi_chu": [
+    "GD328: doi chieu so phu - hoa don mua ban B0-B9: so HD dinh lien/ngay HD trong noi dung, HD moi thang + so du 131/331, gop nhieu lan tra, phi NH 642x, nop TM theo quy, canh bao du nguoc / tien ve khong HD, ngan hang theo so TK; So phu Them 7 HD mua >=5tr chua tra NH"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47942763,
+   "co_exe": true,
+   "exe_sha256": "677a8a310104a06f85e052b3a5079a0045683d785b00b1b6a74ca9a644fb97a1",
+   "tep": "GD328.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD327",
    "ngay": "05/12/2026",

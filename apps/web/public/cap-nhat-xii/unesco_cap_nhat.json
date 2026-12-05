@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD327",
-    "goi":  "GD327",
+    "ten":  "GD328",
+    "goi":  "GD328",
     "ngay":  "05/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261205_GD327.zip",
-    "sha256":  "323c1d35d47142c858a8a2f10f072551070d28eba52a1a64047ab3466a451871",
-    "kich_thuoc":  47923437,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261205_GD328.zip",
+    "sha256":  "2cc238614339c057de272f187741fb66f9873d6104d57834c6c21f228f81269f",
+    "kich_thuoc":  47942763,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "GD327: so phu doc anh/PDF sai NAM -\u003e dua ve nam cua ky sao ke, co NGAY_CHINH_KY cho xac nhan; man So phu them muc 6 Sua ngay giao dich dong chua lap CT (ca dong ngoai nam), nhat ky cu-\u003emoi"
+                    "GD328: doi chieu so phu - hoa don mua ban B0-B9: so HD dinh lien/ngay HD trong noi dung, HD moi thang + so du 131/331, gop nhieu lan tra, phi NH 642x, nop TM theo quy, canh bao du nguoc / tien ve khong HD, ngan hang theo so TK; So phu Them 7 HD mua \u003e=5tr chua tra NH"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "1d868c23572533d6dbb66c64c8675f85caaadccd952b67e478f2cecb15c88a25"
+                              "sha256":  "4a4cc1249a98a432eb71209cbc36a9bbcfda7b776716077af398c9844465a659"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  36038656,
-                              "sha256":  "bdaf5c66a69ce16fa6b4a76c8d17ff448b71aa1ea2fb51567dc03ae839f2c935"
+                              "kich_thuoc":  36081664,
+                              "sha256":  "677a8a310104a06f85e052b3a5079a0045683d785b00b1b6a74ca9a644fb97a1"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
