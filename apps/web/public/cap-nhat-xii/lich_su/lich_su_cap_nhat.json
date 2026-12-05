@@ -1,9 +1,24 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-05 13:35",
+ "lap_luc": "2026-12-05 14:10",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD324",
+   "ngay": "05/12/2026",
+   "luc": "2026-12-05 14:10",
+   "ghi_chu": [
+    "GD324: nut Tong hop KC thanh pham khong treo, khong de lo; man dinh muc / gia thanh theo co dien GD319"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47916246,
+   "co_exe": true,
+   "exe_sha256": "0d6022717a57062e492c24eabe22ab32a6ef2c88dad525378e5c22a76148f8c4",
+   "tep": "GD324.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD323",
    "ngay": "05/12/2026",
