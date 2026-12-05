@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD329",
-    "goi":  "GD329",
+    "ten":  "GD330",
+    "goi":  "GD330",
     "ngay":  "05/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261205_GD329.zip",
-    "sha256":  "5c2479607a301145339b1c7ba2e2018dd293da1ad434cfb078fc4925a0e71df4",
-    "kich_thuoc":  47950271,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261205_GD330.zip",
+    "sha256":  "7bf7f993da21e38c2045f722f3dba4962eff9a6e9e7a9c59e383e9ebf386a7b8",
+    "kich_thuoc":  47959742,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "GD329 so phu tu khop so TK ngan hang voi TK 112 (BOT \u003e=50% tu gan + nho cap; nhap tay goi y; Them \u003e 8 bang liet ke + dieu chinh)"
+                    "So phu: so TK gan trung (1800115711=18010000115711), canh bao ro so+ten chu TK, ma doi tuong NH tu goi y, TK 112 trung ten, luoi tu lam moi sau nhap, doc nhan dau sao ke nhieu ngan hang"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "9a27f2f076d67c35d2b37107ec97eeb2dcaf71409f3acc7ee19dab3620ed6610"
+                              "sha256":  "88649fa0d15287201af086dc74d1adc1df3579544a1f8d92a20f9f664fa315f2"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -3677,8 +3677,8 @@
                           },
                           {
                               "duong_dan":  "AIHoaDon/sp_anh_excel.py",
-                              "kich_thuoc":  189230,
-                              "sha256":  "91955681ea90c4c44070eb2aad62bd56309ca12486dd616b71a12c16d9c84333"
+                              "kich_thuoc":  189393,
+                              "sha256":  "cf8cfc96e83930a2b783f2ec15deaac669988548ce91c7a2f77fc054c770059f"
                           },
                           {
                               "duong_dan":  "AIHoaDon/sp_dich_viet.py",
@@ -3997,8 +3997,8 @@
                           },
                           {
                               "duong_dan":  "AIHoaDon/tool_so_phu_unesco.py",
-                              "kich_thuoc":  148098,
-                              "sha256":  "a64a1a89b7b3ead4d20c959055142db4e8e2dd7798a418f62c7337e65d791113"
+                              "kich_thuoc":  148777,
+                              "sha256":  "44313bbb34c332879feb0bdbb0ca1e400c9e46c144eaa03a208913cae54476a6"
                           },
                           {
                               "duong_dan":  "AIHoaDon/tool_tai_hoa_don_unesco.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  36115968,
-                              "sha256":  "7fb2caaea4623becdb4a194fe3c6dbf667eebdba114b7e5adcadea65dc214720"
+                              "kich_thuoc":  36131840,
+                              "sha256":  "8018d11a6dd689bd2fd422683b7f6d0c7d8eff843ff1b569c3cd08e6b15b53d2"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
