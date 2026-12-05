@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD335",
-    "goi":  "GD335",
+    "ten":  "GD336",
+    "goi":  "GD336",
     "ngay":  "06/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261206_GD335.zip",
-    "sha256":  "c07240eb01bd7b7d9342863312ff1cbe97dd7a440930b9e214640a667e216b35",
-    "kich_thuoc":  47971730,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261206_GD336.zip",
+    "sha256":  "ae4c32deb34bb6b37721e353c08abaa4abe389d4a29a5dbd7043e08525a4bb45",
+    "kich_thuoc":  47971597,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "GD335: so phu - ca nhan nop tien (\u003cten\u003e NOP TIEN, khong hoa don) ghi nop tien mat 1111 thay vi cong no 131; giam doc (NK_GiamDoc) 95, nguoi khac 85"
+                    "GD336: so phu - \u003cten\u003e NOP TIEN ghi nop tien mat 1111 chi khi ten trung danh sach nhan vien (diem 95/90), khong trung giu 131 (1311); bo luat cu theo NK_GiamDoc / ca nhan 85 cua GD335"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "b848250e4fc86c0d00aad253869b75dec18de820230a33cdf4e36e7a75fb4655"
+                              "sha256":  "f790663c064e8006197c88deab7a28fd0b9be680b4533bb45d931b86fa155fd4"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6218,7 +6218,7 @@
                           {
                               "duong_dan":  "Unesco.NET.exe",
                               "kich_thuoc":  36169216,
-                              "sha256":  "0cfeca5c948cd6aceba918ac0f49213641d39ee7f83bf0b57671d6bcf4c02b0c"
+                              "sha256":  "5a86628fb799df0b08a023df74f8b004ea04d217b4be7e397eae90b32f481604"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",

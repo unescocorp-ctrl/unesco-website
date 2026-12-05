@@ -1,9 +1,24 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-06 06:38",
+ "lap_luc": "2026-12-06 06:48",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD336",
+   "ngay": "06/12/2026",
+   "luc": "2026-12-06 06:48",
+   "ghi_chu": [
+    "GD336: so phu - <ten> NOP TIEN ghi nop tien mat 1111 chi khi ten trung danh sach nhan vien (diem 95/90), khong trung giu 131 (1311); bo luat cu theo NK_GiamDoc / ca nhan 85 cua GD335"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47971597,
+   "co_exe": true,
+   "exe_sha256": "5a86628fb799df0b08a023df74f8b004ea04d217b4be7e397eae90b32f481604",
+   "tep": "GD336.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD335",
    "ngay": "06/12/2026",
