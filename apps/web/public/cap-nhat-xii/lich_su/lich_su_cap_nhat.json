@@ -1,9 +1,24 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-05 11:13",
+ "lap_luc": "2026-12-05 11:56",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD322",
+   "ngay": "05/12/2026",
+   "luc": "2026-12-05 11:56",
+   "ghi_chu": [
+    "GD322: nut Lap chung tu va tinh lai gia thanh (lo da tinh gia thanh, ghi lai phieu NTP); man AI HDDT hien ly do that khi chua co chung tu"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47899987,
+   "co_exe": true,
+   "exe_sha256": "38b64142ef887fe26059df180d97c2c6743f6dcf94f32e3f4adc67990abf098e",
+   "tep": "GD322.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD321",
    "ngay": "05/12/2026",
