@@ -1,9 +1,24 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-05 15:44",
+ "lap_luc": "2026-12-05 16:50",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD327",
+   "ngay": "05/12/2026",
+   "luc": "2026-12-05 16:50",
+   "ghi_chu": [
+    "GD327: so phu doc anh/PDF sai NAM -> dua ve nam cua ky sao ke, co NGAY_CHINH_KY cho xac nhan; man So phu them muc 6 Sua ngay giao dich dong chua lap CT (ca dong ngoai nam), nhat ky cu->moi"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47923437,
+   "co_exe": true,
+   "exe_sha256": "bdaf5c66a69ce16fa6b4a76c8d17ff448b71aa1ea2fb51567dc03ae839f2c935",
+   "tep": "GD327.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD326",
    "ngay": "05/12/2026",
