@@ -1,9 +1,24 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-05 19:51",
+ "lap_luc": "2026-12-05 21:18",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD332",
+   "ngay": "05/12/2026",
+   "luc": "2026-12-05 21:17",
+   "ghi_chu": [
+    "GD332 so TK sao ke gan trung tu nhan, nhap tay mang dung TK da chon, tu chon TK sau nhap"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47966977,
+   "co_exe": true,
+   "exe_sha256": "8cf03c11b53daa5b4504b16af1f7e2b7a64614e56d1665329552bd2560c5e8f2",
+   "tep": "GD332.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD331",
    "ngay": "05/12/2026",
