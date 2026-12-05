@@ -1,9 +1,24 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-05 10:48",
+ "lap_luc": "2026-12-05 11:13",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD321",
+   "ngay": "05/12/2026",
+   "luc": "2026-12-05 11:13",
+   "ghi_chu": [
+    "GD321 chiet khau hoan thien: HD CK ban ra lap rieng (511 am / 5211, 3331 am, bang ke ban ra am); sua ty le phan bo CK mua 1561/632; nut Thang khong phat sinh tren AI TU DONG (HDDT_CV_XacNhan CA_THANG)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47897964,
+   "co_exe": true,
+   "exe_sha256": "4000581ff7257ba5015296daf3a1519e1119adbe57a18566ec6d33b5d288c7a9",
+   "tep": "GD321.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD320",
    "ngay": "05/12/2026",
