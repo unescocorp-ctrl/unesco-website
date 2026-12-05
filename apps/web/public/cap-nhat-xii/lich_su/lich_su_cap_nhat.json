@@ -1,9 +1,24 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-05 11:56",
+ "lap_luc": "2026-12-05 13:35",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD323",
+   "ngay": "05/12/2026",
+   "luc": "2026-12-05 13:35",
+   "ghi_chu": [
+    "GD323: hach toan khong dung giua chung; HD chua chac lap theo AI + danh sach Can xac nhan; doi chieu, chot so roi moi khoa so"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47914679,
+   "co_exe": true,
+   "exe_sha256": "881c29427f98e9f9c7fa83edef9c1df78b683e6cb554801e7e1bfe33ed078dad",
+   "tep": "GD323.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD322",
    "ngay": "05/12/2026",
