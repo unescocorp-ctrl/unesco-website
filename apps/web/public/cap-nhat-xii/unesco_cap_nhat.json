@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD339",
-    "goi":  "GD339",
+    "ten":  "GD340",
+    "goi":  "GD340",
     "ngay":  "06/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261206_GD339.zip",
-    "sha256":  "1f552c81651ad7592a6061453c78e020d8f29f794e068bad944e76cdfad05dfc",
-    "kich_thuoc":  47974344,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261206_GD340.zip",
+    "sha256":  "9f50274b45e202b83ae1429ac632aec5cb30fd2135d138517401deada4331f99",
+    "kich_thuoc":  47976126,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "GD339 lap CT gap HD dieu chinh tien 0 / bi huy / bi thay the thi tu BO_QUA chi bang ke khong hach toan, khong dem loi; quet HD cu khi BOT chay"
+                    "GD340: ghep ma hang theo khoa loi - Can loai 2kg = Can 2 kg = Can 2 Kg (6 ND); ma may tu tao chuyen ve ma cu,Tao ma tu dong: hoc tu chung tu cu mot lan truoc; ten gan giong 60-89% khong tu tao ma, de man Xac nhan ma,Sua ten vat tu cap nhat khoa tim SoHieuTimKiem"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "29150b83e35d737e95694252999fff90ff6e66e7ee851b4e8a5817c538f0fe4d"
+                              "sha256":  "9afcda10b7b8fa0d65fa32c9305775fd69334db22abf31a77c5c2942ed0be139"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  36182528,
-                              "sha256":  "5929d11b85d682f241f619e34db9e15271f1cbbdafdaa2201da1877cbb6923f0"
+                              "kich_thuoc":  36188672,
+                              "sha256":  "4b6bb83699561ff14795110fcf1c87c18233968903ac488ebddc7ab928febf0d"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
