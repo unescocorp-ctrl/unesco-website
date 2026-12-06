@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD338",
-    "goi":  "GD338",
+    "ten":  "GD339",
+    "goi":  "GD339",
     "ngay":  "06/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261206_GD338.zip",
-    "sha256":  "2a95f7fc55e0787c19c131bcdc1f4377b104bf246a1fba9a44e05a74cf45a581",
-    "kich_thuoc":  47973823,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261206_GD339.zip",
+    "sha256":  "1f552c81651ad7592a6061453c78e020d8f29f794e068bad944e76cdfad05dfc",
+    "kich_thuoc":  47974344,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "GD338 HD dieu chinh khong so lieu chi bang ke khong hach toan; HD bi huy/thay the BO_QUA; so phu chay mot phan khi HD thang chua tai du; ly do BOT chua ghi o cot Goi y"
+                    "GD339 lap CT gap HD dieu chinh tien 0 / bi huy / bi thay the thi tu BO_QUA chi bang ke khong hach toan, khong dem loi; quet HD cu khi BOT chay"
                 ],
     "so_tep":  1243,
     "tep_trong_goi":  [
@@ -3563,7 +3563,7 @@
                           {
                               "duong_dan":  "AIHoaDon/mau_excel_hd.json",
                               "kich_thuoc":  3181,
-                              "sha256":  "b95b303abef3a84466f5a8e29aa9ed78494b022c9268989425720d0aee98a9ff"
+                              "sha256":  "109c509bc35569174449f2ed773f9ff73c4b4191a23897ea5fdcb068defe6c61"
                           },
                           {
                               "duong_dan":  "AIHoaDon/mo_phong_gt133.py",
@@ -3623,7 +3623,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "2515bedc85e8234ef71deb00b2baa829ec74ee5abf70ae8f146b097296ac76fd"
+                              "sha256":  "29150b83e35d737e95694252999fff90ff6e66e7ee851b4e8a5817c538f0fe4d"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6217,8 +6217,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  36179456,
-                              "sha256":  "4bbae1be8c23a32c39f71157249420faacfd756897edc5308a080908e1fb6404"
+                              "kich_thuoc":  36182528,
+                              "sha256":  "5929d11b85d682f241f619e34db9e15271f1cbbdafdaa2201da1877cbb6923f0"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
