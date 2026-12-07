@@ -1,9 +1,24 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-06 19:55",
+ "lap_luc": "2026-12-07 13:47",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD341",
+   "ngay": "07/12/2026",
+   "luc": "2026-12-07 13:47",
+   "ghi_chu": [
+    "GD341: sửa chứng từ mở từ tồn kho giữ đúng loại (không bị chặn «Chưa xác định loại chứng từ»); phiếu chưa có loại thì máy đoán loại và hỏi Đồng ý / Chọn loại khác."
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47976291,
+   "co_exe": true,
+   "exe_sha256": "a7a0250144f96d209338b7eddc2ad2d6e1ee6d5197978be70f8ff064751f191a",
+   "tep": "GD341.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD340",
    "ngay": "06/12/2026",
