@@ -1,9 +1,24 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-07 13:47",
+ "lap_luc": "2026-12-07 14:46",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD342",
+   "ngay": "07/12/2026",
+   "luc": "2026-12-07 14:46",
+   "ghi_chu": [
+    "GD342: Chuyen sang chi phi tren luoi nhap xuat ton (hang mua dung ngay), don chung tu sua tay, hoan tac duoc"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47985183,
+   "co_exe": true,
+   "exe_sha256": "dbec6ef50d8255c80b50fb3979e2f30ccb0df250876ea40ce0470568538d3e97",
+   "tep": "GD342.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD341",
    "ngay": "07/12/2026",
