@@ -52,6 +52,12 @@ import Icon from './Icon.astro';
     <a class="btn btn-primary" href={url('/lien-he/#demo')}>Đăng ký xem demo</a>
   </div>
 </header>
+<style>
+  /* Giữ đủ chỗ cho mục UNESCO AI AUTO trên màn hình máy tính nhỏ. */
+  @media (min-width: 981px) and (max-width: 1240px) {
+    .nav-cta .btn-dl { display: none; }
+  }
+</style>
 <script is:inline>
   const b=document.getElementById('menuButton'),p=document.getElementById('mobilePanel');
   b?.addEventListener('click',()=>{const open=p?.classList.toggle('open')??false;b.setAttribute('aria-expanded',String(open));b.textContent=open?'✕':'☰';});

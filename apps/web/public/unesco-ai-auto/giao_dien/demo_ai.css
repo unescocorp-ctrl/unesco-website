@@ -1,0 +1,40 @@
+/* ===== PHONG CÁCH AI (demo) – giữ vàng/xanh lá, thêm lưới thần kinh, kính mờ, viền phát sáng, chuyển động nhẹ ===== */
+:root{--ai-g:#00b86b;--ai-b:#1b59f3;--ai-c:#12c6d8;--ai-gold:#e3b341}
+body{background:
+ radial-gradient(900px 500px at 8% -5%,rgba(18,198,216,.16),transparent 60%),
+ radial-gradient(800px 480px at 100% 0%,rgba(0,184,107,.14),transparent 60%),
+ linear-gradient(rgba(27,89,243,.045) 1px,transparent 1px) 0 0/34px 34px,
+ linear-gradient(90deg,rgba(27,89,243,.045) 1px,transparent 1px) 0 0/34px 34px,#f4f8f6 !important}
+#rail{background:linear-gradient(180deg,rgba(255,255,255,.88),rgba(236,250,244,.82)) !important;backdrop-filter:blur(14px);border-right:1px solid rgba(18,198,216,.35) !important;box-shadow:6px 0 28px rgba(18,198,216,.10)}
+#rail .brand{position:relative}
+#rail .brand .am-logo{filter:drop-shadow(0 0 8px rgba(227,179,65,.75));animation:aiFloat 5s ease-in-out infinite}
+#rail .brand strong{background:linear-gradient(90deg,#0b3d91,#12a6c8 55%,#00b86b);-webkit-background-clip:text;background-clip:text;color:transparent !important;letter-spacing:1.5px}
+#rail .brand small{letter-spacing:4px;color:#12a6c8 !important;font-weight:800}
+.nav-item{border-radius:10px;transition:transform .15s,box-shadow .2s,background .2s}
+.nav-item:hover{background:linear-gradient(90deg,rgba(18,198,216,.14),rgba(0,184,107,.10)) !important;transform:translateX(3px)}
+.nav-item.active{box-shadow:0 0 0 1px rgba(227,179,65,.9),0 0 18px rgba(0,184,107,.45) !important}
+.nav-group{letter-spacing:2px !important;position:relative}
+.nav-group:before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--ai-c);margin-right:7px;box-shadow:0 0 8px var(--ai-c);vertical-align:1px}
+.nav-gap{border-top:1px solid transparent !important;background:linear-gradient(90deg,transparent,rgba(18,198,216,.55),transparent) top/100% 1px no-repeat}
+header,.topbar{backdrop-filter:blur(10px)}
+.page-head h1,.vs-brand h1,.ksd h2{background:linear-gradient(90deg,#0b3d91,#12a6c8 60%,#00b86b);-webkit-background-clip:text;background-clip:text;color:transparent !important}
+.vp-box,.ks-box,.ksd,.ks-card,.metric,.vp-agent,.table-wrap{background:rgba(255,255,255,.80) !important;backdrop-filter:blur(8px);border:1px solid rgba(18,198,216,.30) !important;box-shadow:0 4px 22px rgba(18,198,216,.10),inset 0 0 0 1px rgba(255,255,255,.7);border-radius:14px}
+.ks-card:hover,.metric:hover,.vp-agent:hover,.vs-desk:hover,.vs-room:hover{box-shadow:0 0 0 1px var(--ai-c),0 8px 28px rgba(18,198,216,.30) !important;transform:translateY(-2px)}
+.ks-card,.metric,.vp-agent,.vs-desk,.vs-room{transition:transform .18s,box-shadow .2s}
+.btn.primary,button.primary{background:linear-gradient(90deg,#1b59f3,#12c6d8) !important;color:#fff !important;border:none !important;box-shadow:0 0 16px rgba(18,198,216,.45)}
+.btn:hover{box-shadow:0 0 12px rgba(18,198,216,.40)}
+.pill{box-shadow:0 0 0 1px currentColor inset}
+.pill.tblue,.nav-cham,.vp-pulse{animation:aiPulse 1.8s ease-in-out infinite}
+.vs,.vs-wall,.ks-head{box-shadow:0 0 0 1px rgba(227,179,65,.55),0 10px 40px rgba(18,198,216,.18)}
+.vs-led b,.ks-card b{text-shadow:0 0 14px rgba(18,198,216,.35)}
+.ksd-b{transition:transform .18s,box-shadow .2s}.ksd-b:hover{transform:translateY(-3px);box-shadow:0 0 0 1px var(--ai-c),0 10px 26px rgba(18,198,216,.30)}
+.ksd-b:not(:last-child):after{color:var(--ai-c) !important;text-shadow:0 0 8px var(--ai-c);animation:aiFlow 1.6s ease-in-out infinite}
+.ksd-xong,.ks-head{background-size:200% 100% !important;animation:aiShift 8s linear infinite}
+.data-table thead th{background:linear-gradient(180deg,rgba(18,198,216,.14),rgba(18,198,216,.04)) !important}
+.data-table tbody tr:hover{background:rgba(18,198,216,.08) !important}
+#demoBanner,.demo-banner{background:linear-gradient(90deg,#0b3d91,#12a6c8,#00b86b) !important;color:#fff !important}
+@keyframes aiFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes aiPulse{0%,100%{opacity:1}50%{opacity:.55}}
+@keyframes aiFlow{0%,100%{transform:translateX(0);opacity:.7}50%{transform:translateX(4px);opacity:1}}
+@keyframes aiShift{0%{background-position:0 0}100%{background-position:200% 0}}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
