@@ -1,24 +1,24 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD357",
-    "goi":  "GD357",
+    "ten":  "GD358",
+    "goi":  "GD358",
     "ngay":  "11/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261211_GD357.zip",
-    "sha256":  "1bf1c37cec22e70ae9908e53cea7a90d3df0c5f0fab3978df6c645770a15647e",
-    "kich_thuoc":  48128487,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261211_GD358.zip",
+    "sha256":  "4b9917d3c86589ae67c57e6edd42d96901049a47335c6aa8a3e0cefd3370ab15",
+    "kich_thuoc":  48130701,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "GD357: Danh sach chung tu - Doi TK chi hien cac chung tu dang co tren danh sach da loc (tai khoan, cong no, loai...), khong hien het chung tu trong ky."
+                    "GD358 (11/12/2026, QD.36 + 5 loi goi AM-RASOAT): ghep HD theo MST + ky hieu XML + so, khac ky hieu cho nguoi khong tu gop; do dang chua hoan thanh; nhap lai NVL tru xuat; dung sai khoa so 0,5 d; so phu khong sao ke can nguoi; canh bao [25] khi co [26]"
                 ],
     "so_tep":  1257,
     "tep_trong_goi":  [
                           {
                               "duong_dan":  "AIHoaDon/ai_auto_dieu_phoi.py",
-                              "kich_thuoc":  35208,
-                              "sha256":  "4348dabf34240ffa62d9c835713590e90689d9eb3515ed0dfa3ed44a5c09a3c5"
+                              "kich_thuoc":  36746,
+                              "sha256":  "3c86ee9240910db7f5ac9fa7fd8b5129b2f0a843ed48aa81760e8a0d9d81c96f"
                           },
                           {
                               "duong_dan":  "AIHoaDon/ambctc/__init__.py",
@@ -272,8 +272,8 @@
                           },
                           {
                               "duong_dan":  "AIHoaDon/doi_chieu_hd.py",
-                              "kich_thuoc":  20955,
-                              "sha256":  "317fd08b33f8e068a293ebe58c2185e98b7ff223d0db25041abf5e4d317420d2"
+                              "kich_thuoc":  23118,
+                              "sha256":  "3de4338ff396a8a893c7e4b0ee3652e0242d239db855b180f585c1a1fa057e2c"
                           },
                           {
                               "duong_dan":  "AIHoaDon/doi_chieu_luong.py",
@@ -322,8 +322,8 @@
                           },
                           {
                               "duong_dan":  "AIHoaDon/gia_thanh_phuong_an.py",
-                              "kich_thuoc":  33277,
-                              "sha256":  "8bc4172e130f7766773ecb02ddf15bae94602c8fcd23ceee47865667e42dad8d"
+                              "kich_thuoc":  34761,
+                              "sha256":  "33327a5a37c2ed0a6004a8d28969546cfbfd2666f4dda0c7c85b874de6bd164a"
                           },
                           {
                               "duong_dan":  "AIHoaDon/giai_trinh.py",
@@ -3332,8 +3332,8 @@
                           },
                           {
                               "duong_dan":  "AIHoaDon/hang_doi_viec.py",
-                              "kich_thuoc":  13995,
-                              "sha256":  "83c93f8bd48548577ff3a75c6e0a9e906441e3bc1b47981a8d5a40de39f561f7"
+                              "kich_thuoc":  14084,
+                              "sha256":  "df0a96c35eceb3ed8e21889b2d0919cc04d429b2551541501bea879911d51b82"
                           },
                           {
                               "duong_dan":  "AIHoaDon/hang_loat.py",
@@ -3552,8 +3552,8 @@
                           },
                           {
                               "duong_dan":  "AIHoaDon/khoa_so_thang.py",
-                              "kich_thuoc":  32269,
-                              "sha256":  "f90eb629e6a46dc1dc3896ac21cba7714b06b9599b80a7683c2953137c670de2"
+                              "kich_thuoc":  33403,
+                              "sha256":  "aa285b0b70a4fafefb7b8f470998c532c6635dd0c001f835d3aaa37abb66558d"
                           },
                           {
                               "duong_dan":  "AIHoaDon/khoa_tai_mst.py",
@@ -3577,8 +3577,8 @@
                           },
                           {
                               "duong_dan":  "AIHoaDon/kiem_khoa_so.py",
-                              "kich_thuoc":  82190,
-                              "sha256":  "52d4b3595fddc6b1a766b965ff4b7b655594331f14a80d704d77cb8324ac93ef"
+                              "kich_thuoc":  82234,
+                              "sha256":  "33990bd456c1ce601affedb6c609d9bee919c2c482ab88b0d4c0eec4d9070c44"
                           },
                           {
                               "duong_dan":  "AIHoaDon/kiem_soat_dl.py",
@@ -3688,7 +3688,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "47b644d6404e6863be1bbdadaaa3ec2018bf7fb735b470ab5773795157f8f3a8"
+                              "sha256":  "26257456a6d777862dbfed47e00c272b7c46135defffafebf3e1ed2e0ad1e9de"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6287,8 +6287,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  36405248,
-                              "sha256":  "4cebbdac9a3a9bc10f0e4ade79ec46e4e5e68f6fb70dac861ae2d4a4d560fa10"
+                              "kich_thuoc":  36407296,
+                              "sha256":  "3015e18ca1e27bef46f90204fd9782b3a6d61d62d990e430e62b26fee4d4482f"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
