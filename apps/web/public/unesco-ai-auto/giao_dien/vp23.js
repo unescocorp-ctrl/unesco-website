@@ -228,7 +228,7 @@ async function vp23Dung3D() {
 }
 // 06/12/2026 chủ DN «Thêm vào màn hình quy trình này» (ảnh «Sơ đồ điều phối và kiểm soát chất lượng»):
 // sơ đồ 8 thẻ + Trung tâm cần xử lý vẽ trên khung 1000×720 (thẻ HTML đặt theo %, mũi tên SVG cùng hệ toạ độ, chữ theo cqw).
-// Mũi tên chỉ sáng theo sự kiện thật: đợt đang chạy, robot đang làm, sổ đỏ KSCL, ô cần người. Màn hẹp (< 860px) dùng dải ① → ⑦ cũ.
+// Mũi tên chỉ sáng theo sự kiện thật: đợt đang chạy, robot đang làm, sổ đỏ KSCL, ô cần người. Màn hẹp giữ đủ 8 khối theo luồng dọc và các nhánh trả xử lý, bằng chứng.
 function vp23DiMuc(id) {
   const m = VP23_MUC.find(x => x.id === id); if (!m || VP23_AN.has(id)) return '';
   const di = VP23_DI[id] || {}, man = di.chi_qt && !hsDuocXem() ? di.man_khac : di.man, q = di.q ? di.q() : null;
@@ -247,11 +247,11 @@ function vp23SoDo(o) {
   const pt = (x, y, w, h) => `left:${x / 10}%;top:${y / 8}%;width:${w / 10}%;height:${h / 8}%`;
   const dong = (ma, ten, phu, id) => `<li ${vp23DiMuc(id || ma.replace(/[^0-9].*$/, '').slice(0, 2))}><span class="vp23-sd-ma">${esc(ma)}</span><span><b>${esc(ten)}</b><small>${esc(phu)}</small></span></li>`;
   const dai = cfg => { const ds = (cfg.rbs || []).filter(id => VP23_RB.has(id)); return ds.length ? `<div class="vp23-sd-rbs">${ds.map(id => { const r = VP23_RB.get(id), tt = vp23TtRb(id); return `<button type="button" class="vp23-sd-rbi" data-vp23-rbgo="${esc(id)}" title="${esc(r.name)} · ${esc(r.department || '')}" data-robot-interactive>${vp23Robot(id, 'small', tt)}<span class="vp23-sd-rbn">${esc(r.nickname || r.name)}</span></button>`; }).join('')}</div>` : ''; };
-  const the = (cfg) => `<div class="vp23-sd-the ${cfg.cls || ''}" ${cfg.rb ? 'data-robot-interactive' : ''} style="${pt(...cfg.o)}" ${cfg.go ? `data-go="${cfg.go}" ${cfg.q ? `data-q='${esc(JSON.stringify(cfg.q))}'` : ''} role="link" tabindex="0"` : ''}>
+  const the = (cfg) => `<div class="vp23-sd-the ${cfg.cls || ''}" data-flow-step="${cfg.step}" data-flow-label="BƯỚC ${['1', '2A', '2B', '3', '4', '5', '6', '7'][cfg.step - 1]}" data-flow-active="${!![S.ab, S.bc, S.cd, S.de, S.ef, S.fg, S.gh, false][cfg.step - 1]}" ${cfg.rb ? 'data-robot-interactive' : ''} style="${pt(...cfg.o)}" ${cfg.go ? `data-go="${cfg.go}" ${cfg.q ? `data-q='${esc(JSON.stringify(cfg.q))}'` : ''} role="link" tabindex="0"` : ''}>
       <div class="vp23-sd-nhan">${cfg.rb ? `<span class="vp23-sd-bot" role="img" aria-label="BOT"></span>` : `<span class="vp23-sd-ic">${ic(cfg.ic)}</span>`}<span class="vp23-sd-ten">${esc(cfg.nhan)}</span></div><h3>${esc(cfg.ten)}</h3>
       ${cfg.mo ? `<p class="vp23-sd-mo">${esc(cfg.mo)}</p>` : ''}${cfg.dong ? `<ul>${cfg.dong}</ul>` : ''}${dai(cfg)}
       ${cfg.cuon ? `<div class="vp23-sd-cuoi"><span class="vp23-sd-so">${esc(cfg.so || '')}</span><button type="button" data-vp23-cuon="${esc(cfg.cuon)}">Robot của bước <span aria-hidden="true">↓</span></button></div>`
-        : cfg.so ? `<p class="vp23-sd-so">${esc(cfg.so)}</p>` : ''}</div>`;
+        : cfg.so ? `<p class="vp23-sd-so">${esc(cfg.so)}</p>` : ''}${cfg.step === 6 ? '<p class="vp23-sd-mobile-decision">Đủ điều kiện → chuyển người có quyền duyệt. Có sai lệch → Trung tâm cần xử lý bên dưới.</p>' : ''}</div>`;
   const tenKy = k && typeof KS_TOM !== 'undefined' && KS_TOM.ky ? `Kỳ ${ky(KS_TOM.ky)}` : '';
   // mũi tên: đường liền = giao việc, đường gạch = trả xử lý, chấm = gửi bằng chứng; «sang» = có sự kiện thật
   const mt = (d, ma, kieu, nhan) => `<path d="${d}" class="vp23-sd-mt ${kieu} ${S[ma] ? 'sang' : ''}" marker-end="url(#vp23SdDau${S[ma] ? 'S' : ''})"/>${nhan || ''}`;
@@ -276,27 +276,38 @@ function vp23SoDo(o) {
       <span class="vp23-sd-hub-so">33</span><b>Trung tâm cần xử lý</b>${nCan != null ? `<em>${so(nCan)} ô</em>` : ''}</div>`;
   const ks = k ? `${so(k.do)} sổ đỏ · ${so(k.xanh)} xanh · TB ${vp23Diem(k.diem_tb)}` : 'Chưa có kết quả chấm';
   const khung = `<div class="vp23-sd-khung">${svg}
-    ${the({o: [20, 16, 212, 284], ic: 'folder', rb: 'Customer360', rbs: (VP23_BUOC[0].rb), nhan: '05 · 06 / KHÁCH HÀNG', ten: 'Khách · sổ · kỳ', cuon: 'Khách hàng & tiếp nhận', so: soBuoc['1'],
+    ${the({step: 1, o: [20, 16, 212, 284], ic: 'folder', rb: 'Customer360', rbs: (VP23_BUOC[0].rb), nhan: '05 · 06 / KHÁCH HÀNG', ten: 'Khách · sổ · kỳ', cuon: 'Khách hàng & tiếp nhận', so: soBuoc['1'],
       dong: dong('05', 'Chọn khách, sổ và kỳ', 'Xác nhận mã khách và đơn vị.') + dong('06', 'Kiểm phạm vi hợp đồng', 'Dịch vụ, nghĩa vụ và hạn giao.') +
             dong('06/10', 'Đối chiếu chứng từ nhận', 'Ghi danh sách hồ sơ còn thiếu.', '10') + dong('→04', 'Chuyển phạm vi đã xác nhận', 'Gắn bộ sổ, kỳ và danh sách việc.', '04')})}
-    ${the({o: [288, 80, 184, 154], ic: 'dashboard', rb: 'Commander', rbs: ['Commander'], nhan: '04 / ĐIỀU HÀNH', ten: 'BOT TỔNG', mo: 'Lập kế hoạch, chọn năng lực từ 31 Đội ngũ AI.', so: soBuoc['2'], go: 'tao_dot', cls: 'tong' + (S.ab ? ' sang' : '')})}
-    ${the({o: [528, 80, 184, 154], ic: 'calendar', rb: 'TrolyCongty', rbs: ['TrolyCongty'], nhan: '32 / PHÂN CÔNG', ten: 'Công việc & lịch', mo: 'Giao BOT, chủ việc, thời hạn và quan hệ phụ thuộc.', go: 'lich', cls: S.bc ? 'sang' : ''})}
-    ${the({o: [768, 16, 212, 284], ic: 'layers', rb: 'BookPosting', rbs: (VP23_BUOC[2].rb), nhan: '10–15 · 17–19 / KẾ TOÁN', ten: 'BOT nghiệp vụ', cuon: 'Nghiệp vụ BOT', so: soBuoc['3'], cls: S.cd ? 'sang' : '',
+    ${the({step: 2, o: [288, 80, 184, 154], ic: 'dashboard', rb: 'Commander', rbs: ['Commander'], nhan: '04 / ĐIỀU HÀNH', ten: 'BOT TỔNG', mo: 'Lập kế hoạch, chọn năng lực từ 31 Đội ngũ AI.', so: soBuoc['2'], go: 'tao_dot', cls: 'tong' + (S.ab ? ' sang' : '')})}
+    ${the({step: 3, o: [528, 80, 184, 154], ic: 'calendar', rb: 'TrolyCongty', rbs: ['TrolyCongty'], nhan: '32 / PHÂN CÔNG', ten: 'Công việc & lịch', mo: 'Giao BOT, chủ việc, thời hạn và quan hệ phụ thuộc.', go: 'lich', cls: S.bc ? 'sang' : ''})}
+    ${the({step: 4, o: [768, 16, 212, 284], ic: 'layers', rb: 'BookPosting', rbs: (VP23_BUOC[2].rb), nhan: '10–15 · 17–19 / KẾ TOÁN', ten: 'BOT nghiệp vụ', cuon: 'Nghiệp vụ BOT', so: soBuoc['3'], cls: S.cd ? 'sang' : '',
       dong: dong('10/11', 'Tiếp nhận chứng từ', 'Đọc XML, Excel, OCR khi cần.', '10') + dong('12/13', 'Kiểm hoá đơn, đối chiếu NH', 'Ghép giao dịch, kiểm dòng trùng.', '12') +
             dong('17–19', 'Xử lý nhánh được giao', 'Lương, tài sản, kho, giá thành.', '17') + dong('14→15', 'Đề xuất bút toán → ghi sổ', 'Ghi đúng quyền và bản đã duyệt.', '14')})}
-    ${hub}
-    ${the({o: [20, 440, 212, 284], ic: 'invoice', rb: 'ReportAgent', rbs: (VP23_BUOC[6].rb), nhan: '24 · 30 / BÀN GIAO', ten: 'Báo cáo & bàn giao', cuon: 'Báo cáo & bàn giao', so: soBuoc['7'],
-      dong: dong('30', 'Tạo tệp theo phạm vi dịch vụ', 'Báo cáo PDF, Excel và phụ lục.') + dong('24', 'Bàn giao bản đã duyệt', 'Đúng người nhận và phiên bản.') +
-            dong('24', 'Lưu xác nhận, phản hồi', 'Ghi mã bàn giao và thời điểm.') + dong('→QC', 'Gửi bằng chứng bàn giao', 'Kèm biên nhận nộp nếu áp dụng.', '40')})}
-    ${the({o: [288, 512, 184, 140], ic: 'user', nhan: 'VAI TRÒ HIỆN CÓ', ten: 'Người có quyền duyệt', mo: 'Quản trị, Kế toán trưởng xác nhận hồ sơ, thẩm quyền, đúng phiên bản.', cls: 'nguoi'})}
-    ${the({o: [528, 500, 184, 172], ic: 'shield', rb: 'QualityControl', rbs: ['QualityControl'], nhan: '40 / KIỂM SOÁT', ten: 'BOT kiểm soát chất lượng', mo: 'Khớp ba nguồn, hạn thực hiện, quy tắc và bằng chứng.', so: ks, go: 'chat_luong', cls: 'qc' + (S.fhub ? ' do' : '')})}
-    ${the({o: [768, 440, 212, 284], ic: 'review', rb: 'AccountingReview', rbs: (VP23_BUOC[3].rb), nhan: '20 · 21 · 22 / UNESCO XII', ten: 'Soát xét & thuế', cuon: 'Soát xét & thuế', so: soBuoc['4'], cls: S.de ? 'sang' : '',
+    ${the({step: 5, o: [768, 440, 212, 284], ic: 'review', rb: 'AccountingReview', rbs: (VP23_BUOC[3].rb), nhan: '20 · 21 · 22 / UNESCO XII', ten: 'Soát xét & thuế', cuon: 'Soát xét & thuế', so: soBuoc['4'], cls: S.de ? 'sang' : '',
       dong: dong('20', 'Rà soát số liệu', 'Khớp chứng từ, công nợ, sổ cái.') + dong('21', 'Kiểm điều kiện cuối kỳ', 'Rà kết chuyển và quyền khoá sổ.') +
             dong('22', 'Chuẩn bị hồ sơ khai thuế', 'So chỉ tiêu tờ khai với sổ.') + dong('→QC', 'Chuyển hồ sơ kiểm soát', 'Gắn căn cứ, kỳ và phiên bản.', '40')})}
+    ${the({step: 6, o: [528, 500, 184, 172], ic: 'shield', rb: 'QualityControl', rbs: ['QualityControl'], nhan: '40 / KIỂM SOÁT', ten: 'BOT kiểm soát chất lượng', mo: 'Khớp ba nguồn, hạn thực hiện, quy tắc và bằng chứng.', so: ks, go: 'chat_luong', cls: 'qc' + (S.fhub ? ' do' : '')})}
+    ${the({step: 7, o: [288, 512, 184, 140], ic: 'user', nhan: 'VAI TRÒ HIỆN CÓ', ten: 'Người có quyền duyệt', mo: 'Quản trị, Kế toán trưởng xác nhận hồ sơ, thẩm quyền, đúng phiên bản.', cls: 'nguoi'})}
+    ${the({step: 8, o: [20, 440, 212, 284], ic: 'invoice', rb: 'ReportAgent', rbs: (VP23_BUOC[6].rb), nhan: '24 · 30 / BÀN GIAO', ten: 'Báo cáo & bàn giao', cuon: 'Báo cáo & bàn giao', so: soBuoc['7'],
+      dong: dong('30', 'Tạo tệp theo phạm vi dịch vụ', 'Báo cáo PDF, Excel và phụ lục.') + dong('24', 'Bàn giao bản đã duyệt', 'Đúng người nhận và phiên bản.') +
+            dong('24', 'Lưu xác nhận, phản hồi', 'Ghi mã bàn giao và thời điểm.') + dong('→QC', 'Gửi bằng chứng bàn giao', 'Kèm biên nhận nộp nếu áp dụng.', '40')})}
+    ${hub}
+    <aside class="vp23-sd-mobile-branches" aria-label="Nhánh trả xử lý và gửi bằng chứng">
+      <h4>Nhánh trả xử lý & bằng chứng</h4>
+      <ul>
+        <li class="${S.fhub ? 'co-su-kien' : ''}"><b>Kiểm soát phát hiện sai lệch → Trung tâm cần xử lý</b><span>Ghi nhận vấn đề, người phụ trách và hồ sơ cần kiểm tra.</span></li>
+        <li class="${S.hubc ? 'co-su-kien' : ''}"><b>Sai kết quả → Công việc & lịch (32)</b><span>Giao lại việc, xử lý và chuyển kết quả về kiểm soát${k && k.do ? ` · ${so(k.do)} sổ đỏ` : ''}.</span></li>
+        <li class="${S.huba ? 'co-su-kien' : ''}"><b>Thiếu hồ sơ → Khách · sổ · kỳ (06 / 10)</b><span>Bổ sung chứng từ rồi tiếp tục xử lý${choHs ? ` · ${so(choHs)} ô cần hồ sơ` : ''}.</span></li>
+        <li class="${S.cf ? 'co-su-kien' : ''}"><b>Công việc & lịch → Kiểm soát chất lượng</b><span>Gửi nghĩa vụ, hạn thực hiện và lần chạy làm căn cứ kiểm tra.</span></li>
+        <li><b>Báo cáo & bàn giao → Kiểm soát chất lượng</b><span>Gửi biên nhận và phản hồi sau bàn giao để đối chiếu.</span></li>
+      </ul>
+    </aside>
   </div>`;
   const chung = [['TrolyCongty', '01 · 34 · 35 Truy cập', 'Đăng nhập, kết nối và phân quyền.', '34'], ['Librarian', '27 Tri thức & nghiên cứu', 'Quy tắc đã được duyệt theo kỳ.', '27'], ['PostAudit', '37 → 02 · 03 Theo dõi', 'Nhật ký → Tổng quan và Văn phòng AI 3D.', '37']];
   return `<section class="vp23-sd" aria-label="Sơ đồ điều phối và kiểm soát chất lượng">
     <div class="vp23-sd-dau"><span><i></i>LUỒNG XỬ LÝ · Sơ đồ điều phối và kiểm soát chất lượng</span><small>${[tenKy, dot ? `Đợt ${esc(dot.dot)} đang chạy` : 'Không có đợt đang chạy'].filter(Boolean).join(' · ')}</small></div>
+    <p class="vp23-sd-mobile-intro">Đủ 7 bước · Bước 2 gồm lập kế hoạch và phân công. Đọc từ trên xuống. Các nhánh trả xử lý và gửi bằng chứng nằm cuối quy trình.</p>
     <div class="vp23-sd-rong">${khung}
       <div class="vp23-sd-chu-giai"><span><i class="lien"></i>Giao việc / chuyển kết quả</span><span><i class="lien"></i><b>✓</b>Đủ điều kiện chuyển tiếp</span><span><i class="gach"></i>Trả xử lý</span><span><i class="cham"></i>Gửi bằng chứng</span><span><i class="lien sang"></i>Đang có sự kiện thật</span></div></div>
     <div class="vp23-sd-hep">${o.hep}</div>

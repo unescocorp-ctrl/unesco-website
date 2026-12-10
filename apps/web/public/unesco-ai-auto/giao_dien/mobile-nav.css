@@ -1,0 +1,133 @@
+/* Horizontal access to the existing menu on phones. Desktop navigation is unchanged. */
+.mobile-nav { display: none; }
+
+@media (max-width: 760px) {
+  #khung .workspace > .top {
+    position: sticky;
+    top: var(--mobile-nav-banner-offset, 0px);
+    z-index: 3;
+    height: auto;
+    min-height: 60px;
+    padding: 8px 10px;
+    gap: 8px;
+    background: #fff;
+  }
+  #khung .top .breadcrumbs { flex: 1 1 auto; min-width: 0; }
+  #khung .top .breadcrumbs #crumb {
+    display: block;
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: none;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  #khung .top .top-right { flex: 0 0 auto; gap: 6px; }
+  #khung .top #capNhat, #khung .top .top-sep, #khung .top #themePicker > span { display: none; }
+  #khung .top #hamburger, #khung .top #themePicker, #khung .top #avatar {
+    min-width: 44px;
+    min-height: 44px;
+    flex-shrink: 0;
+  }
+  #khung .top #hamburger, #khung .top #avatar { width: 44px; height: 44px; }
+  #khung .top #themePicker { padding: 8px; justify-content: center; }
+
+  #khung .mobile-nav {
+    position: sticky;
+    top: calc(var(--mobile-nav-banner-offset, 0px) + var(--mobile-nav-header-height, 60px));
+    z-index: 3;
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr) 44px;
+    align-items: stretch;
+    gap: 3px;
+    min-width: 0;
+    padding: 5px 6px;
+    padding-left: max(6px, env(safe-area-inset-left));
+    padding-right: max(6px, env(safe-area-inset-right));
+    border-bottom: 1px solid #c8e3d8;
+    background: linear-gradient(180deg, #f7fffc, #eaf7f2);
+    box-shadow: 0 4px 12px #1349330e;
+  }
+  #khung .mobile-nav[hidden] { display: none; }
+  .mobile-nav__items {
+    display: flex;
+    align-items: stretch;
+    min-width: 0;
+    gap: 7px;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    scroll-padding-inline: 4px;
+    scrollbar-width: thin;
+    scrollbar-color: #70ab94 transparent;
+    padding: 4px;
+    touch-action: pan-x pan-y;
+  }
+  .mobile-nav__items::-webkit-scrollbar { height: 3px; }
+  .mobile-nav__items::-webkit-scrollbar-thumb { background: #70ab94; border-radius: 4px; }
+  #khung .mobile-nav .nav-item {
+    flex: 0 0 auto;
+    width: max-content;
+    max-width: 100%;
+    min-height: 44px;
+    margin: 0;
+    padding: 9px 11px;
+    gap: 7px;
+    border: 1px solid #cae1d6;
+    border-radius: 10px;
+    background: #fff;
+    color: #174a36;
+    font-size: 13px;
+    line-height: 1.35;
+    font-weight: 650;
+    text-align: left;
+    text-decoration: none;
+    transform: none;
+  }
+  #khung .mobile-nav .nav-item > span:not(.nav-badge):not(.nav-cham) {
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  #khung .mobile-nav .nav-item .ic { width: 17px; height: 17px; color: currentColor; }
+  #khung .mobile-nav .nav-item:hover { transform: none; }
+  #khung .mobile-nav .nav-item.active {
+    color: #fff;
+    background: linear-gradient(180deg, #078748, #096b3e);
+    border-color: #086b3f;
+    box-shadow: 0 2px 5px #0c784726 !important;
+  }
+  #khung .mobile-nav .nav-item.active .ic { color: #fff; }
+  #khung .mobile-nav .nav-item.active:hover {
+    background: linear-gradient(180deg, #078748, #096b3e) !important;
+    color: #fff;
+  }
+  #khung .mobile-nav .nav-badge { flex-shrink: 0; margin-left: 0; }
+  #khung .mobile-nav .nav-cham { flex-shrink: 0; }
+  .mobile-nav__arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    align-self: stretch;
+    padding: 0;
+    margin: 4px 0;
+    color: #145c40;
+    background: #fff;
+    border: 1px solid #cae1d6;
+    border-radius: 10px;
+    font-size: 30px;
+    line-height: 1;
+  }
+  .mobile-nav__arrow:disabled { opacity: .35; }
+  #khung .mobile-nav .nav-item:focus-visible, .mobile-nav__arrow:focus-visible {
+    outline: 3px solid #1b59b8;
+    outline-offset: 1px;
+  }
+}
+
+@media print { .mobile-nav { display: none !important; } }
+@media (forced-colors: active) {
+  #khung .mobile-nav .nav-item.active { border: 2px solid Highlight; }
+}
