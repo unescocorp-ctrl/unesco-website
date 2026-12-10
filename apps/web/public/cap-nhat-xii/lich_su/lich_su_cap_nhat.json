@@ -1,9 +1,24 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-08 20:56",
+ "lap_luc": "2026-12-10 18:08",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD355",
+   "ngay": "10/12/2026",
+   "luc": "2026-12-10 18:07",
+   "ghi_chu": [
+    "GD355: phieu nhap thanh pham khong con coi ma vat tu D (Duong, Dinh, Dau...) la dien - chi coi la dien khi don vi kWh hoac ten Dien. Sua loi Papparoti xuat duong gap 4-5 lan dinh muc."
+   ],
+   "so_tep": 1256,
+   "kich_thuoc": 48102314,
+   "co_exe": true,
+   "exe_sha256": "1284dbeb5ac53d5ae0e8ddc82e6148ab3703c510841eed39d58fe513b6ed4503",
+   "tep": "GD355.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD346",
    "ngay": "08/12/2026",
@@ -18,6 +33,2110 @@
    "tep": "GD346.json",
    "nguon": "kenh",
    "da_ky": true
+  },
+  {
+   "goi": "GD345",
+   "ngay": "08/12/2026",
+   "luc": "2026-12-08 04:08",
+   "ghi_chu": [
+    "GD345: Du lieu > Kiem so - BCTC (AM-BCTC), chi doc so",
+    "Gop GD343 (HD gan dung dong) + GD344 (tinh gia xuat kho tuan tu tung thang, sua FIFO)"
+   ],
+   "so_tep": 1256,
+   "kich_thuoc": 48063176,
+   "co_exe": true,
+   "exe_sha256": "fc8f1329a3990d88ee7fcfe35e493dd38c9b558f1c1ae38c19e397ab6df05903",
+   "tep": "GD345.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD342",
+   "ngay": "07/12/2026",
+   "luc": "2026-12-07 14:46",
+   "ghi_chu": [
+    "GD342: Chuyen sang chi phi tren luoi nhap xuat ton (hang mua dung ngay), don chung tu sua tay, hoan tac duoc"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47985183,
+   "co_exe": true,
+   "exe_sha256": "dbec6ef50d8255c80b50fb3979e2f30ccb0df250876ea40ce0470568538d3e97",
+   "tep": "GD342.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD341",
+   "ngay": "07/12/2026",
+   "luc": "2026-12-07 13:47",
+   "ghi_chu": [
+    "GD341: sửa chứng từ mở từ tồn kho giữ đúng loại (không bị chặn «Chưa xác định loại chứng từ»); phiếu chưa có loại thì máy đoán loại và hỏi Đồng ý / Chọn loại khác."
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47976291,
+   "co_exe": true,
+   "exe_sha256": "a7a0250144f96d209338b7eddc2ad2d6e1ee6d5197978be70f8ff064751f191a",
+   "tep": "GD341.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD340",
+   "ngay": "06/12/2026",
+   "luc": "2026-12-06 19:55",
+   "ghi_chu": [
+    "GD340: ghep ma hang theo khoa loi - Can loai 2kg = Can 2 kg = Can 2 Kg (6 ND); ma may tu tao chuyen ve ma cu",
+    "Tao ma tu dong: hoc tu chung tu cu mot lan truoc; ten gan giong 60-89% khong tu tao ma, de man Xac nhan ma",
+    "Sua ten vat tu cap nhat khoa tim SoHieuTimKiem"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47976126,
+   "co_exe": true,
+   "exe_sha256": "4b6bb83699561ff14795110fcf1c87c18233968903ac488ebddc7ab928febf0d",
+   "tep": "GD340.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD339",
+   "ngay": "06/12/2026",
+   "luc": "2026-12-06 14:45",
+   "ghi_chu": [
+    "GD339 lap CT gap HD dieu chinh tien 0 / bi huy / bi thay the thi tu BO_QUA chi bang ke khong hach toan, khong dem loi; quet HD cu khi BOT chay"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47974344,
+   "co_exe": true,
+   "exe_sha256": "5929d11b85d682f241f619e34db9e15271f1cbbdafdaa2201da1877cbb6923f0",
+   "tep": "GD339.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD338",
+   "ngay": "06/12/2026",
+   "luc": "2026-12-06 13:38",
+   "ghi_chu": [
+    "GD338 HD dieu chinh khong so lieu chi bang ke khong hach toan; HD bi huy/thay the BO_QUA; so phu chay mot phan khi HD thang chua tai du; ly do BOT chua ghi o cot Goi y"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47973823,
+   "co_exe": true,
+   "exe_sha256": "4bbae1be8c23a32c39f71157249420faacfd756897edc5308a080908e1fb6404",
+   "tep": "GD338.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD337",
+   "ngay": "06/12/2026",
+   "luc": "2026-12-06 12:01",
+   "ghi_chu": [
+    "GD337 So phu: ma tham chieu ACB HDnnnn-ddMMyy khong con bi doc thanh so HD; ma BHXH-103 diem 90; so TK nguoi chuyen theo lich su ghi so; HD lech + ten doi tac 85"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47972376,
+   "co_exe": true,
+   "exe_sha256": "bba5962136c61edc1761adf6b2b639f7aec8a5c4924a01f160039005b8ae82bc",
+   "tep": "GD337.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD336",
+   "ngay": "06/12/2026",
+   "luc": "2026-12-06 06:48",
+   "ghi_chu": [
+    "GD336: so phu - <ten> NOP TIEN ghi nop tien mat 1111 chi khi ten trung danh sach nhan vien (diem 95/90), khong trung giu 131 (1311); bo luat cu theo NK_GiamDoc / ca nhan 85 cua GD335"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47971597,
+   "co_exe": true,
+   "exe_sha256": "5a86628fb799df0b08a023df74f8b004ea04d217b4be7e397eae90b32f481604",
+   "tep": "GD336.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD335",
+   "ngay": "06/12/2026",
+   "luc": "2026-12-06 06:38",
+   "ghi_chu": [
+    "GD335: so phu - ca nhan nop tien (<ten> NOP TIEN, khong hoa don) ghi nop tien mat 1111 thay vi cong no 131; giam doc (NK_GiamDoc) 95, nguoi khac 85"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47971730,
+   "co_exe": true,
+   "exe_sha256": "0cfeca5c948cd6aceba918ac0f49213641d39ee7f83bf0b57671d6bcf4c02b0c",
+   "tep": "GD335.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD334",
+   "ngay": "06/12/2026",
+   "luc": "2026-12-06 06:28",
+   "ghi_chu": [
+    "GD334: tu khoa BHXH/thue thang doi tac chi khop gan theo ten (Thanh Phu nop BHXH 3311->3383, so phu 65-89 sai 0/48)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47971338,
+   "co_exe": true,
+   "exe_sha256": "188323bbfb41941d7824b548e6c7a62c6f1135dbbae8d0172c9629c3b8e973ff",
+   "tep": "GD334.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD333",
+   "ngay": "06/12/2026",
+   "luc": "2026-12-06 05:36",
+   "ghi_chu": [
+    "GD333: BOT AUTO tu ghi HD va so phu tu 65 diem (san BOT331_SAN / BOT333_SAN_SP = 64, ca dong so phu Cho xac nhan), duoi 90 gan co Can xac nhan; 50-64 khong ghi, vao Can xac nhan xem lai; doi chieu truoc khoa so them 2 dong so phu"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47971133,
+   "co_exe": true,
+   "exe_sha256": "b134e911a3c59b3aea9291adda48ced67d6a246464f31ab165cd9a27a7f2c30e",
+   "tep": "GD333.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD332",
+   "ngay": "05/12/2026",
+   "luc": "2026-12-05 21:17",
+   "ghi_chu": [
+    "GD332 so TK sao ke gan trung tu nhan, nhap tay mang dung TK da chon, tu chon TK sau nhap"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47966977,
+   "co_exe": true,
+   "exe_sha256": "8cf03c11b53daa5b4504b16af1f7e2b7a64614e56d1665329552bd2560c5e8f2",
+   "tep": "GD332.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD331",
+   "ngay": "05/12/2026",
+   "luc": "2026-12-05 19:51",
+   "ghi_chu": [
+    "GD331: BOT AUTO tu ghi HD tren 70% (san BOT331_SAN), co 71-89 vao Can xac nhan, doi chieu tong the truoc Khoa so thang"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47963585,
+   "co_exe": true,
+   "exe_sha256": "e468fac1713d832fe82019df80d31b91f623d4ea7ec09fd592bc690ae4efda2b",
+   "tep": "GD331.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD330",
+   "ngay": "05/12/2026",
+   "luc": "2026-12-05 19:01",
+   "ghi_chu": [
+    "So phu: so TK gan trung (1800115711=18010000115711), canh bao ro so+ten chu TK, ma doi tuong NH tu goi y, TK 112 trung ten, luoi tu lam moi sau nhap, doc nhan dau sao ke nhieu ngan hang"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47959742,
+   "co_exe": true,
+   "exe_sha256": "8018d11a6dd689bd2fd422683b7f6d0c7d8eff843ff1b569c3cd08e6b15b53d2",
+   "tep": "GD330.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD329",
+   "ngay": "05/12/2026",
+   "luc": "2026-12-05 18:41",
+   "ghi_chu": [
+    "GD329 so phu tu khop so TK ngan hang voi TK 112 (BOT >=50% tu gan + nho cap; nhap tay goi y; Them > 8 bang liet ke + dieu chinh)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47950271,
+   "co_exe": true,
+   "exe_sha256": "7fb2caaea4623becdb4a194fe3c6dbf667eebdba114b7e5adcadea65dc214720",
+   "tep": "GD329.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD328",
+   "ngay": "05/12/2026",
+   "luc": "2026-12-05 17:29",
+   "ghi_chu": [
+    "GD328: doi chieu so phu - hoa don mua ban B0-B9: so HD dinh lien/ngay HD trong noi dung, HD moi thang + so du 131/331, gop nhieu lan tra, phi NH 642x, nop TM theo quy, canh bao du nguoc / tien ve khong HD, ngan hang theo so TK; So phu Them 7 HD mua >=5tr chua tra NH"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47942763,
+   "co_exe": true,
+   "exe_sha256": "677a8a310104a06f85e052b3a5079a0045683d785b00b1b6a74ca9a644fb97a1",
+   "tep": "GD328.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD327",
+   "ngay": "05/12/2026",
+   "luc": "2026-12-05 16:50",
+   "ghi_chu": [
+    "GD327: so phu doc anh/PDF sai NAM -> dua ve nam cua ky sao ke, co NGAY_CHINH_KY cho xac nhan; man So phu them muc 6 Sua ngay giao dich dong chua lap CT (ca dong ngoai nam), nhat ky cu->moi"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47923437,
+   "co_exe": true,
+   "exe_sha256": "bdaf5c66a69ce16fa6b4a76c8d17ff448b71aa1ea2fb51567dc03ae839f2c935",
+   "tep": "GD327.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD326",
+   "ngay": "05/12/2026",
+   "luc": "2026-12-05 15:44",
+   "ghi_chu": [
+    "GD326: R3 chi trung so khong cham 75; xac nhan khong trung duoc nho; GD322 hoi nghi trung"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47920268,
+   "co_exe": true,
+   "exe_sha256": "b2a1d3e91cf78a86491cd056169974a069b20b56ec5016c429ca3f2c523918c9",
+   "tep": "GD326.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD325",
+   "ngay": "05/12/2026",
+   "luc": "2026-12-05 15:34",
+   "ghi_chu": [
+    "GD325: lap CT bi chan lo da tinh gia thanh -> hoi Lap CT va tinh lai gia thanh (1 HD / nhieu HD, tinh lai 1 lan moi thang)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47917779,
+   "co_exe": true,
+   "exe_sha256": "ba9409009c4953fb507ea5aa7fa128f13012e902cc9e93f475acc980391263c8",
+   "tep": "GD325.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD324",
+   "ngay": "05/12/2026",
+   "luc": "2026-12-05 14:10",
+   "ghi_chu": [
+    "GD324: nut Tong hop KC thanh pham khong treo, khong de lo; man dinh muc / gia thanh theo co dien GD319"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47916246,
+   "co_exe": true,
+   "exe_sha256": "0d6022717a57062e492c24eabe22ab32a6ef2c88dad525378e5c22a76148f8c4",
+   "tep": "GD324.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD323",
+   "ngay": "05/12/2026",
+   "luc": "2026-12-05 13:35",
+   "ghi_chu": [
+    "GD323: hach toan khong dung giua chung; HD chua chac lap theo AI + danh sach Can xac nhan; doi chieu, chot so roi moi khoa so"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47914679,
+   "co_exe": true,
+   "exe_sha256": "881c29427f98e9f9c7fa83edef9c1df78b683e6cb554801e7e1bfe33ed078dad",
+   "tep": "GD323.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD322",
+   "ngay": "05/12/2026",
+   "luc": "2026-12-05 11:56",
+   "ghi_chu": [
+    "GD322: nut Lap chung tu va tinh lai gia thanh (lo da tinh gia thanh, ghi lai phieu NTP); man AI HDDT hien ly do that khi chua co chung tu"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47899987,
+   "co_exe": true,
+   "exe_sha256": "38b64142ef887fe26059df180d97c2c6743f6dcf94f32e3f4adc67990abf098e",
+   "tep": "GD322.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD321",
+   "ngay": "05/12/2026",
+   "luc": "2026-12-05 11:13",
+   "ghi_chu": [
+    "GD321 chiet khau hoan thien: HD CK ban ra lap rieng (511 am / 5211, 3331 am, bang ke ban ra am); sua ty le phan bo CK mua 1561/632; nut Thang khong phat sinh tren AI TU DONG (HDDT_CV_XacNhan CA_THANG)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47897964,
+   "co_exe": true,
+   "exe_sha256": "4000581ff7257ba5015296daf3a1519e1119adbe57a18566ec6d33b5d288c7a9",
+   "tep": "GD321.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD320",
+   "ngay": "05/12/2026",
+   "luc": "2026-12-05 10:48",
+   "ghi_chu": [
+    "Bao cao: muc moi HO SO QUYET TOAN THUE (nut thu 5 cot trai) - lap bo Excel/PDF theo tung nam",
+    "Bang ke mua vao / ban ra noi lien ca nien do; danh muc kiem co/chua co; mo Giai trinh HD rui ro va Doi chieu to khai"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47889882,
+   "co_exe": true,
+   "exe_sha256": "feac9d16b441b75f6fe949475e7f655b0d331701d0b1b14813aaa8fb50036633",
+   "tep": "GD320.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD319",
+   "ngay": "05/12/2026",
+   "luc": "2026-12-05 06:22",
+   "ghi_chu": [
+    "GD319 gia thanh: tinh theo dien chi nganh nhua / dang ky rieng (nut); so khac san luong theo NXT + hoc dinh muc tu du lieu cu (chi de xuat)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47846787,
+   "co_exe": true,
+   "exe_sha256": "4c1b97e6857e624babc22c1b2fcfade8cc473aae17f356e5f4da213655ba434b",
+   "tep": "GD319.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD318",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 21:53",
+   "ghi_chu": [
+    "GD318: dien KW; ton muc tieu/don hang theo thang truoc; HD chi chiet khau TT99 (con ton 1561/da ban 632); AI TU DONG so nhap tay, phan_bo khong qua cong, chu HDDT"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47836982,
+   "co_exe": true,
+   "exe_sha256": "5c3a27ed1db9d9bd716b55741487f7759b939718d384e0f9fac16d8791d409a0",
+   "tep": "GD318.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD316",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 20:40",
+   "ghi_chu": [
+    "GD316: gia_thanh so thuong mai / xuat ban vuot ton / ma chi canh bao; man Lap phuong an gia thanh thang dang gon (mot nut AI, cau dung mot nut)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47825899,
+   "co_exe": true,
+   "exe_sha256": "bbe35fe0bdd1d20ece0ac81c586589094aa3fec27bc731fb7cf86aedabba19f0",
+   "tep": "GD316.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD315",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 13:44",
+   "ghi_chu": [
+    "Doi chieu quyet toan nam: tu doc to khai HTKK luu o Z:\\HTKK\\DataFiles\\<MST> (chi doc; ban lap trong HTKK, chua chac da nop)",
+    "Bang dieu chinh TNDN ra them: khau hao o to vuot muc, lai vay vuot EBITDA, chi khong thay hoa don, trich truoc con du, phuc loi vuot muc (deu la de xuat)",
+    "Phan moi chua chay bo thu tu dong vi Windows Defender chan tep thu; chu DN chon phat hanh"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47816151,
+   "co_exe": true,
+   "exe_sha256": "ba46ff83695fe2b0915bdf0dc721794b097f42968cfbd76be9e82bcf032e9307",
+   "tep": "GD315.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD314",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 12:46",
+   "ghi_chu": [
+    "Doi chieu quyet toan nam: them bang Thue TNCN ca nam (bang luong - so cai 334 / 3335 - to khai 05/KK-TNCN tung ky - to quyet toan 05/QTT-TNCN)",
+    "Ma chi tieu chon theo mau to khai (Thong tu 80 / Thong tu 89) theo ky; so du 3335 dau nam + phat sinh = cuoi nam",
+    "Chi doc so; chua doi chieu tung nguoi voi ho so BHXH / hop dong lao dong"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47811972,
+   "co_exe": true,
+   "exe_sha256": "c017251a36053f43d7fa89559befa357f7eb721686442ad6c3b2b63afec41db3",
+   "tep": "GD314.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD313",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 12:12",
+   "ghi_chu": [
+    "Doi chieu quyet toan nam: them bang Quyet toan thue TNDN (to khai 03/TNDN - man Quyet toan thue TNDN - so ke toan; thue - so cai 821 / 3334)",
+    "Bang dieu chinh tung khoan chi co the khong duoc tru (may ra tren so - de xuat): chi tien mat tu nguong, luong tien mat, hoa don co dau hieu bat hop phap, tien phat / cham nop o 811",
+    "Chi doc so; danh sach de xuat chua du, ke toan quyet dinh tung khoan; may khong tu dieu chinh to khai"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47808313,
+   "co_exe": true,
+   "exe_sha256": "44fb236b43d7766b92158d006fdd6a984e4c4f1558d9f183e6e6232ead33f8f8",
+   "tep": "GD313.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD312",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 11:38",
+   "ghi_chu": [
+    "Man hinh moi: Doi chieu quyet toan nam - cau noi thue GTGT ca nam (Tien ich - Man hinh AI; danh muc bao cao thue)",
+    "So cai 133 / 33311 - bang ke - to khai 01/GTGT tung ky - hoa don dien tu da tai; chuyen ky [22] - [43]; so du cuoi ky; xuat Excel / PDF co cho ky",
+    "Chi doc so: khong ghi but toan, khong tu khai bo sung; thieu so thi de trong, khong coi la 0; chenh giu nguyen dau"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47801811,
+   "co_exe": true,
+   "exe_sha256": "88b2346f8b5cb8b4492e7061962cc72a41359cf86d3725640b6e9dba8e05da1a",
+   "tep": "GD312.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD311",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 10:44",
+   "ghi_chu": [
+    "Nhap thanh pham theo dien (so co dinh muc dien): dien cua thang la dien MUA trong thang, khong cong dien ton cu; dien ton cu may khong tinh, khong tu xuat, phieu ghi ro so kWh ton de ke toan xu ly",
+    "Bo nguong can doi 5%: luon theo dien; giu muc toi thieu de kho thanh pham khong am, dien khong du thi phieu ghi ro vuot bao nhieu kWh",
+    "Thang chua co hoa don dien: tam theo bang nhap xuat ton va ghi ro",
+    "Kich ban thang cua tram va May lam ca ky theo muc tieu cung theo dien",
+    "Cai dat bang AI: khong con hop hoi Co / Khong - nguoi co quyen mo chuc nang AI thi may tu sao luu co kiem tra roi cai; van chan nguoi khong co quyen, van bao loi khi cai hong",
+    "Sua buoc noi cot chu (B533) bi ket o so co chi muc tren cot dien giai doi tuong: go chi muc, noi, dung lai nhu cu - cac buoc sau chay tiep",
+    "Buoc dang ket khong con bi sao luu va chay lai moi lan mo chuc nang AI; man Trang thai AI noi ro buoc nao ket",
+    "Tai hoa don: mac dinh Huvisoft, hien ten cong ty + MST de chon dung tai khoan; may canh thu muc Tai ve, tep dung MST cua so thi tu nhap vao cong AI Hoa don",
+    "Man chung tu: an o nguon nhap xuat; chung tu may lap khong co nguon thi lay dong dau, khong con bao thieu nguon",
+    "Gom ca phan sua nhan bi cat chu cua GD310"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47783937,
+   "co_exe": true,
+   "exe_sha256": "8ea31579c3991f565963c6117b414ee8ff969845fd0509cd23309994ce214fd4",
+   "tep": "GD311.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD310",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 10:24",
+   "ghi_chu": [
+    "Giao dien: nhan / o tich / lua chon o cac man cu khong con bi cat chu (Danh sach khach hang, Bao cao va so ke toan, Bao cao cong no, Vat tu, Phu cap, Cham cong, Tuy chon, Chung tu chi phi...): do dung le Windows can, khong vua thi noi o vao cho trong ben canh, giu phong goc hoac co 7",
+    "5 truoc khi chiu cat",
+    "Tuy chon: nut Cho sua so / Khoa so hien du chu; khung Tuy chon them xep lai khi doi phong (het o tich de len nhau). O Chon nhanh ky khong tran mep cua so"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47780760,
+   "co_exe": true,
+   "exe_sha256": "0c3056d06f70a6a1d0a7e4d867e155a1e007f083091a1215006e5ddde4ee5123",
+   "tep": "GD310.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD309",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 09:44",
+   "ghi_chu": [
+    "To khai - Dot 3 ky so: man To khai cho duyet / cho ky them Chuan bi ky (may dua dung ban da duyet ra thu muc cho ky), Nhan tep da ky (may kiem chu ky, chung thu con han, dung ma so thue cua so, du lieu y ban da duyet), Bo tep da ky",
+    "Phan mem KHONG ky thay, khong giu PIN / mat khau, khong tu nop, khong tu dang nhap cong thue",
+    "Hai cach to chuc ky dat theo tung so: ke toan cua so tu ky (mac dinh) hoac mot nguoi chuyen ky (vai moi Nguoi ky to khai, chi xem so)",
+    "Cot Lo ky xep 10 so mot luot",
+    "Trang dau nhac to khai da duyet dang cho ky",
+    "Cap nhat ket qua da nop va Doi chieu ngoai quy trinh theo du lieu ho so da nop ma nguoi da doc tu Cong dich vu cong: ho so khong co trong so theo doi, nop khi chua duyet, so khac ban da duyet, chua nhan tep ky; canh bao to bo sung, nop sat han, lech ky truoc, chung thu sap het han",
+    "Ngay ap dung quy trinh dat theo tung so",
+    "Buoc To khai cua may tu cap nhat va doi chieu",
+    "Cac so cua toi: khong con bao 0 so khi may chu ban (cho lau hon, khong do duoc thi van hien so dang mo va noi ro)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47778407,
+   "co_exe": true,
+   "exe_sha256": "bec289906b2f41bab7cc6b2da88fabb54457228d77fbfc92fd6f8e58b736b7e9",
+   "tep": "GD309.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD308",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 08:08",
+   "ghi_chu": [
+    "Trich luong: trich lai luong theo PHIEU DUYET cua dung so + ky (chu DN duyet tung truong hop; khong phai luat chung)",
+    "Co phieu hop le: may sao luu, bo chung tu luong cu va lap lai trong mot giao dich, ghi bien nhan + dau nguon, tra so cu - so moi; dung xong phieu duoc doi ten",
+    "Thang da khoa so hoac da ket chuyen 911, phieu sai so / sai ky / thieu nguoi duyet: khong trich lai, neu ro ly do",
+    "Khong co phieu: nhu cu - tinh lai ra khac thi khong sua, tra viec cho ke toan"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47764455,
+   "co_exe": true,
+   "exe_sha256": "33e5807ff16d3b29f10f2af435fac019f3d626c0506b0c334fef7cf3de26b676",
+   "tep": "GD308.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD307",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 07:37",
+   "ghi_chu": [
+    "Dot 2 - So theo doi to khai: moi so co bang ghi tung to khai (so lieu, XML, cho duyet, da duyet so), tep XML luu trong so kem SHA-256",
+    "Kiem truoc khi trinh va luc duyet: sai MST / ky / co quan thue, so trong tep khac so da ghi nhan, [22] khac [43] ky truoc thi CHAN; so doi sau khi lap thi to khai lui ve «So lieu da xac dinh»",
+    "Duyet so: chi Administrator hoac vai Ke toan truong; nguoi lap, nguoi trinh khong tu duyet duoc (bi chan, co ghi lai)",
+    "Ky da co to chinh thuc duoc chap nhan thi chi nhan to khai bo sung",
+    "Lich han nop theo ky ke khai cua so, tham so theo ngay hieu luc; trang dau nhac truoc 5 / 3 / 1 ngay",
+    "Man moi: Tien ich - Man hinh AI - To khai cho duyet / cho ky. Phan mem KHONG ky, KHONG nop, khong giu PIN / mat khau",
+    "Trich luong: loi bao rieng khi chung tu luong chi khac lo san xuat (cung tai khoan, cung tien)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47762781,
+   "co_exe": true,
+   "exe_sha256": "ed3aa1a92ca467dea9e3bace79da816955eafb7fe5ce8053ff67ecf6303aaeac",
+   "tep": "GD307.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD306",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 05:43",
+   "ghi_chu": [
+    "Theo quyet dinh chu DN 04/12: vat lieu, hang hoa am cuoi thang - may KHONG con tu lap phieu nhap kho tam tinh; buoc Gia xuat kho dung, neu tung ma (kho, so thieu, ngay bat dau am, phieu mua thang sau, cach xu ly); nguoi chon thi may moi lap",
+    "Dinh muc: may chi DE XUAT dieu chinh, nguoi xem va duyet tung de xuat roi may moi ghi; lenh May lam ca ky theo muc tieu hoi duyet rieng buoc ghi dinh muc",
+    "Ton am trong ngay (so binh quan cuoi ky): canh bao kem phuong an xu ly, khong chan; da xem thi khong nhac lai khi but toan lien quan khong doi; so binh quan di dong van chan nhu truoc",
+    "AI TU DONG: them nut Lap phieu nhap kho tam tinh tu phieu mua thang sau va nut Xem va duyet de xuat dieu chinh dinh muc o man Cho bo sung",
+    "Nhap thanh pham theo dien: cau bao neu them luong ban, ton dau, ton cuoi tung ma (cach tinh chua doi)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47729071,
+   "co_exe": true,
+   "exe_sha256": "1522e39097f9826487dbbc8895a885dc3f36b0484b0bdfaaecd42c13ee32bc10",
+   "tep": "GD306.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD305",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 04:35",
+   "ghi_chu": [
+    "Host: buoc Bao cao khong con phu thuoc HTKK - lap can doi so phat sinh, ket qua kinh doanh va bang so lieu to khai 01/GTGT, bao XONG khi may khong co HTKK",
+    "Buoc rieng to_khai (To khai - XML HTKK): may chua co HTKK / mau to khai thi BO_QUA kem chi so cho_mau_htkk, khong con bao Loi",
+    "Ghi trong nguong: lo hoa don dung truoc khi ghi (so nhieu kho chua chon kho, thang da ket chuyen) bao Can nguoi kem ly do va tung hoa don dang cho, khong con bao Loi",
+    "Trich luong: thang khong co nhan vien phai cham cong bao BO_QUA (khong phat sinh)",
+    "Trich luong: nhan chung tu luong may lap truoc khi co bien nhan - tinh lai ra dung cac dong dang co moi dong dau nguon, khong sua chung tu; lech thi tra viec cho ke toan kem dong lech"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47722096,
+   "co_exe": true,
+   "exe_sha256": "129a2ed23eea61ad8c13cec2838d00e80b15fa113ac9099ef411dd1f80632ca7",
+   "tep": "GD305.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD304",
+   "ngay": "04/12/2026",
+   "luc": "2026-12-04 03:52",
+   "ghi_chu": [
+    "Bo sung quy tac con thieu (chu DN 04/12): danh sach MST rui ro dung chung moi so, co ngay rui ro - nhap tu tep Excel co quan thue hoac nhap tay; hoa don mua lap tu ngay rui ro thi may khong tu lap chung tu va bao CHAN khau tru",
+    "Bang hoa don bat hop phap 5 dau hieu, co bang chung va de xuat 3 phan (giam khau tru GTGT, loai chi phi TNDN, ky khai bo sung) - chi doc so, may khong tu khai",
+    "Hoa don mua tu nguong khong dung tien mat (theo ngay hoa don) de hinh thuc thanh toan TM: may khong tu lap chung tu; man Giai trinh dung nguong theo ngay hoa don thay 20 trieu co dinh",
+    "Man Kiem soat khoa so them 3 phep kiem khong chan: cau noi GTGT so cai 133 / 33311 voi bang ke (V13), kiem thue GTGT / TNDN va kiem TNCN theo bo quy tac",
+    "Tham so TNDN_MOC_CHI_KHONG_TM: 5 trieu tu 15/12/2025 (ND 320/2025), truoc do 20 trieu; canh bao thue suat 8 phan tram doc tham so GTGT_GIAM_2PT"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47717354,
+   "co_exe": true,
+   "exe_sha256": "910100a57a5dfd12ee576c553a9b4b27fec7fc3d8742ca33618e52223807bfcd",
+   "tep": "GD304.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD303",
+   "ngay": "03/12/2026",
+   "luc": "2026-12-03 22:56",
+   "ghi_chu": [
+    "AI TU DONG - Dieu phoi ca ky: an dai tieu de (ten man + dong mo ta) de bang ke hoach va khung ben phai cao len; vua mot trang o man hinh thuong dung - khong con phai cuon moi thay Nhat ky luc chay",
+    "Cac khung co gian theo cua so: ba the Cong viec / Thoi gian / Chinh sach chia ngang theo be rong; bang ke hoach nhan het phan cao them; Nhat ky co thanh keo de cao thap tuy y; cau dai trong the tu xuong dong - khong con bi cat chu",
+    "Cua so AI mo phong to ngay tu dau; cua so hep thi nut va the dung ten ngan de khong bi cat"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47690631,
+   "co_exe": true,
+   "exe_sha256": "2537232d748f3d78b1112309adf90c9d6ead8fd596841cb8e166e735b538992f",
+   "tep": "GD303.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD302",
+   "ngay": "03/12/2026",
+   "luc": "2026-12-03 22:30",
+   "ghi_chu": [
+    "Man nhap chung tu (chi phi - thu chi - nhap xuat - mua ban - ket chuyen): hang nut Ghi / Them / Xem In / Xoa / Tro ve doi xuong DUOI CUNG BEN PHAI; nut in phieu ben trai cung hang; luoi cao them (bo dai trong duoi luoi)",
+    "Danh sach nhan vien: bo o Tinh / Quan / Phuong (chi con So nha ten duong; so lieu cu van giu trong so); nhan va o tich du rong khong con bi cat chu; man xep gon vua du; hang duoi cung hien tron",
+    "AI TU DONG: bam vao dong Can nguoi cua bang de xem viec phai lam va mo man hinh xu ly; bam Thoat luc luot chay dang cho thi hoi dung roi thoat - het canh man trang va treo khi thoat"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47689773,
+   "co_exe": true,
+   "exe_sha256": "e30ccf11fd9e7876391fa4554a858578502ba8e1fb71348d6656687c6cb0153d",
+   "tep": "GD302.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD301",
+   "ngay": "03/12/2026",
+   "luc": "2026-12-03 21:36",
+   "ghi_chu": [
+    "THAY goi GD300 (goi GD300 mang nham tep chuong trinh cu cua GD299 - chua co cac thay doi duoi day)",
+    "Dinh muc tu dong: nhap, sua dinh muc ngay tren luoi nguyen vat lieu (sua so, go ma de them nguyen vat lieu, chuot phai de bo dong); ma chua co de xuat thi hien dinh muc dang co de sua; bo khung Tro ly AI cho man hinh rong",
+    "Danh sach chung tu - Xoa toan bo chung tu hien thi: xoa duoc chung tu trich khau hao va trich phan bo; chung tu tang / giam tai san, cong cu van xoa tren man chung tu",
+    "Hop Nhac chot so thang tu dong sau 10 giay; cau hoi cai bang AI bo chu tieng Anh"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47686422,
+   "co_exe": true,
+   "exe_sha256": "4a82062d0c477211f18fbc40323ee7132ffea7d1e22d8810b4468af280904a2e",
+   "tep": "GD301.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD300",
+   "ngay": "03/12/2026",
+   "luc": "2026-12-03 21:32",
+   "ghi_chu": [
+    "Dinh muc tu dong: nhap, sua dinh muc ngay tren luoi nguyen vat lieu (sua so, go ma de them nguyen vat lieu, chuot phai de bo dong); ma chua co de xuat thi hien dinh muc dang co de sua; bo khung Tro ly AI cho man hinh rong",
+    "Danh sach chung tu - Xoa toan bo chung tu hien thi: xoa duoc chung tu trich khau hao va trich phan bo; chung tu tang / giam tai san, cong cu van xoa tren man chung tu",
+    "Hop Nhac chot so thang tu dong sau 10 giay",
+    "Cau hoi cai bang AI: bo chu tieng Anh"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47685683,
+   "co_exe": true,
+   "exe_sha256": "88a9bbcf594bc760e94949d2eb4d5f02230fb857474424b160e69dccc7e8ec75",
+   "tep": "GD300.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD299",
+   "ngay": "03/12/2026",
+   "luc": "2026-12-03 20:02",
+   "ghi_chu": [
+    "Thuc hien nghiep vu dinh ky: nut Da xong / Khong phat sinh ghi duoc cho viec dinh ky (viec nay, ca thang, KPS luon luon), co nut Huy xac nhan; viec da xac nhan an tren XII, ERP, BOT TONG, bao cao (bang HDDT_CV_XacNhan)",
+    "Thang hoan thanh = khoa so, hoac co ket chuyen 911 va so du TK dau 5-9 bang 0; thang co 911 ma con du 5-9 nay hien lai viec Ket chuyen lai lo (can xem)",
+    "So hoa don con viec va loi nhac trang dau bo thang da hoan thanh / da xac nhan"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47685683,
+   "co_exe": true,
+   "exe_sha256": "88a9bbcf594bc760e94949d2eb4d5f02230fb857474424b160e69dccc7e8ec75",
+   "tep": "GD299.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD298",
+   "ngay": "03/12/2026",
+   "luc": "2026-12-03 19:56",
+   "ghi_chu": [
+    "Luong noi bo (AI TU DONG): cham cong / nhan vien / chuc danh / phu cap cua thang doi sau khi may trich thi may tu trich lai, thay dung chung tu luong do may lap (CPNV, BHDN, BHNV, TNCN), ghi so cu - so moi; trich lai ra so cu thi giu nguyen",
+    "Luong, khau hao, phan bo: chung tu do nguoi lap, hoac chung tu cua may da duoc sua tay, thi may khong dung; thang da ket chuyen 911 thi may khong trich lai, bao nguoi"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47679358,
+   "co_exe": true,
+   "exe_sha256": "2846c7196646a6eb208e7830381984566934070bb56a96b22d2ec891e864586e",
+   "tep": "GD298.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD297",
+   "ngay": "03/12/2026",
+   "luc": "2026-12-03 19:20",
+   "ghi_chu": [
+    "Gia thanh (AI TU DONG): may KHONG con tu cong them san luong vao phieu nhap thanh pham; thanh pham am thi dung Cho bo sung, neu tung ma va so am",
+    "Gia thanh (AI TU DONG): so lieu nguon cua thang doi (dinh muc, NVL xuat, chi phi san xuat) thi may tu ghi lai phieu nhap thanh pham - so phieu va san luong giu nguyen, nhat ky ghi du phieu cu va so cu - so moi",
+    "Gia thanh: sau khi may dieu chinh dinh muc, may tu ghi lai phieu nhap thanh pham cua thang (khong phai bam Ghi tung phieu); thang khoa so / da ket chuyen 911 thi may khong dung, bao nguoi",
+    "Khau hao, phan bo: the tai san / cong cu doi thi may cap nhat lai chung tu do may lap; chung tu do nguoi lap khong sua, chi bao lech"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47673764,
+   "co_exe": true,
+   "exe_sha256": "dcd2370da36e52f0bc5de0e4a15d70c1f59dcac45c36c6a13731c7af366ef23f",
+   "tep": "GD297.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD296",
+   "ngay": "03/12/2026",
+   "luc": "2026-12-03 18:20",
+   "ghi_chu": [
+    "So phu NH: sao ke khong doc duoc so tai khoan thi cho chon tai khoan ngan hang da dang ky; them lenh Gan tai khoan NH cho dong chua co so tai khoan; cot Ngay rong hon",
+    "So phu NH: Xuat Excel ra tep xlsx giong luoi (dinh dang ngay, tien, danh sach Nhom); them nut Nhap lai tu Excel - ghep theo khoa dong, khong dung dong da hach toan",
+    "AI TU DONG: buoc can nguoi thi TAM DUNG tai do (Cho bo sung), neu chi tiet phan thieu tung ma kem so luong, moi dong co nut mo man hinh xu ly",
+    "AI TU DONG: nut Da bo sung - chay tiep (ra lai thang, chay tiep den het ky, buoc da xong khong lam lai) va Bo qua - dung (lan sau chay tiep tu buoc do)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47666738,
+   "co_exe": true,
+   "exe_sha256": "42e6e5fbe931181ce0feb49a94d4430cad4015e75c67a540085b4de24e5e36cd",
+   "tep": "GD296.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD295",
+   "ngay": "03/12/2026",
+   "luc": "2026-12-03 17:19",
+   "ghi_chu": [
+    "BOT TONG - Ket chuyen: Host giu ket qua tung buoc theo so + ky nen viec Ket chuyen khong con bi bo qua vi buoc truoc chua chay khi cac viec truoc da xong (kiem toan AUTO 03/12, loi B1)",
+    "Thang da co but toan ket chuyen 911 do ke toan lap: may khong ghi them, khong ket chuyen lai; co chung tu ghi sau lan ket chuyen do thi bao Can nguoi",
+    "Thang do may ket chuyen: chi ghi them khi dot co viec Ket chuyen, roi ket chuyen lai (khong trung)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47643174,
+   "co_exe": true,
+   "exe_sha256": "69ce7ee89f1e6e9f2940241001c1ae9eef9684a6b64365e30eed8f41cd8cf84f",
+   "tep": "GD295.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD294",
+   "ngay": "03/12/2026",
+   "luc": "2026-12-03 14:39",
+   "ghi_chu": [
+    "GĐ294: màn Danh sách nhân viên thêm nút «Cập nhật từ Excel» – nhận lại danh sách nhân viên khách đã bổ sung (mẫu Xuất Excel), cập nhật CCCD, ngày cấp, nơi cấp, địa chỉ, điện thoại, mã BHXH, số thẻ BHYT, MST, chức vụ, loại HĐ, ngày bắt đầu HĐ cho nhân viên đã có.",
+    "Xem trước từng ô (CCCD chỉ hiện 4 số cuối); Có = điền ô trống và sửa ô khác, Không = chỉ điền ô trống, Huỷ = không ghi. Không đổi mã, họ tên, bộ phận, lương, đóng BH, nghỉ việc."
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47639504,
+   "co_exe": true,
+   "exe_sha256": "a7c9d5fea8173ff30f6016b3881f6d5880f5348d45f3072c63bb707db253b453",
+   "tep": "GD294.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD293",
+   "ngay": "02/12/2026",
+   "luc": "2026-12-02 22:12",
+   "ghi_chu": [
+    "AI tu dong, muc 3 Chinh sach can xac nhan: them o Bang ke thue da nhap du hoa don - thang thieu HD dien tu thi doi chieu theo bang ke (nguoi tu danh dau, hoi lai mot lan, ghi ten nguoi va gio); khong con phai vao lenh May AI dieu phoi gia thanh de xac nhan"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47631895,
+   "co_exe": true,
+   "exe_sha256": "81781b5f37db50ed11f9177ae5aa2d53b2a69ea48672d234abdb7f2fd30c5e8e",
+   "tep": "GD293.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD292",
+   "ngay": "02/12/2026",
+   "luc": "2026-12-02 21:57",
+   "ghi_chu": [
+    "Gop GD290 (chiet khau thuong mai giam ca thue GTGT, tu chua hoa don chua ghi, buoc hach toan bao Can nguoi khi co hoa don ghi loi) va GD291 (may bo sung phieu nhap thanh pham khi thanh pham ton am) - GD291 dung thieu 8 tep cua GD290"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47631094,
+   "co_exe": true,
+   "exe_sha256": "5f0257b476614ee973f915852213b604619e3b7d6d0e7e22d71d8d3036a62010",
+   "tep": "GD292.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD291",
+   "ngay": "02/12/2026",
+   "luc": "2026-12-02 21:53",
+   "ghi_chu": [
+    "AI tu dong: thang da co phieu nhap thanh pham ma cuoi thang con ma thanh pham ton AM (ban nhieu hon ton dau + san xuat, ma moi chua nhap) thi may lap lai phieu co bo sung dung phan con thieu - khong con dung Can nguoi",
+    "Ma chua co dinh muc: may chay Dinh muc tu dong truoc; nguyen vat lieu khong du thi may giu nguyen phieu va neu ro ma thieu",
+    "Sao luu truoc khi lap lai; lap lai khong duoc thi lap lai phieu nhu cu"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47630508,
+   "co_exe": true,
+   "exe_sha256": "1d730a083b3b6990181d76464ea3d44eeff2d3738ca814c38e26183af6daf873",
+   "tep": "GD291.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD290",
+   "ngay": "02/12/2026",
+   "luc": "2026-12-02 21:14",
+   "ghi_chu": [
+    "Hoa don co chiet khau thuong mai: phan bo dung ca tien hang va thue GTGT (truoc day tien hang ghi thieu, thue ghi thua dung phan thue cua chiet khau); hoa don chua ghi so tu duoc sua lai, chiet khau khong khop tong tien thi khong tu phan bo",
+    "Buoc Hach toan hoa don cua tram / Host: co hoa don lap chung tu loi thi bao Can nguoi (khong con bao Xong), kem so hoa don chua ghi duoc",
+    "28 so muc tuong thich SQL 100 (co Vinh Truong Phat): het loi khi khop hoa don trong so phu, de xuat ma vat tu, tim hoa don goc"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47630866,
+   "co_exe": true,
+   "exe_sha256": "49f098fa9524ab4fbb876190536bd16528133d867c9f67284922892ee71fbb49",
+   "tep": "GD290.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD289",
+   "ngay": "02/12/2026",
+   "luc": "2026-12-02 19:50",
+   "ghi_chu": [
+    "AI tu dong: thang co chi phi san xuat ma chua co phieu nhap thanh pham thi may TU LAP phieu ket chuyen thanh pham truoc buoc gia xuat kho (sao luu truoc, doc lai sau khi ghi) - khong con dung Can nguoi",
+    "San luong nhap thanh pham theo DIEN: kWh co trong so chia theo dinh muc dien va luong ban tung ma (theo muc chat che cua Ho so dinh muc); khong du dieu kien thi theo bang nhap xuat ton",
+    "San luong May gia thanh da duyet tren so ban cu (lech qua 1%) khong con duoc dung"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47628013,
+   "co_exe": true,
+   "exe_sha256": "756d4fedd27dc7b7903ef2aa2572c3889f97d366037129f555943311bd8b5b3f",
+   "tep": "GD289.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD288",
+   "ngay": "02/12/2026",
+   "luc": "2026-12-02 19:19",
+   "ghi_chu": [
+    "Cong hoa don (AI tu dong / BOT): ghep bang ke voi HDDT theo 10 so dau cua MST - bang ke ghi MST cong ty / chi nhanh khac voi HDDT van la mot hoa don",
+    "Dong bang ke 0 dong (hoa don bi thay the / huy) khong con bi bao thieu HDDT"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47625361,
+   "co_exe": true,
+   "exe_sha256": "a7cf5b6b3850419df379f070aca6ec1e450fe971d9069e305d3da56181a1f602",
+   "tep": "GD288.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD287",
+   "ngay": "02/12/2026",
+   "luc": "2026-12-02 17:11",
+   "ghi_chu": [
+    "Ket chuyen thanh pham: phieu xuat NVL xuat DIEN dung luong co trong so (ton dau + nhap - xuat khac), chia cho thanh pham theo dinh muc dien (he so dien) - het am dien khi dinh muc x san luong vuot luong nhap; chua co dien trong so thi van theo dinh muc"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47625317,
+   "co_exe": true,
+   "exe_sha256": "cd43e711cdd631212bac847c58d4d1caaa341c99a0f0ded9524000a9c393ebcd",
+   "tep": "GD287.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD286",
+   "ngay": "02/12/2026",
+   "luc": "2026-12-02 15:23",
+   "ghi_chu": [
+    "Danh sach chung tu: nut Duyet de xuat xoa va nut Xoa toan bo xep sau nut Tra ve, khong de nut Chon / Tra ve; nut De xuat xoa cua ke toan cung vay",
+    "Ket noi BHXH: ten muc 01/PLI va ghi chu theo CV 28771 TP.HCM"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47625058,
+   "co_exe": true,
+   "exe_sha256": "cf38cfe32a5a68979a54ceb0ab20d672c46902ce2cc881dd76e494d15ed274c6",
+   "tep": "GD286.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD285",
+   "ngay": "02/12/2026",
+   "luc": "2026-12-02 11:16",
+   "ghi_chu": [
+    "Mau 01/PLI Bao cao tinh hinh su dung lao dong theo CV 28771/SNV-VLATLD TP.HCM (10/11/2026): ten bao cao dung mau, Kinh gui So Noi vu theo tinh + co quan BHXH",
+    "Sheet Huong dan nop: Cong DVC quoc gia / Google Form So Noi vu TP.HCM kem PDF ky dong dau + Excel, han truoc 05/12"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47624838,
+   "co_exe": true,
+   "exe_sha256": "29703f602a9889efe8d478e337161796ebfb57830969153da276e1146ca0ebf8",
+   "tep": "GD285.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD284",
+   "ngay": "02/12/2026",
+   "luc": "2026-12-02 08:54",
+   "ghi_chu": [
+    "Danh sach chung tu: ke toan khong phai Administrator co nut De xuat xoa chung tu hien thi (ghi ly do)",
+    "Administrator: nut Duyet de xuat xoa (n) - Duyet / Tu choi",
+    "De xuat da duyet: nut Xoa ... chung tu da duyet (1 lan), xoa dung danh sach da duyet, sao luu truoc, luu vet HDDT_NhatKy + HDDT_ThamSo"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47623325,
+   "co_exe": true,
+   "exe_sha256": "5e5426c338d5f0eebbd3e064cf712c7f48e3e2ad9910c4f782d661b870441256",
+   "tep": "GD284.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD283",
+   "ngay": "02/12/2026",
+   "luc": "2026-12-02 08:42",
+   "ghi_chu": [
+    "HD mua TSCD: phu kien, phu tung, phan mem di kem, lap dat cong vao nguyen gia tai san chinh (1 the); hang doc lap tach rieng xet nguong 30 trieu (chu DN 02/12, TT45/2013 Dieu 3-4, VAS 03/04)",
+    "AI phan tich: dong phu kien / phan mem tren HD co TSCD tu ve TSCD cung TK tai san chinh; bo luu dien xep CCDC",
+    "Dong CCDC hach toan thang TK 242/142 di buoc chi phi tra truoc 242 (phan bo), khong qua the 153"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47616246,
+   "co_exe": true,
+   "exe_sha256": "5467082c1939f83ddab13d193639797fe63aee5f07c14acfbec98bf7f1e4b560",
+   "tep": "GD283.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD282",
+   "ngay": "01/12/2026",
+   "luc": "2026-12-01 20:19",
+   "ghi_chu": [
+    "Thay GD281 (GD281 lo dong goi exe cu): hoa don mua vao TSCD / CCDC / chi phi tra truoc 242 lam nhu XI - AI tu dien dong thue GTGT (moi thue suat, ca KCT), dong Co 331/1111, dong No 242 va kiem No = Co tren man chung tu",
+    "Sua hang loat dong hang cung ten: luoi khong con trong sau khi Ap dung (hien ten da ap dung nen xanh la), nut va ket qua dua len tren",
+    "Thue GTGT mua TSCD giu 1332; chan lap hang loat them TK 213 / 142; kiem the phan bo 242 sau khi Ghi"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47615262,
+   "co_exe": true,
+   "exe_sha256": "1a71ae5e8c9e92d62bcaeeb197d28ba92400b0ceacfbf103f12d89d699c3537d",
+   "tep": "GD282.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD281",
+   "ngay": "01/12/2026",
+   "luc": "2026-12-01 20:15",
+   "ghi_chu": [
+    "Hoa don mua vao TSCD / CCDC / chi phi tra truoc 242 lam nhu XI: AI tu dien dong thue GTGT (moi thue suat, ca KCT), dong Co 331/1111, dong No 242 va kiem No = Co tren man chung tu",
+    "Sua hang loat dong hang cung ten: luoi khong con trong sau khi Ap dung (hien ten da ap dung nen xanh la), nut va ket qua dua len tren",
+    "Thue GTGT mua TSCD giu 1332; chan lap hang loat them TK 213 / 142; kiem the phan bo 242 sau khi Ghi"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47612927,
+   "co_exe": true,
+   "exe_sha256": "c408ed15d8bd7da6a104be2c07eb0355f52dac208780e8761315f792ed6fcd06",
+   "tep": "GD281.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD280",
+   "ngay": "01/12/2026",
+   "luc": "2026-12-01 14:23",
+   "ghi_chu": [
+    "GD280: cong hoa don thang doc ThangCT bang TRY_CAST - 7 so co gia tri cu 01/2025 (SON_THANH_HAI...) khong con bao thang chua co hoa don sau khi da nhap"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47612927,
+   "co_exe": true,
+   "exe_sha256": "c408ed15d8bd7da6a104be2c07eb0355f52dac208780e8761315f792ed6fcd06",
+   "tep": "GD280.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD279",
+   "ngay": "01/12/2026",
+   "luc": "2026-12-01 13:50",
+   "ghi_chu": [
+    "GD279: XII nhan ten tep BOT Huvisoft <MST>_<ten>_muavaochitiet|banrachitiet_<MM.yyyy>.xlsx (them mau, giu mau mua_chi_tiet_ cu)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47612571,
+   "co_exe": true,
+   "exe_sha256": "d3c5368c3f6a646799423d35f8dc08f1f730a6fc98b94a3b69d4a33b1f0609b9",
+   "tep": "GD279.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD278",
+   "ngay": "01/12/2026",
+   "luc": "2026-12-01 10:36",
+   "ghi_chu": [
+    "Ke toan full quyen xu ly du lieu: doi ma / gop ma vat tu, gop kho, doi so hieu nguon / loai hoa don / hop dong, so du 154 dau ky, bat tat thu mua, ky chung tu may lap (chi tai khoan chi xem bi chan). Khoa so thang, xoa so lieu thang, phuc hoi du lieu, nguoi dung van chi quan tri."
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47612506,
+   "co_exe": true,
+   "exe_sha256": "e65d99c9ab7dbe32bfd7b54bc711f5d765709fd633d8206c5c72e3f922c03342",
+   "tep": "GD278.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD277",
+   "ngay": "01/12/2026",
+   "luc": "2026-12-01 10:27",
+   "ghi_chu": [
+    "Mo chung tu (vd CPNV04 Thien Phat Inox) khong con loi Column MaPhanLoai1 does not belong to table o 12 so 2026 chep tu XI thieu cot (doi tuong gia thanh 154)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47612562,
+   "co_exe": true,
+   "exe_sha256": "7f1daaf34cc1df07aad173e268ca5998463ef1f1a70f20ae6818fdfe33167473",
+   "tep": "GD277.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD276",
+   "ngay": "01/12/2026",
+   "luc": "2026-12-01 10:20",
+   "ghi_chu": [
+    "Luoi danh sach: sau khi bam chuot, cac vong doc nhieu dong (xoa, luu, cong, in, tim, chon tat ca) doc dung tung dong nhu XI - 99 cho / 47 man (dau ky vat tu, cong no, chuyen kho, don vi tinh, cham cong, BHXH, in hoa don, phan bo chi phi...)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47612173,
+   "co_exe": true,
+   "exe_sha256": "dbd55bfe7c51bd858ebe62357e6888d1f7ce46e211eb5ce8624409ab8f1209b2",
+   "tep": "GD276.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD275",
+   "ngay": "01/12/2026",
+   "luc": "2026-12-01 10:09",
+   "ghi_chu": [
+    "Sua Doi TK (Danh sach chung tu): hop chon chung tu doc dung cac dong danh X, Chon tat ca / Huy tat ca dung moi dong"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47611759,
+   "co_exe": true,
+   "exe_sha256": "d2741bf8b68febcbb1d89927aafbaf9b0d4aa62926bdd79f1283c1e1f0cf3b9a",
+   "tep": "GD275.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD274",
+   "ngay": "30/11/2026",
+   "luc": "2026-11-30 05:09",
+   "ghi_chu": [
+    "GD274: Tinh gia von ban hang BQ - xoa va lap lai phieu GV cung mot giao dich + them MaTKTCNo/MaTKTCCo (mat no 632 Vinh Truong Phat 2026)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47611977,
+   "co_exe": true,
+   "exe_sha256": "e4c0a52c944d4a3141347367ea65523652a79b5bceacee496a4f9f2a15b6c70c",
+   "tep": "GD274.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD272",
+   "ngay": "29/11/2026",
+   "luc": "2026-11-29 11:56",
+   "ghi_chu": [
+    "Sửa lỗi tràn số khi ghi chứng từ tiền mặt trên 2",
+    "1 tỷ (ví dụ thu tăng vốn 12 tỷ)",
+    "Số hiệu chứng từ và mã vật tư tăng từ 20 lên 30 ký tự; tên, địa chỉ, email, điện thoại, diễn giải, mặt hàng được nới rộng",
+    "Ô số tiền / giá / tồn kho / nguyên giá nhập được số từ 1 tỷ trở lên; giá bán theo khách có số lẻ",
+    "Trích lương: tự lập chứng từ thuế TNCN (Nợ 334 / Có 3335); thêm hình thức trả lương theo nhân viên (tiền mặt / chuyển khoản / hỗn hợp)"
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47611911,
+   "co_exe": true,
+   "exe_sha256": "1a6413b41438d9742a85c7efac0871df3ee7236523ef0136440b1d2689f0293c",
+   "tep": "GD272.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD271",
+   "ngay": "28/11/2026",
+   "luc": "2026-11-28 21:08",
+   "ghi_chu": [
+    "Đối soát trả lương: giữ chức năng «Chi lương tiền mặt nhiều lần dưới 5 triệu», chỉ cảnh báo khi một lần chi lương tiền mặt từ 5 triệu."
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47595641,
+   "co_exe": true,
+   "exe_sha256": "514ef91f445fcce3b907e1a0ebb2472a8eb39f5ce37c33e854fcd2d9552c7a0d",
+   "tep": "GD271.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD270",
+   "ngay": "28/11/2026",
+   "luc": "2026-11-28 20:11",
+   "ghi_chu": [
+    "Trả lương (đặc tả 28/11): máy trích lương chỉ lập BHDN / BHNV / CPNV, không tự lập phiếu chi lương CLNV; thêm đối soát TK 334 (chi vượt, chi trùng với sổ phụ → dừng chờ kế toán).",
+    "Sửa Host chết ở bước trích lương (màn Chấm công ẩn đọc nhãn màn chính)."
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47596589,
+   "co_exe": true,
+   "exe_sha256": "78e677c00ba23f22c668e8b9609bd407a2d48dc471a2c9887854122b02e7583d",
+   "tep": "GD270.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD269",
+   "ngay": "28/11/2026",
+   "luc": "2026-11-28 17:05",
+   "ghi_chu": [
+    "GD269: muc Dang ky may in (menu He thong, Ctrl+P) mo cho moi nguoi dung. Chu DN cho sua tep chot FormMain.vb."
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47591340,
+   "co_exe": true,
+   "exe_sha256": "dfa5fe6e5ed6b643b2f964c2dc25ab3203561e3538c0ff080b21b870d557dc8e",
+   "tep": "GD269.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD268",
+   "ngay": "28/11/2026",
+   "luc": "2026-11-28 17:00",
+   "ghi_chu": [
+    "GD268: nut Xoa toan bo chung tu hien thi chi hien voi Administrator; nguoi dung khac xoa tung phieu."
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47591330,
+   "co_exe": true,
+   "exe_sha256": "1cc2a105f31976e3697db68ea17dbf3dbed655d89082de25baba275606adf084",
+   "tep": "GD268.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD267",
+   "ngay": "28/11/2026",
+   "luc": "2026-11-28 16:50",
+   "ghi_chu": [
+    "GD267: man Bien ban chot va ban giao ho so an nut Mau in cu (dung bien ban Word)."
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47591144,
+   "co_exe": true,
+   "exe_sha256": "f347e7e54a95251a6485cec72e01f565a00d0bd7c0c8273b70d6fd52e79ffcf5",
+   "tep": "GD267.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD266",
+   "ngay": "28/11/2026",
+   "luc": "2026-11-28 16:28",
+   "ghi_chu": [
+    "GD266: hop Tuy chon bo hai hang Dac thu cong ty va Hoa don dien tu / Dong cua HD / dat in (gia tri cu giu nguyen)."
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47591161,
+   "co_exe": true,
+   "exe_sha256": "c6905b424bba4f945cfd04b5626fdec22820fb8730fa1247802a98e53f86fb7a",
+   "tep": "GD266.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD265",
+   "ngay": "28/11/2026",
+   "luc": "2026-11-28 15:51",
+   "ghi_chu": [
+    "GD265: BCTC TT99 het bao Thieu bang du lieu CDTS o so lap thang TT99 (tu tao bang lam viec CDTS tu CDTS2004)."
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47591021,
+   "co_exe": true,
+   "exe_sha256": "b04767abfc5e5b1de4f160dc2cc7db339dd56e0330f47d9c21223ff47cdbb424",
+   "tep": "GD265.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD264",
+   "ngay": "28/11/2026",
+   "luc": "2026-11-28 15:47",
+   "ghi_chu": [
+    "GD264: Luong ghi so tong - man phan bo tam thu nhap khac cho tung nguoi (uoc tinh, hoan lai duoc, BH giu nguyen, tinh lai TNCN thang), nhap bang luong chi tiet thay so tam (phai khop tong tren so); bang luong in dong Tong cong cot Tong thu nhap cong du moi nhom."
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47590778,
+   "co_exe": true,
+   "exe_sha256": "a6a9f7aafa6d44224aae1d6ffd871c9bbf3f81bda43548d3a9983a426a02a899",
+   "tep": "GD264.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD263",
+   "ngay": "28/11/2026",
+   "luc": "2026-11-28 15:26",
+   "ghi_chu": [
+    "GD263: kiem cuoi ky TNCN - quy co luong khong khau tru chi con ghi chu khi binh quan moi nguoi duoi nguong chiu thue; canh bao moi PIT17 chi phi luong ghi so khac bang luong tung nguoi (luong ghi so tong)."
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47569649,
+   "co_exe": true,
+   "exe_sha256": "967d7482d1363e66afe8712b3a2a3bd82bb2ddb139f1a834d9f2ada97e521d2c",
+   "tep": "GD263.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD262",
+   "ngay": "28/11/2026",
+   "luc": "2026-11-28 14:58",
+   "ghi_chu": [
+    "GD262: so phu doc duoc sao ke .xls dang HTML (Vietcombank); so du dau ky lay dung cot; chu sau dong Tong so khong noi vao giao dich cuoi. Chuong trinh (exe) giu nhu GD261."
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47566330,
+   "co_exe": true,
+   "exe_sha256": "b90b0c32bb14cf6cf64274892c9064d80f935825622114c881c7b61a05b9962c",
+   "tep": "GD262.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD261",
+   "ngay": "28/11/2026",
+   "luc": "2026-11-28 12:57",
+   "ghi_chu": [
+    "GD261: TNCN hop dong NET - quyet toan 05/QTT va chung tu khau tru dung thu nhap quy doi (TNCN_TNQuyDoi); doi chieu Co 334 tru phan quy doi, khong bao lech gia."
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47565126,
+   "co_exe": true,
+   "exe_sha256": "b90b0c32bb14cf6cf64274892c9064d80f935825622114c881c7b61a05b9962c",
+   "tep": "GD261.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD260",
+   "ngay": "28/11/2026",
+   "luc": "2026-11-28 12:49",
+   "ghi_chu": [
+    "GD260: TNCN hop dong NET quy doi GROSS (thue cong ty chiu No CP / Co 3335); 05/KK phan bo theo tinh (XML chua doi chieu HTKK TT89 - ke toan kiem); uy quyen quyet toan 08/UQ + chung tu khau tru TNCN (khong ky, khong gui); man Tuy chon het che chu + o Cho xem tren Internet (UNESCO WEB) chi Administrator."
+   ],
+   "so_tep": 1243,
+   "kich_thuoc": 47564522,
+   "co_exe": true,
+   "exe_sha256": "ee7c9335905759c2a25fb2ef993fa9a54ff8568d90f8990f825f7699d73f3f5c",
+   "tep": "GD260.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD259",
+   "ngay": "28/11/2026",
+   "luc": "2026-11-28 12:32",
+   "ghi_chu": [
+    "GD259: TNCN bang luong tu ap 10% thoi vu / 20% khong cu tru tu thang 11/2026 (so chua dat tham so); NPT so nam-thang; tran tien an 1",
+    "2tr tu 01/07/2026; giam tru theo luat 15",
+    "5/6",
+    "2tr, o Muc tinh thue/Gia canh hien muc luat; TNCN thu nhap khac (lai vay, co tuc, ban quyen, trung thuong, thue tai san) - chi de xuat but toan."
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47531654,
+   "co_exe": true,
+   "exe_sha256": "9090ac05565432d6c1b2374ebbb73486ed18a9a8c20a3e8444279acaab1345c7",
+   "tep": "GD259.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD258",
+   "ngay": "28/11/2026",
+   "luc": "2026-11-28 11:40",
+   "ghi_chu": [
+    "GD258: ky to khai 05/KK-TNCN: theo quy tu ky thang 4/2026 (lich viec, ky mac dinh man bao cao); kk_tncn canh bao quy 2/2026 chuyen tiep (thang 4 da khai thang thi tru ra)."
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47518628,
+   "co_exe": true,
+   "exe_sha256": "bd6c2c5f0b6a9457dc809288c11063d871c8b8a77b29435e4dd0e5164e384124",
+   "tep": "GD258.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD257",
+   "ngay": "28/11/2026",
+   "luc": "2026-11-28 11:29",
+   "ghi_chu": [
+    "GD257: kiem thue P3 (C09-C14, CP09-CP11; chi de xuat cho ke toan; giam 30% khong ap DN von nuoc ngoai) + TNCN (PIT01-07 tinh thue bang luong; tu ap 10% thoi vu / 20% khong cu tru, thang da co so khong tinh lai; 3 o co moi o man Nhan vien). Chu DN cho sua tep chot modSAS.vb."
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47518351,
+   "co_exe": true,
+   "exe_sha256": "823fd6f1a5dab3dcf9e4a9f7f0dff3de7c93401bad1b4454261a3489f0a836fe",
+   "tep": "GD257.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD256",
+   "ngay": "28/11/2026",
+   "luc": "2026-11-28 11:13",
+   "ghi_chu": [
+    "GD256: bo so phu (nhap, phan tich, ghi so; muc tin cay theo loai tep - anh/PDF scan can xem lai; ky KHONG DAT chan tu ghi; luoi goi y hien so/ngay/tien HD; doc anh khong tran dong; tach thue phi NH theo HD); chot chan trung thue phi NH; kiem cuoi ky CP05/CP06/CP08/CP12 + TNCN PIT08-16 (chi canh bao). Chua gom thue P3/TNCN bang luong."
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47500307,
+   "co_exe": true,
+   "exe_sha256": "b609ad89f1c2ef98ff64bb6eeb4b656418148ba44b64dae2f979262175a7dbdd",
+   "tep": "GD256.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD255",
+   "ngay": "28/11/2026",
+   "luc": "2026-11-28 11:00",
+   "ghi_chu": [
+    "GD255: man chung tu khong ghi khi chua co loai (HDIT phieu loai -1), bang ke bao ro; so giao dich so phu mot kieu NH_MMnnnn; kiem nhap TP theo so ban (canh bao); hoa don phi/lai vay ngan hang + tach thue phi NH (da thu). Chua gom bo so phu, kiem CP, thue P3."
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47482690,
+   "co_exe": true,
+   "exe_sha256": "eb2254510403195c6d12ed686381ecd2bf867d340e1e779afcbbdbd0b2587eae",
+   "tep": "GD255.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD254",
+   "ngay": "28/11/2026",
+   "luc": "2026-11-28 09:30",
+   "ghi_chu": [
+    "GD254: thay GD253 - giong GD253 (ket chuyen co loi duyet chu DN khi chua tai HDDT; het LOI gia o tong hop) nhung BO sua doi AiBankImportService 28/11 08:54 chua thu (GD253 lo dung nham)"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47480156,
+   "co_exe": true,
+   "exe_sha256": "d0e65653c5c5e5859148fbed3e8b17fa6824a734e75f496eefd14efa45b23280",
+   "tep": "GD254.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD253",
+   "ngay": "28/11/2026",
+   "luc": "2026-11-28 09:25",
+   "ghi_chu": [
+    "GD253: kich ban thang ket chuyen duoc khi chua tai HDDT neu muc ket_chuyen mang loi duyet chu DN (bo_qua_hddt, ghi ro trong bang kiem); tram khong dong/khong bao nham man Ket chuyen thanh pham an (het LOI gia o tong hop)"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47480237,
+   "co_exe": true,
+   "exe_sha256": "d0b4d8f51f0c8e149ee88de6f83eb475c0f1481451bd27808a385e54b627e545",
+   "tep": "GD253.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD252",
+   "ngay": "27/11/2026",
+   "luc": "2026-11-27 20:23",
+   "ghi_chu": [
+    "GD252: Host ghi XII khong con chet o buoc bao_cao (B02 TT133 doc thong tin cong ty tu License thay vi nhan FormMain - FormMain.New mo hop dang nhap roi Environment.Exit trong Host)"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47480216,
+   "co_exe": true,
+   "exe_sha256": "267d6b52dca3b0aba77373ff8e3f3d6585401f7cd23d434e82a980b13ac612ae",
+   "tep": "GD252.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD251",
+   "ngay": "27/11/2026",
+   "luc": "2026-11-27 18:16",
+   "ghi_chu": [
+    "GD251: cong ket chuyen khong chan hang khuyen mai nhap 0 d (chu DN giu 0 d, chi XEM); kich ban thang dong man Ket chuyen thanh pham sau ghi lai phieu (het LOI gia o tong hop)"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47476380,
+   "co_exe": true,
+   "exe_sha256": "ee42946de760584c8a4b12b2f75b2381522d7f58bf207cf00c9a26605d5f55bc",
+   "tep": "GD251.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD250",
+   "ngay": "27/11/2026",
+   "luc": "2026-11-27 15:18",
+   "ghi_chu": [
+    "GD250: TT99 dinh muc khong co ngay coi la tu ngay 1 (nhap thanh pham tu xuat NVL theo dinh muc - Paparoti); kich ban thang dong man Ket chuyen thanh pham sau khi lap phieu (ket chuyen khong bi huy); kich ban them muc xoa chung tu / dinh muc theo phieu"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47476304,
+   "co_exe": true,
+   "exe_sha256": "ea5e1430862e2885fa28a4fd8f003c62611940c3e5d86842eaae618957452cc6",
+   "tep": "GD250.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD249",
+   "ngay": "27/11/2026",
+   "luc": "2026-11-27 14:21",
+   "ghi_chu": [
+    "GD249: tram XII buoc ap_kich_ban_thang (chay kich ban thang da thu tren ban sao: tao/sua chung tu, so phu, luong, dinh muc, nhap thanh pham, tinh gia BQCK, ket chuyen, khoa so; sao luu truoc, kiem tung muc, chay lai khong ghi trung)"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47470282,
+   "co_exe": true,
+   "exe_sha256": "fac8ecadbcb2e991ce180091ac1a0ef04e5970f9af27292752a53b6775e1d68e",
+   "tep": "GD249.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD248",
+   "ngay": "27/11/2026",
+   "luc": "2026-11-27 12:28",
+   "ghi_chu": [
+    "GD248 27/11: Thu vien bao cao ra dung ky dang chon + xuat nhieu bao cao mot lan; dinh muc vat tu bat nut Them/Ghi/Xoa (chi chan thang khoa so); bang luong / phieu luong xem tren man hinh; kinh lup tim khach hang dat con tro o o tim; tim so hoa don o o chung tu goc phieu thu chi; lui o bang mui ten len / Backspace o trong; Excel so 167",
+    "085"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47454546,
+   "co_exe": true,
+   "exe_sha256": "031563b3eea7984efc04edc8eb7a75b1324fa7673d3337a1ddb3f02133e79c24",
+   "tep": "GD248.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD247",
+   "ngay": "27/11/2026",
+   "luc": "2026-11-27 07:27",
+   "ghi_chu": [
+    "GD247 27/11: Sao luu truoc khi ghi kiem bang lich su sao luu (msdb) khi tai khoan khong co quyen RESTORE VERIFYONLY - de UNESCO Web / host ghi so tren may chu"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47444677,
+   "co_exe": true,
+   "exe_sha256": "8e69253a653d257d3347f987e4cbc2dbe030b5880751958ea6823b3ce7c31f65",
+   "tep": "GD247.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD246",
+   "ngay": "27/11/2026",
+   "luc": "2026-11-27 07:10",
+   "ghi_chu": [
+    "GD246 27/11: Chuoi thang ghi duoc thang da ket chuyen (lenh co ket chuyen lai); so phu tu chua dong mat chung tu, cham lai dong cho xac nhan; doc bang luong dung sheet luong + BH doanh nghiep; tram ERP tu cap nhat khi ranh, mo lai man dang nhap dien san"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47444076,
+   "co_exe": true,
+   "exe_sha256": "5fe42b64a44eb6db568474bf226564b739c7b3d39cc3cc6e48911e765b96fa56",
+   "tep": "GD246.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD245",
+   "ngay": "27/11/2026",
+   "luc": "2026-11-27 06:07",
+   "ghi_chu": [
+    "GD245 27/11: Xoa chung tu thi hoa don AI ve lai cho lap chung tu (giu duyet, ghep ma); hoa don nap tu tep khong con bi coi nham la da co chung tu; tram ERP ghi duoc thang da ket chuyen khi lenh co ket chuyen lai (thang khoa so van chan)"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47432058,
+   "co_exe": true,
+   "exe_sha256": "6b770f24f6130244f1cdfc61e5b93be0b0711caba8718231a7f52fa365b3be82",
+   "tep": "GD245.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD244",
+   "ngay": "27/11/2026",
+   "luc": "2026-11-27 04:49",
+   "ghi_chu": [
+    "GD244 27/11: Ma tran tinh trang thang: o HD thieu dau khong con tinh hoa don ban le khong MST co ten nguoi mua + tien (dong bo voi chot tai hoa don GD243)"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47429460,
+   "co_exe": true,
+   "exe_sha256": "4e7e79e7d85543f81a92e927612849be8bd7a2ff9d2139152ff58bcf463ce754",
+   "tep": "GD244.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD243",
+   "ngay": "26/11/2026",
+   "luc": "2026-11-26 23:06",
+   "ghi_chu": [
+    "GD243 26/11: Hoa don ban le khong MST (co ten nguoi mua + tien) khong con bi xep thieu dau HD, khong chan chuoi thang; tram noi ERP cho XII dang nhap roi gui lai lenh"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47429033,
+   "co_exe": true,
+   "exe_sha256": "76e4993bf156542512f51af4e8cea9f4f88bab2a95859c77aa2c4c70760f307e",
+   "tep": "GD243.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD242",
+   "ngay": "26/11/2026",
+   "luc": "2026-11-26 22:28",
+   "ghi_chu": [
+    "GD242 26/11: Kiem trung hoa don cua nam khac o so nam do (cung MST); nhap tay trung so: khac ky hieu thi ghi luon, cung ky hieu hoac khong ky hieu thi hoi, trung hoan toan thi chan"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47428632,
+   "co_exe": true,
+   "exe_sha256": "0d33234616df6b92d21203c2280dc3ad7af41d16f3d9d8cc1b339eae131ec051",
+   "tep": "GD242.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD241",
+   "ngay": "26/11/2026",
+   "luc": "2026-11-26 21:51",
+   "ghi_chu": [
+    "GD241 26/11: Nhap tep Huvisoft (Excel chi tiet) vao man AI hoa don; kiem trung hoan toan hoa don o moi loi nhap (cong thue, AI, Huvisoft, Excel, nhap tay) - trung thi khong cho luu; tai hoa don: hop chon loi (Chrome / Huvisoft; cua so trong chuong trinh khi may co WebView2), Chrome thu trang lon hon cho HD may tinh tien"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47425806,
+   "co_exe": true,
+   "exe_sha256": "4db52c065f7a012eafb21e6d677b10ac6e6b257318b9481e9600e232e9b3e480",
+   "tep": "GD241.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD240",
+   "ngay": "26/11/2026",
+   "luc": "2026-11-26 17:43",
+   "ghi_chu": [
+    "GD240 26/11: Ten hang / dien giai / nguoi nop co dau nhay mo, ghi, sua duoc (Gia Phu HD 1071); man Giai trinh hoa don dau vao rui ro (mau thue, xuat Excel + PDF) o AI hoa don > Bang ke, rui ro & cong cu"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47395295,
+   "co_exe": true,
+   "exe_sha256": "bb186324f0dfd2cdb79eb7473069060c67607a52527422d9884505b0cf84e8b7",
+   "tep": "GD240.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD239",
+   "ngay": "26/11/2026",
+   "luc": "2026-11-26 17:07",
+   "ghi_chu": [
+    "GD239 26/11: Ket chuyen thanh pham dong > 2",
+    "147 ty khong mat phieu nhap TP (tran so); Doi TK hien du chung tu; nhat ky chung tu dot 1 (ghi tao/sua/xoa, lo ket chuyen); tinh lai cong no Kq7; chuyen nam so du > 2",
+    "147 ty"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47367689,
+   "co_exe": true,
+   "exe_sha256": "7fff1194f51a2c447d91c0663abe6392fd72dc1a90e65ee882294e99a4c94de1",
+   "tep": "GD239.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD238",
+   "ngay": "26/11/2026",
+   "luc": "2026-11-26 14:28",
+   "ghi_chu": [
+    "GD238 26/11: Bang ke ban ra / mua vao: hoa don chua xep muc (HTTT 0 hoac trong) nay tu vao dung muc theo thue suat, het nhom khong tieu de va het thieu tong doanh thu chiu thue; nut Xuat Excel chia muc giong ban in"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47366786,
+   "co_exe": true,
+   "exe_sha256": "4ba9dc69523c01e9964080e8135aa81afad8d6989a248115631b8bb68808d0b4",
+   "tep": "GD238.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD237",
+   "ngay": "26/11/2026",
+   "luc": "2026-11-26 13:50",
+   "ghi_chu": [
+    "GD237 26/11: So phu AI - phi ngan hang co VAT len bang ke mua vao; khai ma doi tuong ngan hang 1 lan o Khai bao TK 112 (may goi y san); dong 133 cua so phu Excel trong Ma khach hang thi tu lay ma ngan hang theo TK 112"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47366374,
+   "co_exe": true,
+   "exe_sha256": "403b134c343de83b41e8ad127f5cf474e188fd564e14d52333f12d03ee4cc2e2",
+   "tep": "GD237.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD236",
+   "ngay": "26/11/2026",
+   "luc": "2026-11-26 13:30",
+   "ghi_chu": [
+    "GD236 26/11: Excel theo mau UNESCO va HDDT tai ve nay ghi bang ke thue (HoaDon) nhu Nhap Excel tong hop; in hoa don ban noi theo MaSo - het thieu dong khi so HD lech so CT (so 0 dau); phieu nhap VT khong dong kho: ghi chu, khong tu tich"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47365064,
+   "co_exe": true,
+   "exe_sha256": "e78d48bd209179adefef185bc4d743d98f5b65ed2ba4eb78644af2de8afa2b4b",
+   "tep": "GD236.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD235",
+   "ngay": "26/11/2026",
+   "luc": "2026-11-26 13:12",
+   "ghi_chu": [
+    "GD235 26/11: sua loi video/anh 23/11 (phieu FPT mat SL khi sua dong, tim so HD * va doan so, 1541 gan T<thang>, 641/642 khi DN dich vu, SoHD = so CT nhu XI); xuat Excel (bang ke ra du HD, NXT lech cot, tieu de lap, so 4",
+    "166, ten hang tran o); giao dien man chung tu nhu XI (16 cho); nhap Excel: wizard/HDDT tai ve/AI bang ke/so phu AI chan lan loai, chan trung; sua loi HDDT tai ve hong tren 178 so"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47363369,
+   "co_exe": true,
+   "exe_sha256": "27c73d964d3260c8737adf5d55f0d0afbc87a1e1a66843725280f01f62e8360a",
+   "tep": "GD235.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD234",
+   "ngay": "26/11/2026",
+   "luc": "2026-11-26 10:53",
+   "ghi_chu": [
+    "Go tai khoan (112, 1121...) bang He thong tai khoan dung dung cho; may tinh tinh duoc ty le %; tim khach / vat tu theo ten khong dau",
+    "Nhap Excel tong hop: tu ghep / tao ma hang, chan nhap nham chieu, khong ghi trung, so phu gom theo so giao dich va ghi bang ke khi co 133",
+    "Bang doanh thu - gia von theo hoa don lay gia von da ghi so; Tab TK - Ma - So luong - Gia - Thanh tien o ca hai man chung tu"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47345659,
+   "co_exe": true,
+   "exe_sha256": "644f7dd76604bdf1a610513a9293ca02562589b17f89e91bf6035cfc1ced33a1",
+   "tep": "GD234.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD233",
+   "ngay": "23/11/2026",
+   "luc": "2026-11-23 17:15",
+   "ghi_chu": [
+    "Man chung tu: Tab tu ma so sang so luong bam 1 lan",
+    "Xoa duoc dong trong phieu da ghi (luoi chung tu)"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47330758,
+   "co_exe": true,
+   "exe_sha256": "f74537ab83d54371dad3671ada5633d45d70eaeeb1aae7fdbfa85b7b1cfad69c",
+   "tep": "GD233.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD232",
+   "ngay": "23/11/2026",
+   "luc": "2026-11-23 15:34",
+   "ghi_chu": [
+    "So du dau ky: chi chan ke toan khi so da khoa so (truoc bi chan o moi so vi tuy chon Cong no theo hoa don)"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47329921,
+   "co_exe": true,
+   "exe_sha256": "32b79758f163da9135784d209e2de2d944f138136d5732897af77139dbe12fdd",
+   "tep": "GD232.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD231",
+   "ngay": "23/11/2026",
+   "luc": "2026-11-23 12:19",
+   "ghi_chu": [
+    "Chung tu: go cot Co khong con bao Chi ghi phat sinh no hoac co",
+    "Nut Quen mat khau o man Dang nhap (Administrator cap lai)",
+    "AI khong doc lai hoa don thang da khoa so / da ket chuyen; sua man nhap khau (to khai, chi phi 1562/2423)"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47329927,
+   "co_exe": true,
+   "exe_sha256": "164ae4723943057b10be06a3ad3a2818f4e282d151e25c507af6c379e7e8bf0f",
+   "tep": "GD231.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD230",
+   "ngay": "23/11/2026",
+   "luc": "2026-11-23 06:51",
+   "ghi_chu": [
+    "Chuyen nam: so du 4212 chuyen sang 4211",
+    "Phan bo chi phi: chan khi tong tieu thuc = 0",
+    "Bang ke dau vao khong tu xoa hoa don Co 33312; Excel CDPS nhu XI o man Bao cao"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47322627,
+   "co_exe": true,
+   "exe_sha256": "2e7e1fd0e59ded822912aecd1641c060ae80ddd342a92fa33a55ce13a7332651",
+   "tep": "GD230.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD229",
+   "ngay": "23/11/2026",
+   "luc": "2026-11-23 03:15",
+   "ghi_chu": [
+    "Ra soat XI-XII man AI / hoa don dien tu: xac nhan VT chon san ma co san, gop ma nhu XI, kiem cong ty khi nhap so phu / bang luong",
+    "So hoa thue THUE (52 so), don o ... / 1-1-1980, ghi lai khoa tim vat tu theo ten Unicode - tu chay mot lan khi mo so, sao luu truoc",
+    "BCTC tu sua cong thuc truoc khi in (ca in rieng B02); LCTT trong XML BCTC; chan XML khi mau khong phai B01a",
+    "Man Chung tu chi phi: phim Tab chi qua o can nhap (che do Tong)"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47322252,
+   "co_exe": true,
+   "exe_sha256": "ac7c304bac21f4d75f247a35efc07936a24e997965fd8c13144f024e49c38328",
+   "tep": "GD229.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD228",
+   "ngay": "22/11/2026",
+   "luc": "2026-11-22 17:48",
+   "ghi_chu": [
+    "Ra soat XI-XII: sua cac man phu, bao cao, luong, BHXH theo luat, hoa don, ton kho",
+    "Khoa ca man phu (chi Quan tri), ten dang nhap Thieu/ketoan/ndthang",
+    "Esc tuy chon trich luong = Tro ve; doi khach hang lay ten moi"
+   ],
+   "so_tep": 1241,
+   "kich_thuoc": 47281052,
+   "co_exe": true,
+   "exe_sha256": "98e29a52e320d5a8c68784a41b475d6c69faf453420f2e2436575c61f65b0e6f",
+   "tep": "GD228.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD227",
+   "ngay": "21/11/2026",
+   "luc": "2026-11-21 17:34",
+   "ghi_chu": [
+    "Ke toan duoc ghi, sua, xoa, in moi chung tu (chi thang khoa so moi chan); luon chan chung tu lech No/Co o moi so; sua theo XI man chung tu: kiem thieu so phat sinh, 1111 la tien mat, giam gia No 511, menu theo quyen da cap, khoa thang khi mo phieu moi; o So hieu to khai man gia von hang nhap khau"
+   ],
+   "so_tep": 1237,
+   "kich_thuoc": 47186374,
+   "co_exe": true,
+   "exe_sha256": "5686de6b45e944ea4099c92020359329052f5a2323290077103b9f118c1dabf4",
+   "tep": "GD227.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD226",
+   "ngay": "21/11/2026",
+   "luc": "2026-11-21 16:42",
+   "ghi_chu": [
+    "Ke toan vien sua, xoa duoc chung tu o thang chua khoa so (truoc chi quan tri hoac nguoi nhap); ghi nhat ky moi lan xoa chung tu; xuat Excel bao cao bo dong chuyen trang va tieu de cot lap lai, ten hang khong lech, so am do; chung tu day tu Excel ghi dien giai Nhap hang - nha cung cap, Ban hang - khach hang"
+   ],
+   "so_tep": 1237,
+   "kich_thuoc": 47186058,
+   "co_exe": true,
+   "exe_sha256": "feee9b603639383e5ce2f3bc8fc034090dc3844157b0d1f65b8a2a09d024c806",
+   "tep": "GD226.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD225",
+   "ngay": "21/11/2026",
+   "luc": "2026-11-21 15:49",
+   "ghi_chu": [
+    "Sua loi khong ghi duoc ket chuyen thanh pham o so 2026 (GT362-SQL207); doi ma vat tu xong danh sach tu nap lai, nhan dung chung tu khi trung so hieu; nhap Excel tong hop nhan mau so phu 36 ngan hang; ke toan vien dung duoc Ket chuyen so lieu, Chung tu ket chuyen, Kiem tra nhap xuat ton, Kiem tra he thong tai khoan"
+   ],
+   "so_tep": 1237,
+   "kich_thuoc": 47183559,
+   "co_exe": true,
+   "exe_sha256": "04fe8476668eafa6f83285f2b38c50015eb718f326b112d123ecdf191699406c",
+   "tep": "GD225.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD224",
+   "ngay": "21/11/2026",
+   "luc": "2026-11-21 12:55",
+   "ghi_chu": [
+    "Nhap Excel tong hop theo XI (bang ke mua vao/ban ra, so phu 6 ngan hang, xuat thang); o dang nhap to mau, Tab bo qua o khong dung; tim bo so khi dang nhap; doi hang loat 111/131; hop bao chep duoc chu; ton kho so 0 hien -; Excel bo dong dau trang, so am do; luoi chung tu khong to dong trong"
+   ],
+   "so_tep": 1237,
+   "kich_thuoc": 47182205,
+   "co_exe": true,
+   "exe_sha256": "b5c803141e1012e81f6b407d448286f56d4500b464ddc5760e7c2e127d1bf996",
+   "tep": "GD224.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD223",
+   "ngay": "21/11/2026",
+   "luc": "2026-11-21 09:30",
+   "ghi_chu": [
+    "Bao cao: Bang ke doanh thu theo > Hoa don - xem doanh thu, gia von tung hoa don ban ra (so HD, ngay, khach, tung mat hang, gia ban, gia von, canh bao lech)"
+   ],
+   "so_tep": 1237,
+   "kich_thuoc": 47156856,
+   "co_exe": true,
+   "exe_sha256": "c8a95574f9222abc9277d4dd96b91cb5c932fa0fa4967e285fa2f1da6b39dcfb",
+   "tep": "GD223.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD222",
+   "ngay": "21/11/2026",
+   "luc": "2026-11-21 09:14",
+   "ghi_chu": [
+    "Sua: nhap tang TSCD bao thieu doi tuong su dung; ngay hien ngay/thang/nam tren luoi, tieu de bao cao, Excel, phieu in; noi rong cot so hoa don va ngay o bang ke, so chi tiet cong no, phieu thu chi, the kho, lich su gia"
+   ],
+   "so_tep": 1237,
+   "kich_thuoc": 47156701,
+   "co_exe": true,
+   "exe_sha256": "134d2a4703f49200bdad5e29f821757eba6d0dac764b976a29206a53a8c0de97",
+   "tep": "GD222.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD221",
+   "ngay": "21/11/2026",
+   "luc": "2026-11-21 07:11",
+   "ghi_chu": [
+    "Man dang nhap: danh sach Chon chi hien nhan vien ERP dang hoat dong va Administrator (an ten cu thoi XI); ten khac van go tay dang nhap duoc"
+   ],
+   "so_tep": 1237,
+   "kich_thuoc": 47156459,
+   "co_exe": true,
+   "exe_sha256": "d79ce8f98a67024524b371370da313ffa6de3bd6af1358b11295faafece5fe01",
+   "tep": "GD221.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD220",
+   "ngay": "21/11/2026",
+   "luc": "2026-11-21 05:05",
+   "ghi_chu": [
+    "Sao luu tu dong 18:00 tru chu nhat + the theo doi trong He thong > Sao luu du lieu; nhac ke toan chot so thang, thang da khoa duoc may chu luu rieng vinh vien; mat khau trong thi nguoi dung tu dat lan dang nhap dau (toi thieu 6 ky tu), nut Xoa mat khau (tu dat lai)"
+   ],
+   "so_tep": 1237,
+   "kich_thuoc": 47156047,
+   "co_exe": true,
+   "exe_sha256": "6dd18253aa96410a7d775bd2559b01a2d6a158b9cfa1a899c5568be4dd71c510",
+   "tep": "GD220.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD219",
+   "ngay": "20/11/2026",
+   "luc": "2026-11-20 16:49",
+   "ghi_chu": [
+    "AI hoa don: them nut Xoa HD da chon - xoa han hoa don tai thua chua lap chung tu khoi danh sach, co luu ban truoc khi xoa (hoa don da co chung tu thi Huy chung tu truoc; muon chan nhap lai thi dung Bo qua)"
+   ],
+   "so_tep": 1237,
+   "kich_thuoc": 47149542,
+   "co_exe": true,
+   "exe_sha256": "aa128ad202b4432c7833f9740874e15d5a510fc79805ee79be049cd3105bd637",
+   "tep": "GD219.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD218",
+   "ngay": "20/11/2026",
+   "luc": "2026-11-20 16:31",
+   "ghi_chu": [
+    "AI hoa don ban ra: doanh nghiep dich vu (khach san...) co ma dich vu chua tung ton kho thi ghi doanh thu dich vu 5113, khong con bi chan - tich hoa don roi bam Phan tich lai HD",
+    "Bien ban ban giao: xuat kem duoc Bang ke mua vao - ban ra va Tam tinh TNDN; To khai GTGT mo man Bao cao va thue (HTKK) dung thang de lap"
+   ],
+   "so_tep": 1237,
+   "kich_thuoc": 47148731,
+   "co_exe": true,
+   "exe_sha256": "7519d46617bedaa67a215ea35718bf12a5fd9119ac92f620e7a4b71ce207370a",
+   "tep": "GD218.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD217",
+   "ngay": "20/11/2026",
+   "luc": "2026-11-20 16:06",
+   "ghi_chu": [
+    "Bien ban ban giao khach hang moi: lay so lieu tu so, xuat Word theo mau, cot In de bo dong, chon kem To khai GTGT / Tam tinh TNDN / Nhap xuat ton / Bang ke mua vao - ban ra / Ket qua kinh doanh (Bao cao - Bien ban ban giao)",
+    "Bang can doi phat sinh tren luoi: so du cong no 131, 331 hien hai ben nhu ban in",
+    "Xuat Excel bang ke mua vao: cot thue suat hien dung 5 / 8 / 10",
+    "Tra cuu thue: sua loi cho 45 giay khong lay duoc anh ma xac nhan",
+    "Dang nhap: nam lam viec",
+    "Canh bao tren cung man hinh khi may chu sap ngat ket noi ban dem (con 2 phut, 1 phut 30, 1 phut, 30 giay)"
+   ],
+   "so_tep": 1237,
+   "kich_thuoc": 47148114,
+   "co_exe": true,
+   "exe_sha256": "bc2e0b372d11102f39552ca35a5c99f9c8aea96f650318af89bb3912cfc08195",
+   "tep": "GD217.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD216",
+   "ngay": "20/11/2026",
+   "luc": "2026-11-20 13:46",
+   "ghi_chu": [
+    "Bang ke ban ra: hoa don 8% ve dung muc thue 10%, xuat Excel lay ca hoa don 8%",
+    "Khach hang: ghi duoc MST 12 so cua ho kinh doanh, nut Tra cuu thue canh o MS Thue, doi chieu va dien lai ten, dia chi",
+    "Ten hang hoa nhap duoc 255 ky tu",
+    "Hoa don AI lap hien mot dong trong Danh sach chung tu",
+    "Mo nhieu so cung luc: He thong - Mo them so khac (Ctrl+Shift+N)",
+    "Tram ERP mo duoc ben canh UNESCO XII dang lam viec tren cung may",
+    "Thue TNCN 2026: mien tien lam them gio tu 01/7/2026 va ke rieng thu nhap duoc mien; 05/KK tu quy 3/2026 theo mau TT89; 05/QTT 2026 tam lap theo mau TT80 khi HTKK chua co mau TT89",
+    "Phu cap 2026 va canh bao khi nhap phu cap",
+    "Chung tu mo toan man hinh, phan dau gon, luoi dai hon; bam dup ha dong de doi ma thi o Ma so mo / khoa dung theo tai khoan cua dong do",
+    "Bao cao luy ke nhap xuat ton: hien canh bao am hang",
+    "Xuat Excel bao cao: bo chu Trang n va chan trang lap, so can phai, so am trong ngoac",
+    "The Hoa don AI: nut Kiem tra HD bi huy / thay the va Chon / bo chon tat ca",
+    "Bo cuc the tren cac man hinh AI",
+    "Cap nhat nhanh va Tro giup - Lich su cap nhat"
+   ],
+   "so_tep": 1236,
+   "kich_thuoc": 46997057,
+   "co_exe": true,
+   "exe_sha256": "f1c8c60e77de862a75249d8e86caae00482ead988c5dfc8801b566eafaef93db",
+   "tep": "GD216.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD215",
+   "ngay": "19/11/2026",
+   "luc": "2026-11-19 15:07",
+   "ghi_chu": [
+    "Nhap tai san moi: chon Loai/Nhom thi tu dien Tai khoan (het bao thieu tai khoan tai san)",
+    "Ten hang hoa nhap duoc 150 ky tu (truoc la 50)"
+   ],
+   "so_tep": 1234,
+   "kich_thuoc": 46924918,
+   "co_exe": true,
+   "exe_sha256": "74fddc61c17bcab070201be09382791b78f60b4d51da9110d2f08c5d5267d944",
+   "tep": "GD215.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
+  {
+   "goi": "GD214",
+   "ngay": "19/11/2026",
+   "luc": "2026-11-19 12:34",
+   "ghi_chu": [
+    "AI: so da duoc quan tri danh dau kich hoat thi may bi dat chi xem AI van dung duoc (nut khong con bi khoa)"
+   ],
+   "so_tep": 1234,
+   "kich_thuoc": 46909802,
+   "co_exe": true,
+   "exe_sha256": "142af103a4209f67e5a7efeb20105694d79097da35f8e3500b23fa5882222887",
+   "tep": "GD214.json",
+   "nguon": "khoi_phuc_git",
+   "da_ky": true
+  },
+  {
+   "goi": "GD213",
+   "ngay": "19/11/2026",
+   "luc": "2026-11-19 08:37",
+   "ghi_chu": [
+    "Thêm kênh cập nhật qua internet https://www.unescosoft.com/cap-nhat-xii/ (tệp kênh 2 dòng: mạng LAN rồi web)",
+    "Cùng chương trình với GĐ212"
+   ],
+   "so_tep": null,
+   "kich_thuoc": null,
+   "co_exe": null,
+   "exe_sha256": "",
+   "tep": "",
+   "nguon": "ghi_nho",
+   "da_ky": false
+  },
+  {
+   "goi": "GD212",
+   "ngay": "19/11/2026",
+   "luc": "2026-11-19 08:06",
+   "ghi_chu": [
+    "Chon so van mo duoc khi may khong ghi duoc thu muc chuong trinh (tai khoan Windows thuong)",
+    "Nhan dang ky chep tu UNESCO XI (Cach = 0)"
+   ],
+   "so_tep": 1234,
+   "kich_thuoc": 46909750,
+   "co_exe": true,
+   "exe_sha256": "a1c8e6aaf437d55bb947d29ae6b0aab84de3936004b9969b226d58d8e1da3ac3",
+   "tep": "GD212.json",
+   "nguon": "khoi_phuc_tam",
+   "da_ky": true
+  },
+  {
+   "goi": "GD211",
+   "ngay": "18/11/2026",
+   "luc": "2026-11-18 17:06",
+   "ghi_chu": [
+    "Phu cap 2026: danh muc co co BHXH/TNCN, muc tran co ngay hieu luc; tang ca mien TNCN phan chenh lech",
+    "Sua loi sao luu khi cai bang AI tu may nhan vien; bat AI cho moi tai khoan (BAT_AI.txt)",
+    "Man hinh chinh: Lao dong - BHXH; Cong cu Dung cu - Chi phi tra truoc. HDLD Word mau 2026"
+   ],
+   "so_tep": 1233,
+   "kich_thuoc": 46857041,
+   "co_exe": true,
+   "exe_sha256": "d2966900d2f2cfc4edf1dabee45fd6f4f7466883dc77e4d9d8dcb31614c6b484",
+   "tep": "GD211.json",
+   "nguon": "khoi_phuc_chua_ky",
+   "da_ky": false
   }
  ]
 }

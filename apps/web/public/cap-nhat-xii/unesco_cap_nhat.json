@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD346",
-    "goi":  "GD346",
-    "ngay":  "08/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261208_GD346.zip",
-    "sha256":  "0f0df34c80020c793a4e04760147778609880fa1eaddab05b5cc6b4a3a0b3b94",
-    "kich_thuoc":  48075903,
+    "ten":  "GD355",
+    "goi":  "GD355",
+    "ngay":  "10/12/2026",
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261210_GD355.zip",
+    "sha256":  "1b6068d1baaf6aca5ec6f708b3cf2310032e2cc5838c5c8325d45131af7c2fb3",
+    "kich_thuoc":  48102314,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "GD346 (08/12/2026): kịch bản tháng chạy được ở Host – nạp sản lượng thành phẩm đã duyệt, định mức theo bảng, lập phiếu nhập thành phẩm mới, chuyển dòng kho của HĐ sang TK chi phí, sửa số lượng dòng chứng từ"
+                    "GD355: phieu nhap thanh pham khong con coi ma vat tu D (Duong, Dinh, Dau...) la dien - chi coi la dien khi don vi kWh hoac ten Dien. Sua loi Papparoti xuat duong gap 4-5 lan dinh muc."
                 ],
     "so_tep":  1256,
     "tep_trong_goi":  [
@@ -3622,8 +3622,8 @@
                           },
                           {
                               "duong_dan":  "AIHoaDon/mau_excel_hd.json",
-                              "kich_thuoc":  3181,
-                              "sha256":  "109c509bc35569174449f2ed773f9ff73c4b4191a23897ea5fdcb068defe6c61"
+                              "kich_thuoc":  3176,
+                              "sha256":  "b1bfd63f56184734ca68394ff524e6365a008780f58a80a0c400175f00f3fc17"
                           },
                           {
                               "duong_dan":  "AIHoaDon/mo_phong_gt133.py",
@@ -3683,7 +3683,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "0252e4289d527e54ba8d02ae65d0009828e3f98f7898da0495ee46fb90475ae8"
+                              "sha256":  "391b39035f45c415856c3dfa7b213f3526570ef8f1af9522d3f2abfda2ec1c83"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6282,8 +6282,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  36276224,
-                              "sha256":  "25337638396ab1b24c448b02207ac209091aa076ad815071a01b1d09f3210297"
+                              "kich_thuoc":  36350976,
+                              "sha256":  "1284dbeb5ac53d5ae0e8ddc82e6148ab3703c510841eed39d58fe513b6ed4503"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
