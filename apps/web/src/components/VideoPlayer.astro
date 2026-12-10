@@ -1,18 +1,22 @@
 ---
+import DeferredVideoPoster from './DeferredVideoPoster.astro';
+import { imagePreview } from '../utils/image-preview';
+import OptimizedImage from './OptimizedImage.astro';
 import { url } from '../utils/url';
 import type { Video } from '../data/videos';
 interface Props { video: Video; eager?: boolean }
 const { video, eager = false } = Astro.props;
 const id = video.youtube.trim();
 ---
+<DeferredVideoPoster />
 {id ? (
   <button class="video-thumb" type="button" data-yt={id} aria-label={`Phát video: ${video.title}`}>
-    <img src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" loading={eager ? 'eager' : 'lazy'} width="480" height="360" />
+    <OptimizedImage src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" loading={eager ? 'eager' : 'lazy'} width="480" height="360" />
     <span class="play" aria-hidden="true">▶</span><span class="dur">{video.duration}</span>
   </button>
 ) : (
   <div class="video-thumb is-video">
-    <video controls preload={eager ? 'metadata' : 'none'} playsinline poster={url(video.poster)} width="1280" height="720" aria-label={video.title}>
+    <video controls preload="none" playsinline data-lazy-poster={imagePreview(video.poster).src} width="1280" height="720" aria-label={video.title}>
       <source src={url(video.src)} type="video/mp4" />
       {video.captions && <track kind="captions" src={url(video.captions)} srclang="vi" label="Tiếng Việt" default />}
       Nếu video không phát, hãy <a href={url(video.src)}>tải video</a> để xem trên máy.

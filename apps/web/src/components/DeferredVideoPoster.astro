@@ -1,0 +1,17 @@
+<!-- Video bytes remain gated by native controls and preload="none". -->
+<script>
+  const pending = Array.from(document.querySelectorAll<HTMLVideoElement>('video[data-lazy-poster]'));
+  const show = (video: HTMLVideoElement) => {
+    const poster = video.dataset.lazyPoster;
+    if (poster) { video.poster = poster; delete video.dataset.lazyPoster; }
+  };
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      for (const entry of entries) if (entry.isIntersecting) {
+        show(entry.target as HTMLVideoElement);
+        observer.unobserve(entry.target);
+      }
+    }, {rootMargin: '400px 0px'});
+    pending.forEach(video => observer.observe(video));
+  } else pending.forEach(show);
+</script>

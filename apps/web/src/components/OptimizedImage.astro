@@ -1,0 +1,8 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+import { imagePreview } from '../utils/image-preview';
+interface Props extends Omit<HTMLAttributes<'img'>, 'src'> { src: string }
+const { src, sizes = '(max-width: 700px) calc(100vw - 32px), 1040px', width, height, loading, decoding = 'async', ...attributes } = Astro.props;
+const preview = imagePreview(src);
+---
+<img {...attributes} src={preview.src} srcset={preview.srcset} sizes={preview.srcset ? sizes : undefined} width={width ?? preview.width} height={height ?? preview.height} loading={loading ?? (attributes.fetchpriority === 'high' ? 'eager' : 'lazy')} decoding={decoding} />

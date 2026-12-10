@@ -1,4 +1,6 @@
 ---
+import DeferredVideoPoster from '../../../components/DeferredVideoPoster.astro';
+import { imagePreview } from '../../../utils/image-preview';
 /**
  * UNESCO Sale – phần mềm quản lý bán hàng cho hộ kinh doanh – trang sản phẩm.
  * Ảnh chụp từ bản chạy thử ứng dụng (public/screenshots/unesco-sale/), video hướng dẫn ở public/videos/unesco-sale-huong-dan.mp4
@@ -61,6 +63,7 @@ const schema = [
   { '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
 ];
 ---
+<DeferredVideoPoster />
 <ContentLayout
   title="UNESCO Sale – Phần mềm quản lý bán hàng cho hộ kinh doanh"
   display="UNESCO |SALE"
@@ -80,7 +83,7 @@ const schema = [
 
   <section class="section surface-soft" id="video"><div class="container" style="max-width:1040px">
     <div class="section-head"><div><span class="eyebrow">Video hướng dẫn</span><h2>Xem cách dùng UNESCO Sale trong 2 phút</h2></div><p>10 bước: Tổng quan, hàng hóa & kho, nhập dữ liệu, bán hàng tại quầy, chứng từ, công nợ, thẻ kho, sổ sách và dùng trên điện thoại.</p></div>
-    <figure class="article-figure article-video" style="margin:0"><video controls preload="metadata" playsinline poster={url('/videos/unesco-sale-huong-dan.webp')} width="1280" height="720" style="width:100%;height:auto;border-radius:16px"><source src={url('/videos/unesco-sale-huong-dan.mp4')} type="video/mp4" />Nếu video không phát, hãy <a href={url('/videos/unesco-sale-huong-dan.mp4')}>tải video</a> để xem trên máy.</video><figcaption>Video 1 phút 39 giây, phụ đề tiếng Việt in trên hình. Xem thêm <a href={url('/kien-thuc/huong-dan-su-dung-unesco-sale/')}>bài hướng dẫn chi tiết</a>.</figcaption></figure>
+    <figure class="article-figure article-video" style="margin:0"><video controls preload="none" playsinline data-lazy-poster={imagePreview('/videos/unesco-sale-huong-dan.webp').src} width="1280" height="720" style="width:100%;height:auto;border-radius:16px"><source src={url('/videos/unesco-sale-huong-dan.mp4')} type="video/mp4" />Nếu video không phát, hãy <a href={url('/videos/unesco-sale-huong-dan.mp4')}>tải video</a> để xem trên máy.</video><figcaption>Video 1 phút 39 giây, phụ đề tiếng Việt in trên hình. Xem thêm <a href={url('/kien-thuc/huong-dan-su-dung-unesco-sale/')}>bài hướng dẫn chi tiết</a>.</figcaption></figure>
   </div></section>
 
   <section class="section"><div class="container">

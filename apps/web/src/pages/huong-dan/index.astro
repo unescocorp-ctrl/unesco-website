@@ -1,4 +1,5 @@
 ---
+import OptimizedImage from '../../components/OptimizedImage.astro';
 import ErpIntegration from "../../components/ErpIntegration.astro";
 import { url } from '../../utils/url';
 import ContentLayout from '../../layouts/ContentLayout.astro';
@@ -59,7 +60,7 @@ const know = [
       <div class="guide-sec-h"><h3>{gr.t}</h3>{gr.code && <span class="code">{gr.code}</span>}</div>
       <div class="guide-grid">{guide.filter((g) => g.grp === gr.id).map((g) => (
         <article class={g.noImg ? 'guide' : 'guide has-img'} id={`hd-${g.n}`}>
-          {!g.noImg && <a class="guide-img" href={`${url(guideRelease.pdf)}#page=${g.page}`} target="_blank" rel="noopener" aria-label={`Mở trang hướng dẫn ${g.n} trong PDF`}><img src={url(`/huong-dan/hd-${g.n}.webp`)} alt={`Hướng dẫn trực quan ${g.n} – ${g.t}: hình màn hình đánh số (số liệu mẫu)`} width="760" height="669" loading="lazy" decoding="async" /><span class="zoom">Xem trang {g.page} trong PDF</span></a>}
+          {!g.noImg && <a class="guide-img" href={`${url(guideRelease.pdf)}#page=${g.page}`} target="_blank" rel="noopener" aria-label={`Mở trang hướng dẫn ${g.n} trong PDF`}><OptimizedImage src={url(`/huong-dan/hd-${g.n}.webp`)} alt={`Hướng dẫn trực quan ${g.n} – ${g.t}: hình màn hình đánh số (số liệu mẫu)`} width="760" height="669" loading="lazy" decoding="async" /><span class="zoom">Xem trang {g.page} trong PDF</span></a>}
           <div class="guide-top"><span class="n">{g.n}</span><span class="ic sm g"><Icon name={g.icon} /></span>{g.code && <span class="code">{g.code}</span>}</div>
           <h3>{g.t}</h3><p>{g.d}</p>
           <div class="crumbs">{g.path.map((x, i) => <>{i > 0 && <i>›</i>}<span>{x}</span></>)}</div>

@@ -1,0 +1,56 @@
+{
+  "database": {
+    "file": "data/company-index-066ac04c38e6.json.gz",
+    "bytes": 1495763,
+    "sha256": "066ac04c38e6d080a2c76223a720838031f4738f06fbbc9de5a53753963baf14",
+    "decodedSha256": "06241c758409a9d6775a7cb7c464260be352b11992d7dd8e2a03fe9dfdae6433",
+    "records": 42911,
+    "originalEmbeddedBytes": 1994352
+  },
+  "images": [
+    {
+      "file": "guide-1-945ef982e808.jpg",
+      "bytes": 124536,
+      "sha256": "945ef982e8083c47eeab87981f075e0dbd3fa995f88eb55311df1bf7ed09fb66",
+      "width": 1000,
+      "height": 734
+    },
+    {
+      "file": "guide-2-f4ebce58835d.jpg",
+      "bytes": 46717,
+      "sha256": "f4ebce58835df3181afdf561d6df7675dfcc035c8638cdf9cdfcf4569074f4bc",
+      "width": 1000,
+      "height": 497
+    },
+    {
+      "file": "guide-3-39fdf2646fa4.jpg",
+      "bytes": 59409,
+      "sha256": "39fdf2646fa43b119fb6808f1712a6e9a2dcc5b016168b8bcb335fcd12307256",
+      "width": 1000,
+      "height": 551
+    },
+    {
+      "file": "guide-4-95e62800b5b5.jpg",
+      "bytes": 48270,
+      "sha256": "95e62800b5b58529222e6b951f1be250e20c3c2643ff4acf719fc07b250aa785",
+      "width": 1000,
+      "height": 423
+    },
+    {
+      "file": "guide-5-d2f28fdaf2c4.jpg",
+      "bytes": 37748,
+      "sha256": "d2f28fdaf2c43eac14846fe883614b83dd2ab2c954f2fb02ca86bf9ab2296e41",
+      "width": 1000,
+      "height": 553
+    },
+    {
+      "file": "guide-6-36917433e8eb.jpg",
+      "bytes": 66950,
+      "sha256": "36917433e8eb36ac97584f22580fb872d710c99d85f7ce8afb4f67836f47acc3",
+      "width": 1000,
+      "height": 512
+    }
+  ],
+  "htmlBeforeBytes": 2593612,
+  "htmlAfterBytes": 88902
+}

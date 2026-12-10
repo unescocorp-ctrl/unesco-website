@@ -1,0 +1,54 @@
+{
+  "retrievedAt": "2026-12-11",
+  "notes": "Exact existing library versions. Unmodified CDNJS builds for JSZip, pako and XLSX. The prior jsQR CDN URL returned HTTP 404; use the unmodified jsQR 1.4.0 npm distribution instead. Bundled licenses come from matching npm package archives.",
+  "libraries": [
+    {
+      "package": "jszip",
+      "version": "3.10.1",
+      "globalName": "JSZip",
+      "file": "jszip-3.10.1-acc7e41455a8.min.js",
+      "bytes": 97630,
+      "sha256": "acc7e41455a80765b5fd9c7ee1b8078a6d160bbbca455aeae854de65c947d59e",
+      "source": "https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js",
+      "license": "jszip-3.10.1-LICENSE.txt",
+      "licenseSource": "https://registry.npmjs.org/jszip/-/jszip-3.10.1.tgz",
+      "licenseMember": "package/LICENSE.markdown"
+    },
+    {
+      "package": "pako",
+      "version": "2.1.0",
+      "globalName": "pako",
+      "file": "pako-2.1.0-fa226c8e1e35.min.js",
+      "bytes": 21479,
+      "sha256": "fa226c8e1e3556993260e6a5c1fe94e225da59b3418a06811fdc51d308f8bb43",
+      "source": "https://cdnjs.cloudflare.com/ajax/libs/pako/2.1.0/pako_inflate.min.js",
+      "license": "pako-2.1.0-LICENSE.txt",
+      "licenseSource": "https://registry.npmjs.org/pako/-/pako-2.1.0.tgz",
+      "licenseMember": "package/LICENSE"
+    },
+    {
+      "package": "jsqr",
+      "version": "1.4.0",
+      "globalName": "jsQR",
+      "file": "jsqr-1.4.0-bc40c8a15196.js",
+      "bytes": 256885,
+      "sha256": "bc40c8a15196236b2314db0856f72ca0b49980cd5413b8c852a7349f5fee0859",
+      "source": "https://registry.npmjs.org/jsqr/-/jsqr-1.4.0.tgz#package/dist/jsQR.js",
+      "license": "jsqr-1.4.0-LICENSE.txt",
+      "licenseSource": "https://registry.npmjs.org/jsqr/-/jsqr-1.4.0.tgz",
+      "licenseMember": "package/LICENSE"
+    },
+    {
+      "package": "xlsx",
+      "version": "0.18.5",
+      "globalName": "XLSX",
+      "file": "xlsx-0.18.5-c9506197caf8.min.js",
+      "bytes": 881727,
+      "sha256": "c9506197caf809a075b6dee1da0d36fb19da7158ffe8a88e7b0c96c5d8623c99",
+      "source": "https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js",
+      "license": "xlsx-0.18.5-LICENSE.txt",
+      "licenseSource": "https://registry.npmjs.org/xlsx/-/xlsx-0.18.5.tgz",
+      "licenseMember": "package/LICENSE"
+    }
+  ]
+}

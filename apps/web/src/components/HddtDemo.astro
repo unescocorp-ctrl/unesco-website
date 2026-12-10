@@ -1,8 +1,9 @@
 ---
+import OptimizedImage from './OptimizedImage.astro';
 import {url} from '../utils/url';
 ---
 <div class="demo-app" id="hddt-demo">
- <header class="app-header"><img src={url('/banner/logo-unesco.webp')} alt="UNESCO" width="170" height="66"/><div><strong>HÓA ĐƠN ĐIỆN TỬ</strong><span>Đồng bộ · Tải hóa đơn · Xuất cho UNESCO XII</span></div><span class="sample-badge">Dữ liệu mẫu</span></header>
+ <header class="app-header"><OptimizedImage loading="eager" sizes="170px" src={url('/banner/logo-unesco.webp')} alt="UNESCO" width="170" height="66"/><div><strong>HÓA ĐƠN ĐIỆN TỬ</strong><span>Đồng bộ · Tải hóa đơn · Xuất cho UNESCO XII</span></div><span class="sample-badge">Dữ liệu mẫu</span></header>
  <div class="app-grid">
   <aside class="side-panel"><div class="panel"><h2>1. Bắt đầu demo</h2><p>Thao tác trên bộ hóa đơn minh họa. Không cần đăng nhập.</p><div class="sample-account"><span>Đơn vị minh họa UNESCO</span><strong>MST mẫu: 0000000001</strong></div><button class="primary" id="demo-connect">Vào demo</button><p id="demo-session" role="status">Chưa bắt đầu</p></div><div class="panel"><h2>2. Chọn định dạng</h2><label class="check"><input type="checkbox" checked disabled/> XML mẫu</label><label class="check"><input id="demo-pdf" type="checkbox" checked/> Kèm PDF (mô phỏng)</label><p>Các tệp trong demo không dùng kê khai hay hạch toán.</p></div><div class="help"><strong>Cách thử</strong><p>Vào demo → Đồng bộ mẫu → Chọn hóa đơn → Mô phỏng tải. Bấm số hóa đơn để xem chi tiết.</p><button class="secondary" id="demo-reset">Làm lại demo</button></div></aside>
   <div class="workspace"><div class="panel"><h2>3. Phạm vi đồng bộ</h2><div class="filters"><label>Từ ngày<input type="date" id="demo-from" value="2026-11-01"/></label><label>Đến ngày<input type="date" id="demo-to" value="2026-11-30"/></label><label>Chiều hóa đơn<select id="demo-direction"><option value="all">Mua vào + Bán ra</option><option value="mua">Mua vào</option><option value="ban">Bán ra</option></select></label><button class="primary" id="demo-sync" disabled>Đồng bộ mẫu</button></div></div>

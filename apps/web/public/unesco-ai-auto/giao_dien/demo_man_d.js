@@ -146,7 +146,11 @@
     if (h < 66) tt = 'XONG'; else if (h < 84) tt = 'CAN_NGUOI'; else if (h < 90) tt = 'LOI'; else if (h < 95) tt = 'BO_QUA'; else tt = 'CHO_BUOC_TRUOC';
     s.trang_thai = tt; s.lan = (s.lan || 0) + 1; s.luc = G.luc(0); s.ly_do = lyDo(c[0], c[1], tt, c[2]);
   }
-  setInterval(() => {
+  let nhipMoPhong = null;
+  const conDotChay = () => Object.keys(REC).some(ma => !REC[ma].xong && DOT.some(d => d.dot === ma && d.trang_thai === 'DANG_CHAY'));
+  function dungNhipMoPhong() { clearInterval(nhipMoPhong); nhipMoPhong = null; }
+  function capNhatMoPhong() {
+    if (document.hidden) { dungNhipMoPhong(); return; }
     Object.keys(REC).forEach(ma => {
       const r = REC[ma], d = DOT.find(x => x.dot === ma), cells = SC[ma]; if (!d || r.xong) return;
       if (d.trang_thai === 'DUNG') { r.xong = true; return; }
@@ -155,7 +159,15 @@
       d.o_xong = cells.slice(0, r.p).filter(c => XONG_TT.includes(ST(c[0], c[1], c[2]).trang_thai)).length;
       if (r.p >= cells.length) { r.xong = true; d.trang_thai = 'XONG'; d.luc_ket_thuc = G.luc(0); d.but_toan_ghi = 20 + H(ma) % 180; d.tom_tat = 'Đã chạy xong ' + cells.length + ' ô'; thongKe(d); }
     });
-  }, 1000);
+    if (!conDotChay()) dungNhipMoPhong();
+  }
+  function henMoPhong() {
+    if (document.hidden || !conDotChay()) { dungNhipMoPhong(); return; }
+    // Dùng thời gian đã trôi qua: đợt vẫn có tiến độ đúng khi quay lại tab.
+    capNhatMoPhong();
+    if (conDotChay() && nhipMoPhong === null) nhipMoPhong = setInterval(capNhatMoPhong, 1000);
+  }
+  document.addEventListener('visibilitychange', henMoPhong);
   function lapDot(b) {
     b = b || {};
     let chon = b.chon_o;
@@ -174,7 +186,7 @@
       so_bo_qua: 0, but_toan_ghi: 0, o_can_nguoi: 0, tom_tat: (chiXem ? 'Lập kế hoạch ' : 'Chạy ') + vi.map(v => VIEC[v]).join(', ') + ' cho ' + Object.keys(chon).length + ' sổ kỳ ' + ks[0],
       luc_bat_dau: G.luc(0), luc_ket_thuc: chiXem ? G.luc(0) : ''};
     SC[ma] = cells; DOT.unshift(d);
-    if (!chiXem) REC[ma] = {p: 0, t0: Date.now(), xong: false}; else thongKe(d);
+    if (!chiXem) { REC[ma] = {p: 0, t0: Date.now(), xong: false}; henMoPhong(); } else thongKe(d);
     return {ok: true, dot: ma, noi: 'Bản demo: đã lập đợt ' + ma + ' (' + cells.length + ' ô, ' + (chiXem ? 'chỉ xem' : 'chạy thật mô phỏng') + '). Không ghi vào sổ nào.'};
   }
 
@@ -271,7 +283,7 @@
     if (body.nut === 'dung_dot') {
       const d = DOT.find(x => x.trang_thai === 'DANG_CHAY');
       if (!d) return {ok: false, noi: 'Không có đợt nào đang chạy.'};
-      d.trang_thai = 'DUNG'; d.luc_ket_thuc = G.luc(0); return {ok: true, noi: 'Đã phát lệnh dừng đợt ' + d.dot + ' (mô phỏng). Ô đang làm được làm xong, không phát lệnh mới.'};
+      d.trang_thai = 'DUNG'; d.luc_ket_thuc = G.luc(0); if (REC[d.dot]) REC[d.dot].xong = true; henMoPhong(); return {ok: true, noi: 'Đã phát lệnh dừng đợt ' + d.dot + ' (mô phỏng). Ô đang làm được làm xong, không phát lệnh mới.'};
     }
     return {ok: true, noi: 'Bản demo: đã nhận lệnh «' + (body.nut || '') + '», chỉ mô phỏng.'};
   });

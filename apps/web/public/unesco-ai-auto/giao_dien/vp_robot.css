@@ -242,7 +242,8 @@
 .vp23-sd-mt{fill:none;stroke:#b4c7bb;stroke-width:2}
 .vp23-sd-mt.gach{stroke-dasharray:7 5}.vp23-sd-mt.cham{stroke-dasharray:2 5;stroke-linecap:round}
 .vp23-sd-mt.sang{stroke:#2f7d32;stroke-width:2.6}
-.vp23-sd-mt.gach.sang{animation:vp23SdChay 1.2s linear infinite}
+/* Giữ nhánh đang có sự kiện nổi bật; không repaint toàn sơ đồ bằng nét đứt chuyển động. */
+.vp23-sd-mt.gach.sang{animation:none}
 @keyframes vp23SdChay{to{stroke-dashoffset:-24}}
 .vp23-sd-chu{font-size:13px;fill:#7a8f80;font-weight:550}.vp23-sd-chu.sang{fill:#2f6b2f;font-weight:700}
 .vp23-sd-dat circle{fill:#fff;stroke:#b4c7bb;stroke-width:2}.vp23-sd-dat path{fill:none;stroke:#b4c7bb;stroke-width:2}
@@ -347,3 +348,17 @@
 
 /* ẩn logo rail 09/12: chủ DN bỏ logo Ánh Mai trên thanh menu */
 #rail .brand .am-logo{display:block}
+
+/* Pause decorative robot animation outside the viewport or in a hidden tab. */
+.am-avatar[data-vp23-visible="false"],
+.am-avatar[data-vp23-visible="false"] *,
+.am-avatar[data-vp23-visible="false"]::before,
+.am-avatar[data-vp23-visible="false"]::after,
+.am-avatar[data-vp23-visible="false"] *::before,
+.am-avatar[data-vp23-visible="false"] *::after,
+.vp23-tab-an .am-avatar,
+.vp23-tab-an .am-avatar *,
+.vp23-tab-an .am-avatar::before,
+.vp23-tab-an .am-avatar::after,
+.vp23-tab-an .am-avatar *::before,
+.vp23-tab-an .am-avatar *::after { animation-play-state: paused !important; }

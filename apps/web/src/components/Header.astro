@@ -1,4 +1,5 @@
 ---
+import OptimizedImage from './OptimizedImage.astro';
 import { url } from '../utils/url';
 import { mainNav } from '../data/navigation';
 import { families, productsIn } from '../data/products';
@@ -9,7 +10,7 @@ import Icon from './Icon.astro';
 <header class="header">
   <div class="container nav">
     <a class="brand" href={url('/')} aria-label="UNESCO AI - Trang chủ">
-      <img class="brand-logo" src={url('/brand/unesco-star.png')} alt="" width="48" height="48" />
+      <OptimizedImage loading="eager" sizes="48px" class="brand-logo" src={url('/brand/unesco-star.png')} alt="" width="48" height="48" />
       <span class="brand-copy"><span>UNESCO <b>AI</b></span><small>PHẦN MỀM KẾ TOÁN DOANH NGHIỆP</small></span>
     </a>
     <nav class="nav-links" aria-label="Điều hướng chính">

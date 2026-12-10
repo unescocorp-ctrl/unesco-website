@@ -1,0 +1,4046 @@
+{
+  "scope": "Display preview candidates; totals are not initial page transfer. Original download/full-size files unchanged.",
+  "quality": 92,
+  "sizes": [
+    480,
+    960,
+    1280
+  ],
+  "sourceCount": 191,
+  "generatedCount": 347,
+  "generatedBytes": 15115476,
+  "totals": {
+    "originalBytes": 15304419,
+    "preview480Bytes": 4916590,
+    "preview960Bytes": 11153006,
+    "preview1280Bytes": 13945654
+  },
+  "assets": [
+    {
+      "source": "/banner/chu-unesco-ai.webp",
+      "width": 663,
+      "height": 122,
+      "originalBytes": 63842,
+      "originalSha256": "cbe1cd4a2cd214e0feb4f53f48e22fd992e37da86762946b8a16c0428b9c4e7d",
+      "preview480Bytes": 33562,
+      "preview960Bytes": 57938,
+      "preview1280Bytes": 57938,
+      "variants": [
+        {
+          "src": "/media/previews/chu-unesco-ai-dd715ee4db-480.webp",
+          "width": 480,
+          "bytes": 33562
+        },
+        {
+          "src": "/media/previews/chu-unesco-ai-dd715ee4db-663.webp",
+          "width": 663,
+          "bytes": 57938
+        }
+      ]
+    },
+    {
+      "source": "/banner/logo-unesco.webp",
+      "width": 736,
+      "height": 220,
+      "originalBytes": 73178,
+      "originalSha256": "6d852824c9cc614d9928ace13605f35972e0898e17a6992954d85dcf34452a97",
+      "preview480Bytes": 35844,
+      "preview960Bytes": 73178,
+      "preview1280Bytes": 73178,
+      "variants": [
+        {
+          "src": "/media/previews/logo-unesco-ff731836a3-480.webp",
+          "width": 480,
+          "bytes": 35844
+        }
+      ]
+    },
+    {
+      "source": "/banner/unesco-2011.webp",
+      "width": 560,
+      "height": 352,
+      "originalBytes": 31482,
+      "originalSha256": "5cdc23ca80c2b22d6232a46c7a844b0b55911cc7a30c4f306e3f0ff719a822bd",
+      "preview480Bytes": 28442,
+      "preview960Bytes": 31482,
+      "preview1280Bytes": 31482,
+      "variants": [
+        {
+          "src": "/media/previews/unesco-2011-45595651f7-480.webp",
+          "width": 480,
+          "bytes": 28442
+        }
+      ]
+    },
+    {
+      "source": "/banner/unesco-classic-1999-v2.webp",
+      "width": 1398,
+      "height": 1089,
+      "originalBytes": 129988,
+      "originalSha256": "884bb533c86bfb456c864f99352b5f29969f1942a0ad5eb5fb2bc708dbf1b17b",
+      "preview480Bytes": 34436,
+      "preview960Bytes": 95544,
+      "preview1280Bytes": 129988,
+      "variants": [
+        {
+          "src": "/media/previews/unesco-classic-1999-v2-bb873afa37-480.webp",
+          "width": 480,
+          "bytes": 34436
+        },
+        {
+          "src": "/media/previews/unesco-classic-1999-v2-bb873afa37-960.webp",
+          "width": 960,
+          "bytes": 95544
+        }
+      ]
+    },
+    {
+      "source": "/banner/unesco-frm-net.webp",
+      "width": 560,
+      "height": 348,
+      "originalBytes": 30860,
+      "originalSha256": "55b05c49baf27e978965fcaa2c207b9cda34e7f90904b4da498372e82f83c714",
+      "preview480Bytes": 26172,
+      "preview960Bytes": 30860,
+      "preview1280Bytes": 30860,
+      "variants": [
+        {
+          "src": "/media/previews/unesco-frm-net-cf0ab8fd31-480.webp",
+          "width": 480,
+          "bytes": 26172
+        }
+      ]
+    },
+    {
+      "source": "/banner/unesco-ucdit-1999.webp",
+      "width": 604,
+      "height": 368,
+      "originalBytes": 37014,
+      "originalSha256": "5542f82f462e01aba83823cedcbc59b0ffbfb101ac0e5a4dceaf88acd72afbff",
+      "preview480Bytes": 24984,
+      "preview960Bytes": 37014,
+      "preview1280Bytes": 37014,
+      "variants": [
+        {
+          "src": "/media/previews/unesco-ucdit-1999-462a5c5086-480.webp",
+          "width": 480,
+          "bytes": 24984
+        }
+      ]
+    },
+    {
+      "source": "/banner/unesco-xi.webp",
+      "width": 560,
+      "height": 332,
+      "originalBytes": 30066,
+      "originalSha256": "700f9c6bd0fbfeecdbb5334646aa0892977ab86ef318e28c5d6d8a94c622e866",
+      "preview480Bytes": 26234,
+      "preview960Bytes": 30066,
+      "preview1280Bytes": 30066,
+      "variants": [
+        {
+          "src": "/media/previews/unesco-xi-b1d3b60092-480.webp",
+          "width": 480,
+          "bytes": 26234
+        }
+      ]
+    },
+    {
+      "source": "/brand/unesco-star.png",
+      "width": 128,
+      "height": 128,
+      "originalBytes": 25444,
+      "originalSha256": "3963f6a07e08fe6b12eaee00bf07326a4de28ed842ad308d46017b8814ebf74e",
+      "preview480Bytes": 8712,
+      "preview960Bytes": 8712,
+      "preview1280Bytes": 8712,
+      "variants": [
+        {
+          "src": "/media/previews/unesco-star-d85b18cd7c-128.webp",
+          "width": 128,
+          "bytes": 8712
+        }
+      ]
+    },
+    {
+      "source": "/chung-nhan/ban-quyen-unesco-business-erp.webp",
+      "width": 1200,
+      "height": 575,
+      "originalBytes": 76544,
+      "originalSha256": "687eeb9d44cfab0dffd95639cde88777130f832f14263adb945ae728caa7a4fe",
+      "preview480Bytes": 24102,
+      "preview960Bytes": 68870,
+      "preview1280Bytes": 76544,
+      "variants": [
+        {
+          "src": "/media/previews/ban-quyen-unesco-business-erp-4df1f84a11-480.webp",
+          "width": 480,
+          "bytes": 24102
+        },
+        {
+          "src": "/media/previews/ban-quyen-unesco-business-erp-4df1f84a11-960.webp",
+          "width": 960,
+          "bytes": 68870
+        }
+      ]
+    },
+    {
+      "source": "/chung-nhan/ban-quyen-unesco-financial-xii.webp",
+      "width": 1200,
+      "height": 575,
+      "originalBytes": 77930,
+      "originalSha256": "5d95a20a90fd18c386eab2a7735a55366a3440343e8f09507528ff46caf8e853",
+      "preview480Bytes": 24904,
+      "preview960Bytes": 71084,
+      "preview1280Bytes": 77930,
+      "variants": [
+        {
+          "src": "/media/previews/ban-quyen-unesco-financial-xii-b89a0fbb3d-480.webp",
+          "width": 480,
+          "bytes": 24904
+        },
+        {
+          "src": "/media/previews/ban-quyen-unesco-financial-xii-b89a0fbb3d-960.webp",
+          "width": 960,
+          "bytes": 71084
+        }
+      ]
+    },
+    {
+      "source": "/chung-nhan/ban-quyen-unesco-inv.webp",
+      "width": 1200,
+      "height": 568,
+      "originalBytes": 94840,
+      "originalSha256": "36eb3045be3e4ab271539b4dcb16c9a68b7d12b85a8656f458c8131c7cc3a66a",
+      "preview480Bytes": 29356,
+      "preview960Bytes": 85824,
+      "preview1280Bytes": 94840,
+      "variants": [
+        {
+          "src": "/media/previews/ban-quyen-unesco-inv-59dc234cf9-480.webp",
+          "width": 480,
+          "bytes": 29356
+        },
+        {
+          "src": "/media/previews/ban-quyen-unesco-inv-59dc234cf9-960.webp",
+          "width": 960,
+          "bytes": 85824
+        }
+      ]
+    },
+    {
+      "source": "/chung-nhan/ban-quyen-unesco-ke-toan.webp",
+      "width": 1200,
+      "height": 575,
+      "originalBytes": 82694,
+      "originalSha256": "6e7358a8cfdb559500ea904c1baa2b76705026df1a6fd26c7b611b47e7f5d72c",
+      "preview480Bytes": 26312,
+      "preview960Bytes": 82694,
+      "preview1280Bytes": 82694,
+      "variants": [
+        {
+          "src": "/media/previews/ban-quyen-unesco-ke-toan-945a2e05da-480.webp",
+          "width": 480,
+          "bytes": 26312
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/gia-thanh-theo-dien/gtd-01-trinh-tu.webp",
+      "width": 1920,
+      "height": 1020,
+      "originalBytes": 145012,
+      "originalSha256": "169fc42d0871409c287f8f65f5739fac1daf7713bbf791585157527a91bdb7ff",
+      "preview480Bytes": 21692,
+      "preview960Bytes": 62608,
+      "preview1280Bytes": 87530,
+      "variants": [
+        {
+          "src": "/media/previews/gtd-01-trinh-tu-da2c00823f-480.webp",
+          "width": 480,
+          "bytes": 21692
+        },
+        {
+          "src": "/media/previews/gtd-01-trinh-tu-da2c00823f-960.webp",
+          "width": 960,
+          "bytes": 62608
+        },
+        {
+          "src": "/media/previews/gtd-01-trinh-tu-da2c00823f-1280.webp",
+          "width": 1280,
+          "bytes": 87530
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/gia-thanh-theo-dien/gtd-02-loai-hinh.webp",
+      "width": 720,
+      "height": 460,
+      "originalBytes": 33716,
+      "originalSha256": "349befae6fc2d803fabe84f2b1cefa986b7bf20c7e2daaaf2de5835f32c8b34a",
+      "preview480Bytes": 17000,
+      "preview960Bytes": 33716,
+      "preview1280Bytes": 33716,
+      "variants": [
+        {
+          "src": "/media/previews/gtd-02-loai-hinh-045186b539-480.webp",
+          "width": 480,
+          "bytes": 17000
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/gia-thanh-theo-dien/gtd-03-ho-so-dinh-muc.webp",
+      "width": 830,
+      "height": 860,
+      "originalBytes": 73118,
+      "originalSha256": "fe2288834d375b8915fe8afb75d80120e7c82be6f320dea05bb893abf4417576",
+      "preview480Bytes": 37060,
+      "preview960Bytes": 73118,
+      "preview1280Bytes": 73118,
+      "variants": [
+        {
+          "src": "/media/previews/gtd-03-ho-so-dinh-muc-914d87e264-480.webp",
+          "width": 480,
+          "bytes": 37060
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/gia-thanh-theo-dien/gtd-04-nganh-nhua.webp",
+      "width": 720,
+      "height": 460,
+      "originalBytes": 49002,
+      "originalSha256": "e5c1e3166161923e0b06fc05d500d0d7b704b3bd659fed4919eb227ccf3468c5",
+      "preview480Bytes": 25632,
+      "preview960Bytes": 49002,
+      "preview1280Bytes": 49002,
+      "variants": [
+        {
+          "src": "/media/previews/gtd-04-nganh-nhua-de249c2f26-480.webp",
+          "width": 480,
+          "bytes": 25632
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/gia-thanh-theo-dien/gtd-05-bao-cao-nganh-nhua-dat.webp",
+      "width": 1110,
+      "height": 785,
+      "originalBytes": 83182,
+      "originalSha256": "6a98e578732342f39760a9993be6d89a255f18c6760608a50251b5e101590b76",
+      "preview480Bytes": 24872,
+      "preview960Bytes": 66626,
+      "preview1280Bytes": 83182,
+      "variants": [
+        {
+          "src": "/media/previews/gtd-05-bao-cao-nganh-nhua-dat-ba607286ae-480.webp",
+          "width": 480,
+          "bytes": 24872
+        },
+        {
+          "src": "/media/previews/gtd-05-bao-cao-nganh-nhua-dat-ba607286ae-960.webp",
+          "width": 960,
+          "bytes": 66626
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/gia-thanh-theo-dien/gtd-06-bao-cao-nganh-nhua-do.webp",
+      "width": 1110,
+      "height": 785,
+      "originalBytes": 98962,
+      "originalSha256": "61e5f16846460c6b848a30ba45215329aca7ecc0267b6d2b6622ddab1e69bdac",
+      "preview480Bytes": 29822,
+      "preview960Bytes": 82494,
+      "preview1280Bytes": 98962,
+      "variants": [
+        {
+          "src": "/media/previews/gtd-06-bao-cao-nganh-nhua-do-6a620733c8-480.webp",
+          "width": 480,
+          "bytes": 29822
+        },
+        {
+          "src": "/media/previews/gtd-06-bao-cao-nganh-nhua-do-6a620733c8-960.webp",
+          "width": 960,
+          "bytes": 82494
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/gia-thanh-theo-dien/gtd-07-chon-cach-dinh-muc.webp",
+      "width": 720,
+      "height": 460,
+      "originalBytes": 36500,
+      "originalSha256": "6221cb34d39b1a43fb886a13ab87f696fc1c079a0a78819c3309134797da6664",
+      "preview480Bytes": 18340,
+      "preview960Bytes": 36500,
+      "preview1280Bytes": 36500,
+      "variants": [
+        {
+          "src": "/media/previews/gtd-07-chon-cach-dinh-muc-82dcd616fe-480.webp",
+          "width": 480,
+          "bytes": 18340
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/gia-thanh-theo-dien/gtd-08-dinh-muc-ty-le-gia-ban.webp",
+      "width": 1285,
+      "height": 990,
+      "originalBytes": 125570,
+      "originalSha256": "48691dcd5722ab26cb6f57de870fcac0162561b0fb81fa2589c47f5f14852912",
+      "preview480Bytes": 33640,
+      "preview960Bytes": 93282,
+      "preview1280Bytes": 125570,
+      "variants": [
+        {
+          "src": "/media/previews/gtd-08-dinh-muc-ty-le-gia-ban-1f8285b01b-480.webp",
+          "width": 480,
+          "bytes": 33640
+        },
+        {
+          "src": "/media/previews/gtd-08-dinh-muc-ty-le-gia-ban-1f8285b01b-960.webp",
+          "width": 960,
+          "bytes": 93282
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/gia-thanh-theo-dien/gtd-09-phan-bo-tt133.webp",
+      "width": 1485,
+      "height": 990,
+      "originalBytes": 155870,
+      "originalSha256": "1b0c2b5ce626197c6dbe8c0965c8b184a67ca7676c368bcefd00bae4f1fdf9b0",
+      "preview480Bytes": 32492,
+      "preview960Bytes": 91266,
+      "preview1280Bytes": 136824,
+      "variants": [
+        {
+          "src": "/media/previews/gtd-09-phan-bo-tt133-7e4f7fee77-480.webp",
+          "width": 480,
+          "bytes": 32492
+        },
+        {
+          "src": "/media/previews/gtd-09-phan-bo-tt133-7e4f7fee77-960.webp",
+          "width": 960,
+          "bytes": 91266
+        },
+        {
+          "src": "/media/previews/gtd-09-phan-bo-tt133-7e4f7fee77-1280.webp",
+          "width": 1280,
+          "bytes": 136824
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/gia-thanh-theo-dien/gtd-10-chon-ai-can-doi.webp",
+      "width": 720,
+      "height": 460,
+      "originalBytes": 28358,
+      "originalSha256": "146b6ff4485512e368e4e29f3cfdfa01a84361a195ae3db66b913111ade5e1a4",
+      "preview480Bytes": 13584,
+      "preview960Bytes": 28358,
+      "preview1280Bytes": 28358,
+      "variants": [
+        {
+          "src": "/media/previews/gtd-10-chon-ai-can-doi-387980b5a4-480.webp",
+          "width": 480,
+          "bytes": 13584
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/gia-thanh-theo-dien/gtd-11-may-gia-thanh-cho-duyet.webp",
+      "width": 1110,
+      "height": 785,
+      "originalBytes": 52236,
+      "originalSha256": "84d9509a14b0ca53ee80ba7d6dba0aeba6bcd0a66917f8a81ef8144834305e0d",
+      "preview480Bytes": 16384,
+      "preview960Bytes": 41048,
+      "preview1280Bytes": 52236,
+      "variants": [
+        {
+          "src": "/media/previews/gtd-11-may-gia-thanh-cho-duyet-9250d979a9-480.webp",
+          "width": 480,
+          "bytes": 16384
+        },
+        {
+          "src": "/media/previews/gtd-11-may-gia-thanh-cho-duyet-9250d979a9-960.webp",
+          "width": 960,
+          "bytes": 41048
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/gia-thanh-theo-dien/gtd-12-duyet-chenh-lech.webp",
+      "width": 720,
+      "height": 460,
+      "originalBytes": 35956,
+      "originalSha256": "eb9d6607f8f42c7997dc13c1cecfd1e3f0b14b75cebe05d88b4d6373216aa6ce",
+      "preview480Bytes": 18008,
+      "preview960Bytes": 35956,
+      "preview1280Bytes": 35956,
+      "variants": [
+        {
+          "src": "/media/previews/gtd-12-duyet-chenh-lech-b99d0b9307-480.webp",
+          "width": 480,
+          "bytes": 18008
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/gia-thanh-theo-dien/gtd-13-nap-vao-ket-chuyen.webp",
+      "width": 540,
+      "height": 170,
+      "originalBytes": 19158,
+      "originalSha256": "0d4f78cff697fe6bb12c37fd6f735b9db178d2e79f4674cbedd26993ec9142ec",
+      "preview480Bytes": 13080,
+      "preview960Bytes": 19158,
+      "preview1280Bytes": 19158,
+      "variants": [
+        {
+          "src": "/media/previews/gtd-13-nap-vao-ket-chuyen-078f53964d-480.webp",
+          "width": 480,
+          "bytes": 13080
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/gia-thanh-theo-dien/gtd-14-ket-chuyen-sau-nap.webp",
+      "width": 1375,
+      "height": 940,
+      "originalBytes": 135856,
+      "originalSha256": "083ba3cb14c0b7786bff5ae8210e222bc7747da279d4321379f025aa41535bf7",
+      "preview480Bytes": 33972,
+      "preview960Bytes": 91298,
+      "preview1280Bytes": 135856,
+      "variants": [
+        {
+          "src": "/media/previews/gtd-14-ket-chuyen-sau-nap-ec1c9cb5d6-480.webp",
+          "width": 480,
+          "bytes": 33972
+        },
+        {
+          "src": "/media/previews/gtd-14-ket-chuyen-sau-nap-ec1c9cb5d6-960.webp",
+          "width": 960,
+          "bytes": 91298
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/gia-thanh-theo-dien/gtd-15-ket-chuyen-lam-tay.webp",
+      "width": 1375,
+      "height": 940,
+      "originalBytes": 126074,
+      "originalSha256": "5076b1adaaf28a709f11e297007e64df8dd813e6a7e01bb60c69f9ecd5c3db46",
+      "preview480Bytes": 32104,
+      "preview960Bytes": 85496,
+      "preview1280Bytes": 126074,
+      "variants": [
+        {
+          "src": "/media/previews/gtd-15-ket-chuyen-lam-tay-fedc1f3297-480.webp",
+          "width": 480,
+          "bytes": 32104
+        },
+        {
+          "src": "/media/previews/gtd-15-ket-chuyen-lam-tay-fedc1f3297-960.webp",
+          "width": 960,
+          "bytes": 85496
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/gia-thanh-theo-dien/gtd-16-can-doi-ai.webp",
+      "width": 620,
+      "height": 320,
+      "originalBytes": 32272,
+      "originalSha256": "406314a5d98d9f34c4e41469e585aacc5558a818dc8c909bc7d972d5cb68cd4a",
+      "preview480Bytes": 20236,
+      "preview960Bytes": 32272,
+      "preview1280Bytes": 32272,
+      "variants": [
+        {
+          "src": "/media/previews/gtd-16-can-doi-ai-ce6ad2fc6f-480.webp",
+          "width": 480,
+          "bytes": 20236
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/gia-thanh-theo-dien/gtd-17-dien-chenh-lech.webp",
+      "width": 710,
+      "height": 475,
+      "originalBytes": 43802,
+      "originalSha256": "54967ad03d1df145cc52c75cca89c2cabd1b4601170e06566d23e3c105965ef2",
+      "preview480Bytes": 23808,
+      "preview960Bytes": 43802,
+      "preview1280Bytes": 43802,
+      "variants": [
+        {
+          "src": "/media/previews/gtd-17-dien-chenh-lech-b3666da831-480.webp",
+          "width": 480,
+          "bytes": 23808
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/gia-thanh-theo-dien/gtd-18-hoi-kiem-tra.webp",
+      "width": 820,
+      "height": 310,
+      "originalBytes": 33832,
+      "originalSha256": "9c7a3cad5a6ec805a466b0e0d487f60cd0d8487569f9507cf110e2e0774036cb",
+      "preview480Bytes": 15004,
+      "preview960Bytes": 33832,
+      "preview1280Bytes": 33832,
+      "variants": [
+        {
+          "src": "/media/previews/gtd-18-hoi-kiem-tra-1b1be5e437-480.webp",
+          "width": 480,
+          "bytes": 15004
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/gia-thanh-theo-dien/gtd-19-bao-cao-kiem-tra.webp",
+      "width": 720,
+      "height": 530,
+      "originalBytes": 40652,
+      "originalSha256": "27807ed10d4efbbc828c4c1ed84d6f02350dec2db3f51b81a1d55184f3ed772d",
+      "preview480Bytes": 22338,
+      "preview960Bytes": 40652,
+      "preview1280Bytes": 40652,
+      "variants": [
+        {
+          "src": "/media/previews/gtd-19-bao-cao-kiem-tra-c2c5214983-480.webp",
+          "width": 480,
+          "bytes": 22338
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/gia-thanh-theo-dien/gtd-20-excel-kiem-tra.webp",
+      "width": 1100,
+      "height": 740,
+      "originalBytes": 59878,
+      "originalSha256": "defd7c89c41972d84a1981a40a5e6e3d03c7d36a8480b1be42f5aa036327a2e1",
+      "preview480Bytes": 17592,
+      "preview960Bytes": 47314,
+      "preview1280Bytes": 59878,
+      "variants": [
+        {
+          "src": "/media/previews/gtd-20-excel-kiem-tra-3e94842421-480.webp",
+          "width": 480,
+          "bytes": 17592
+        },
+        {
+          "src": "/media/previews/gtd-20-excel-kiem-tra-3e94842421-960.webp",
+          "width": 960,
+          "bytes": 47314
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/gia-thanh-theo-dien/gtd-21-chi-tiet-gia-thanh.webp",
+      "width": 1440,
+      "height": 420,
+      "originalBytes": 63524,
+      "originalSha256": "53ae8dc352aac1d9fba03311b203a4fa3abb6815121b90d353bff036acd30e2a",
+      "preview480Bytes": 14154,
+      "preview960Bytes": 36372,
+      "preview1280Bytes": 55086,
+      "variants": [
+        {
+          "src": "/media/previews/gtd-21-chi-tiet-gia-thanh-df94bc945d-480.webp",
+          "width": 480,
+          "bytes": 14154
+        },
+        {
+          "src": "/media/previews/gtd-21-chi-tiet-gia-thanh-df94bc945d-960.webp",
+          "width": 960,
+          "bytes": 36372
+        },
+        {
+          "src": "/media/previews/gtd-21-chi-tiet-gia-thanh-df94bc945d-1280.webp",
+          "width": 1280,
+          "bytes": 55086
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/gia-thanh-theo-dien/gtd-22-trinh-tu-ket-qua.webp",
+      "width": 710,
+      "height": 610,
+      "originalBytes": 66052,
+      "originalSha256": "589b4d53333ab9a29cfc1a4891ff1898d73887829ad4b1580ffb29b0b2f26212",
+      "preview480Bytes": 38388,
+      "preview960Bytes": 66052,
+      "preview1280Bytes": 66052,
+      "variants": [
+        {
+          "src": "/media/previews/gtd-22-trinh-tu-ket-qua-7758fb85d0-480.webp",
+          "width": 480,
+          "bytes": 38388
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-01.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 77070,
+      "originalSha256": "428e87a2164bc2db40a01c400e96f9c4f966997b0b279062baf5a2630b95cf31",
+      "preview480Bytes": 49806,
+      "preview960Bytes": 77070,
+      "preview1280Bytes": 77070,
+      "variants": [
+        {
+          "src": "/media/previews/hd-01-fe374c5190-480.webp",
+          "width": 480,
+          "bytes": 49806
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-02.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 78844,
+      "originalSha256": "ad1af0bdc19db6bd13b22e7aae579dfda0ccf51ebdd55d2add6fbd7c241e272b",
+      "preview480Bytes": 52698,
+      "preview960Bytes": 78844,
+      "preview1280Bytes": 78844,
+      "variants": [
+        {
+          "src": "/media/previews/hd-02-f3d1c0c1ea-480.webp",
+          "width": 480,
+          "bytes": 52698
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-03.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 65638,
+      "originalSha256": "ebb671c53126c35f91e17a1bdc4dcdef2c6574fad6e8870417928a09ff33ebb9",
+      "preview480Bytes": 43658,
+      "preview960Bytes": 65638,
+      "preview1280Bytes": 65638,
+      "variants": [
+        {
+          "src": "/media/previews/hd-03-02e857f2fc-480.webp",
+          "width": 480,
+          "bytes": 43658
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-04.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 74074,
+      "originalSha256": "c469bef4887e8cb23ddfaf7556995b0fa02552b7944ade3f8d0d66bdfea948d7",
+      "preview480Bytes": 48180,
+      "preview960Bytes": 74074,
+      "preview1280Bytes": 74074,
+      "variants": [
+        {
+          "src": "/media/previews/hd-04-cdd072cd9b-480.webp",
+          "width": 480,
+          "bytes": 48180
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-05.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 68026,
+      "originalSha256": "f25a35dfc04f2c0bc10d7429a7f64dfc697a746e440819ab2b728297bd9128e2",
+      "preview480Bytes": 44710,
+      "preview960Bytes": 68026,
+      "preview1280Bytes": 68026,
+      "variants": [
+        {
+          "src": "/media/previews/hd-05-87f15d1866-480.webp",
+          "width": 480,
+          "bytes": 44710
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-06.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 79726,
+      "originalSha256": "3df21a56eb92158cd9ccfe2d1fcdbd8bffe464a945404b5f053dfe0beac1dd02",
+      "preview480Bytes": 52510,
+      "preview960Bytes": 79726,
+      "preview1280Bytes": 79726,
+      "variants": [
+        {
+          "src": "/media/previews/hd-06-b6b37d2701-480.webp",
+          "width": 480,
+          "bytes": 52510
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-07.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 71610,
+      "originalSha256": "2a12d0dfba7d0101defa096c8743e4fef430935ccedcf11e5d1ac59f1d1c3b7d",
+      "preview480Bytes": 46360,
+      "preview960Bytes": 71610,
+      "preview1280Bytes": 71610,
+      "variants": [
+        {
+          "src": "/media/previews/hd-07-8c69493035-480.webp",
+          "width": 480,
+          "bytes": 46360
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-08.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 75836,
+      "originalSha256": "b702a11a877eb44e6e674e268872afa599c9a9dddf94b913fbadd905059beb8c",
+      "preview480Bytes": 49360,
+      "preview960Bytes": 75836,
+      "preview1280Bytes": 75836,
+      "variants": [
+        {
+          "src": "/media/previews/hd-08-160e79e1a0-480.webp",
+          "width": 480,
+          "bytes": 49360
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-09.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 70422,
+      "originalSha256": "d8e7b6b9d2455af3b5a14e18cf23401052e170826a0a561569384253a22a04b8",
+      "preview480Bytes": 46836,
+      "preview960Bytes": 70422,
+      "preview1280Bytes": 70422,
+      "variants": [
+        {
+          "src": "/media/previews/hd-09-8d19a2a284-480.webp",
+          "width": 480,
+          "bytes": 46836
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-10.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 72896,
+      "originalSha256": "3adf4f14de14a14a35ad69dd7db875fac53d2cd751920dde0f11e765f47e9d3b",
+      "preview480Bytes": 47094,
+      "preview960Bytes": 72896,
+      "preview1280Bytes": 72896,
+      "variants": [
+        {
+          "src": "/media/previews/hd-10-3ecff06e2f-480.webp",
+          "width": 480,
+          "bytes": 47094
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-11.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 74156,
+      "originalSha256": "56095d26819eafc1901881ba78356290054d1713939043d24f9a3060b8109b6b",
+      "preview480Bytes": 48242,
+      "preview960Bytes": 74156,
+      "preview1280Bytes": 74156,
+      "variants": [
+        {
+          "src": "/media/previews/hd-11-88601c8ace-480.webp",
+          "width": 480,
+          "bytes": 48242
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-12.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 69658,
+      "originalSha256": "1960375e6636cb2f148a3bb2b56d536ecb80f5cf6999c3cd604138867296bad9",
+      "preview480Bytes": 44038,
+      "preview960Bytes": 69658,
+      "preview1280Bytes": 69658,
+      "variants": [
+        {
+          "src": "/media/previews/hd-12-ae0895848d-480.webp",
+          "width": 480,
+          "bytes": 44038
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-13.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 79252,
+      "originalSha256": "336e7dc52e0f3e737bf3835080aa2c75bd2ca629b4b338ed6e04eb57f307f41e",
+      "preview480Bytes": 51634,
+      "preview960Bytes": 79252,
+      "preview1280Bytes": 79252,
+      "variants": [
+        {
+          "src": "/media/previews/hd-13-bcabed7f24-480.webp",
+          "width": 480,
+          "bytes": 51634
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-14.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 68990,
+      "originalSha256": "dce7c71593e94039a2ff0107ddc57f7d172396d2674711360677cf4c68c644a7",
+      "preview480Bytes": 45452,
+      "preview960Bytes": 68990,
+      "preview1280Bytes": 68990,
+      "variants": [
+        {
+          "src": "/media/previews/hd-14-ddae334599-480.webp",
+          "width": 480,
+          "bytes": 45452
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-15.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 69958,
+      "originalSha256": "4ca4fed3f30e58b59952522c4951c7d5740d1d66dc4c0a1788eabcf87521bd1a",
+      "preview480Bytes": 45782,
+      "preview960Bytes": 69958,
+      "preview1280Bytes": 69958,
+      "variants": [
+        {
+          "src": "/media/previews/hd-15-85b6f83b44-480.webp",
+          "width": 480,
+          "bytes": 45782
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-16.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 72154,
+      "originalSha256": "136d02ee68250a7fd3a980552d856464db020f849d857b369390866f588e8832",
+      "preview480Bytes": 46134,
+      "preview960Bytes": 72154,
+      "preview1280Bytes": 72154,
+      "variants": [
+        {
+          "src": "/media/previews/hd-16-f33fe88012-480.webp",
+          "width": 480,
+          "bytes": 46134
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-17.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 70308,
+      "originalSha256": "1f3cdffac32fe4e3b34686d876abb60b94220c53ea1553d0b0ca4cdaec051942",
+      "preview480Bytes": 46002,
+      "preview960Bytes": 70308,
+      "preview1280Bytes": 70308,
+      "variants": [
+        {
+          "src": "/media/previews/hd-17-e473f80ae3-480.webp",
+          "width": 480,
+          "bytes": 46002
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-18.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 74002,
+      "originalSha256": "80abb235f487f5650cbac18b671c48db6f1877169e2ecd36d9245300645f9b29",
+      "preview480Bytes": 48996,
+      "preview960Bytes": 74002,
+      "preview1280Bytes": 74002,
+      "variants": [
+        {
+          "src": "/media/previews/hd-18-8adc0f079c-480.webp",
+          "width": 480,
+          "bytes": 48996
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-19.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 70132,
+      "originalSha256": "193d46777a6085083986ddfa7c654a4eadad70f87270f2b27173f2c916c874d7",
+      "preview480Bytes": 45658,
+      "preview960Bytes": 70132,
+      "preview1280Bytes": 70132,
+      "variants": [
+        {
+          "src": "/media/previews/hd-19-d5ee1daddb-480.webp",
+          "width": 480,
+          "bytes": 45658
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-20.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 73736,
+      "originalSha256": "f5fde4d357912f51c5ddf6e452634a2272ac89bff5ccfbd2ebda81a42c9ff0f0",
+      "preview480Bytes": 48504,
+      "preview960Bytes": 73736,
+      "preview1280Bytes": 73736,
+      "variants": [
+        {
+          "src": "/media/previews/hd-20-93077dd35c-480.webp",
+          "width": 480,
+          "bytes": 48504
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-21.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 52260,
+      "originalSha256": "087f3fa7fda8b48801bc484e8fb339dc6daedaa88b62792cc846ce68770a7729",
+      "preview480Bytes": 35086,
+      "preview960Bytes": 52260,
+      "preview1280Bytes": 52260,
+      "variants": [
+        {
+          "src": "/media/previews/hd-21-801c99fbae-480.webp",
+          "width": 480,
+          "bytes": 35086
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-22.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 80234,
+      "originalSha256": "00eb41ba83f07adb3aa780e9cbb5f167bd2a8b85de23a09bca909c92f7687fa6",
+      "preview480Bytes": 52746,
+      "preview960Bytes": 80234,
+      "preview1280Bytes": 80234,
+      "variants": [
+        {
+          "src": "/media/previews/hd-22-add4e72975-480.webp",
+          "width": 480,
+          "bytes": 52746
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-23.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 88058,
+      "originalSha256": "8af68ca3414a3ae7be3cb5ab7630a13f3c4d5d5f11270aa4d8d0a3fb8bf7ca12",
+      "preview480Bytes": 57144,
+      "preview960Bytes": 88058,
+      "preview1280Bytes": 88058,
+      "variants": [
+        {
+          "src": "/media/previews/hd-23-6ae15203f2-480.webp",
+          "width": 480,
+          "bytes": 57144
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-24.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 86204,
+      "originalSha256": "ed83f84d9616c0e1b7f3bd20b17928a110b12a9b6b0212f226365d103ae0e737",
+      "preview480Bytes": 55936,
+      "preview960Bytes": 86204,
+      "preview1280Bytes": 86204,
+      "variants": [
+        {
+          "src": "/media/previews/hd-24-823f8de0d1-480.webp",
+          "width": 480,
+          "bytes": 55936
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-25.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 74334,
+      "originalSha256": "1ad9e1467a48c6a95c4d3290ccaf213fb29b6a8683fd724b8108d1d501ba3f6d",
+      "preview480Bytes": 48774,
+      "preview960Bytes": 74334,
+      "preview1280Bytes": 74334,
+      "variants": [
+        {
+          "src": "/media/previews/hd-25-f790d08aa9-480.webp",
+          "width": 480,
+          "bytes": 48774
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-26.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 75008,
+      "originalSha256": "6842eae6cc402b5e8599142b85b701bc91a4558855a99f37038b4f03e8e97c13",
+      "preview480Bytes": 50070,
+      "preview960Bytes": 75008,
+      "preview1280Bytes": 75008,
+      "variants": [
+        {
+          "src": "/media/previews/hd-26-8197aa4f56-480.webp",
+          "width": 480,
+          "bytes": 50070
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/hd-35.webp",
+      "width": 760,
+      "height": 669,
+      "originalBytes": 69574,
+      "originalSha256": "4c2a421b65ebef4c61768184c44ddc1f989d7c5dd17c28f21784e948ec008f18",
+      "preview480Bytes": 46428,
+      "preview960Bytes": 69574,
+      "preview1280Bytes": 69574,
+      "variants": [
+        {
+          "src": "/media/previews/hd-35-bf5d5202e5-480.webp",
+          "width": 480,
+          "bytes": 46428
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/huong-dan-su-dung-erp-unesco/bao-cao-doi-chieu.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 96650,
+      "originalSha256": "4da34e547b894318ab2e0a31c29f3aac25c047a0bbd61b764c665d2364d6ebb7",
+      "preview480Bytes": 21008,
+      "preview960Bytes": 58920,
+      "preview1280Bytes": 84556,
+      "variants": [
+        {
+          "src": "/media/previews/bao-cao-doi-chieu-074297390d-480.webp",
+          "width": 480,
+          "bytes": 21008
+        },
+        {
+          "src": "/media/previews/bao-cao-doi-chieu-074297390d-960.webp",
+          "width": 960,
+          "bytes": 58920
+        },
+        {
+          "src": "/media/previews/bao-cao-doi-chieu-074297390d-1280.webp",
+          "width": 1280,
+          "bytes": 84556
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/huong-dan-su-dung-erp-unesco/cong-no-thu-phi.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 84580,
+      "originalSha256": "09bd245ac4f2963c2fb94f5f1cdc0d36395eac5a89defb466498ee7174d50a84",
+      "preview480Bytes": 18650,
+      "preview960Bytes": 50754,
+      "preview1280Bytes": 71894,
+      "variants": [
+        {
+          "src": "/media/previews/cong-no-thu-phi-c4f9794a45-480.webp",
+          "width": 480,
+          "bytes": 18650
+        },
+        {
+          "src": "/media/previews/cong-no-thu-phi-c4f9794a45-960.webp",
+          "width": 960,
+          "bytes": 50754
+        },
+        {
+          "src": "/media/previews/cong-no-thu-phi-c4f9794a45-1280.webp",
+          "width": 1280,
+          "bytes": 71894
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/huong-dan-su-dung-erp-unesco/cong-viec-qc.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 93676,
+      "originalSha256": "c714ca91a6f6de5c42afe23f52313621ae9f93006efe7b750872ce8f43ca3278",
+      "preview480Bytes": 19908,
+      "preview960Bytes": 55716,
+      "preview1280Bytes": 81734,
+      "variants": [
+        {
+          "src": "/media/previews/cong-viec-qc-1854d7916f-480.webp",
+          "width": 480,
+          "bytes": 19908
+        },
+        {
+          "src": "/media/previews/cong-viec-qc-1854d7916f-960.webp",
+          "width": 960,
+          "bytes": 55716
+        },
+        {
+          "src": "/media/previews/cong-viec-qc-1854d7916f-1280.webp",
+          "width": 1280,
+          "bytes": 81734
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/huong-dan-su-dung-erp-unesco/dieu-hanh-ai.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 99956,
+      "originalSha256": "e68de03a1ac6bd99cf83218f6449894050fe489507e010b7259d395866b162ed",
+      "preview480Bytes": 21296,
+      "preview960Bytes": 60472,
+      "preview1280Bytes": 86714,
+      "variants": [
+        {
+          "src": "/media/previews/dieu-hanh-ai-003ecaac8a-480.webp",
+          "width": 480,
+          "bytes": 21296
+        },
+        {
+          "src": "/media/previews/dieu-hanh-ai-003ecaac8a-960.webp",
+          "width": 960,
+          "bytes": 60472
+        },
+        {
+          "src": "/media/previews/dieu-hanh-ai-003ecaac8a-1280.webp",
+          "width": 1280,
+          "bytes": 86714
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/huong-dan-su-dung-erp-unesco/hop-dong.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 93224,
+      "originalSha256": "312d7bfa214cfaf670489279b4bb642e4aec84031bc3a92991a3146a90783c0c",
+      "preview480Bytes": 19110,
+      "preview960Bytes": 55340,
+      "preview1280Bytes": 79100,
+      "variants": [
+        {
+          "src": "/media/previews/hop-dong-94c530e791-480.webp",
+          "width": 480,
+          "bytes": 19110
+        },
+        {
+          "src": "/media/previews/hop-dong-94c530e791-960.webp",
+          "width": 960,
+          "bytes": 55340
+        },
+        {
+          "src": "/media/previews/hop-dong-94c530e791-1280.webp",
+          "width": 1280,
+          "bytes": 79100
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/huong-dan-su-dung-erp-unesco/khach-hang-360.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 89740,
+      "originalSha256": "249518dc2d285ae4303c9ddebc0e7d2fe985abe5912abda13ed27025598d6da3",
+      "preview480Bytes": 18850,
+      "preview960Bytes": 55226,
+      "preview1280Bytes": 79434,
+      "variants": [
+        {
+          "src": "/media/previews/khach-hang-360-1e1f147cb5-480.webp",
+          "width": 480,
+          "bytes": 18850
+        },
+        {
+          "src": "/media/previews/khach-hang-360-1e1f147cb5-960.webp",
+          "width": 960,
+          "bytes": 55226
+        },
+        {
+          "src": "/media/previews/khach-hang-360-1e1f147cb5-1280.webp",
+          "width": 1280,
+          "bytes": 79434
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/huong-dan-su-dung-erp-unesco/kiem-tra-luong.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 83380,
+      "originalSha256": "51efb2851ad9bc643de33d8094c625c11cea4601d6a01647a2ea5ebf27674239",
+      "preview480Bytes": 17896,
+      "preview960Bytes": 51206,
+      "preview1280Bytes": 72668,
+      "variants": [
+        {
+          "src": "/media/previews/kiem-tra-luong-59481702fa-480.webp",
+          "width": 480,
+          "bytes": 17896
+        },
+        {
+          "src": "/media/previews/kiem-tra-luong-59481702fa-960.webp",
+          "width": 960,
+          "bytes": 51206
+        },
+        {
+          "src": "/media/previews/kiem-tra-luong-59481702fa-1280.webp",
+          "width": 1280,
+          "bytes": 72668
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/huong-dan-su-dung-erp-unesco/kpi-hoa-hong.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 79182,
+      "originalSha256": "3fa41c6293e27ed8c04be835be35efba1437119d1ee1f27f4b138a4896f6f53e",
+      "preview480Bytes": 16436,
+      "preview960Bytes": 48770,
+      "preview1280Bytes": 68256,
+      "variants": [
+        {
+          "src": "/media/previews/kpi-hoa-hong-660b8b84c7-480.webp",
+          "width": 480,
+          "bytes": 16436
+        },
+        {
+          "src": "/media/previews/kpi-hoa-hong-660b8b84c7-960.webp",
+          "width": 960,
+          "bytes": 48770
+        },
+        {
+          "src": "/media/previews/kpi-hoa-hong-660b8b84c7-1280.webp",
+          "width": 1280,
+          "bytes": 68256
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/huong-dan-su-dung-unesco-sale/ban-hang-pos.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 118312,
+      "originalSha256": "234f1e3bc0aa947d720b7feb531d7b5d8d5abc247187721a0531bd97e49090b7",
+      "preview480Bytes": 24692,
+      "preview960Bytes": 66246,
+      "preview1280Bytes": 95712,
+      "variants": [
+        {
+          "src": "/media/previews/ban-hang-pos-7429a5f585-480.webp",
+          "width": 480,
+          "bytes": 24692
+        },
+        {
+          "src": "/media/previews/ban-hang-pos-7429a5f585-960.webp",
+          "width": 960,
+          "bytes": 66246
+        },
+        {
+          "src": "/media/previews/ban-hang-pos-7429a5f585-1280.webp",
+          "width": 1280,
+          "bytes": 95712
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/huong-dan-su-dung-unesco-sale/cong-no.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 103106,
+      "originalSha256": "2d589d2dd0ae4a060399ad0eb162d139731634a82cb68c51aca938b5f6aaf6f7",
+      "preview480Bytes": 22650,
+      "preview960Bytes": 60142,
+      "preview1280Bytes": 85538,
+      "variants": [
+        {
+          "src": "/media/previews/cong-no-a0c4cfcad4-480.webp",
+          "width": 480,
+          "bytes": 22650
+        },
+        {
+          "src": "/media/previews/cong-no-a0c4cfcad4-960.webp",
+          "width": 960,
+          "bytes": 60142
+        },
+        {
+          "src": "/media/previews/cong-no-a0c4cfcad4-1280.webp",
+          "width": 1280,
+          "bytes": 85538
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/huong-dan-su-dung-unesco-sale/hang-hoa-kho.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 100988,
+      "originalSha256": "fb81730f7ac399a198c9ba4864d7dac319ec9088f9fe52a4c93f1cb823cd487f",
+      "preview480Bytes": 23008,
+      "preview960Bytes": 57724,
+      "preview1280Bytes": 84728,
+      "variants": [
+        {
+          "src": "/media/previews/hang-hoa-kho-64cba51aa9-480.webp",
+          "width": 480,
+          "bytes": 23008
+        },
+        {
+          "src": "/media/previews/hang-hoa-kho-64cba51aa9-960.webp",
+          "width": 960,
+          "bytes": 57724
+        },
+        {
+          "src": "/media/previews/hang-hoa-kho-64cba51aa9-1280.webp",
+          "width": 1280,
+          "bytes": 84728
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/huong-dan-su-dung-unesco-sale/nhap-du-lieu.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 91224,
+      "originalSha256": "9083135f47c0034ae2bdc1c06a4c925fc4c24b57ad365f530c1b5994498a983f",
+      "preview480Bytes": 19130,
+      "preview960Bytes": 52276,
+      "preview1280Bytes": 77492,
+      "variants": [
+        {
+          "src": "/media/previews/nhap-du-lieu-081485a765-480.webp",
+          "width": 480,
+          "bytes": 19130
+        },
+        {
+          "src": "/media/previews/nhap-du-lieu-081485a765-960.webp",
+          "width": 960,
+          "bytes": 52276
+        },
+        {
+          "src": "/media/previews/nhap-du-lieu-081485a765-1280.webp",
+          "width": 1280,
+          "bytes": 77492
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/huong-dan-su-dung-unesco-sale/tong-quan.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 100020,
+      "originalSha256": "9f16bd1e7dfc3eef2ed7dd6980d941f336f5db1b86188780f01d37d292f09138",
+      "preview480Bytes": 22322,
+      "preview960Bytes": 59712,
+      "preview1280Bytes": 82956,
+      "variants": [
+        {
+          "src": "/media/previews/tong-quan-f30ca59d9b-480.webp",
+          "width": 480,
+          "bytes": 22322
+        },
+        {
+          "src": "/media/previews/tong-quan-f30ca59d9b-960.webp",
+          "width": 960,
+          "bytes": 59712
+        },
+        {
+          "src": "/media/previews/tong-quan-f30ca59d9b-1280.webp",
+          "width": 1280,
+          "bytes": 82956
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/00_man_hinh_chinh-thumb.webp",
+      "width": 1200,
+      "height": 596,
+      "originalBytes": 123508,
+      "originalSha256": "9e6cd14fc80b8493cffeaf2911014c0701b0b1ef124b93ad1942633f32ec02a7",
+      "preview480Bytes": 36088,
+      "preview960Bytes": 99002,
+      "preview1280Bytes": 123508,
+      "variants": [
+        {
+          "src": "/media/previews/00_man_hinh_chinh-thumb-1cc9d6e91e-480.webp",
+          "width": 480,
+          "bytes": 36088
+        },
+        {
+          "src": "/media/previews/00_man_hinh_chinh-thumb-1cc9d6e91e-960.webp",
+          "width": 960,
+          "bytes": 99002
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/01_tu_dong_xu_ly-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 71218,
+      "originalSha256": "cbd1eaa1d717380c2e2b0d6910f9c1029b7fe621527f8e816e082cbec1721f9f",
+      "preview480Bytes": 22416,
+      "preview960Bytes": 56090,
+      "preview1280Bytes": 71218,
+      "variants": [
+        {
+          "src": "/media/previews/01_tu_dong_xu_ly-thumb-598a06d06d-480.webp",
+          "width": 480,
+          "bytes": 22416
+        },
+        {
+          "src": "/media/previews/01_tu_dong_xu_ly-thumb-598a06d06d-960.webp",
+          "width": 960,
+          "bytes": 56090
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/02_hoa_don-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 56204,
+      "originalSha256": "4d8610af260bb937719aad3c454ea46fc1ec50b21aafbcda095ce68799a4138b",
+      "preview480Bytes": 17998,
+      "preview960Bytes": 45692,
+      "preview1280Bytes": 56204,
+      "variants": [
+        {
+          "src": "/media/previews/02_hoa_don-thumb-f4a8f5e45b-480.webp",
+          "width": 480,
+          "bytes": 17998
+        },
+        {
+          "src": "/media/previews/02_hoa_don-thumb-f4a8f5e45b-960.webp",
+          "width": 960,
+          "bytes": 45692
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/03_so_phu_ngan_hang-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 53382,
+      "originalSha256": "a465f85b2bf023f68e007cb3a7891b4064e273d0776f1befcd7538bed04d57ef",
+      "preview480Bytes": 17580,
+      "preview960Bytes": 44388,
+      "preview1280Bytes": 53382,
+      "variants": [
+        {
+          "src": "/media/previews/03_so_phu_ngan_hang-thumb-0491182ecc-480.webp",
+          "width": 480,
+          "bytes": 17580
+        },
+        {
+          "src": "/media/previews/03_so_phu_ngan_hang-thumb-0491182ecc-960.webp",
+          "width": 960,
+          "bytes": 44388
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/04_luong_bhxh-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 44186,
+      "originalSha256": "3db5458409a3abcb43942921eb041d374d8e2299499952ffb94bad5cd4679181",
+      "preview480Bytes": 13552,
+      "preview960Bytes": 36166,
+      "preview1280Bytes": 44186,
+      "variants": [
+        {
+          "src": "/media/previews/04_luong_bhxh-thumb-dc29856938-480.webp",
+          "width": 480,
+          "bytes": 13552
+        },
+        {
+          "src": "/media/previews/04_luong_bhxh-thumb-dc29856938-960.webp",
+          "width": 960,
+          "bytes": 36166
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/05_hai_quan-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 48870,
+      "originalSha256": "13394840e015e27e0152a6c47787abd36bc79c1c68d5269018fc90bb8cd20212",
+      "preview480Bytes": 15398,
+      "preview960Bytes": 39656,
+      "preview1280Bytes": 48870,
+      "variants": [
+        {
+          "src": "/media/previews/05_hai_quan-thumb-09b6a2f05f-480.webp",
+          "width": 480,
+          "bytes": 15398
+        },
+        {
+          "src": "/media/previews/05_hai_quan-thumb-09b6a2f05f-960.webp",
+          "width": 960,
+          "bytes": 39656
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/06_bao_cao_thue-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 49276,
+      "originalSha256": "30007d03018d283c595688b2d34b63f8a2b2a7c467593044e1a89b61604330d4",
+      "preview480Bytes": 15586,
+      "preview960Bytes": 40986,
+      "preview1280Bytes": 49276,
+      "variants": [
+        {
+          "src": "/media/previews/06_bao_cao_thue-thumb-913518ab16-480.webp",
+          "width": 480,
+          "bytes": 15586
+        },
+        {
+          "src": "/media/previews/06_bao_cao_thue-thumb-913518ab16-960.webp",
+          "width": 960,
+          "bytes": 40986
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/07_cong_thue-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 55448,
+      "originalSha256": "e5ab21f08633926865cc526c9a78a5b82fc1b023e87a3ba8f2f7bf69d71bac29",
+      "preview480Bytes": 16794,
+      "preview960Bytes": 46190,
+      "preview1280Bytes": 55448,
+      "variants": [
+        {
+          "src": "/media/previews/07_cong_thue-thumb-05b849bfa3-480.webp",
+          "width": 480,
+          "bytes": 16794
+        },
+        {
+          "src": "/media/previews/07_cong_thue-thumb-05b849bfa3-960.webp",
+          "width": 960,
+          "bytes": 46190
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/08_he_thong_ai-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 49190,
+      "originalSha256": "55f2032504f596d5135fe74507940a02a0e97efb30bede5e173844896fc607b0",
+      "preview480Bytes": 15668,
+      "preview960Bytes": 40284,
+      "preview1280Bytes": 49190,
+      "variants": [
+        {
+          "src": "/media/previews/08_he_thong_ai-thumb-33a6c87c6e-480.webp",
+          "width": 480,
+          "bytes": 15668
+        },
+        {
+          "src": "/media/previews/08_he_thong_ai-thumb-33a6c87c6e-960.webp",
+          "width": 960,
+          "bytes": 40284
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/09_tat_ca_chuc_nang_ai-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 62566,
+      "originalSha256": "d6331910f4e8d1c8e867f8ad460d4d29648163fcd1bdc758f5bec5391113a249",
+      "preview480Bytes": 19200,
+      "preview960Bytes": 50210,
+      "preview1280Bytes": 62566,
+      "variants": [
+        {
+          "src": "/media/previews/09_tat_ca_chuc_nang_ai-thumb-d2cc110116-480.webp",
+          "width": 480,
+          "bytes": 19200
+        },
+        {
+          "src": "/media/previews/09_tat_ca_chuc_nang_ai-thumb-d2cc110116-960.webp",
+          "width": 960,
+          "bytes": 50210
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/10_so_phu_ngan_hang_rieng-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 36378,
+      "originalSha256": "e337e2d37139be5edd3e6cc7e637456f48575c9f918417c69984909f73123d03",
+      "preview480Bytes": 11588,
+      "preview960Bytes": 30212,
+      "preview1280Bytes": 36378,
+      "variants": [
+        {
+          "src": "/media/previews/10_so_phu_ngan_hang_rieng-thumb-75eb8bc640-480.webp",
+          "width": 480,
+          "bytes": 11588
+        },
+        {
+          "src": "/media/previews/10_so_phu_ngan_hang_rieng-thumb-75eb8bc640-960.webp",
+          "width": 960,
+          "bytes": 30212
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/11_luong_bhxh_rieng-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 20066,
+      "originalSha256": "172a34302a520be934c44565c3a1fe21f5da3c17068948f512eaa6be4413a698",
+      "preview480Bytes": 6750,
+      "preview960Bytes": 16764,
+      "preview1280Bytes": 20066,
+      "variants": [
+        {
+          "src": "/media/previews/11_luong_bhxh_rieng-thumb-e9390392c7-480.webp",
+          "width": 480,
+          "bytes": 6750
+        },
+        {
+          "src": "/media/previews/11_luong_bhxh_rieng-thumb-e9390392c7-960.webp",
+          "width": 960,
+          "bytes": 16764
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/12_bao_cao_thue_htkk-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 29974,
+      "originalSha256": "57d25a1a495280dfa113689103235d43e2e902430492f8cbbb7c313b98f6e6b8",
+      "preview480Bytes": 9646,
+      "preview960Bytes": 24144,
+      "preview1280Bytes": 29974,
+      "variants": [
+        {
+          "src": "/media/previews/12_bao_cao_thue_htkk-thumb-b0db801d1c-480.webp",
+          "width": 480,
+          "bytes": 9646
+        },
+        {
+          "src": "/media/previews/12_bao_cao_thue_htkk-thumb-b0db801d1c-960.webp",
+          "width": 960,
+          "bytes": 24144
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/13_cong_dich_vu_cong-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 36066,
+      "originalSha256": "29c207f353d0adc161f3dd4f92c2f0b3daacac584271c9bb4bb9baa481c37ba6",
+      "preview480Bytes": 10622,
+      "preview960Bytes": 29822,
+      "preview1280Bytes": 36066,
+      "variants": [
+        {
+          "src": "/media/previews/13_cong_dich_vu_cong-thumb-5a705f40f2-480.webp",
+          "width": 480,
+          "bytes": 10622
+        },
+        {
+          "src": "/media/previews/13_cong_dich_vu_cong-thumb-5a705f40f2-960.webp",
+          "width": 960,
+          "bytes": 29822
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/14_kiem_soat_cong_no_vat_tu-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 44202,
+      "originalSha256": "4f2f2fa47f6dccefb430dfe0206c5a4f4f7afba31900ee3ccd366a88628746bf",
+      "preview480Bytes": 13414,
+      "preview960Bytes": 34174,
+      "preview1280Bytes": 44202,
+      "variants": [
+        {
+          "src": "/media/previews/14_kiem_soat_cong_no_vat_tu-thumb-1a0509d2f2-480.webp",
+          "width": 480,
+          "bytes": 13414
+        },
+        {
+          "src": "/media/previews/14_kiem_soat_cong_no_vat_tu-thumb-1a0509d2f2-960.webp",
+          "width": 960,
+          "bytes": 34174
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/15_bang_dieu_hanh_khach_hang-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 25342,
+      "originalSha256": "313afc05e507d854c57a0fb742d9788eaa047263d05860378e1fab0379481779",
+      "preview480Bytes": 8322,
+      "preview960Bytes": 20370,
+      "preview1280Bytes": 25342,
+      "variants": [
+        {
+          "src": "/media/previews/15_bang_dieu_hanh_khach_hang-thumb-1dbdbe4955-480.webp",
+          "width": 480,
+          "bytes": 8322
+        },
+        {
+          "src": "/media/previews/15_bang_dieu_hanh_khach_hang-thumb-1dbdbe4955-960.webp",
+          "width": 960,
+          "bytes": 20370
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/16_quan_tri_chu_doanh_nghiep-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 31754,
+      "originalSha256": "e3443ea641ce210be11d077f6d7fbef0cfbebc0b09da0a322f6df9dd8f6e4b30",
+      "preview480Bytes": 8814,
+      "preview960Bytes": 23740,
+      "preview1280Bytes": 31754,
+      "variants": [
+        {
+          "src": "/media/previews/16_quan_tri_chu_doanh_nghiep-thumb-af103000f2-480.webp",
+          "width": 480,
+          "bytes": 8814
+        },
+        {
+          "src": "/media/previews/16_quan_tri_chu_doanh_nghiep-thumb-af103000f2-960.webp",
+          "width": 960,
+          "bytes": 23740
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/17_tro_ly_ai_f1-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 60424,
+      "originalSha256": "bb9c4edf642b7cb074826fa6381b1499e79065f3b5b34aff577360a285da7b34",
+      "preview480Bytes": 14984,
+      "preview960Bytes": 44890,
+      "preview1280Bytes": 60424,
+      "variants": [
+        {
+          "src": "/media/previews/17_tro_ly_ai_f1-thumb-31249149b9-480.webp",
+          "width": 480,
+          "bytes": 14984
+        },
+        {
+          "src": "/media/previews/17_tro_ly_ai_f1-thumb-31249149b9-960.webp",
+          "width": 960,
+          "bytes": 44890
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/18_cac_buoc_ai_12_buoc-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 56876,
+      "originalSha256": "ab8e52a8322b8a8e9ee2552657ef4483921c99e714720b6bbf6382e599024f8c",
+      "preview480Bytes": 15118,
+      "preview960Bytes": 42950,
+      "preview1280Bytes": 56876,
+      "variants": [
+        {
+          "src": "/media/previews/18_cac_buoc_ai_12_buoc-thumb-29556b747c-480.webp",
+          "width": 480,
+          "bytes": 15118
+        },
+        {
+          "src": "/media/previews/18_cac_buoc_ai_12_buoc-thumb-29556b747c-960.webp",
+          "width": 960,
+          "bytes": 42950
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/19_ai_auto_dieu_phoi-thumb.webp",
+      "width": 1200,
+      "height": 581,
+      "originalBytes": 53322,
+      "originalSha256": "5f76bd29f8e7c82858ab6dd2ae5361e304b80da4d3eb5e21daf4450991bf3a08",
+      "preview480Bytes": 14644,
+      "preview960Bytes": 41456,
+      "preview1280Bytes": 53322,
+      "variants": [
+        {
+          "src": "/media/previews/19_ai_auto_dieu_phoi-thumb-d343cebe82-480.webp",
+          "width": 480,
+          "bytes": 14644
+        },
+        {
+          "src": "/media/previews/19_ai_auto_dieu_phoi-thumb-d343cebe82-960.webp",
+          "width": 960,
+          "bytes": 41456
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/20_quan_ly_cong_viec-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 83502,
+      "originalSha256": "c819eb2b86cbbf12f75689ceee8b6471d56c8e6fe1f08d5a133533cd0cedebd8",
+      "preview480Bytes": 23106,
+      "preview960Bytes": 61990,
+      "preview1280Bytes": 83502,
+      "variants": [
+        {
+          "src": "/media/previews/20_quan_ly_cong_viec-thumb-39446c9e0a-480.webp",
+          "width": 480,
+          "bytes": 23106
+        },
+        {
+          "src": "/media/previews/20_quan_ly_cong_viec-thumb-39446c9e0a-960.webp",
+          "width": 960,
+          "bytes": 61990
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/21_lich_cong_viec-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 75018,
+      "originalSha256": "98ae1215db4298dd94bfe3397b0b0802d38b39876e585e5cb34bda141c7833ea",
+      "preview480Bytes": 20814,
+      "preview960Bytes": 57944,
+      "preview1280Bytes": 75018,
+      "variants": [
+        {
+          "src": "/media/previews/21_lich_cong_viec-thumb-a8210aabe9-480.webp",
+          "width": 480,
+          "bytes": 20814
+        },
+        {
+          "src": "/media/previews/21_lich_cong_viec-thumb-a8210aabe9-960.webp",
+          "width": 960,
+          "bytes": 57944
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/22_cap_nhat_phan_mem-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 36518,
+      "originalSha256": "26c2bf0e93b85bab4fcccc09ecbbd1ffff9ed54df0e41ea456c4615e33867564",
+      "preview480Bytes": 9406,
+      "preview960Bytes": 27102,
+      "preview1280Bytes": 36518,
+      "variants": [
+        {
+          "src": "/media/previews/22_cap_nhat_phan_mem-thumb-c398f4b775-480.webp",
+          "width": 480,
+          "bytes": 9406
+        },
+        {
+          "src": "/media/previews/22_cap_nhat_phan_mem-thumb-c398f4b775-960.webp",
+          "width": 960,
+          "bytes": 27102
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/23_kich_hoat_ai-thumb.webp",
+      "width": 1200,
+      "height": 581,
+      "originalBytes": 66890,
+      "originalSha256": "2f9bd41b7556fb6e102bc704efc0d1d69cb9548077685360e196c63dd72faf81",
+      "preview480Bytes": 18734,
+      "preview960Bytes": 52384,
+      "preview1280Bytes": 66890,
+      "variants": [
+        {
+          "src": "/media/previews/23_kich_hoat_ai-thumb-3fa716949a-480.webp",
+          "width": 480,
+          "bytes": 18734
+        },
+        {
+          "src": "/media/previews/23_kich_hoat_ai-thumb-3fa716949a-960.webp",
+          "width": 960,
+          "bytes": 52384
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/24_nhap_bang_ke_excel-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 28540,
+      "originalSha256": "0c339e8dd7973c5e7826ba373a5874ff963e2e799065ff7b6722645f27e7aa20",
+      "preview480Bytes": 8476,
+      "preview960Bytes": 21924,
+      "preview1280Bytes": 28540,
+      "variants": [
+        {
+          "src": "/media/previews/24_nhap_bang_ke_excel-thumb-a629362cd2-480.webp",
+          "width": 480,
+          "bytes": 8476
+        },
+        {
+          "src": "/media/previews/24_nhap_bang_ke_excel-thumb-a629362cd2-960.webp",
+          "width": 960,
+          "bytes": 21924
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/25_hai_quan_to_khai-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 35770,
+      "originalSha256": "fed095f2c2323ed891bff0a5c05b24b866358791fda1571860cfc345ce41eb4f",
+      "preview480Bytes": 10988,
+      "preview960Bytes": 28528,
+      "preview1280Bytes": 35770,
+      "variants": [
+        {
+          "src": "/media/previews/25_hai_quan_to_khai-thumb-9c647ae40b-480.webp",
+          "width": 480,
+          "bytes": 10988
+        },
+        {
+          "src": "/media/previews/25_hai_quan_to_khai-thumb-9c647ae40b-960.webp",
+          "width": 960,
+          "bytes": 28528
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/26_bang_luong_ai-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 28526,
+      "originalSha256": "dcf8ca4f78aae6321846eb26a736929763e227bf430c0f5cc7ea9ef00f01d7a3",
+      "preview480Bytes": 8864,
+      "preview960Bytes": 22094,
+      "preview1280Bytes": 28526,
+      "variants": [
+        {
+          "src": "/media/previews/26_bang_luong_ai-thumb-7411be0d5c-480.webp",
+          "width": 480,
+          "bytes": 8864
+        },
+        {
+          "src": "/media/previews/26_bang_luong_ai-thumb-7411be0d5c-960.webp",
+          "width": 960,
+          "bytes": 22094
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/27_ho_so_ky_so_nop_dvc-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 40616,
+      "originalSha256": "d65b5aeda472bd0f4dc10fed3a1095382778cba003ae4f0afffff2de2ba8476c",
+      "preview480Bytes": 11794,
+      "preview960Bytes": 30842,
+      "preview1280Bytes": 40616,
+      "variants": [
+        {
+          "src": "/media/previews/27_ho_so_ky_so_nop_dvc-thumb-18f0ebc924-480.webp",
+          "width": 480,
+          "bytes": 11794
+        },
+        {
+          "src": "/media/previews/27_ho_so_ky_so_nop_dvc-thumb-18f0ebc924-960.webp",
+          "width": 960,
+          "bytes": 30842
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/28_ho_so_kem_chung_tu-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 28822,
+      "originalSha256": "6b23528175c35add6e77f5f57286f8ae6bf45f6291eb96e8a0b490788bbc672f",
+      "preview480Bytes": 9102,
+      "preview960Bytes": 22748,
+      "preview1280Bytes": 28822,
+      "variants": [
+        {
+          "src": "/media/previews/28_ho_so_kem_chung_tu-thumb-bebe0d03c5-480.webp",
+          "width": 480,
+          "bytes": 9102
+        },
+        {
+          "src": "/media/previews/28_ho_so_kem_chung_tu-thumb-bebe0d03c5-960.webp",
+          "width": 960,
+          "bytes": 22748
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/29_cong_khach-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 25828,
+      "originalSha256": "eaf010cbbf88a5b01e2a43d9de3cad640e84417642d041747b8fe5b5320278df",
+      "preview480Bytes": 7014,
+      "preview960Bytes": 20218,
+      "preview1280Bytes": 25828,
+      "variants": [
+        {
+          "src": "/media/previews/29_cong_khach-thumb-42a40282e6-480.webp",
+          "width": 480,
+          "bytes": 7014
+        },
+        {
+          "src": "/media/previews/29_cong_khach-thumb-42a40282e6-960.webp",
+          "width": 960,
+          "bytes": 20218
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/30_mua_hang_khong_hoa_don-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 51256,
+      "originalSha256": "d4245f832b59a736d4e0b77609b49e3aab6ca6e6ade5ba8bd5b79676c57d0a3b",
+      "preview480Bytes": 13936,
+      "preview960Bytes": 39004,
+      "preview1280Bytes": 51256,
+      "variants": [
+        {
+          "src": "/media/previews/30_mua_hang_khong_hoa_don-thumb-29765efcad-480.webp",
+          "width": 480,
+          "bytes": 13936
+        },
+        {
+          "src": "/media/previews/30_mua_hang_khong_hoa_don-thumb-29765efcad-960.webp",
+          "width": 960,
+          "bytes": 39004
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/31_cuoi_nam-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 40138,
+      "originalSha256": "5210b0176db8224c1f591ee3ed225afd7ffbd7680c152dc2a31cd53b7281b84d",
+      "preview480Bytes": 10392,
+      "preview960Bytes": 30094,
+      "preview1280Bytes": 40138,
+      "variants": [
+        {
+          "src": "/media/previews/31_cuoi_nam-thumb-253a6c8015-480.webp",
+          "width": 480,
+          "bytes": 10392
+        },
+        {
+          "src": "/media/previews/31_cuoi_nam-thumb-253a6c8015-960.webp",
+          "width": 960,
+          "bytes": 30094
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/32_quy_tac_hach_toan_hddt-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 33330,
+      "originalSha256": "b6af774523bfc2062c76d991882adb89927ca93d9038179e33e6d4e38050e153",
+      "preview480Bytes": 9420,
+      "preview960Bytes": 26874,
+      "preview1280Bytes": 33330,
+      "variants": [
+        {
+          "src": "/media/previews/32_quy_tac_hach_toan_hddt-thumb-67d5d48a90-480.webp",
+          "width": 480,
+          "bytes": 9420
+        },
+        {
+          "src": "/media/previews/32_quy_tac_hach_toan_hddt-thumb-67d5d48a90-960.webp",
+          "width": 960,
+          "bytes": 26874
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/33_quy_tac_so_phu-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 56036,
+      "originalSha256": "653d1282541fe519f7b6aba024f8a6b571d343e0adac79e2fd0cd108bb6bad10",
+      "preview480Bytes": 16224,
+      "preview960Bytes": 44240,
+      "preview1280Bytes": 56036,
+      "variants": [
+        {
+          "src": "/media/previews/33_quy_tac_so_phu-thumb-ccc0ec9f92-480.webp",
+          "width": 480,
+          "bytes": 16224
+        },
+        {
+          "src": "/media/previews/33_quy_tac_so_phu-thumb-ccc0ec9f92-960.webp",
+          "width": 960,
+          "bytes": 44240
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/34_quy_tac_chi_phi-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 41764,
+      "originalSha256": "22b8040e94e0f305b698383d01d384744d7406e54697c5650d50f2208a391f51",
+      "preview480Bytes": 11634,
+      "preview960Bytes": 30158,
+      "preview1280Bytes": 41764,
+      "variants": [
+        {
+          "src": "/media/previews/34_quy_tac_chi_phi-thumb-96db875c55-480.webp",
+          "width": 480,
+          "bytes": 11634
+        },
+        {
+          "src": "/media/previews/34_quy_tac_chi_phi-thumb-96db875c55-960.webp",
+          "width": 960,
+          "bytes": 30158
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/35_quy_tac_man_hinh_nhap-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 85526,
+      "originalSha256": "6b344699d6184f61d2d7cb58b5616d7626ed6dacb0bb9f76088e55f46989ef0b",
+      "preview480Bytes": 22064,
+      "preview960Bytes": 65600,
+      "preview1280Bytes": 85526,
+      "variants": [
+        {
+          "src": "/media/previews/35_quy_tac_man_hinh_nhap-thumb-8c17be0c5b-480.webp",
+          "width": 480,
+          "bytes": 22064
+        },
+        {
+          "src": "/media/previews/35_quy_tac_man_hinh_nhap-thumb-8c17be0c5b-960.webp",
+          "width": 960,
+          "bytes": 65600
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/36_dang_ky_loai_hinh_dn-thumb.webp",
+      "width": 1200,
+      "height": 581,
+      "originalBytes": 71566,
+      "originalSha256": "f9796744f6b6422f786768c8b14013e6f03c58198d258b9ae0fa9f8452aca040",
+      "preview480Bytes": 19848,
+      "preview960Bytes": 56476,
+      "preview1280Bytes": 71566,
+      "variants": [
+        {
+          "src": "/media/previews/36_dang_ky_loai_hinh_dn-thumb-4c6ded8a82-480.webp",
+          "width": 480,
+          "bytes": 19848
+        },
+        {
+          "src": "/media/previews/36_dang_ky_loai_hinh_dn-thumb-4c6ded8a82-960.webp",
+          "width": 960,
+          "bytes": 56476
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/37_gt_phuong_an_thang-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 99436,
+      "originalSha256": "bc66a97e0d1e019e97637189dd6d78d565d3a3facd7f99b81734b3f1495a43d9",
+      "preview480Bytes": 27902,
+      "preview960Bytes": 76884,
+      "preview1280Bytes": 99436,
+      "variants": [
+        {
+          "src": "/media/previews/37_gt_phuong_an_thang-thumb-7748278a8e-480.webp",
+          "width": 480,
+          "bytes": 27902
+        },
+        {
+          "src": "/media/previews/37_gt_phuong_an_thang-thumb-7748278a8e-960.webp",
+          "width": 960,
+          "bytes": 76884
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/38_gt_trinh_tu_7_buoc-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 31774,
+      "originalSha256": "1aef1333bc54e22bca86fc2218f1eb3b38b2d81b708c5b362d789e4619353c9c",
+      "preview480Bytes": 8896,
+      "preview960Bytes": 24760,
+      "preview1280Bytes": 31774,
+      "variants": [
+        {
+          "src": "/media/previews/38_gt_trinh_tu_7_buoc-thumb-fcb82e8f26-480.webp",
+          "width": 480,
+          "bytes": 8896
+        },
+        {
+          "src": "/media/previews/38_gt_trinh_tu_7_buoc-thumb-fcb82e8f26-960.webp",
+          "width": 960,
+          "bytes": 24760
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/39_gt_phan_bo_doi_tuong-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 52788,
+      "originalSha256": "6d928ffbda10fd039390fa05bc1e9c6730915e293843e3f644b4b069818992f7",
+      "preview480Bytes": 13874,
+      "preview960Bytes": 39586,
+      "preview1280Bytes": 52788,
+      "variants": [
+        {
+          "src": "/media/previews/39_gt_phan_bo_doi_tuong-thumb-136968378d-480.webp",
+          "width": 480,
+          "bytes": 13874
+        },
+        {
+          "src": "/media/previews/39_gt_phan_bo_doi_tuong-thumb-136968378d-960.webp",
+          "width": 960,
+          "bytes": 39586
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/40_gt_dieu_chinh_632-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 33918,
+      "originalSha256": "2083d95ed3ae5a9ea4406d6582d0048679177452438981788618d9daa79c32e6",
+      "preview480Bytes": 9276,
+      "preview960Bytes": 25744,
+      "preview1280Bytes": 33918,
+      "variants": [
+        {
+          "src": "/media/previews/40_gt_dieu_chinh_632-thumb-4aaa219725-480.webp",
+          "width": 480,
+          "bytes": 9276
+        },
+        {
+          "src": "/media/previews/40_gt_dieu_chinh_632-thumb-4aaa219725-960.webp",
+          "width": 960,
+          "bytes": 25744
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/41_gt_can_doi_ai-thumb.webp",
+      "width": 1200,
+      "height": 581,
+      "originalBytes": 50050,
+      "originalSha256": "24e4f5a2411b44eaab288196594246549cc5a493203c7763a51cc6953dccc75a",
+      "preview480Bytes": 14662,
+      "preview960Bytes": 38842,
+      "preview1280Bytes": 50050,
+      "variants": [
+        {
+          "src": "/media/previews/41_gt_can_doi_ai-thumb-34ee97361b-480.webp",
+          "width": 480,
+          "bytes": 14662
+        },
+        {
+          "src": "/media/previews/41_gt_can_doi_ai-thumb-34ee97361b-960.webp",
+          "width": 960,
+          "bytes": 38842
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/42_gt_tham_so-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 35428,
+      "originalSha256": "defdee41919eb2962e64bf6db8109384c6ff1b04de344365a1d319f3e62fccd0",
+      "preview480Bytes": 9420,
+      "preview960Bytes": 27150,
+      "preview1280Bytes": 35428,
+      "variants": [
+        {
+          "src": "/media/previews/42_gt_tham_so-thumb-f8206248c3-480.webp",
+          "width": 480,
+          "bytes": 9420
+        },
+        {
+          "src": "/media/previews/42_gt_tham_so-thumb-f8206248c3-960.webp",
+          "width": 960,
+          "bytes": 27150
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/43_gt_dinh_muc_tu_dong-thumb.webp",
+      "width": 1200,
+      "height": 618,
+      "originalBytes": 42070,
+      "originalSha256": "16f6b50f43ec03de36ca8b278ab42947681c48789df94f96ece9904d8e3e4ec8",
+      "preview480Bytes": 12348,
+      "preview960Bytes": 32888,
+      "preview1280Bytes": 42070,
+      "variants": [
+        {
+          "src": "/media/previews/43_gt_dinh_muc_tu_dong-thumb-45b0f3426f-480.webp",
+          "width": 480,
+          "bytes": 12348
+        },
+        {
+          "src": "/media/previews/43_gt_dinh_muc_tu_dong-thumb-45b0f3426f-960.webp",
+          "width": 960,
+          "bytes": 32888
+        }
+      ]
+    },
+    {
+      "source": "/huong-dan/unesco-xii-real/44_gt_kiem_tra_dinh_muc-thumb.webp",
+      "width": 1200,
+      "height": 581,
+      "originalBytes": 57554,
+      "originalSha256": "1e41f8cce641115eaa95cc8c5959ca6f880a37fa15854bc80908de67e33f591b",
+      "preview480Bytes": 16632,
+      "preview960Bytes": 44952,
+      "preview1280Bytes": 57554,
+      "variants": [
+        {
+          "src": "/media/previews/44_gt_kiem_tra_dinh_muc-thumb-296ec3f3e4-480.webp",
+          "width": 480,
+          "bytes": 16632
+        },
+        {
+          "src": "/media/previews/44_gt_kiem_tra_dinh_muc-thumb-296ec3f3e4-960.webp",
+          "width": 960,
+          "bytes": 44952
+        }
+      ]
+    },
+    {
+      "source": "/san-pham/unesco-security/assets/video-poster.jpg",
+      "width": 1920,
+      "height": 1080,
+      "originalBytes": 318277,
+      "originalSha256": "c0526e565dded87db3121e3eab70e5d67241aadf451fce5509f0b839a84c6695",
+      "preview480Bytes": 19806,
+      "preview960Bytes": 52848,
+      "preview1280Bytes": 77074,
+      "variants": [
+        {
+          "src": "/media/previews/video-poster-89cfd210b8-480.webp",
+          "width": 480,
+          "bytes": 19806
+        },
+        {
+          "src": "/media/previews/video-poster-89cfd210b8-960.webp",
+          "width": 960,
+          "bytes": 52848
+        },
+        {
+          "src": "/media/previews/video-poster-89cfd210b8-1280.webp",
+          "width": 1280,
+          "bytes": 77074
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/ai-bang-luong.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 82172,
+      "originalSha256": "22d1092dba45e74015fce5ca5114207b7645b2630a4ff3ef882c91daa5ac1298",
+      "preview480Bytes": 19474,
+      "preview960Bytes": 56456,
+      "preview1280Bytes": 82172,
+      "variants": [
+        {
+          "src": "/media/previews/ai-bang-luong-e23029fdd4-480.webp",
+          "width": 480,
+          "bytes": 19474
+        },
+        {
+          "src": "/media/previews/ai-bang-luong-e23029fdd4-960.webp",
+          "width": 960,
+          "bytes": 56456
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/ai-bao-cao-nhat-ky.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 153768,
+      "originalSha256": "68a8590f0ea4b2e2f99d0d4f70f120adcafd9148d742182c8e98579d699dee3b",
+      "preview480Bytes": 35236,
+      "preview960Bytes": 105526,
+      "preview1280Bytes": 153768,
+      "variants": [
+        {
+          "src": "/media/previews/ai-bao-cao-nhat-ky-39cc09b1a3-480.webp",
+          "width": 480,
+          "bytes": 35236
+        },
+        {
+          "src": "/media/previews/ai-bao-cao-nhat-ky-39cc09b1a3-960.webp",
+          "width": 960,
+          "bytes": 105526
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/ai-cong-dich-vu-cong.webp",
+      "width": 1448,
+      "height": 1086,
+      "originalBytes": 154294,
+      "originalSha256": "8e88d9fe7560e47dcf3b54cb85273015b9bae9b5b44edac508ea10079600e19b",
+      "preview480Bytes": 41834,
+      "preview960Bytes": 124254,
+      "preview1280Bytes": 154294,
+      "variants": [
+        {
+          "src": "/media/previews/ai-cong-dich-vu-cong-40ebfd9bce-480.webp",
+          "width": 480,
+          "bytes": 41834
+        },
+        {
+          "src": "/media/previews/ai-cong-dich-vu-cong-40ebfd9bce-960.webp",
+          "width": 960,
+          "bytes": 124254
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/ai-danh-sach-hoa-don.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 147966,
+      "originalSha256": "754e2a71b471cc04cfeb602d39c1256babf0d6a1ecb99aa9d611ea97fafecf0a",
+      "preview480Bytes": 35744,
+      "preview960Bytes": 101076,
+      "preview1280Bytes": 147966,
+      "variants": [
+        {
+          "src": "/media/previews/ai-danh-sach-hoa-don-87d53b8dce-480.webp",
+          "width": 480,
+          "bytes": 35744
+        },
+        {
+          "src": "/media/previews/ai-danh-sach-hoa-don-87d53b8dce-960.webp",
+          "width": 960,
+          "bytes": 101076
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/ai-ket-chuyen-cuoi-ky.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 83332,
+      "originalSha256": "f6d8180fd6634587325d23b2332befcaac1d59e1126de52867aa3f450c9c961a",
+      "preview480Bytes": 19920,
+      "preview960Bytes": 55994,
+      "preview1280Bytes": 83332,
+      "variants": [
+        {
+          "src": "/media/previews/ai-ket-chuyen-cuoi-ky-e2e52527d6-480.webp",
+          "width": 480,
+          "bytes": 19920
+        },
+        {
+          "src": "/media/previews/ai-ket-chuyen-cuoi-ky-e2e52527d6-960.webp",
+          "width": 960,
+          "bytes": 55994
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/ai-so-phu-ngan-hang.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 146044,
+      "originalSha256": "7ef817d99cc5dc4a7021c20a6afafdde9635fc7345669e66cb687be7a66b703a",
+      "preview480Bytes": 35440,
+      "preview960Bytes": 102004,
+      "preview1280Bytes": 146044,
+      "variants": [
+        {
+          "src": "/media/previews/ai-so-phu-ngan-hang-62886cdded-480.webp",
+          "width": 480,
+          "bytes": 35440
+        },
+        {
+          "src": "/media/previews/ai-so-phu-ngan-hang-62886cdded-960.webp",
+          "width": 960,
+          "bytes": 102004
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/ai-to-khai-hai-quan.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 90568,
+      "originalSha256": "df5dc700b0ea6fc66d36c843a6b967dbaa35f7eaf21fa24603323b08ac5bfbd3",
+      "preview480Bytes": 22914,
+      "preview960Bytes": 63578,
+      "preview1280Bytes": 90568,
+      "variants": [
+        {
+          "src": "/media/previews/ai-to-khai-hai-quan-66937092c4-480.webp",
+          "width": 480,
+          "bytes": 22914
+        },
+        {
+          "src": "/media/previews/ai-to-khai-hai-quan-66937092c4-960.webp",
+          "width": 960,
+          "bytes": 63578
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/ai-tu-dong-xu-ly.webp",
+      "width": 1600,
+      "height": 841,
+      "originalBytes": 170506,
+      "originalSha256": "a49733662d48151576714b1087a156cc1b8249a9ab2b079fd3eb919fc0a43ec6",
+      "preview480Bytes": 38320,
+      "preview960Bytes": 112468,
+      "preview1280Bytes": 170506,
+      "variants": [
+        {
+          "src": "/media/previews/ai-tu-dong-xu-ly-a8308ae03d-480.webp",
+          "width": 480,
+          "bytes": 38320
+        },
+        {
+          "src": "/media/previews/ai-tu-dong-xu-ly-a8308ae03d-960.webp",
+          "width": 960,
+          "bytes": 112468
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/bc-so-ke-toan.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 115694,
+      "originalSha256": "93c7db38d4a9a7d9e8f1398ab7763b260a46483c66f6565834d692ddd8864d28",
+      "preview480Bytes": 27756,
+      "preview960Bytes": 78370,
+      "preview1280Bytes": 115694,
+      "variants": [
+        {
+          "src": "/media/previews/bc-so-ke-toan-c2723cd260-480.webp",
+          "width": 480,
+          "bytes": 27756
+        },
+        {
+          "src": "/media/previews/bc-so-ke-toan-c2723cd260-960.webp",
+          "width": 960,
+          "bytes": 78370
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/bc-thue-gtgt.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 115482,
+      "originalSha256": "3217f720b6fb7487baa01ce9eefbd96e441c0b8bb8f011621a9561c447c98649",
+      "preview480Bytes": 27240,
+      "preview960Bytes": 78408,
+      "preview1280Bytes": 115482,
+      "variants": [
+        {
+          "src": "/media/previews/bc-thue-gtgt-c95ae49d17-480.webp",
+          "width": 480,
+          "bytes": 27240
+        },
+        {
+          "src": "/media/previews/bc-thue-gtgt-c95ae49d17-960.webp",
+          "width": 960,
+          "bytes": 78408
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/gt-dieu-chinh-san-luong.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 169780,
+      "originalSha256": "0e81d3f29d992a93b0223bad1fdcee1c51841ac8382518241d90431768577e73",
+      "preview480Bytes": 39740,
+      "preview960Bytes": 114092,
+      "preview1280Bytes": 169780,
+      "variants": [
+        {
+          "src": "/media/previews/gt-dieu-chinh-san-luong-195f650c2e-480.webp",
+          "width": 480,
+          "bytes": 39740
+        },
+        {
+          "src": "/media/previews/gt-dieu-chinh-san-luong-195f650c2e-960.webp",
+          "width": 960,
+          "bytes": 114092
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/gt-dinh-muc-tu-dong.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 98960,
+      "originalSha256": "b3eefb4d56618355b025a2957ea1d7747579554c37f3cbf4c9ab97bb0e74e9c3",
+      "preview480Bytes": 25796,
+      "preview960Bytes": 70414,
+      "preview1280Bytes": 98960,
+      "variants": [
+        {
+          "src": "/media/previews/gt-dinh-muc-tu-dong-bb33af7927-480.webp",
+          "width": 480,
+          "bytes": 25796
+        },
+        {
+          "src": "/media/previews/gt-dinh-muc-tu-dong-bb33af7927-960.webp",
+          "width": 960,
+          "bytes": 70414
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/gt-ket-chuyen-can-doi-ai.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 199146,
+      "originalSha256": "e63259719540bcafb5af82599ad68495d26ccd638e1ee9f9f411c9b23f3b7600",
+      "preview480Bytes": 45470,
+      "preview960Bytes": 136158,
+      "preview1280Bytes": 199146,
+      "variants": [
+        {
+          "src": "/media/previews/gt-ket-chuyen-can-doi-ai-89f6b4cbd7-480.webp",
+          "width": 480,
+          "bytes": 45470
+        },
+        {
+          "src": "/media/previews/gt-ket-chuyen-can-doi-ai-89f6b4cbd7-960.webp",
+          "width": 960,
+          "bytes": 136158
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/gt-nvl-thieu.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 131444,
+      "originalSha256": "aa1c69e079c6d5a73be2014f496a03ea5598389f53f6baec8fe1689f9a3428ec",
+      "preview480Bytes": 31496,
+      "preview960Bytes": 89514,
+      "preview1280Bytes": 131444,
+      "variants": [
+        {
+          "src": "/media/previews/gt-nvl-thieu-8b8dc82202-480.webp",
+          "width": 480,
+          "bytes": 31496
+        },
+        {
+          "src": "/media/previews/gt-nvl-thieu-8b8dc82202-960.webp",
+          "width": 960,
+          "bytes": 89514
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/gt-theo-doi-tuong.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 129980,
+      "originalSha256": "80fa20ca2cdd34b1da84b6c49a7265d739a3521da6dfd17a42420fa3b528a935",
+      "preview480Bytes": 29686,
+      "preview960Bytes": 88858,
+      "preview1280Bytes": 129980,
+      "variants": [
+        {
+          "src": "/media/previews/gt-theo-doi-tuong-fb57d75eb8-480.webp",
+          "width": 480,
+          "bytes": 29686
+        },
+        {
+          "src": "/media/previews/gt-theo-doi-tuong-fb57d75eb8-960.webp",
+          "width": 960,
+          "bytes": 88858
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/gt-trinh-tu-7-buoc.webp",
+      "width": 1180,
+      "height": 1000,
+      "originalBytes": 125846,
+      "originalSha256": "8f4ebb705a13f3b59151d11c686ba8b2672244a32fe1dbea8d48490fedbc958d",
+      "preview480Bytes": 44898,
+      "preview960Bytes": 113550,
+      "preview1280Bytes": 125846,
+      "variants": [
+        {
+          "src": "/media/previews/gt-trinh-tu-7-buoc-a3947e2783-480.webp",
+          "width": 480,
+          "bytes": 44898
+        },
+        {
+          "src": "/media/previews/gt-trinh-tu-7-buoc-a3947e2783-960.webp",
+          "width": 960,
+          "bytes": 113550
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/hd-ket-qua-tai.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 81840,
+      "originalSha256": "15b0deaba0ff9d7ccac1d89aa7404e03afe7f537915429ada14c3f19223b2c13",
+      "preview480Bytes": 20042,
+      "preview960Bytes": 53340,
+      "preview1280Bytes": 74682,
+      "variants": [
+        {
+          "src": "/media/previews/hd-ket-qua-tai-a2b1b0c163-480.webp",
+          "width": 480,
+          "bytes": 20042
+        },
+        {
+          "src": "/media/previews/hd-ket-qua-tai-a2b1b0c163-960.webp",
+          "width": 960,
+          "bytes": 53340
+        },
+        {
+          "src": "/media/previews/hd-ket-qua-tai-a2b1b0c163-1280.webp",
+          "width": 1280,
+          "bytes": 74682
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/hd-tai-hang-loat.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 89778,
+      "originalSha256": "3c0ac48240bddd027e6dc34999b458e335309389cb6d11ab4f583a2f0281042d",
+      "preview480Bytes": 22794,
+      "preview960Bytes": 61236,
+      "preview1280Bytes": 89778,
+      "variants": [
+        {
+          "src": "/media/previews/hd-tai-hang-loat-1427c8687f-480.webp",
+          "width": 480,
+          "bytes": 22794
+        },
+        {
+          "src": "/media/previews/hd-tai-hang-loat-1427c8687f-960.webp",
+          "width": 960,
+          "bytes": 61236
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/hd-tong-hop-ban-le.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 83316,
+      "originalSha256": "d97bf8950916cb4c056245ba2c1ba06ab89128dddd009e49e1538c203af4da53",
+      "preview480Bytes": 20160,
+      "preview960Bytes": 54626,
+      "preview1280Bytes": 83316,
+      "variants": [
+        {
+          "src": "/media/previews/hd-tong-hop-ban-le-ca7f582456-480.webp",
+          "width": 480,
+          "bytes": 20160
+        },
+        {
+          "src": "/media/previews/hd-tong-hop-ban-le-ca7f582456-960.webp",
+          "width": 960,
+          "bytes": 54626
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/man-hinh-chinh-unesco-ai.webp",
+      "width": 1536,
+      "height": 1024,
+      "originalBytes": 240018,
+      "originalSha256": "03826c984a11f7368c0bbc84c6b132173f938e4e82899a0a4ecedcf38554e84c",
+      "preview480Bytes": 53054,
+      "preview960Bytes": 146184,
+      "preview1280Bytes": 209296,
+      "variants": [
+        {
+          "src": "/media/previews/man-hinh-chinh-unesco-ai-423d495071-480.webp",
+          "width": 480,
+          "bytes": 53054
+        },
+        {
+          "src": "/media/previews/man-hinh-chinh-unesco-ai-423d495071-960.webp",
+          "width": 960,
+          "bytes": 146184
+        },
+        {
+          "src": "/media/previews/man-hinh-chinh-unesco-ai-423d495071-1280.webp",
+          "width": 1280,
+          "bytes": 209296
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/ns-bang-dieu-hanh.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 166956,
+      "originalSha256": "3a37bf7f177399e94d56caeb772bb9f3647128554585b81517c2b648af9b2d63",
+      "preview480Bytes": 39896,
+      "preview960Bytes": 112510,
+      "preview1280Bytes": 166956,
+      "variants": [
+        {
+          "src": "/media/previews/ns-bang-dieu-hanh-78bb87cf9e-480.webp",
+          "width": 480,
+          "bytes": 39896
+        },
+        {
+          "src": "/media/previews/ns-bang-dieu-hanh-78bb87cf9e-960.webp",
+          "width": 960,
+          "bytes": 112510
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/ns-bang-luong-bh.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 138366,
+      "originalSha256": "2d5889a9855a2c334a5311dcbe86cafd51d08f29213dde56679c4597b2089ee2",
+      "preview480Bytes": 34262,
+      "preview960Bytes": 96078,
+      "preview1280Bytes": 138366,
+      "variants": [
+        {
+          "src": "/media/previews/ns-bang-luong-bh-4296782e14-480.webp",
+          "width": 480,
+          "bytes": 34262
+        },
+        {
+          "src": "/media/previews/ns-bang-luong-bh-4296782e14-960.webp",
+          "width": 960,
+          "bytes": 96078
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/ns-dang-ky-bhxh.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 126938,
+      "originalSha256": "373bd33933199c89a2fe172a4f6ef785a6c798e7e3d1a7c86f8ae819b93b7b1b",
+      "preview480Bytes": 29954,
+      "preview960Bytes": 87990,
+      "preview1280Bytes": 126938,
+      "variants": [
+        {
+          "src": "/media/previews/ns-dang-ky-bhxh-b0ff956ab4-480.webp",
+          "width": 480,
+          "bytes": 29954
+        },
+        {
+          "src": "/media/previews/ns-dang-ky-bhxh-b0ff956ab4-960.webp",
+          "width": 960,
+          "bytes": 87990
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/ph-ccdc.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 91380,
+      "originalSha256": "050a5225de2ed750a7831e52cb525b4b5364885664315f2f0586cfe15549b189",
+      "preview480Bytes": 24260,
+      "preview960Bytes": 64692,
+      "preview1280Bytes": 91380,
+      "variants": [
+        {
+          "src": "/media/previews/ph-ccdc-e9217c39aa-480.webp",
+          "width": 480,
+          "bytes": 24260
+        },
+        {
+          "src": "/media/previews/ph-ccdc-e9217c39aa-960.webp",
+          "width": 960,
+          "bytes": 64692
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/ph-chi-phi.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 107972,
+      "originalSha256": "a42532f260dbd7236f209c7013aab10965606ac1d0ce826490eb38fba667eb35",
+      "preview480Bytes": 28502,
+      "preview960Bytes": 79070,
+      "preview1280Bytes": 107972,
+      "variants": [
+        {
+          "src": "/media/previews/ph-chi-phi-ff90436b7f-480.webp",
+          "width": 480,
+          "bytes": 28502
+        },
+        {
+          "src": "/media/previews/ph-chi-phi-ff90436b7f-960.webp",
+          "width": 960,
+          "bytes": 79070
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/ph-cong-no.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 86478,
+      "originalSha256": "cfb127aef025aa10cc6959c513d246504f11fe1078a8870cedef5a895960cc79",
+      "preview480Bytes": 22498,
+      "preview960Bytes": 60860,
+      "preview1280Bytes": 86478,
+      "variants": [
+        {
+          "src": "/media/previews/ph-cong-no-3b5b578bc1-480.webp",
+          "width": 480,
+          "bytes": 22498
+        },
+        {
+          "src": "/media/previews/ph-cong-no-3b5b578bc1-960.webp",
+          "width": 960,
+          "bytes": 60860
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/ph-tai-san.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 91930,
+      "originalSha256": "b57ede9fd733781e1cd0de8c929aba653424d62ad4b741c515097656acc638f6",
+      "preview480Bytes": 24636,
+      "preview960Bytes": 65702,
+      "preview1280Bytes": 91930,
+      "variants": [
+        {
+          "src": "/media/previews/ph-tai-san-49fd0682e4-480.webp",
+          "width": 480,
+          "bytes": 24636
+        },
+        {
+          "src": "/media/previews/ph-tai-san-49fd0682e4-960.webp",
+          "width": 960,
+          "bytes": 65702
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/ph-vat-tu.webp",
+      "width": 1600,
+      "height": 900,
+      "originalBytes": 95594,
+      "originalSha256": "65a3b5a9960ffbbd5e10f226957b7259f06af64f8a550d4f50ee73ff6e80efa2",
+      "preview480Bytes": 24580,
+      "preview960Bytes": 68034,
+      "preview1280Bytes": 95594,
+      "variants": [
+        {
+          "src": "/media/previews/ph-vat-tu-8ca47e1f7a-480.webp",
+          "width": 480,
+          "bytes": 24580
+        },
+        {
+          "src": "/media/previews/ph-vat-tu-8ca47e1f7a-960.webp",
+          "width": 960,
+          "bytes": 68034
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/products/unesco-xi-ai-main-thumb.webp",
+      "width": 960,
+      "height": 613,
+      "originalBytes": 97968,
+      "originalSha256": "fa17903771eddc522d2695326b6b3ddd547f4a63d30bc180010ca9ddfad44563",
+      "preview480Bytes": 51970,
+      "preview960Bytes": 97968,
+      "preview1280Bytes": 97968,
+      "variants": [
+        {
+          "src": "/media/previews/unesco-xi-ai-main-thumb-9e20b93643-480.webp",
+          "width": 480,
+          "bytes": 51970
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/products/unesco-xi-ai-main.webp",
+      "width": 1200,
+      "height": 766,
+      "originalBytes": 169508,
+      "originalSha256": "0ce17cfae81f795759458897ea64521f401bc8b7bbfcfabde207f9283f854aac",
+      "preview480Bytes": 51300,
+      "preview960Bytes": 140328,
+      "preview1280Bytes": 169508,
+      "variants": [
+        {
+          "src": "/media/previews/unesco-xi-ai-main-d061104885-480.webp",
+          "width": 480,
+          "bytes": 51300
+        },
+        {
+          "src": "/media/previews/unesco-xi-ai-main-d061104885-960.webp",
+          "width": 960,
+          "bytes": 140328
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/products/unesco-xi-main-thumb.webp",
+      "width": 1200,
+      "height": 839,
+      "originalBytes": 108880,
+      "originalSha256": "015974491fd0e3fbeb2e3ebfa3fa32e67a052d9e5b6f226e025ef0c404a08abb",
+      "preview480Bytes": 35764,
+      "preview960Bytes": 84804,
+      "preview1280Bytes": 108880,
+      "variants": [
+        {
+          "src": "/media/previews/unesco-xi-main-thumb-5c9f8ffb1d-480.webp",
+          "width": 480,
+          "bytes": 35764
+        },
+        {
+          "src": "/media/previews/unesco-xi-main-thumb-5c9f8ffb1d-960.webp",
+          "width": 960,
+          "bytes": 84804
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/products/unesco-xi-main.webp",
+      "width": 1278,
+      "height": 894,
+      "originalBytes": 613778,
+      "originalSha256": "36cdfb3992c5047fbba70c042655b3e961107296e5efdd8d5587ac1acc275049",
+      "preview480Bytes": 35766,
+      "preview960Bytes": 87976,
+      "preview1280Bytes": 130906,
+      "variants": [
+        {
+          "src": "/media/previews/unesco-xi-main-ef19d9c708-480.webp",
+          "width": 480,
+          "bytes": 35766
+        },
+        {
+          "src": "/media/previews/unesco-xi-main-ef19d9c708-960.webp",
+          "width": 960,
+          "bytes": 87976
+        },
+        {
+          "src": "/media/previews/unesco-xi-main-ef19d9c708-1278.webp",
+          "width": 1278,
+          "bytes": 130906
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/products/unesco-xii-ai-main-thumb.webp",
+      "width": 960,
+      "height": 485,
+      "originalBytes": 79112,
+      "originalSha256": "6fe407b216dad6595cd7a857a29d9724f9c0df355af4c15a253a7c032deb4983",
+      "preview480Bytes": 38000,
+      "preview960Bytes": 79112,
+      "preview1280Bytes": 79112,
+      "variants": [
+        {
+          "src": "/media/previews/unesco-xii-ai-main-thumb-25d553b89a-480.webp",
+          "width": 480,
+          "bytes": 38000
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/salescrm/bao-gia.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 80132,
+      "originalSha256": "55518113e276deaadde31814b916522ad85f6bb1e0435164115caedb6b9e9735",
+      "preview480Bytes": 18922,
+      "preview960Bytes": 53912,
+      "preview1280Bytes": 80132,
+      "variants": [
+        {
+          "src": "/media/previews/bao-gia-ff37bfc106-480.webp",
+          "width": 480,
+          "bytes": 18922
+        },
+        {
+          "src": "/media/previews/bao-gia-ff37bfc106-960.webp",
+          "width": 960,
+          "bytes": 53912
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/salescrm/du-lieu-ca-nhan.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 120682,
+      "originalSha256": "00e5d3c21a70286042acef3ad26fe48a1a6943dc6452ca4b8cb5659189b58a0c",
+      "preview480Bytes": 28604,
+      "preview960Bytes": 82028,
+      "preview1280Bytes": 120682,
+      "variants": [
+        {
+          "src": "/media/previews/du-lieu-ca-nhan-920f3a6010-480.webp",
+          "width": 480,
+          "bytes": 28604
+        },
+        {
+          "src": "/media/previews/du-lieu-ca-nhan-920f3a6010-960.webp",
+          "width": 960,
+          "bytes": 82028
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/salescrm/hop-dong-qr.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 79852,
+      "originalSha256": "9bbf4e7cc577117ef7026b34f9dba9675260839586a0ce06ba4e4c7b3a525b54",
+      "preview480Bytes": 21276,
+      "preview960Bytes": 57504,
+      "preview1280Bytes": 79852,
+      "variants": [
+        {
+          "src": "/media/previews/hop-dong-qr-331eaaf59c-480.webp",
+          "width": 480,
+          "bytes": 21276
+        },
+        {
+          "src": "/media/previews/hop-dong-qr-331eaaf59c-960.webp",
+          "width": 960,
+          "bytes": 57504
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/salescrm/hop-thu.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 124446,
+      "originalSha256": "33b393782d3d4bc464eb753981e2563021600846a8c22681d32e56325a9c4ed7",
+      "preview480Bytes": 28346,
+      "preview960Bytes": 82940,
+      "preview1280Bytes": 124446,
+      "variants": [
+        {
+          "src": "/media/previews/hop-thu-7df48317f1-480.webp",
+          "width": 480,
+          "bytes": 28346
+        },
+        {
+          "src": "/media/previews/hop-thu-7df48317f1-960.webp",
+          "width": 960,
+          "bytes": 82940
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/salescrm/pipeline.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 104764,
+      "originalSha256": "16d0708d5c0a344f6a172c26d30d32c94836494d0badeec34597b27ae65b422c",
+      "preview480Bytes": 25402,
+      "preview960Bytes": 72738,
+      "preview1280Bytes": 104764,
+      "variants": [
+        {
+          "src": "/media/previews/pipeline-152161ed91-480.webp",
+          "width": 480,
+          "bytes": 25402
+        },
+        {
+          "src": "/media/previews/pipeline-152161ed91-960.webp",
+          "width": 960,
+          "bytes": 72738
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/salescrm/ticket.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 82044,
+      "originalSha256": "5fb5ce194dd336133213c5931c5eeaa7ed76d0b565e83100fa715a6abbc0ee4b",
+      "preview480Bytes": 19942,
+      "preview960Bytes": 56474,
+      "preview1280Bytes": 82044,
+      "variants": [
+        {
+          "src": "/media/previews/ticket-cc6c331c06-480.webp",
+          "width": 480,
+          "bytes": 19942
+        },
+        {
+          "src": "/media/previews/ticket-cc6c331c06-960.webp",
+          "width": 960,
+          "bytes": 56474
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/salescrm/tong-quan.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 106390,
+      "originalSha256": "376a9d6ec0eb7684a759132e904ffbb87df74d40a1cf8438a80d1227e5046e22",
+      "preview480Bytes": 28150,
+      "preview960Bytes": 76176,
+      "preview1280Bytes": 106390,
+      "variants": [
+        {
+          "src": "/media/previews/tong-quan-98baaa5bed-480.webp",
+          "width": 480,
+          "bytes": 28150
+        },
+        {
+          "src": "/media/previews/tong-quan-98baaa5bed-960.webp",
+          "width": 960,
+          "bytes": 76176
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/salescrm/tro-ly-ai.webp",
+      "width": 495,
+      "height": 1260,
+      "originalBytes": 60472,
+      "originalSha256": "6b1e6341cd519035321ac5d56f0adadc9ca317e9fc1e5e3fa60da428f2ed0412",
+      "preview480Bytes": 60472,
+      "preview960Bytes": 60472,
+      "preview1280Bytes": 60472,
+      "variants": []
+    },
+    {
+      "source": "/screenshots/unesco-hddt/giao-dien-trang.png",
+      "width": 1450,
+      "height": 940,
+      "originalBytes": 169862,
+      "originalSha256": "43e8fe95334053363b9edcce2da7236e1d5e9c4e35597209a83da1d88121aeeb",
+      "preview480Bytes": 21056,
+      "preview960Bytes": 61308,
+      "preview1280Bytes": 94702,
+      "variants": [
+        {
+          "src": "/media/previews/giao-dien-trang-09f6d8f559-480.webp",
+          "width": 480,
+          "bytes": 21056
+        },
+        {
+          "src": "/media/previews/giao-dien-trang-09f6d8f559-960.webp",
+          "width": 960,
+          "bytes": 61308
+        },
+        {
+          "src": "/media/previews/giao-dien-trang-09f6d8f559-1280.webp",
+          "width": 1280,
+          "bytes": 94702
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/unesco-sale/ban-hang-pos.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 132758,
+      "originalSha256": "b2321a91744d5df38c0c5d321c36f7ece2f98be02ffcc105810848bdae4ceb4e",
+      "preview480Bytes": 27988,
+      "preview960Bytes": 75516,
+      "preview1280Bytes": 110330,
+      "variants": [
+        {
+          "src": "/media/previews/ban-hang-pos-8b2d0845c8-480.webp",
+          "width": 480,
+          "bytes": 27988
+        },
+        {
+          "src": "/media/previews/ban-hang-pos-8b2d0845c8-960.webp",
+          "width": 960,
+          "bytes": 75516
+        },
+        {
+          "src": "/media/previews/ban-hang-pos-8b2d0845c8-1280.webp",
+          "width": 1280,
+          "bytes": 110330
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/unesco-sale/cong-no.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 116522,
+      "originalSha256": "b16cd4b3b0550c82bb30d07f426b0100a193be6c3b2d9c61f0341c63052cc457",
+      "preview480Bytes": 25066,
+      "preview960Bytes": 68308,
+      "preview1280Bytes": 95260,
+      "variants": [
+        {
+          "src": "/media/previews/cong-no-bcd9447dc4-480.webp",
+          "width": 480,
+          "bytes": 25066
+        },
+        {
+          "src": "/media/previews/cong-no-bcd9447dc4-960.webp",
+          "width": 960,
+          "bytes": 68308
+        },
+        {
+          "src": "/media/previews/cong-no-bcd9447dc4-1280.webp",
+          "width": 1280,
+          "bytes": 95260
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/unesco-sale/dien-thoai.webp",
+      "width": 1000,
+      "height": 1200,
+      "originalBytes": 68188,
+      "originalSha256": "9bcf9b9431a97dafaff6768c8af64a28af278e72b0c198cb4a1816eca995b3aa",
+      "preview480Bytes": 29624,
+      "preview960Bytes": 68188,
+      "preview1280Bytes": 68188,
+      "variants": [
+        {
+          "src": "/media/previews/dien-thoai-09579d276c-480.webp",
+          "width": 480,
+          "bytes": 29624
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/unesco-sale/hang-hoa-kho.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 113984,
+      "originalSha256": "e4c8828bd613e67a55a46a53299bda927835bee9273ed8b0ea23d67f7a049f72",
+      "preview480Bytes": 24572,
+      "preview960Bytes": 64228,
+      "preview1280Bytes": 93006,
+      "variants": [
+        {
+          "src": "/media/previews/hang-hoa-kho-ecf1999a6f-480.webp",
+          "width": 480,
+          "bytes": 24572
+        },
+        {
+          "src": "/media/previews/hang-hoa-kho-ecf1999a6f-960.webp",
+          "width": 960,
+          "bytes": 64228
+        },
+        {
+          "src": "/media/previews/hang-hoa-kho-ecf1999a6f-1280.webp",
+          "width": 1280,
+          "bytes": 93006
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/unesco-sale/nhap-du-lieu.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 101774,
+      "originalSha256": "6549f275702681b6fd1e1d16913dc12d3a6f263a83e8105df1ca3d0ed546ec5d",
+      "preview480Bytes": 21872,
+      "preview960Bytes": 58950,
+      "preview1280Bytes": 87220,
+      "variants": [
+        {
+          "src": "/media/previews/nhap-du-lieu-39bd664f6b-480.webp",
+          "width": 480,
+          "bytes": 21872
+        },
+        {
+          "src": "/media/previews/nhap-du-lieu-39bd664f6b-960.webp",
+          "width": 960,
+          "bytes": 58950
+        },
+        {
+          "src": "/media/previews/nhap-du-lieu-39bd664f6b-1280.webp",
+          "width": 1280,
+          "bytes": 87220
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/unesco-sale/so-sach.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 132130,
+      "originalSha256": "5b92428e85fbc4b43c383131cdf6819a9832d6ac7a00b03b81041dec7cac1e9a",
+      "preview480Bytes": 27228,
+      "preview960Bytes": 75182,
+      "preview1280Bytes": 109312,
+      "variants": [
+        {
+          "src": "/media/previews/so-sach-b0293230db-480.webp",
+          "width": 480,
+          "bytes": 27228
+        },
+        {
+          "src": "/media/previews/so-sach-b0293230db-960.webp",
+          "width": 960,
+          "bytes": 75182
+        },
+        {
+          "src": "/media/previews/so-sach-b0293230db-1280.webp",
+          "width": 1280,
+          "bytes": 109312
+        }
+      ]
+    },
+    {
+      "source": "/screenshots/unesco-sale/tong-quan.webp",
+      "width": 1600,
+      "height": 1000,
+      "originalBytes": 107334,
+      "originalSha256": "4999826e80eb2c17ac87ca2dc7c9dfb726969974b4a9ad40ef2cfe785f75e618",
+      "preview480Bytes": 23892,
+      "preview960Bytes": 63162,
+      "preview1280Bytes": 90148,
+      "variants": [
+        {
+          "src": "/media/previews/tong-quan-282ded110a-480.webp",
+          "width": 480,
+          "bytes": 23892
+        },
+        {
+          "src": "/media/previews/tong-quan-282ded110a-960.webp",
+          "width": 960,
+          "bytes": 63162
+        },
+        {
+          "src": "/media/previews/tong-quan-282ded110a-1280.webp",
+          "width": 1280,
+          "bytes": 90148
+        }
+      ]
+    },
+    {
+      "source": "/video/cshhl-poster.jpg",
+      "width": 1600,
+      "height": 850,
+      "originalBytes": 113356,
+      "originalSha256": "b22e3e415e4728e41a9b0e2077478e5bd52bd3e37fb028f28aa1a615e8b4d1e5",
+      "preview480Bytes": 14568,
+      "preview960Bytes": 43830,
+      "preview1280Bytes": 66800,
+      "variants": [
+        {
+          "src": "/media/previews/cshhl-poster-a65edd8f3c-480.webp",
+          "width": 480,
+          "bytes": 14568
+        },
+        {
+          "src": "/media/previews/cshhl-poster-a65edd8f3c-960.webp",
+          "width": 960,
+          "bytes": 43830
+        },
+        {
+          "src": "/media/previews/cshhl-poster-a65edd8f3c-1280.webp",
+          "width": 1280,
+          "bytes": 66800
+        }
+      ]
+    },
+    {
+      "source": "/videos/cong-no-ma-qr.webp",
+      "width": 1280,
+      "height": 720,
+      "originalBytes": 29736,
+      "originalSha256": "da396a499335efeedba1001ba397cc30078d5c37291a4a60c2082e8b649ccf76",
+      "preview480Bytes": 13576,
+      "preview960Bytes": 29736,
+      "preview1280Bytes": 29736,
+      "variants": [
+        {
+          "src": "/media/previews/cong-no-ma-qr-472f29507f-480.webp",
+          "width": 480,
+          "bytes": 13576
+        }
+      ]
+    },
+    {
+      "source": "/videos/erp-unesco-huong-dan.webp",
+      "width": 1280,
+      "height": 800,
+      "originalBytes": 20762,
+      "originalSha256": "7df872aee96b992b366c35a615de03e44f3274ebb05045911b3294e2957efd18",
+      "preview480Bytes": 6844,
+      "preview960Bytes": 15372,
+      "preview1280Bytes": 20762,
+      "variants": [
+        {
+          "src": "/media/previews/erp-unesco-huong-dan-e0ab4fa22a-480.webp",
+          "width": 480,
+          "bytes": 6844
+        },
+        {
+          "src": "/media/previews/erp-unesco-huong-dan-e0ab4fa22a-960.webp",
+          "width": 960,
+          "bytes": 15372
+        }
+      ]
+    },
+    {
+      "source": "/videos/erp-xii/erp-xii-giao-viec.webp",
+      "width": 1280,
+      "height": 720,
+      "originalBytes": 39574,
+      "originalSha256": "1252a2093f57e53a6e461961e7520bf7382c0c66be02a8ceb7e8382a44875ad8",
+      "preview480Bytes": 12618,
+      "preview960Bytes": 33694,
+      "preview1280Bytes": 39574,
+      "variants": [
+        {
+          "src": "/media/previews/erp-xii-giao-viec-a308761b5c-480.webp",
+          "width": 480,
+          "bytes": 12618
+        },
+        {
+          "src": "/media/previews/erp-xii-giao-viec-a308761b5c-960.webp",
+          "width": 960,
+          "bytes": 33694
+        }
+      ]
+    },
+    {
+      "source": "/videos/erp-xii/erp-xii-kiem-tra.webp",
+      "width": 1280,
+      "height": 720,
+      "originalBytes": 40554,
+      "originalSha256": "ae64254367f47000079dfc5232dcc34208d4c16f239a19bbdbfad5c5065ecfc7",
+      "preview480Bytes": 13378,
+      "preview960Bytes": 34838,
+      "preview1280Bytes": 40554,
+      "variants": [
+        {
+          "src": "/media/previews/erp-xii-kiem-tra-c92a0c9cdb-480.webp",
+          "width": 480,
+          "bytes": 13378
+        },
+        {
+          "src": "/media/previews/erp-xii-kiem-tra-c92a0c9cdb-960.webp",
+          "width": 960,
+          "bytes": 34838
+        }
+      ]
+    },
+    {
+      "source": "/videos/erp-xii/erp-xii-tong-quan.webp",
+      "width": 1280,
+      "height": 720,
+      "originalBytes": 37522,
+      "originalSha256": "723bb42699e8f14963596bdea32167c259cf7a047d7b8e70a3d1892363c97fe8",
+      "preview480Bytes": 12224,
+      "preview960Bytes": 32772,
+      "preview1280Bytes": 37522,
+      "variants": [
+        {
+          "src": "/media/previews/erp-xii-tong-quan-c1753de192-480.webp",
+          "width": 480,
+          "bytes": 12224
+        },
+        {
+          "src": "/media/previews/erp-xii-tong-quan-c1753de192-960.webp",
+          "width": 960,
+          "bytes": 32772
+        }
+      ]
+    },
+    {
+      "source": "/videos/erp-xii/xii-ho-so-quy-tac.webp",
+      "width": 1280,
+      "height": 720,
+      "originalBytes": 33014,
+      "originalSha256": "c20ae7a99346e6212a4a0e68e9688c17ef54a1062e1e47ac3e64c72bfbe7a903",
+      "preview480Bytes": 10612,
+      "preview960Bytes": 28244,
+      "preview1280Bytes": 33014,
+      "variants": [
+        {
+          "src": "/media/previews/xii-ho-so-quy-tac-80ea83872b-480.webp",
+          "width": 480,
+          "bytes": 10612
+        },
+        {
+          "src": "/media/previews/xii-ho-so-quy-tac-80ea83872b-960.webp",
+          "width": 960,
+          "bytes": 28244
+        }
+      ]
+    },
+    {
+      "source": "/videos/erp-xii/xii-ngan-hang-trang-thai.webp",
+      "width": 1280,
+      "height": 720,
+      "originalBytes": 33184,
+      "originalSha256": "fd2486dbb8e3e1eb38b6317ab367a704d40649e6ab5279779faaeae7fab42af6",
+      "preview480Bytes": 11018,
+      "preview960Bytes": 29008,
+      "preview1280Bytes": 33184,
+      "variants": [
+        {
+          "src": "/media/previews/xii-ngan-hang-trang-thai-dbf17e3128-480.webp",
+          "width": 480,
+          "bytes": 11018
+        },
+        {
+          "src": "/media/previews/xii-ngan-hang-trang-thai-dbf17e3128-960.webp",
+          "width": 960,
+          "bytes": 29008
+        }
+      ]
+    },
+    {
+      "source": "/videos/erp-xii/xii-ra-soat-nhat-ky.webp",
+      "width": 1280,
+      "height": 720,
+      "originalBytes": 35630,
+      "originalSha256": "18c9e13e44319003a7138b47445e32a0d147bb58f6fc722cb1642ec5a7f3cfcf",
+      "preview480Bytes": 11262,
+      "preview960Bytes": 29956,
+      "preview1280Bytes": 35630,
+      "variants": [
+        {
+          "src": "/media/previews/xii-ra-soat-nhat-ky-739c6a2ae6-480.webp",
+          "width": 480,
+          "bytes": 11262
+        },
+        {
+          "src": "/media/previews/xii-ra-soat-nhat-ky-739c6a2ae6-960.webp",
+          "width": 960,
+          "bytes": 29956
+        }
+      ]
+    },
+    {
+      "source": "/videos/gioi-thieu-unesco-ai.webp",
+      "width": 1280,
+      "height": 720,
+      "originalBytes": 35910,
+      "originalSha256": "20d6e814e372b83a22d8e6acdbfd49e33b581ef8895c43f272341804ab667e2d",
+      "preview480Bytes": 17556,
+      "preview960Bytes": 35910,
+      "preview1280Bytes": 35910,
+      "variants": [
+        {
+          "src": "/media/previews/gioi-thieu-unesco-ai-79d8a441ee-480.webp",
+          "width": 480,
+          "bytes": 17556
+        }
+      ]
+    },
+    {
+      "source": "/videos/m01-tong-quan.webp",
+      "width": 1280,
+      "height": 720,
+      "originalBytes": 29732,
+      "originalSha256": "70e4cb4a0d60036d42b0560fee3248cde2cf59403154874493bbdb77d12c963e",
+      "preview480Bytes": 13730,
+      "preview960Bytes": 29732,
+      "preview1280Bytes": 29732,
+      "variants": [
+        {
+          "src": "/media/previews/m01-tong-quan-2b1d0a762a-480.webp",
+          "width": 480,
+          "bytes": 13730
+        }
+      ]
+    },
+    {
+      "source": "/videos/m02-tai-hoa-don.webp",
+      "width": 1280,
+      "height": 720,
+      "originalBytes": 28738,
+      "originalSha256": "7a8a222cb5273a94224e1c58c8ea8a44751c93a1596dd85d1fa3cf5f72e96b76",
+      "preview480Bytes": 12520,
+      "preview960Bytes": 28738,
+      "preview1280Bytes": 28738,
+      "variants": [
+        {
+          "src": "/media/previews/m02-tai-hoa-don-8ba51d6dbd-480.webp",
+          "width": 480,
+          "bytes": 12520
+        }
+      ]
+    },
+    {
+      "source": "/videos/m03-danh-sach-hoa-don.webp",
+      "width": 1280,
+      "height": 720,
+      "originalBytes": 31334,
+      "originalSha256": "4db38236f2419e8bd7e5dbb80949d25e96a8b44114bdd1940c9f33586c9e697b",
+      "preview480Bytes": 15078,
+      "preview960Bytes": 31334,
+      "preview1280Bytes": 31334,
+      "variants": [
+        {
+          "src": "/media/previews/m03-danh-sach-hoa-don-e0d4b0accb-480.webp",
+          "width": 480,
+          "bytes": 15078
+        }
+      ]
+    },
+    {
+      "source": "/videos/m04-tu-dong-xu-ly.webp",
+      "width": 1280,
+      "height": 720,
+      "originalBytes": 37816,
+      "originalSha256": "df75f091297cb6aaafb8e90bc5600684d80ae5a08748e7c3ba17e6397e38def5",
+      "preview480Bytes": 18722,
+      "preview960Bytes": 37816,
+      "preview1280Bytes": 37816,
+      "variants": [
+        {
+          "src": "/media/previews/m04-tu-dong-xu-ly-b9f0e44c89-480.webp",
+          "width": 480,
+          "bytes": 18722
+        }
+      ]
+    },
+    {
+      "source": "/videos/m05-so-phu-ngan-hang.webp",
+      "width": 1280,
+      "height": 720,
+      "originalBytes": 30544,
+      "originalSha256": "07eeb532618933f0b7b2d18a72613471992057a36db2bd20eddceba949fc386b",
+      "preview480Bytes": 14760,
+      "preview960Bytes": 30544,
+      "preview1280Bytes": 30544,
+      "variants": [
+        {
+          "src": "/media/previews/m05-so-phu-ngan-hang-a43dc8a96d-480.webp",
+          "width": 480,
+          "bytes": 14760
+        }
+      ]
+    },
+    {
+      "source": "/videos/m06-bao-cao-nhat-ky.webp",
+      "width": 1280,
+      "height": 720,
+      "originalBytes": 29944,
+      "originalSha256": "5becd368ddba20ebad6acd04cb169f249c65d4df5e9e5fc07dacfcc9b7348776",
+      "preview480Bytes": 14602,
+      "preview960Bytes": 29944,
+      "preview1280Bytes": 29944,
+      "variants": [
+        {
+          "src": "/media/previews/m06-bao-cao-nhat-ky-85a2c1dec6-480.webp",
+          "width": 480,
+          "bytes": 14602
+        }
+      ]
+    },
+    {
+      "source": "/videos/m07-gia-thanh.webp",
+      "width": 1280,
+      "height": 720,
+      "originalBytes": 33226,
+      "originalSha256": "f4a3dae2456774ab647b3125d657f735736125d24f3339630a98d3fd96fe303a",
+      "preview480Bytes": 16682,
+      "preview960Bytes": 33226,
+      "preview1280Bytes": 33226,
+      "variants": [
+        {
+          "src": "/media/previews/m07-gia-thanh-4a36f1c60d-480.webp",
+          "width": 480,
+          "bytes": 16682
+        }
+      ]
+    },
+    {
+      "source": "/videos/m08-tro-ly-ai.webp",
+      "width": 1280,
+      "height": 720,
+      "originalBytes": 29140,
+      "originalSha256": "18f1a8ecf7bd11f222aa078a513422753b268773c2064fe4262e0010f2f2b5c0",
+      "preview480Bytes": 13076,
+      "preview960Bytes": 29140,
+      "preview1280Bytes": 29140,
+      "variants": [
+        {
+          "src": "/media/previews/m08-tro-ly-ai-8104d1d8b0-480.webp",
+          "width": 480,
+          "bytes": 13076
+        }
+      ]
+    },
+    {
+      "source": "/videos/to-khai-hai-quan.webp",
+      "width": 1280,
+      "height": 720,
+      "originalBytes": 27698,
+      "originalSha256": "928c4c30f9a7bc94100a67d7d4d5b0bec2cedd1e87d2a97be35d3cbbf510bf92",
+      "preview480Bytes": 12294,
+      "preview960Bytes": 27698,
+      "preview1280Bytes": 27698,
+      "variants": [
+        {
+          "src": "/media/previews/to-khai-hai-quan-d930f54a44-480.webp",
+          "width": 480,
+          "bytes": 12294
+        }
+      ]
+    },
+    {
+      "source": "/videos/unesco-hddt-demo.webp",
+      "width": 1920,
+      "height": 1080,
+      "originalBytes": 136784,
+      "originalSha256": "dc67c98e7431e15e9a65ce1ecfa5641774c9658fd39527bb303e735936bb99ba",
+      "preview480Bytes": 18882,
+      "preview960Bytes": 49708,
+      "preview1280Bytes": 71774,
+      "variants": [
+        {
+          "src": "/media/previews/unesco-hddt-demo-9b2f36cfbd-480.webp",
+          "width": 480,
+          "bytes": 18882
+        },
+        {
+          "src": "/media/previews/unesco-hddt-demo-9b2f36cfbd-960.webp",
+          "width": 960,
+          "bytes": 49708
+        },
+        {
+          "src": "/media/previews/unesco-hddt-demo-9b2f36cfbd-1280.webp",
+          "width": 1280,
+          "bytes": 71774
+        }
+      ]
+    },
+    {
+      "source": "/videos/unesco-sale-huong-dan.webp",
+      "width": 1280,
+      "height": 720,
+      "originalBytes": 35140,
+      "originalSha256": "c2ed181c558604aa663b23357f8a2f6b8cb7115e01c2d91859ee83be1197a653",
+      "preview480Bytes": 14808,
+      "preview960Bytes": 35140,
+      "preview1280Bytes": 35140,
+      "variants": [
+        {
+          "src": "/media/previews/unesco-sale-huong-dan-6c77d46d81-480.webp",
+          "width": 480,
+          "bytes": 14808
+        }
+      ]
+    },
+    {
+      "source": "/videos/unesco-xii-ai-gioi-thieu.webp",
+      "width": 960,
+      "height": 540,
+      "originalBytes": 81098,
+      "originalSha256": "6ee9dd2e0c821959de8624c32eab44c4aa3f1fd45c3b0a2d6a1e688baded773e",
+      "preview480Bytes": 43096,
+      "preview960Bytes": 81098,
+      "preview1280Bytes": 81098,
+      "variants": [
+        {
+          "src": "/media/previews/unesco-xii-ai-gioi-thieu-ab864f92c5-480.webp",
+          "width": 480,
+          "bytes": 43096
+        }
+      ]
+    }
+  ]
+}

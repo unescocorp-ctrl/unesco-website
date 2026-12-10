@@ -1,4 +1,5 @@
 ---
+import OptimizedImage from './OptimizedImage.astro';
 import { url } from '../utils/url';
 import { site } from '../config/site.config';
 import { contact, telHref, mailHref, zaloHref } from '../data/contact';
@@ -36,7 +37,7 @@ const cols = [
   <div class="container">
     <div class="footer-grid">
       <div>
-        <div class="brand"><img class="brand-logo" src={url('/brand/unesco-star.png')} alt="" width="48" height="48" loading="lazy" /><span class="brand-copy"><span>UNESCO <b>AI</b></span><small>PHẦN MỀM KẾ TOÁN DOANH NGHIỆP</small></span></div>
+        <div class="brand"><OptimizedImage sizes="48px" class="brand-logo" src={url('/brand/unesco-star.png')} alt="" width="48" height="48" loading="lazy" /><span class="brand-copy"><span>UNESCO <b>AI</b></span><small>PHẦN MỀM KẾ TOÁN DOANH NGHIỆP</small></span></div>
         <p>Phần mềm kế toán ứng dụng AI: hoá đơn điện tử, sổ phụ ngân hàng, giá thành, hồ sơ thuế, tờ khai và báo cáo tài chính — AI hỗ trợ, kế toán quyết định.</p>
         <div class="contact-lines">
           <span>{contact.sales.label}: <a href={telHref(contact.sales.mobile)}>{contact.sales.mobile}</a></span>

@@ -132,21 +132,52 @@ function vp23Robot(id, co = 'medium', tt = 'idle', chon = false) {
 // rê chuột / focus / chạm: robot nhìn theo, chào 1 nhịp (≥ 2 giây mới chào lại); không gọi API nào
 (function vp23TuongTac() {
   const DICH = '[data-robot-interactive]', lan = new WeakMap();
+  let nhin = null, khungNhin = 0;
+  const dungNhin = t => { if (!t || (nhin && nhin.t === t)) { cancelAnimationFrame(khungNhin); khungNhin = 0; nhin = null; } };
   const av = t => t ? [...t.querySelectorAll('.am-avatar')] : [];
   const chao = t => { if (!t || document.hidden) return; const n = performance.now(); if (n - (lan.get(t) || -1e9) < 2000) return; lan.set(t, n);
     av(t).forEach(a => { a.dataset.greeting = 'true'; clearTimeout(a._h); a._h = setTimeout(() => { a.dataset.greeting = 'false'; }, 1050); }); };
-  const bat = (t, on) => { if (!t) return; t.classList.toggle('vp23-chao', on); av(t).forEach(a => { a.dataset.engaged = on ? 'true' : 'false'; if (!on) { a.style.removeProperty('--look-x'); a.style.removeProperty('--look-y'); } }); };
+  const bat = (t, on) => { if (!t) return; if (!on) dungNhin(t); t.classList.toggle('vp23-chao', on); av(t).forEach(a => { a.dataset.engaged = on ? 'true' : 'false'; if (!on) { a.style.removeProperty('--look-x'); a.style.removeProperty('--look-y'); } }); };
   document.addEventListener('pointerover', e => { const t = e.target.closest && e.target.closest(DICH); if (!t || t.contains(e.relatedTarget)) return; if (e.pointerType === 'mouse') { bat(t, true); chao(t); } });
   document.addEventListener('pointerout', e => { const t = e.target.closest && e.target.closest(DICH); if (!t || t.contains(e.relatedTarget)) return; bat(t, false); });
-  document.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse' || vp23Giam()) return; const t = e.target.closest && e.target.closest(DICH); if (!t) return;
-    av(t).forEach(a => { const r = a.getBoundingClientRect(); a.style.setProperty('--look-x', Math.max(-3, Math.min(3, (e.clientX - r.left - r.width / 2) / 25)) + 'px'); a.style.setProperty('--look-y', Math.max(-2, Math.min(2, (e.clientY - r.top - r.height / 2) / 35)) + 'px'); }); });
+  document.addEventListener('pointermove', e => {
+    if (e.pointerType !== 'mouse' || document.hidden || vp23Giam()) return;
+    const t = e.target.closest && e.target.closest(DICH); if (!t) return;
+    nhin = {t, x:e.clientX, y:e.clientY};
+    if (khungNhin) return;
+    khungNhin = requestAnimationFrame(() => {
+      khungNhin = 0; const p = nhin; nhin = null;
+      if (!p || !p.t.isConnected || document.hidden || vp23Giam()) return;
+      const ds = av(p.t).map(a => ({a, r:a.getBoundingClientRect()}));
+      ds.forEach(({a,r}) => { a.style.setProperty('--look-x', Math.max(-3, Math.min(3, (p.x-r.left-r.width/2)/25))+'px'); a.style.setProperty('--look-y', Math.max(-2, Math.min(2, (p.y-r.top-r.height/2)/35))+'px'); });
+    });
+  }, {passive:true});
   document.addEventListener('focusin', e => { const t = e.target.closest && e.target.closest(DICH); if (t) { bat(t, true); chao(t); } });
   document.addEventListener('focusout', e => { const t = e.target.closest && e.target.closest(DICH); if (t && !t.contains(e.relatedTarget)) bat(t, false); });
   document.addEventListener('pointerdown', e => { const t = e.target.closest && e.target.closest(DICH); if (t && e.pointerType !== 'mouse') { chao(t); bat(t, true); setTimeout(() => bat(t, false), 1600); } });
-  document.addEventListener('visibilitychange', () => { if (document.hidden) $$('.am-avatar[data-greeting="true"]').forEach(a => a.dataset.greeting = 'false'); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) { dungNhin(); $$('.am-avatar[data-greeting="true"]').forEach(a => { clearTimeout(a._h); a.dataset.greeting = 'false'; }); } });
 })();
 
 /* ---------- đầu trang AI (khung chung cho 3 màn) ---------- */
+// Chỉ dừng chuyển động trang trí ngoài vùng nhìn; trạng thái BOT và dữ liệu không đổi.
+let VP23_QUAN_SAT_CHUYEN_DONG = null;
+function vp23DungTheoDoiChuyenDong() {
+  if (VP23_QUAN_SAT_CHUYEN_DONG) VP23_QUAN_SAT_CHUYEN_DONG.disconnect();
+  VP23_QUAN_SAT_CHUYEN_DONG = null;
+}
+function vp23TheoDoiChuyenDong() {
+  vp23DungTheoDoiChuyenDong();
+  document.documentElement.classList.toggle('vp23-tab-an', document.hidden);
+  if (typeof IntersectionObserver !== 'function') return;
+  const observer = new IntersectionObserver(ds => {
+    if (VP23_QUAN_SAT_CHUYEN_DONG !== observer) return;
+    ds.forEach(e => { if (e.target.isConnected) e.target.dataset.vp23Visible = e.isIntersecting ? 'true' : 'false'; });
+  }, {rootMargin:'100px'});
+  VP23_QUAN_SAT_CHUYEN_DONG = observer;
+  $$('#screen .am-avatar').forEach(a => { a.dataset.vp23Visible = 'false'; observer.observe(a); });
+}
+document.addEventListener('visibilitychange', () => document.documentElement.classList.toggle('vp23-tab-an', document.hidden));
+
 function vp23Dau(idRobot, tieuDe, loi, them) {
   const p = VP23_RB.get(idRobot) || {};
   return `<section class="vp23-dau" data-robot-interactive>${vp23Robot(idRobot, 'large', 'idle')}
@@ -447,6 +478,7 @@ function vp23SauVe(man) {
       if (dich) { VP23_PB = ''; loc(); cuonToi(dich, robot ? 'center' : 'start'); }
     }
     vp23Huy3D();
+    if (man === 'mo_hinh_ai') vp23TheoDoiChuyenDong();
   }
   if (man === 'tai_lieu') {
     const t = $('#vp23TimTL'); if (t) t.oninput = () => { const s = t.value.trim().toLowerCase(); $$('.vp23-tl').forEach(x => x.hidden = !!s && !x.dataset.tim.includes(s)); };

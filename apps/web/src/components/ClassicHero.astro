@@ -1,4 +1,5 @@
 ---
+import OptimizedImage from './OptimizedImage.astro';
 /**
  * BANNER CHÍNH TRANG CHỦ – UNESCO XI + AI (theo code + hình mẫu UNESCO_TOPBAR_HERO_CODE, 09/10/2026)
  * Chữ là HTML thật, font Be Vietnam Pro (Google Fonts). Màn hình trong laptop là màn hình chính UNESCO AI thật.
@@ -35,7 +36,7 @@ const legacy = [
   <div class="container hx-wrap">
     <div class="hx-grid">
       <div class="hx-copy">
-        <p class="hx-logo"><img src={url('/banner/chu-unesco-ai.webp')} width="663" height="122" alt="UNESCO AI" loading="lazy" decoding="async" /></p>
+        <p class="hx-logo"><OptimizedImage sizes="(max-width: 700px) calc(100vw - 40px), 560px" src={url('/banner/chu-unesco-ai.webp')} width="663" height="122" alt="UNESCO AI" loading="lazy" decoding="async" /></p>
         <h2 id="hx-title" class="hx-title">
           <span class="ln"><span class="dk">Hiểu việc – nhắc việc</span> <span class="bl">kế toán</span></span>
           <span class="ln"><span class="dk">Làm thay phần việc</span> <span class="gr">kế toán</span></span>
@@ -51,7 +52,7 @@ const legacy = [
       <div class="hx-visual">
         <div class="hx-float" aria-hidden="true"><span><Icon name="bar-chart" /></span><span class="ai"><Icon name="cpu" /><b>AI</b></span><span><Icon name="file-text" /></span></div>
         <div class="hx-laptop">
-          <div class="hx-screen"><img src={url(productScreens.xiiAi.thumb)} width={productScreens.xiiAi.width} height={productScreens.xiiAi.height} alt={productScreens.xiiAi.alt} loading="lazy" decoding="async" /></div>
+          <div class="hx-screen"><OptimizedImage sizes="(max-width: 700px) calc(100vw - 40px), 560px" src={url(productScreens.xiiAi.thumb)} width={productScreens.xiiAi.width} height={productScreens.xiiAi.height} alt={productScreens.xiiAi.alt} loading="lazy" decoding="async" /></div>
           <div class="hx-base" aria-hidden="true"></div>
         </div>
         <ul class="hx-tiles">
@@ -74,7 +75,7 @@ const legacy = [
   <div class="container hx-legacy-in">
     <div class="hx-legacy-h"><b><span aria-hidden="true">»</span> Kế thừa giao diện quen thuộc</b><span>Từ năm 1999 đến UNESCO XI + AI</span><a href={url('/ban-quyen/#lich-su')}>Lịch sử sản phẩm →</a></div>
     <div class="hx-legacy-row">
-      {legacy.map((x) => <figure><img src={url(`/banner/${x.img}.webp`)} width="560" height="350" alt={`Giao diện ${x.t} (${x.y})`} loading="lazy" decoding="async" /><figcaption><b>{x.t}</b><span>{x.y}</span></figcaption></figure>)}
+      {legacy.map((x) => <figure><OptimizedImage sizes="(max-width: 700px) calc(100vw - 40px), 560px" src={url(`/banner/${x.img}.webp`)} width="560" height="350" alt={`Giao diện ${x.t} (${x.y})`} loading="lazy" decoding="async" /><figcaption><b>{x.t}</b><span>{x.y}</span></figcaption></figure>)}
     </div>
   </div>
 </section>

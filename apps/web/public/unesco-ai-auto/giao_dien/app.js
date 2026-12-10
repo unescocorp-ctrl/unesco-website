@@ -184,7 +184,8 @@ function veNav() {
   const dg = dotGanNhat(), cn = dg && dg.o_can_nguoi, dangChay = (DOT || []).some(d => d.trang_thai === 'DANG_CHAY');
   const doKs = KS_TOM && KS_TOM.tong ? KS_TOM.tong.do : 0;
   const laCxl = ROUTE.man === 'hang_doi' && ROUTE.q.xem === 'can_nguoi';
-  $('#nav').innerHTML = MAN.map(([nhom, ds]) => (nhom ? `<div class="nav-group">${nhom}</div>` : `<div class="nav-gap"></div>`) + ds.filter(([k]) => !['ho_so_khach', 'tai_lieu'].includes(k) || hsDuocXem()).map(([k, ten, g]) => {
+  const nav = $('#nav');
+  const html = MAN.map(([nhom, ds]) => (nhom ? `<div class="nav-group">${nhom}</div>` : `<div class="nav-gap"></div>`) + ds.filter(([k]) => !['ho_so_khach', 'tai_lieu'].includes(k) || hsDuocXem()).map(([k, ten, g]) => {
     const di = k === 'can_xu_ly' ? 'hang_doi' : k, q = k === 'can_xu_ly' && dg ? ` data-q='${esc(JSON.stringify({dot: dg.dot, xem: 'can_nguoi'}))}'` : '';
     const on = k === 'can_xu_ly' ? laCxl : ROUTE.man === k && !(k === 'hang_doi' && laCxl);
     const badge = k === 'duyet' && choDuyet ? `<span class="nav-badge">${choDuyet}</span>`
@@ -193,6 +194,8 @@ function veNav() {
       : k === 'tien_do' && dangChay ? '<span class="nav-cham" title="Có đợt đang chạy"></span>' : '';
     return `<button class="nav-item ${on ? 'active' : ''}" data-go="${di}"${q} ${on ? 'aria-current="page"' : ''}>${ic(g)}<span>${ten}</span>${badge}</button>`;
   }).join('')).join('');
+  // Badge, quyền và màn không đổi: giữ DOM/focus, tránh đánh thức thanh menu di động.
+  if (nav._unescoHtml !== html) { nav.innerHTML = html; nav._unescoHtml = html; }
 }
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-go]'); if (!b) return;
@@ -1694,6 +1697,7 @@ document.addEventListener('click', async e => {
 
 async function ve() {
   const luot = ++VE_LUOT, man = ROUTE.man;
+  if (typeof vp23DungTheoDoiChuyenDong === 'function') vp23DungTheoDoiChuyenDong();
   veNav();
   const ten = MAN.flatMap(x => x[1]).find(x => x[0] === ROUTE.man);
   $('#crumb').textContent = ten ? ten[1] : 'Tổng quan';
@@ -1728,7 +1732,33 @@ async function ve() {
   if (man === 'mo_hinh_ai') aiModelsAfterRender();
   if (man === 'chat_luong' && typeof ksclSauVe === 'function') ksclSauVe();
   if (man === 'ambctc' && typeof ambctcSauVe === 'function') ambctcSauVe();
+  if (typeof vp23TheoDoiChuyenDong === 'function') vp23TheoDoiChuyenDong();
 }
+// Chỉ làm mới khi trang đang hiển thị; một lượt chậm không chồng lên lượt kế tiếp.
+async function lamMoiDinhKy() {
+  if (!TOI || document.hidden || $('#khung').hidden || $('#dialog').open || khoiDong.dangTai) return;
+  const nguoi = TOI;
+  khoiDong.dangTai = true;
+  try {
+    await taiChung();
+    if (TOI !== nguoi || document.hidden || $('#dialog').open) return;
+    if (['tong_quan','hang_doi','tram'].includes(ROUTE.man)) await ve();
+    else if (ROUTE.man === 'van_phong') await vpLamMoi();
+    else if (ROUTE.man === 'tao_dot') {
+      const dc = (DOT || []).some(d => d.trang_thai === 'DANG_CHAY');
+      if ((dc || khoiDong.dc) && document.activeElement !== $('#tdTim')) await tdLai(true);
+      khoiDong.dc = dc; veNav();
+    } else veNav();
+  } finally { khoiDong.dangTai = false; khoiDong.lanTai = Date.now(); }
+}
+function henLamMoiDinhKy() {
+  clearInterval(khoiDong.t); khoiDong.t = null;
+  if (!TOI || document.hidden || $('#khung').hidden) return;
+  const tai = () => { lamMoiDinhKy().catch(() => {}); };
+  if (Date.now() - (khoiDong.lanTai || 0) >= 20000) tai();
+  khoiDong.t = setInterval(tai, 20000);
+}
+document.addEventListener('visibilitychange', henLamMoiDinhKy);
 async function khoiDong() {
   themeApply(themeRead(), false);
   try { TOI = await api('/api/v2/toi'); } catch (e) { hienDangNhap(); return; }
@@ -1743,13 +1773,7 @@ async function khoiDong() {
     $('#taiKhoanQt') && ($('#taiKhoanQt').onclick = hopTaiKhoan));
   docHash(); await taiChung(); await ve();
   if (!TOI.chi_xem && !['AM_KE_TOAN_XEM', 'AM_KE_TOAN_VIEN'].includes(TOI.vai_tro)) huviTai(false).then(() => { if (ROUTE.man === 'tong_quan' && !$('#dialog').open) ve(); });
-  clearInterval(khoiDong.t); khoiDong.t = setInterval(async () => { if ($('#dialog').open) return; await taiChung(); if (['tong_quan','hang_doi','tram'].includes(ROUTE.man)) ve(); else if (ROUTE.man === 'van_phong') vpLamMoi();
-    else if (ROUTE.man === 'tao_dot') {   // đợt đang chạy / vừa xong → nạp lại tình trạng ô (không chen khi đang gõ ô tìm)
-      const dc = (DOT || []).some(d => d.trang_thai === 'DANG_CHAY');
-      if ((dc || khoiDong.dc) && document.activeElement !== $('#tdTim')) await tdLai(true);
-      khoiDong.dc = dc; veNav();
-    }
-    else veNav(); }, 20000);
+  khoiDong.lanTai = Date.now(); henLamMoiDinhKy();
 }
 $('#themePicker').onclick = themeDialog;
 themeApply(themeRead(), false);

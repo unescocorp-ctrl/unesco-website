@@ -1,4 +1,5 @@
 ---
+import OptimizedImage from '../../components/OptimizedImage.astro';
 import { url } from '../../utils/url';
 import ContentLayout from '../../layouts/ContentLayout.astro';
 import { currentRelease as r } from '../../data/releases';
@@ -20,7 +21,7 @@ const steps = [
   <div class="dl">
     <div class="dl-side"><div><span class="ic ring g"><Icon name="monitor" /></span>Phiên bản</div><div><span class="ic ring b"><Icon name="phone" /></span>Nhận bộ cài qua điện thoại / Zalo</div><div><span class="ic ring y"><Icon name="file-text" /></span>Lịch sử thay đổi</div></div>
     <div class="dl-box"><div class="bar"><i></i><i></i><i></i></div><div class="dl-body">
-      <div class="dl-title"><img src={url('/brand/unesco-star.png')} alt="" width="54" height="54" loading="lazy" /><h2><span class="tn">UNESCO</span> <span class="tg">AI</span></h2></div>
+      <div class="dl-title"><OptimizedImage sizes="54px" src={url('/brand/unesco-star.png')} alt="" width="54" height="54" loading="lazy" /><h2><span class="tn">UNESCO</span> <span class="tg">AI</span></h2></div>
       <div class="dl-row"><Icon name="monitor" /><b>{r.os}</b><span>{r.architecture}</span></div>
       <div class="dl-row"><Icon name="layers" /><b>Phiên bản</b><span>{r.version}</span></div>
       <div class="dl-row"><Icon name="phone" /><b>Nhận bộ cài qua điện thoại hoặc Zalo</b><span>{contact.sales.label}: {contact.sales.mobile}</span></div>

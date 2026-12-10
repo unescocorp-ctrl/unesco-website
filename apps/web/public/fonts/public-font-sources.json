@@ -1,0 +1,88 @@
+{
+  "retrievedAt": "2026-12-11",
+  "cssSource": "https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap",
+  "license": "be-vietnam-pro-OFL.txt",
+  "notes": "Unmodified Google Fonts WOFF2 files. Each page retains its original discrete requested weights. Main Astro font definitions are unchanged.",
+  "files": [
+    {
+      "file": "be-vietnam-pro-400-vietnamese-dc085e2fba34.woff2",
+      "weight": "400",
+      "subset": "vietnamese",
+      "bytes": 11532,
+      "sha256": "dc085e2fba3414e5c5bf1e6172f921a9f81c5859946a4ed3d63c1e470d96a9e2",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVPSTAyLFyeg_IDWvOJmVES_Hw4BXoKZA.woff2"
+    },
+    {
+      "file": "be-vietnam-pro-400-latin-03d1b589cff1.woff2",
+      "weight": "400",
+      "subset": "latin",
+      "bytes": 21168,
+      "sha256": "03d1b589cff172e1a670b3573e731d3380bc326f80cf83b0d3504e3188e2e074",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVPSTAyLFyeg_IDWvOJmVES_Hw3BXo.woff2"
+    },
+    {
+      "file": "be-vietnam-pro-500-vietnamese-86341610cbe9.woff2",
+      "weight": "500",
+      "subset": "vietnamese",
+      "bytes": 12172,
+      "sha256": "86341610cbe907eecf461c9159c168d5efb52bb1a33963813a08f520555d8e66",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HTEJm86Rb0bcw.woff2"
+    },
+    {
+      "file": "be-vietnam-pro-500-latin-b621f77d35f7.woff2",
+      "weight": "500",
+      "subset": "latin",
+      "bytes": 21892,
+      "sha256": "b621f77d35f777023aa11ca524462d511b4b28a813adbc0e9d15a10fc61dfe4e",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HTEJm81Rb0.woff2"
+    },
+    {
+      "file": "be-vietnam-pro-600-vietnamese-97658c6f9a38.woff2",
+      "weight": "600",
+      "subset": "vietnamese",
+      "bytes": 12176,
+      "sha256": "97658c6f9a384f29a3005c3d96e2a0d1c810192cf68979071c290f5a377a9f99",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HToIW86Rb0bcw.woff2"
+    },
+    {
+      "file": "be-vietnam-pro-600-latin-9503dec2a7c5.woff2",
+      "weight": "600",
+      "subset": "latin",
+      "bytes": 22032,
+      "sha256": "9503dec2a7c532c8331e9600bcafea287a4fd208573b8668d85ab8d8de1863c7",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HToIW81Rb0.woff2"
+    },
+    {
+      "file": "be-vietnam-pro-700-vietnamese-4f58af2d1c3e.woff2",
+      "weight": "700",
+      "subset": "vietnamese",
+      "bytes": 12468,
+      "sha256": "4f58af2d1c3e28a9ba14c51c82db2751d78344b75bdcb34de24a1031ebe59da6",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HSMIG86Rb0bcw.woff2"
+    },
+    {
+      "file": "be-vietnam-pro-700-latin-a193dd87699b.woff2",
+      "weight": "700",
+      "subset": "latin",
+      "bytes": 22152,
+      "sha256": "a193dd87699bd2e18ddf72dc271493ea82a23dad9f5c334d9f2a257b1e05fc30",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HSMIG81Rb0.woff2"
+    },
+    {
+      "file": "be-vietnam-pro-800-vietnamese-26b241d1d5f4.woff2",
+      "weight": "800",
+      "subset": "vietnamese",
+      "bytes": 12404,
+      "sha256": "26b241d1d5f489c8a65c1a3c4cdcdb48dd114a9ed7e0c0180182191f087cbe96",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HSQI286Rb0bcw.woff2"
+    },
+    {
+      "file": "be-vietnam-pro-800-latin-7c5d0871188c.woff2",
+      "weight": "800",
+      "subset": "latin",
+      "bytes": 22320,
+      "sha256": "7c5d0871188c09339a6eb46948420ed9b11f3d06ea3ff1c5d1cf41b06a3504e7",
+      "source": "https://fonts.gstatic.com/s/bevietnampro/v12/QdVMSTAyLFyeg_IDWvOJmVES_HSQI281Rb0.woff2"
+    }
+  ]
+}
