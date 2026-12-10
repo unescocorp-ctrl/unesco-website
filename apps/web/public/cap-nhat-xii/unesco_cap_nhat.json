@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD356",
-    "goi":  "GD356",
-    "ngay":  "10/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261210_GD356.zip",
-    "sha256":  "f7fc52cb59a27efe13b219902bf8d99195975ad81a3c8ba6f3a5ae3f6f85f14e",
-    "kich_thuoc":  48128500,
+    "ten":  "GD357",
+    "goi":  "GD357",
+    "ngay":  "11/12/2026",
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261211_GD357.zip",
+    "sha256":  "1bf1c37cec22e70ae9908e53cea7a90d3df0c5f0fab3978df6c645770a15647e",
+    "kich_thuoc":  48128487,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "GD356: sua theo bo quy tac AM-CHUNG v1.1 (chot truoc to khai GTGT, [25] tru HD loai khau tru, TNDN tam tinh mien/giam, so phu dung sai 0,5d, Van khoa so chi QTri/KTT, TK335 du No chan KC, NVL khong tu vao 642/627, dien theo dien mua) + gop GD353 hang cho ky/dua to khai len Cong DVC (dung truoc Nop) + GD354 CK tru hai lan"
+                    "GD357: Danh sach chung tu - Doi TK chi hien cac chung tu dang co tren danh sach da loc (tai khoan, cong no, loai...), khong hien het chung tu trong ky."
                 ],
     "so_tep":  1257,
     "tep_trong_goi":  [
@@ -3688,7 +3688,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "15e71a689b027ba1f8587d37e5235066ce1283db8e2281bd9d05a060cca17917"
+                              "sha256":  "47b644d6404e6863be1bbdadaaa3ec2018bf7fb735b470ab5773795157f8f3a8"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6287,8 +6287,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  36404736,
-                              "sha256":  "d7923d9e62b26f7095c1a1901f080776150784a5d94cbacb63c48451140f2ea8"
+                              "kich_thuoc":  36405248,
+                              "sha256":  "4cebbdac9a3a9bc10f0e4ade79ec46e4e5e68f6fb70dac861ae2d4a4d560fa10"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",

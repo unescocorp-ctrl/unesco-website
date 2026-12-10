@@ -1,9 +1,24 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-10 20:03",
+ "lap_luc": "2026-12-11 04:02",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD357",
+   "ngay": "11/12/2026",
+   "luc": "2026-12-11 04:02",
+   "ghi_chu": [
+    "GD357: Danh sach chung tu - Doi TK chi hien cac chung tu dang co tren danh sach da loc (tai khoan, cong no, loai...), khong hien het chung tu trong ky."
+   ],
+   "so_tep": 1257,
+   "kich_thuoc": 48128487,
+   "co_exe": true,
+   "exe_sha256": "4cebbdac9a3a9bc10f0e4ade79ec46e4e5e68f6fb70dac861ae2d4a4d560fa10",
+   "tep": "GD357.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD356",
    "ngay": "10/12/2026",
