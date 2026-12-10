@@ -1,6 +1,6 @@
 /* 03/12/2026 gói «Văn phòng AI Ánh Mai 2.3» hợp nhất vào BOT TỔNG (phiên b8a89762).
    Chủ DN: «Làm hết đi, 13 mục này ẩn tạm thời, riêng mục 10 tài liệu…» → 27 / 39 mục hiện, 12 mục ẩn tạm (VP23_AN). 06/12/2026: hiện đủ 39 mục + 42 robot, mục/robot chưa có nguồn gắn nhãn «Chưa có nội dung».
-   Ba màn: #/nghiep_vu (danh mục nghiệp vụ), #/doi_ngu (đội ngũ robot), #/tai_lieu (tài liệu máy đã lập – QT + KTT).
+   Các màn: #/mo_hinh_ai (mô hình hệ thống), #/nghiep_vu (danh mục nghiệp vụ), #/doi_ngu (đội ngũ robot), #/tai_lieu (tài liệu máy đã lập – QT + KTT).
    Robot chỉ là nhân vật giao diện: rê chuột / chạm chỉ làm robot chào, không gửi lệnh nào. Trạng thái lấy từ số liệu thật
    (/api/v2/van_phong, /api/trang_thai, /api/v2/dot_ds); mục chưa có số thì không ghi số. Cần vp23_du_lieu.js + vp_robot.css. */
 'use strict';
@@ -248,7 +248,7 @@ function vp23SoDo(o) {
   const dong = (ma, ten, phu, id) => `<li ${vp23DiMuc(id || ma.replace(/[^0-9].*$/, '').slice(0, 2))}><span class="vp23-sd-ma">${esc(ma)}</span><span><b>${esc(ten)}</b><small>${esc(phu)}</small></span></li>`;
   const dai = cfg => { const ds = (cfg.rbs || []).filter(id => VP23_RB.has(id)); return ds.length ? `<div class="vp23-sd-rbs">${ds.map(id => { const r = VP23_RB.get(id), tt = vp23TtRb(id); return `<button type="button" class="vp23-sd-rbi" data-vp23-rbgo="${esc(id)}" title="${esc(r.name)} · ${esc(r.department || '')}" data-robot-interactive>${vp23Robot(id, 'small', tt)}<span class="vp23-sd-rbn">${esc(r.nickname || r.name)}</span></button>`; }).join('')}</div>` : ''; };
   const the = (cfg) => `<div class="vp23-sd-the ${cfg.cls || ''}" data-flow-step="${cfg.step}" data-flow-label="BƯỚC ${['1', '2A', '2B', '3', '4', '5', '6', '7'][cfg.step - 1]}" data-flow-active="${!![S.ab, S.bc, S.cd, S.de, S.ef, S.fg, S.gh, false][cfg.step - 1]}" ${cfg.rb ? 'data-robot-interactive' : ''} style="${pt(...cfg.o)}" ${cfg.go ? `data-go="${cfg.go}" ${cfg.q ? `data-q='${esc(JSON.stringify(cfg.q))}'` : ''} role="link" tabindex="0"` : ''}>
-      <div class="vp23-sd-nhan">${cfg.rb ? `<span class="vp23-sd-bot" role="img" aria-label="BOT"></span>` : `<span class="vp23-sd-ic">${ic(cfg.ic)}</span>`}<span class="vp23-sd-ten">${esc(cfg.nhan)}</span></div><h3>${esc(cfg.ten)}</h3>
+      <div class="vp23-sd-nhan">${cfg.nguoi ? '<img src="giao_dien/giam-doc.png" class="vp23-sd-director" alt="Giám đốc – người có quyền phê duyệt">' : cfg.rb ? `<span class="vp23-sd-bot" role="img" aria-label="BOT"></span>` : `<span class="vp23-sd-ic">${ic(cfg.ic)}</span>`}<span class="vp23-sd-ten">${esc(cfg.nhan)}</span></div><h3>${esc(cfg.ten)}</h3>
       ${cfg.mo ? `<p class="vp23-sd-mo">${esc(cfg.mo)}</p>` : ''}${cfg.dong ? `<ul>${cfg.dong}</ul>` : ''}${dai(cfg)}
       ${cfg.cuon ? `<div class="vp23-sd-cuoi"><span class="vp23-sd-so">${esc(cfg.so || '')}</span><button type="button" data-vp23-cuon="${esc(cfg.cuon)}">Robot của bước <span aria-hidden="true">↓</span></button></div>`
         : cfg.so ? `<p class="vp23-sd-so">${esc(cfg.so)}</p>` : ''}${cfg.step === 6 ? '<p class="vp23-sd-mobile-decision">Đủ điều kiện → chuyển người có quyền duyệt. Có sai lệch → Trung tâm cần xử lý bên dưới.</p>' : ''}</div>`;
@@ -288,7 +288,7 @@ function vp23SoDo(o) {
       dong: dong('20', 'Rà soát số liệu', 'Khớp chứng từ, công nợ, sổ cái.') + dong('21', 'Kiểm điều kiện cuối kỳ', 'Rà kết chuyển và quyền khoá sổ.') +
             dong('22', 'Chuẩn bị hồ sơ khai thuế', 'So chỉ tiêu tờ khai với sổ.') + dong('→QC', 'Chuyển hồ sơ kiểm soát', 'Gắn căn cứ, kỳ và phiên bản.', '40')})}
     ${the({step: 6, o: [528, 500, 184, 172], ic: 'shield', rb: 'QualityControl', rbs: ['QualityControl'], nhan: '40 / KIỂM SOÁT', ten: 'BOT kiểm soát chất lượng', mo: 'Khớp ba nguồn, hạn thực hiện, quy tắc và bằng chứng.', so: ks, go: 'chat_luong', cls: 'qc' + (S.fhub ? ' do' : '')})}
-    ${the({step: 7, o: [288, 512, 184, 140], ic: 'user', nhan: 'VAI TRÒ HIỆN CÓ', ten: 'Người có quyền duyệt', mo: 'Quản trị, Kế toán trưởng xác nhận hồ sơ, thẩm quyền, đúng phiên bản.', cls: 'nguoi'})}
+    ${the({step: 7, o: [288, 482, 184, 200], nguoi: true, nhan: 'GIÁM ĐỐC · NGƯỜI DUYỆT', ten: 'Người có quyền duyệt', mo: 'Giám đốc / người được phân quyền (Quản trị, Kế toán trưởng) xác nhận hồ sơ và đúng phiên bản.', cls: 'nguoi'})}
     ${the({step: 8, o: [20, 440, 212, 284], ic: 'invoice', rb: 'ReportAgent', rbs: (VP23_BUOC[6].rb), nhan: '24 · 30 / BÀN GIAO', ten: 'Báo cáo & bàn giao', cuon: 'Báo cáo & bàn giao', so: soBuoc['7'],
       dong: dong('30', 'Tạo tệp theo phạm vi dịch vụ', 'Báo cáo PDF, Excel và phụ lục.') + dong('24', 'Bàn giao bản đã duyệt', 'Đúng người nhận và phiên bản.') +
             dong('24', 'Lưu xác nhận, phản hồi', 'Ghi mã bàn giao và thời điểm.') + dong('→QC', 'Gửi bằng chứng bàn giao', 'Kèm biên nhận nộp nếu áp dụng.', '40')})}
@@ -315,7 +315,8 @@ function vp23SoDo(o) {
     <p class="vp23-sd-ghi">Khi vận hành, chỉ đánh sáng mũi tên theo sự kiện của đúng khách, sổ, kỳ, mã việc và lần chạy. Bấm thẻ để vào màn; «Robot của bước ↓» cuộn xuống khối robot.</p>
   </section>`;
 }
-async function vp23DoiNgu() {
+async function vp23DoiNgu(tuyChon = {}) {
+  const moHinh = tuyChon.moHinh === true;
   vp23Huy3D();
   await vp23Tai();
   const hienId = new Set(VP23_MUC.filter(vp23Hien).map(m => m.id));
@@ -381,13 +382,17 @@ async function vp23DoiNgu() {
       <div class="vp23-doi">${ngoai.map(r => the(r, VP23_NGOAI)).join('')}</div></section>` : '');
   const chip = [...VP23_BUOC.filter(b => b.rb.length).map(b => [b.ten, b.rb.length]), ...(ngoai.length ? [[VP23_NGOAI, ngoai.length]] : [])];
   // 06/12/2026 chủ DN «đổi bằng hình đính kèm»: đầu màn là ảnh banner Đội ngũ AI UNESCO XII – Ánh Mai (vp_robot.css .vp23-banner); số thật để dòng dưới.
-  return `<div class="vp23-banner" role="img" aria-label="Đội ngũ AI UNESCO XII – Hỗ trợ vận hành toàn diện Công ty dịch vụ kế toán Ánh Mai"></div>
-    <p class="vp23-banner-loi">Đủ ${ds.length} robot xếp theo dây chuyền quy trình ① → ⑦; ${noi} robot nối thẳng với việc tự động của BOT TỔNG${lam ? `, ${lam} đang làm` : ''}, ${chua} robot chưa có nội dung để cuối màn.</p>` +
-    vp23SoDo({dot, k, dg, soBuoc, chay: s => { const b = VP23_BUOC.find(x => x.so === s); return !!b && b.rb.some(id => VP23_RB.has(id) && vp23TrangThai(VP23_RB.get(id)).tt === 'running'); },
+  // Dùng chung dữ liệu, sơ đồ và thẻ robot để hai màn luôn giữ cùng quy trình.
+  const dau = moHinh
+    ? `<div class="page-head vp23-model-head"><div><h1>MÔ HÌNH HỆ THỐNG AI</h1><p>Luồng điều phối, xử lý nghiệp vụ, kiểm soát và phê duyệt.</p></div><div class="head-actions"><button type="button" class="btn" data-go="doi_ngu">${ic('users')} Xem Đội ngũ AI</button></div></div>
+       <p class="vp23-banner-loi vp23-model-intro">Theo dõi đầy đủ quy trình ① → ⑦, các nhánh trả xử lý và bằng chứng. Bấm robot hoặc «Robot của bước» để xem chi tiết bên dưới.</p>`
+    : `<div class="vp23-banner" role="img" aria-label="Đội ngũ AI UNESCO XII – Hỗ trợ vận hành toàn diện Công ty dịch vụ kế toán Ánh Mai"></div>
+       <p class="vp23-banner-loi">Đủ ${ds.length} robot xếp theo dây chuyền quy trình ① → ⑦; ${noi} robot nối thẳng với việc tự động của BOT TỔNG${lam ? `, ${lam} đang làm` : ''}, ${chua} robot chưa có nội dung để cuối màn.</p>`;
+  return dau + vp23SoDo({dot, k, dg, soBuoc, chay: s => { const b = VP23_BUOC.find(x => x.so === s); return !!b && b.rb.some(id => VP23_RB.has(id) && vp23TrangThai(VP23_RB.get(id)).tt === 'running'); },
       hep: `<nav class="vp23-day" aria-label="Dây chuyền quy trình">${day}</nav>${tra}`}) +
-    `<div class="vp23-cong"><span class="vp23-h" style="margin:0">Văn phòng 3D</span><button type="button" class="btn" id="vp23Nut3D" aria-pressed="${vp23Bat3D()}">${vp23Bat3D() ? 'Ẩn phòng 3D' : 'Xem phòng 3D (tải ~2 MB)'}</button></div>
-    <section class="vp23-3d" id="vp23_3d" aria-label="Văn phòng AI 3D"></section>
-    <div class="vp23-cong"><div class="chips vp23-loc" role="group" aria-label="Lọc theo bước"><button type="button" data-vp23-pb="" aria-pressed="${!VP23_PB}">Tất cả · ${ds.length}</button>${chip.map(([p, n]) => `<button type="button" data-vp23-pb="${esc(p)}" aria-pressed="${VP23_PB === p}">${esc(p)} · ${n}</button>`).join('')}</div></div>
+    (moHinh ? '' : `<div class="vp23-cong"><span class="vp23-h" style="margin:0">Văn phòng 3D</span><button type="button" class="btn" id="vp23Nut3D" aria-pressed="${vp23Bat3D()}">${vp23Bat3D() ? 'Ẩn phòng 3D' : 'Xem phòng 3D (tải ~2 MB)'}</button></div>
+    <section class="vp23-3d" id="vp23_3d" aria-label="Văn phòng AI 3D"></section>`) +
+    `<div class="vp23-cong"><div class="chips vp23-loc" role="group" aria-label="Lọc theo bước"><button type="button" data-vp23-pb="" aria-pressed="${!VP23_PB}">Tất cả · ${ds.length}</button>${chip.map(([p, n]) => `<button type="button" data-vp23-pb="${esc(p)}" aria-pressed="${VP23_PB === p}">${esc(p)} · ${n}</button>`).join('')}</div></div>
     ${khoi}
     <p class="vp-note" style="margin-top:12px">Rê chuột hoặc chạm vào robot để robot chào; thao tác này không giao việc, không gửi lệnh. ⑥ Người duyệt là người (Quản trị, Kế toán trưởng), không có robot. Robot gắn nhãn «Chưa có nội dung» là robot giữ chỗ: chưa có nguồn dữ liệu thật trên BOT TỔNG.</p>`;
 }
@@ -413,7 +418,7 @@ function vp23SauVe(man) {
     $$('[data-vp23-toi]').forEach(b => b.onclick = () => $('#avatar').click());
     const t = $('#vp23Tim'); if (t) t.oninput = () => { const s = t.value.trim().toLowerCase(); $$('.vp23-the').forEach(x => x.hidden = !!s && !x.dataset.tim.includes(s)); };
   }
-  if (man === 'doi_ngu') {
+  if (man === 'doi_ngu' || man === 'mo_hinh_ai') {
     // 06/12/2026: lọc theo bước quy trình (ẩn cả khối của bước), bấm ô trên dải quy trình thì cuộn tới khối robot của bước
     const loc = () => { $$('[data-vp23-pb]').forEach(x => x.setAttribute('aria-pressed', x.dataset.vp23Pb === VP23_PB)); $$('.vp23-bk').forEach(x => x.hidden = !!VP23_PB && x.dataset.pb !== VP23_PB); };
     $$('[data-vp23-pb]').forEach(b => b.onclick = () => { VP23_PB = b.dataset.vp23Pb; loc(); });
@@ -421,7 +426,7 @@ function vp23SauVe(man) {
     $$('[data-vp23-cuon]').forEach(b => b.onclick = () => { const k = $$('.vp23-bk').find(x => x.dataset.pb === b.dataset.vp23Cuon); if (!k) return;
       if (k.hidden) { VP23_PB = ''; loc(); } k.scrollIntoView({behavior: vp23Giam() ? 'auto' : 'smooth', block: 'start'}); });
     // sơ đồ điều phối: thẻ / dòng là role=link → Enter hoặc phím cách cũng mở màn
-    $$('.vp23-sd [data-vp23-rbgo]').forEach(x => x.onclick = e => { e.stopPropagation(); const c = document.querySelector('.vp23-rb[data-id="' + CSS.escape(x.dataset.vp23Rbgo) + '"]'); if (!c) return; if (c.closest('.vp23-bk') && c.closest('.vp23-bk').hidden) { VP23_PB = ''; $$('[data-vp23-pb]').forEach(y => y.setAttribute('aria-pressed', y.dataset.vp23Pb === '')); $$('.vp23-bk').forEach(y => y.hidden = false); } c.scrollIntoView({behavior: 'smooth', block: 'center'}); c.focus({preventScroll: true}); });
+    $$('.vp23-sd [data-vp23-rbgo]').forEach(x => x.onclick = e => { e.stopPropagation(); const c = document.querySelector('.vp23-rb[data-id="' + CSS.escape(x.dataset.vp23Rbgo) + '"]'); if (!c) return; if (c.closest('.vp23-bk') && c.closest('.vp23-bk').hidden) { VP23_PB = ''; $$('[data-vp23-pb]').forEach(y => y.setAttribute('aria-pressed', y.dataset.vp23Pb === '')); $$('.vp23-bk').forEach(y => y.hidden = false); } c.scrollIntoView({behavior: vp23Giam() ? 'auto' : 'smooth', block: 'center'}); c.focus({preventScroll: true}); });
   $$('.vp23-sd [role="link"][data-go]').forEach(x => x.onkeydown = e => { if ((e.key === 'Enter' || e.key === ' ') && e.target === x) { e.preventDefault(); x.click(); } });
     const n3 = $('#vp23Nut3D');
     if (n3) n3.onclick = () => { const bat = !vp23Bat3D(); try { localStorage.setItem(VP23_3D_KEY, bat ? '1' : '0'); } catch (e) {}

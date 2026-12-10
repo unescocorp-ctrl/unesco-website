@@ -159,7 +159,7 @@ async function hopTaiKhoan() {
 // 01/12/2026 chủ DN: ẩn «Hồ sơ đối chiếu (UAT mẫu)» khỏi menu (màn #/duyet vẫn còn cho nghiệm thu, không hiện lối vào)
 // 03/12/2026: Quản lý hồ sơ, Tài liệu văn phòng chỉ Quản trị + KTT thấy lối vào; Thông tin khách hàng mọi người thấy, máy chủ lọc theo sổ
 const MAN = [
-  ['', [['doi_ngu','Đội ngũ AI','users'],['van_phong','Văn phòng AI','building'],['nghiep_vu','Nghiệp vụ AI','layers'],['chat_luong','Kiểm soát chất lượng','shield']]],
+  ['', [['mo_hinh_ai','Mô hình hệ thống AI','layers'],['doi_ngu','Đội ngũ AI','users'],['van_phong','Văn phòng AI','building'],['nghiep_vu','Nghiệp vụ AI','layers'],['chat_luong','Kiểm soát chất lượng','shield']]],
   ['Điều phối', [['tong_quan','Tổng quan','dashboard'],['tao_dot','Tạo đợt công việc','plus'],['lich','Lịch chạy BOT','calendar'],['hang_doi','Hàng đợi công việc','queue'],['tien_do','Theo dõi tiến độ','activity'],['quy_trinh','Quy trình kế toán','book'],['nhat_ky','Nhật ký thao tác','history']]],
   ['Khách hàng', [['khach_hang','Thông tin khách hàng','user'],['ho_so_khach','Quản lý hồ sơ','folder'],['tai_lieu','Tài liệu văn phòng','invoice']]],
   ['Báo cáo và bàn giao', [['bao_cao','Báo cáo điều hành','chart'],['ambctc','Kiểm sổ – BCTC (AM-BCTC)','book']]],
@@ -1715,6 +1715,7 @@ async function ve() {
   else if (ROUTE.man === 'ho_so_khach') h = await scrHoSo();
   else if (ROUTE.man === 'khach_hang') h = await scrKhach();
   else if (ROUTE.man === 'nghiep_vu') h = await vp23NghiepVu();     // vp23.js
+  else if (ROUTE.man === 'mo_hinh_ai') h = await vp23DoiNgu({moHinh: true});
   else if (ROUTE.man === 'doi_ngu') h = await vp23DoiNgu();
   else if (ROUTE.man === 'tai_lieu') h = await vp23TaiLieu();
   else if (ROUTE.man === 'chat_luong' && typeof ksclMan === 'function') h = await ksclMan();   // kscl.js – 06/12/2026 KSCL Đợt 2
@@ -1723,7 +1724,7 @@ async function ve() {
   if (luot !== VE_LUOT || man !== ROUTE.man) return;
   $('#screen').innerHTML = h;
   if (man === 'van_phong') vpSauVe();
-  if (['nghiep_vu', 'doi_ngu', 'tai_lieu'].includes(man)) vp23SauVe(man);
+  if (['nghiep_vu', 'mo_hinh_ai', 'doi_ngu', 'tai_lieu'].includes(man)) vp23SauVe(man);
   if (man === 'chat_luong' && typeof ksclSauVe === 'function') ksclSauVe();
   if (man === 'ambctc' && typeof ambctcSauVe === 'function') ambctcSauVe();
 }
