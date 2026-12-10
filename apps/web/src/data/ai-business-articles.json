@@ -1,0 +1,1453 @@
+[
+  {
+    "slug": "ai-ke-toan-chung-tu-quy-trinh-kiem-soat",
+    "title": "AI kế toán chứng từ: từ tiếp nhận đến đề xuất hạch toán",
+    "date": "2026-12-10",
+    "description": "Cách tổ chức AI đọc chứng từ, phát hiện dữ liệu thiếu và đề xuất hạch toán, với quyền duyệt rõ ràng và chỉ số kiểm tra thực tế.",
+    "topic": "AI trong doanh nghiệp",
+    "blocks": [
+      {
+        "t": "lead",
+        "x": "Một chứng từ được nhập nhanh chỉ có ích khi vẫn tìm lại được bản gốc và biết ai đã kiểm tra. Với doanh nghiệp nhỏ, điểm khởi đầu hợp lý của AI là giảm thao tác đọc, phân loại và chuẩn bị dữ liệu, sau đó chuyển những quyết định nghiệp vụ cho kế toán."
+      },
+      {
+        "t": "h2",
+        "x": "Tách việc đọc tài liệu khỏi quyết định kế toán"
+      },
+      {
+        "t": "p",
+        "x": "Tài liệu Microsoft về mô hình hóa đơn mô tả khả năng trích xuất các trường và dòng hàng từ tài liệu thành dữ liệu có cấu trúc. Đây là một công đoạn đầu vào; việc xác định bản chất giao dịch vẫn cần quy trình nghiệp vụ riêng. Doanh nghiệp nên thiết kế ba lớp: dữ liệu đọc được, đề xuất xử lý và dữ liệu đã duyệt. Mỗi lớp có trạng thái rõ ràng, tránh để một kết quả nhận dạng trở thành bút toán chính thức."
+      },
+      {
+        "t": "h2",
+        "x": "Ví dụ minh họa: chứng từ đến từ nhiều kênh"
+      },
+      {
+        "t": "p",
+        "x": "Một công ty phân phối giả định nhận hóa đơn qua email, ảnh phiếu giao hàng từ kho và bảng kê của nhà cung cấp. Cùng một hóa đơn có thể được gửi lại nhiều lần. Trong mô hình thử nghiệm, AI hỗ trợ nhận diện loại tài liệu và gợi ý liên kết các bản cùng giao dịch. Kế toán mở hồ sơ, đối chiếu hàng nhận với hóa đơn và xử lý chênh lệch. Ảnh mờ hoặc thiếu trang được chuyển sang hàng đợi bổ sung."
+      },
+      {
+        "t": "h2",
+        "x": "Bắt đầu bằng một nhóm chứng từ có quy tắc rõ"
+      },
+      {
+        "t": "ol",
+        "items": [
+          "Chọn một luồng như hóa đơn mua hàng; thống nhất trường bắt buộc, cách đặt mã hồ sơ và nơi lưu bản gốc.",
+          "Chuẩn bị mẫu đa dạng, gồm bản rõ, bản mờ, hóa đơn điều chỉnh và tài liệu trùng; người có chuyên môn xác nhận dữ liệu chuẩn.",
+          "Cho AI đọc và đề xuất trên bản sao; dùng phép kiểm tra tổng tiền, mã đối tác và khóa nhận diện trùng để phát hiện bất thường.",
+          "Chạy song song với cách làm hiện tại; ghi lại từng sửa đổi rồi chỉ mở rộng khi nhóm lỗi thường gặp đã có cách xử lý."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Quyền duyệt phải gắn với hành động cụ thể"
+      },
+      {
+        "t": "p",
+        "x": "Người nhập liệu được bổ sung hồ sơ nhưng không tự duyệt thay đổi tài khoản hạch toán. Kế toán phụ trách xác nhận đề xuất; người có thẩm quyền kiểm tra các ngoại lệ đã quy định. Mọi sửa đổi cần giữ giá trị trước và sau cùng người thực hiện. Microsoft cũng hướng dẫn dùng điểm tin cậy để hỗ trợ phân luồng kiểm tra. Điểm cao không thay cho bằng chứng giao dịch; doanh nghiệp cần đánh giá trên tài liệu của mình."
+      },
+      {
+        "t": "h2",
+        "x": "Đo cả tốc độ và chất lượng sửa sai"
+      },
+      {
+        "t": "p",
+        "x": "Theo dõi thời gian từ tiếp nhận đến duyệt, tỷ lệ trường phải sửa, số chứng từ trùng bị bỏ sót và tỷ lệ đề xuất được chấp nhận sau kiểm tra. Tách kết quả theo loại chứng từ để tránh lấy mẫu dễ che mất lỗi ở mẫu khó. Mỗi tuần, chọn một nhóm sai sót để sửa quy tắc hoặc cải thiện đầu vào. Chỉ số cần so với mức nền đã đo, không coi lời hứa tiết kiệm thời gian là kết quả thực tế."
+      },
+      {
+        "t": "h2",
+        "x": "Nguồn tham khảo"
+      },
+      {
+        "t": "link",
+        "href": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/invoice?view=doc-intel-4.0.0",
+        "x": "Microsoft Learn — Document Intelligence invoice model"
+      },
+      {
+        "t": "link",
+        "href": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept/accuracy-confidence?view=doc-intel-4.0.0",
+        "x": "Microsoft Learn — Interpret and improve accuracy and confidence scores"
+      }
+    ]
+  },
+  {
+    "slug": "ai-doi-chieu-ngan-hang-va-cong-no",
+    "title": "AI đối chiếu ngân hàng và công nợ: tìm khoản khớp, làm rõ khoản lệch",
+    "date": "2026-12-10",
+    "description": "Kết hợp quy tắc đối chiếu với gợi ý AI để xử lý thanh toán gộp, nội dung chuyển khoản thiếu và các khoản công nợ cần xác minh.",
+    "topic": "AI trong doanh nghiệp",
+    "blocks": [
+      {
+        "t": "lead",
+        "x": "Đối chiếu ngân hàng thường mất thời gian ở các khoản chuyển tiền không ghi đủ thông tin. AI có thể được đưa vào bước gợi ý quan hệ giữa giao dịch và công nợ. Muốn sử dụng an toàn, doanh nghiệp cần giữ rõ sự khác nhau giữa khớp theo quy tắc, khớp đề xuất và khớp đã xác nhận."
+      },
+      {
+        "t": "h2",
+        "x": "Làm sạch dữ liệu trước khi tìm cách thông minh hơn"
+      },
+      {
+        "t": "p",
+        "x": "Sao kê cần thống nhất ngày giao dịch, ngày giá trị, chiều thu chi, loại tiền và mã giao dịch. Danh sách công nợ phải có mã khách hàng, hóa đơn, số còn phải thu và lịch sử phân bổ. Theo tài liệu Dynamics 365 Finance, đối chiếu tự động có thể dựa trên tập tiêu chí lọc các dòng giao dịch. Đây là tự động hóa theo quy tắc; không nên gọi mọi thao tác khớp số tiền là AI."
+      },
+      {
+        "t": "h2",
+        "x": "Ví dụ minh họa: một khoản thu cho nhiều hóa đơn"
+      },
+      {
+        "t": "p",
+        "x": "Một doanh nghiệp dịch vụ giả định nhận một khoản thanh toán gộp, trong khi khách hàng chỉ ghi tên viết tắt. Nhân viên thấy nhiều hóa đơn có tổng tiền tương ứng. Hệ thống được thiết kế để đưa ra các nhóm ứng viên kèm căn cứ: tài khoản người gửi, lịch sử thanh toán và nội dung chuyển tiền. Nếu có hai phương án cùng hợp lý, trạng thái phải là cần xác minh. Người phụ trách liên hệ khách hàng trước khi xác nhận phân bổ."
+      },
+      {
+        "t": "h2",
+        "x": "Xây hàng đợi ngoại lệ theo mức độ rõ ràng"
+      },
+      {
+        "t": "ol",
+        "items": [
+          "Đối chiếu các khoản có mã tham chiếu duy nhất trước; kiểm tra một giao dịch không bị sử dụng lại trong nhiều lần nhập.",
+          "Tách thanh toán từng phần, thanh toán gộp, phí ngân hàng và giao dịch hoàn trả thành các nhóm xử lý riêng.",
+          "Với nội dung không rõ, dùng AI đề xuất ứng viên nhưng hiển thị chứng từ liên quan và lý do lựa chọn.",
+          "Chuyển khoản còn nghi vấn cho người phụ trách; lưu câu hỏi, bằng chứng bổ sung và quyết định cuối cùng.",
+          "Chốt kỳ đối chiếu sau khi kiểm tra tổng số dư và danh sách khoản chưa xử lý, thay vì chỉ đếm các dòng đã khớp."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Giới hạn quyền thay đổi dữ liệu tài chính"
+      },
+      {
+        "t": "p",
+        "x": "Tài khoản dùng cho bước đề xuất chỉ cần quyền đọc dữ liệu đã được cho phép. Việc ghi nhận phân bổ hoặc điều chỉnh phải đi qua người duyệt. Quy trình phê duyệt của Power Automate là một ví dụ kỹ thuật về luồng chờ phản hồi của người có thẩm quyền trước khi tiếp tục. Khi áp dụng, doanh nghiệp vẫn phải tự quy định ai được duyệt khoản nào; nhân viên không được xác nhận thay khách hàng chỉ vì gợi ý có vẻ hợp lý."
+      },
+      {
+        "t": "h2",
+        "x": "Đừng tối ưu tỷ lệ khớp bằng mọi giá"
+      },
+      {
+        "t": "p",
+        "x": "Các chỉ số nên gồm tỷ lệ ghép sai được phát hiện khi kiểm tra, thời gian giải quyết ngoại lệ, tuổi của khoản chưa xác minh và số lần phải đảo phân bổ. Có thể đo thêm tỷ lệ đề xuất được chấp nhận, nhưng phải kiểm tra mẫu độc lập để phát hiện việc duyệt máy móc. Nếu một nhóm khách hàng thường ghi nội dung mơ hồ, chuẩn hóa hướng dẫn thanh toán có thể hữu ích hơn việc liên tục thay mô hình AI."
+      },
+      {
+        "t": "h2",
+        "x": "Nguồn tham khảo"
+      },
+      {
+        "t": "link",
+        "href": "https://learn.microsoft.com/en-us/dynamics365/finance/cash-bank-management/advanced-bank-reconciliation-overview",
+        "x": "Microsoft Learn — Advanced bank reconciliation overview"
+      },
+      {
+        "t": "link",
+        "href": "https://learn.microsoft.com/en-us/power-automate/get-started-approvals",
+        "x": "Microsoft Learn — Get started with Power Automate approvals"
+      }
+    ]
+  },
+  {
+    "slug": "ai-quan-ly-ho-so-thue-co-kiem-soat",
+    "title": "AI quản lý hồ sơ thuế: tìm đúng tài liệu, theo dõi đủ bằng chứng",
+    "date": "2026-12-10",
+    "description": "Thiết kế kho hồ sơ thuế có phân loại, phiên bản và người phụ trách; dùng AI hỗ trợ tìm kiếm mà không tự suy diễn nghĩa vụ thuế.",
+    "topic": "AI trong doanh nghiệp",
+    "blocks": [
+      {
+        "t": "lead",
+        "x": "Hồ sơ thuế dễ trở nên khó quản lý khi chứng từ, bản giải trình và biên nhận nằm rải rác. Một hướng ứng dụng AI thiết thực là giúp tổ chức và truy xuất bằng chứng. Mục tiêu của quy trình này là biết tài liệu nào đang có, bản nào đang dùng và việc nào còn chờ người xử lý."
+      },
+      {
+        "t": "h2",
+        "x": "Tạo danh mục hồ sơ trước khi tạo trợ lý"
+      },
+      {
+        "t": "p",
+        "x": "Doanh nghiệp nên xác định bộ thông tin tối thiểu: đơn vị, kỳ hồ sơ, loại tài liệu, người phụ trách, trạng thái và liên kết bản gốc. Danh mục tài liệu cần có phải do người phụ trách thuế xác nhận theo trường hợp cụ thể. AI không tự đặt thời hạn, thuế suất hoặc kết luận nghĩa vụ. Nếu sử dụng lịch nhắc việc, ngày nhắc phải lấy từ bảng thời hạn đã được kiểm tra và ghi rõ căn cứ cập nhật."
+      },
+      {
+        "t": "h2",
+        "x": "Ví dụ minh họa: tìm lại bộ giải trình cũ"
+      },
+      {
+        "t": "p",
+        "x": "Một công ty thương mại giả định cần xem lại hồ sơ đã gửi trong kỳ trước. Nhân viên tìm thấy ba bản giải trình có tên gần giống nhau và một biên nhận nằm trong email. Trong mô hình đề xuất, trợ lý tìm theo mã hồ sơ, trả về bản đã được đánh dấu sử dụng cùng các tệp liên quan. Nếu thiếu biên nhận hoặc chưa xác định được bản cuối, hệ thống báo thiếu bằng chứng; không tự suy ra hồ sơ đã hoàn tất."
+      },
+      {
+        "t": "h2",
+        "x": "Cho AI phân loại nhưng giữ đường về tài liệu gốc"
+      },
+      {
+        "t": "p",
+        "x": "Microsoft mô tả mô hình phân loại tài liệu có thể nhận biết loại tài liệu trong tệp đầu vào, kể cả tệp chứa nhiều tài liệu. Khi xây kho hồ sơ, khả năng này có thể hỗ trợ gắn nhãn và chuyển tài liệu vào hàng đợi phù hợp. Kết quả tìm kiếm nên kèm trang, đoạn hoặc vị trí nguồn để người dùng mở kiểm tra. Bản tóm tắt chỉ nên phản ánh nội dung tìm thấy; câu hỏi ngoài nguồn phải được chuyển cho chuyên viên."
+      },
+      {
+        "t": "h2",
+        "x": "Triển khai theo một bộ hồ sơ đã được rà soát"
+      },
+      {
+        "t": "ol",
+        "items": [
+          "Chọn một nhóm hồ sơ mẫu, loại bỏ bản trùng khỏi danh sách làm việc nhưng giữ lịch sử cần thiết.",
+          "Gắn nhãn bản nháp, bản đã duyệt, bản đã gửi và biên nhận; không dùng tên tệp làm bằng chứng duy nhất.",
+          "Thử các câu hỏi tìm tài liệu, gồm cả trường hợp không có câu trả lời, để kiểm tra việc báo thiếu nguồn.",
+          "Phân quyền theo đơn vị và nhiệm vụ; kiểm tra tài khoản không được cấp quyền có thực sự bị chặn khi tìm kiếm hoặc tải xuống.",
+          "Giao người phụ trách duyệt thay đổi danh mục, lịch nhắc và trạng thái hoàn tất; ghi nhật ký các lần sửa."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Đo khả năng tìm đúng, không chỉ tìm nhanh"
+      },
+      {
+        "t": "p",
+        "x": "Theo dõi thời gian tìm bộ hồ sơ, tỷ lệ kết quả dẫn đúng bản đang sử dụng, số câu trả lời thiếu nguồn và số việc quá hạn nội bộ chưa được chuyển người xử lý. Đánh giá riêng tài liệu quét mờ và tệp ghép nhiều loại. Tài liệu minh bạch của Microsoft nhấn mạnh việc xem xét năng lực và giới hạn trong bối cảnh triển khai. Vì vậy, kết quả thử nghiệm trên hồ sơ của doanh nghiệp mới là cơ sở để quyết định phạm vi sử dụng."
+      },
+      {
+        "t": "h2",
+        "x": "Nguồn tham khảo"
+      },
+      {
+        "t": "link",
+        "href": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/train/custom-classifier?view=doc-intel-4.0.0",
+        "x": "Microsoft Learn — Document Intelligence custom classification model"
+      },
+      {
+        "t": "link",
+        "href": "https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/document-intelligence/transparency-note",
+        "x": "Microsoft Learn — Transparency note and use cases for Document Intelligence"
+      }
+    ]
+  },
+  {
+    "slug": "ai-dieu-hanh-cong-ty-dich-vu-ke-toan",
+    "title": "AI điều hành công ty dịch vụ kế toán từ hàng đợi công việc",
+    "date": "2026-12-10",
+    "description": "Cách thiết kế hàng đợi hồ sơ, phân công và duyệt kết quả để AI hỗ trợ điều hành công ty dịch vụ kế toán mà vẫn rõ trách nhiệm.",
+    "topic": "AI trong doanh nghiệp",
+    "blocks": [
+      {
+        "t": "lead",
+        "x": "Một công ty dịch vụ kế toán có thể bận rộn nhưng vẫn khó biết hồ sơ nào đang tắc. Khi đưa AI vào điều hành, việc đầu tiên nên là làm rõ trạng thái công việc. Trợ lý chỉ hữu ích khi đề xuất của nó dựa trên dữ liệu có người chịu trách nhiệm cập nhật."
+      },
+      {
+        "t": "h2",
+        "x": "Biến mỗi hồ sơ thành một công việc có đầu ra"
+      },
+      {
+        "t": "p",
+        "x": "Mỗi công việc cần gắn khách hàng, kỳ xử lý, tài liệu đầu vào, người thực hiện, người kiểm tra và điều kiện hoàn tất. Các trạng thái như chờ tài liệu, đang xử lý, chờ kiểm tra và cần sửa phải khác nhau. AI có thể được thiết kế để tổng hợp tình trạng, phát hiện việc thiếu người nhận hoặc gợi ý thứ tự xử lý. Một dòng mô tả nghe có vẻ xong chưa đủ để chuyển hồ sơ sang hoàn tất."
+      },
+      {
+        "t": "h2",
+        "x": "Ví dụ minh họa: nhóm bị nghẽn ở bước kiểm tra"
+      },
+      {
+        "t": "p",
+        "x": "Một đơn vị dịch vụ giả định có nhiều khách hàng cùng gửi chứng từ vào cuối kỳ làm việc. Nhân viên nhập liệu vẫn còn khả năng tiếp nhận, nhưng người kiểm tra đang có hàng đợi dài. Bảng điều hành cho thấy thời gian chờ tập trung ở bước duyệt. Trợ lý có thể đề xuất chuyển hồ sơ phù hợp cho người kiểm tra khác, kèm yêu cầu chuyên môn. Trưởng nhóm cân nhắc độ phức tạp và quyền truy cập trước khi đồng ý."
+      },
+      {
+        "t": "h2",
+        "x": "Phân công theo năng lực và ràng buộc thực tế"
+      },
+      {
+        "t": "ol",
+        "items": [
+          "Chuẩn hóa danh sách đầu việc và người chịu trách nhiệm; chọn một nhóm khách hàng để chạy thử.",
+          "Ghi nhận năng lực nghiệp vụ, khối lượng đang nhận và lịch làm việc đã xác nhận của từng người.",
+          "Cho AI đề xuất ưu tiên từ hạn nội bộ, mức thiếu dữ liệu và ảnh hưởng tới công việc tiếp theo.",
+          "Yêu cầu trưởng nhóm duyệt điều chuyển; nhân viên nhận bàn giao phải thấy rõ tài liệu, việc đã làm và câu hỏi còn mở.",
+          "Đối chiếu đề xuất với thực tế hằng tuần, sửa nguyên nhân dữ liệu thiếu trước khi mở rộng tự động hóa."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Giữ quyền duyệt và dữ liệu khách hàng đúng chỗ"
+      },
+      {
+        "t": "p",
+        "x": "Power Automate cung cấp một ví dụ về luồng tự động có bước chờ người được chỉ định phê duyệt. Với công ty dịch vụ kế toán, cách tổ chức này có thể áp dụng vào bàn giao hoặc duyệt kết quả. Doanh nghiệp cần đặt quyền theo khách hàng và nhiệm vụ; bản tổng hợp điều hành cũng phải tuân theo quyền đó. AI được phép soạn nhắc việc, còn việc gửi cho khách hàng hoặc cam kết thời gian cần người phụ trách xác nhận."
+      },
+      {
+        "t": "h2",
+        "x": "Đánh giá chất lượng luồng vận hành"
+      },
+      {
+        "t": "p",
+        "x": "Theo dõi thời gian ở từng trạng thái, số hồ sơ quay lại do thiếu đầu vào, tỷ lệ bàn giao phải hỏi thêm và số việc không có người nhận. Khi đánh giá năng suất, cần xét độ khó và chất lượng kiểm tra, tránh chỉ đếm số hồ sơ đóng. Thử nghiệm đạt yêu cầu khi giảm được điểm nghẽn đã xác định và vẫn truy ra người duyệt. Kết quả này cần đo tại đơn vị, không suy ra từ khả năng của công cụ."
+      },
+      {
+        "t": "note",
+        "x": "Các bước trên là mô hình ứng dụng tham khảo. Liên kết dưới đây dẫn tới demo minh họa UNESCO AI AUTO; phạm vi sử dụng thực tế cần được xác nhận riêng."
+      },
+      {
+        "t": "link",
+        "href": "/unesco-ai-auto/",
+        "x": "Xem demo minh họa UNESCO AI AUTO"
+      },
+      {
+        "t": "h2",
+        "x": "Nguồn tham khảo"
+      },
+      {
+        "t": "link",
+        "href": "https://learn.microsoft.com/en-us/power-automate/get-started-approvals",
+        "x": "Microsoft Learn — Get started with Power Automate approvals"
+      }
+    ]
+  },
+  {
+    "slug": "ai-bao-cao-quan-tri-du-lieu-co-nguon",
+    "title": "AI báo cáo quản trị: từ số liệu thống nhất đến câu hỏi điều hành",
+    "date": "2026-12-10",
+    "description": "Xây báo cáo quản trị có định nghĩa chỉ tiêu, nguồn dữ liệu và quyền truy cập rõ ràng trước khi dùng AI hỗ trợ phân tích, diễn giải.",
+    "topic": "AI trong doanh nghiệp",
+    "blocks": [
+      {
+        "t": "lead",
+        "x": "Câu hỏi “vì sao doanh thu tăng mà tiền chưa về?” thường cần nhiều nguồn dữ liệu. AI có thể hỗ trợ đặt câu hỏi tiếp theo và soạn phần diễn giải. Giá trị của báo cáo vẫn phụ thuộc vào số liệu, định nghĩa chỉ tiêu và khả năng kiểm chứng từng nhận xét trước khi ra quyết định."
+      },
+      {
+        "t": "h2",
+        "x": "Thống nhất ý nghĩa của con số"
+      },
+      {
+        "t": "p",
+        "x": "Trước khi có trợ lý, doanh nghiệp cần thống nhất doanh thu đang nói đến có bao gồm thuế, hàng trả lại hay đơn chưa hoàn tất hay không. Mỗi chỉ tiêu nên có công thức, nguồn, kỳ cập nhật và người sở hữu. Microsoft lưu ý rằng sử dụng Copilot với mô hình dữ liệu chưa được chuẩn bị có thể tạo kết quả chất lượng thấp hoặc gây hiểu nhầm. Bài học thực tế là chuẩn hóa dữ liệu và cách hiểu trước khi mở rộng hỏi đáp."
+      },
+      {
+        "t": "h2",
+        "x": "Ví dụ minh họa: hai phòng ban báo hai mức doanh thu"
+      },
+      {
+        "t": "p",
+        "x": "Một doanh nghiệp phân phối giả định thấy báo cáo bán hàng cao hơn báo cáo kế toán. Trợ lý được yêu cầu so sánh phạm vi hai báo cáo và tìm giao dịch tạo chênh lệch. Kết quả có thể chỉ ra một bên lấy đơn đã đặt, bên kia lấy giao dịch đã ghi nhận. Người phụ trách kiểm tra danh sách chi tiết rồi thống nhất cách trình bày. AI không nên biến chênh lệch định nghĩa thành kết luận rằng một bộ phận làm sai."
+      },
+      {
+        "t": "h2",
+        "x": "Thiết kế câu trả lời có thể kiểm tra"
+      },
+      {
+        "t": "p",
+        "x": "Một bản phân tích nên tách số liệu quan sát được, nhận xét và giả thuyết cần xác minh. Số tiền, tỷ lệ và tổng cộng nên lấy từ phép tính đã được kiểm thử trong hệ thống báo cáo. Phần diễn giải phải chỉ ra kỳ dữ liệu và bộ lọc đang dùng. Nếu doanh thu của một nhóm giảm, trợ lý có thể gợi ý kiểm tra giá bán hoặc số lượng; chưa đủ căn cứ để khẳng định nguyên nhân khi dữ liệu liên quan còn thiếu."
+      },
+      {
+        "t": "h2",
+        "x": "Thử nghiệm trên một bộ câu hỏi của người quản lý"
+      },
+      {
+        "t": "ol",
+        "items": [
+          "Chọn các câu hỏi thường lặp lại, chẳng hạn biến động doanh thu, công nợ quá hạn và chi phí theo bộ phận.",
+          "Tạo câu trả lời chuẩn với người phụ trách số liệu; thêm câu hỏi mơ hồ để kiểm tra khả năng yêu cầu làm rõ.",
+          "Giới hạn quyền truy cập theo vai trò, rồi thử bằng tài khoản chỉ được xem một bộ phận.",
+          "Cho người quản lý đối chiếu nhận xét với bảng chi tiết; ghi lại lỗi về công thức, phạm vi và cách diễn đạt.",
+          "Chỉ phát hành báo cáo sau khi người phụ trách xác nhận số liệu; lưu phiên bản dữ liệu dùng cho lần phát hành đó."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Đo độ đáng tin trước khi tăng số người dùng"
+      },
+      {
+        "t": "p",
+        "x": "Theo dõi tỷ lệ câu trả lời đúng trên bộ kiểm tra, số nhận xét không có nguồn, thời gian chuẩn bị báo cáo và số lần phải sửa sau phát hành. Kiểm tra riêng câu hỏi ngoài phạm vi dữ liệu. Tài liệu tổng quan của Microsoft xác định Copilot là công cụ hỗ trợ người xây dựng và sử dụng báo cáo. Doanh nghiệp nên duy trì người sở hữu từng chỉ tiêu để xử lý mâu thuẫn, thay vì để mọi người tin vào cùng một câu trả lời chưa được xác minh."
+      },
+      {
+        "t": "h2",
+        "x": "Nguồn tham khảo"
+      },
+      {
+        "t": "link",
+        "href": "https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-semantic-models",
+        "x": "Microsoft Learn — Use Copilot with semantic models in Power BI"
+      },
+      {
+        "t": "link",
+        "href": "https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-integration",
+        "x": "Microsoft Learn — Copilot in Power BI integration overview"
+      }
+    ]
+  },
+  {
+    "slug": "ai-lap-ke-hoach-dong-tien-doanh-nghiep",
+    "title": "AI lập kế hoạch dòng tiền: nhìn trước thiếu hụt bằng nhiều kịch bản",
+    "date": "2026-12-10",
+    "description": "Tổ chức dữ liệu thu chi, giả định và kịch bản để AI hỗ trợ dự báo dòng tiền; kiểm tra sai lệch và giữ người duyệt mọi quyết định.",
+    "topic": "AI trong doanh nghiệp",
+    "blocks": [
+      {
+        "t": "lead",
+        "x": "Lợi nhuận trên báo cáo chưa cho biết doanh nghiệp sẽ có bao nhiêu tiền vào một ngày cụ thể. Một mô hình hỗ trợ lập kế hoạch dòng tiền cần nối số dư hiện tại với lịch thu, lịch chi và các giả định có người xác nhận. AI có thể hỗ trợ dự báo, nhưng đầu ra luôn cần được cập nhật theo thực tế."
+      },
+      {
+        "t": "h2",
+        "x": "Phân biệt khoản chắc chắn và khoản ước tính"
+      },
+      {
+        "t": "p",
+        "x": "Dữ liệu đầu vào nên tách tiền đã có, khoản dự kiến thu theo hồ sơ, chi phí đã cam kết và các khoản chưa được phê duyệt. Ngày đến hạn cũng cần tách khỏi ngày dự kiến thực thu. Microsoft mô tả Business Central có thể dùng Azure AI trong dự báo dòng tiền, với cấu hình nguồn dữ liệu và thời điểm cập nhật. Khả năng đó minh họa hướng ứng dụng; chất lượng kế hoạch vẫn phải được đánh giá bằng dữ liệu của từng đơn vị."
+      },
+      {
+        "t": "h2",
+        "x": "Ví dụ minh họa: khách trả chậm trong tuần nhiều khoản chi"
+      },
+      {
+        "t": "p",
+        "x": "Một công ty dịch vụ giả định dự kiến nhận tiền nghiệm thu trong tuần có lịch thanh toán lương và nhà cung cấp. Khách hàng thông báo hồ sơ còn chờ xác nhận. Người lập kế hoạch cập nhật trạng thái và tạo thêm kịch bản khoản thu về muộn. Trợ lý hỗ trợ tổng hợp các khoản bị ảnh hưởng để quản lý kiểm tra. Tình huống này phục vụ lập kế hoạch vận hành; các phương án thay đổi cam kết cần được người có thẩm quyền xem xét riêng."
+      },
+      {
+        "t": "h2",
+        "x": "Dùng kịch bản để nhìn rõ giả định"
+      },
+      {
+        "t": "p",
+        "x": "Bản cơ sở nên phản ánh thông tin đang được xác nhận. Một bản khác có thể giả định khách hàng trả chậm; bản thứ ba phản ánh thời điểm thu được cập nhật sau trao đổi thực tế. Mỗi giả định cần ghi người cung cấp, ngày cập nhật và khoản liên quan. Khi trình bày, không cộng tất cả cơ hội bán hàng vào tiền chắc chắn sẽ thu. Một biểu đồ rõ ràng phải cho người xem phân biệt số đã phát sinh với số đang dự báo."
+      },
+      {
+        "t": "h2",
+        "x": "Thiết lập nhịp lập và rà soát kế hoạch"
+      },
+      {
+        "t": "ol",
+        "items": [
+          "Chốt thời điểm lấy số dư, đối chiếu nguồn và loại các giao dịch trùng trước khi lập bảng thu chi.",
+          "Chọn khoảng dự báo phù hợp với dữ liệu đang có; quy định ai cập nhật công nợ và cam kết chi.",
+          "Lưu từng phiên bản dự báo để sau này so với thực thu, thực chi ở cùng mốc thời gian.",
+          "Yêu cầu người phụ trách xác nhận thay đổi lớn và ghi nguyên nhân, tránh sửa số chỉ để biểu đồ đẹp hơn.",
+          "Chuyển dấu hiệu thiếu tiền dự kiến thành việc cần xem xét; mọi lệnh thanh toán vẫn đi qua quy trình duyệt."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Theo dõi sai lệch và học từ nguyên nhân"
+      },
+      {
+        "t": "p",
+        "x": "Có thể đo chênh lệch tuyệt đối giữa dự báo và thực tế, tỷ lệ khoản thu về đúng khoảng dự kiến, mức đầy đủ của dữ liệu và thời gian cập nhật thay đổi. Tách sai lệch do nhập thiếu, khách thay lịch hoặc giả định chưa phù hợp. So sánh các phiên bản ở cùng độ xa dự báo để đánh giá công bằng. Một kế hoạch hữu ích giúp người quản lý nhận ra điểm cần hỏi sớm; nó không bảo đảm các khoản dự kiến sẽ xảy ra."
+      },
+      {
+        "t": "h2",
+        "x": "Nguồn tham khảo"
+      },
+      {
+        "t": "link",
+        "href": "https://learn.microsoft.com/en-us/dynamics365/business-central/finance-setup-cash-flow-analyses",
+        "x": "Microsoft Learn — Setting up cash flow analysis in Business Central"
+      }
+    ]
+  },
+  {
+    "slug": "ai-quan-ly-hop-dong-va-moc-cong-viec",
+    "title": "AI quản lý hợp đồng: đọc điều khoản, theo dõi phiên bản và mốc việc",
+    "date": "2026-12-10",
+    "description": "Ứng dụng AI vào hồ sơ hợp đồng với trích dẫn điều khoản, kiểm soát bản ký, lịch nhắc được duyệt và phân quyền theo trách nhiệm.",
+    "topic": "AI trong doanh nghiệp",
+    "blocks": [
+      {
+        "t": "lead",
+        "x": "Hợp đồng thường được lưu đầy đủ nhưng thông tin cần làm lại nằm trong nhiều trang và phụ lục. AI có thể hỗ trợ trích xuất, tìm kiếm và chuẩn bị danh sách mốc việc. Để sử dụng kết quả đó, doanh nghiệp cần xác định đúng phiên bản có hiệu lực và người chịu trách nhiệm xác nhận từng nghĩa vụ."
+      },
+      {
+        "t": "h2",
+        "x": "Bắt đầu từ hồ sơ đã được xác nhận"
+      },
+      {
+        "t": "p",
+        "x": "Kho hợp đồng nên tách bản dự thảo, bản đã ký, phụ lục và tài liệu trao đổi. Mỗi bản có mã, ngày cập nhật và quan hệ với hồ sơ chính. Người phụ trách xác nhận tài liệu nào đang được dùng để theo dõi công việc. Nếu AI đọc nhầm một bản dự thảo cũ, phần tóm tắt trôi chảy vẫn có thể dẫn tới lịch nhắc sai. Vì vậy, nguồn đầu vào cần được quản lý trước bước phân tích nội dung."
+      },
+      {
+        "t": "h2",
+        "x": "Ví dụ minh họa: điều kiện thanh toán nằm ở phụ lục"
+      },
+      {
+        "t": "p",
+        "x": "Một doanh nghiệp cung cấp dịch vụ giả định ký hợp đồng và sau đó có phụ lục thay đổi mốc nghiệm thu. Nhân viên mới chỉ xem hợp đồng gốc nên chuẩn bị lịch thu chưa phù hợp. Trong quy trình đề xuất, trợ lý tìm cả hồ sơ liên quan, chỉ ra đoạn nói về nghiệm thu và đánh dấu điểm khác biệt. Người phụ trách kiểm tra quan hệ giữa các văn bản, xác nhận mốc theo dõi rồi mới giao việc cho bộ phận thu tiền."
+      },
+      {
+        "t": "h2",
+        "x": "Trích xuất thông tin cần có giới hạn rõ"
+      },
+      {
+        "t": "p",
+        "x": "Microsoft mô tả mô hình hợp đồng có thể trích xuất những trường như các bên, mã và tiêu đề. Tài liệu của mô hình này hiện nêu hỗ trợ tài liệu tiếng Anh; không thể lấy đó làm bằng chứng rằng hợp đồng tiếng Việt sẽ được xử lý tốt. Khi lựa chọn giải pháp, doanh nghiệp cần thử đúng ngôn ngữ, mẫu và chất lượng bản quét đang dùng. Việc trích xuất điều khoản cũng không tự tạo ra kết luận pháp lý về cách áp dụng điều khoản."
+      },
+      {
+        "t": "h2",
+        "x": "Chuyển điều khoản thành việc sau khi được duyệt"
+      },
+      {
+        "t": "ol",
+        "items": [
+          "Chọn một nhóm hợp đồng, lập danh mục thông tin cần theo dõi như đầu mối, hồ sơ nghiệm thu và điều kiện thanh toán.",
+          "Yêu cầu mọi đề xuất kèm trang hoặc đoạn nguồn; đánh dấu trường thiếu và nội dung có nhiều cách hiểu.",
+          "Cho người phụ trách nghiệp vụ xác nhận mốc việc; chuyển vấn đề pháp lý cho người có chuyên môn phù hợp.",
+          "Cấp quyền theo hồ sơ và trách nhiệm; hạn chế tải xuống đối với tài liệu nhạy cảm, lưu lịch sử truy cập theo chính sách.",
+          "Thử lịch nhắc trên bản sao và kiểm tra cách cập nhật khi có phụ lục; giữ lại quyết định và phiên bản trước."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Đánh giá bằng các lỗi có thể gây bỏ sót việc"
+      },
+      {
+        "t": "p",
+        "x": "Theo dõi tỷ lệ trường trích xuất cần sửa, số mốc bị bỏ sót, tỷ lệ nhắc việc dẫn đúng nguồn và thời gian tìm hồ sơ. Các khoản phạt, điều kiện gia hạn hoặc chấm dứt cần người có thẩm quyền kiểm tra trước khi đưa vào quyết định. Tài liệu minh bạch của Microsoft đề cập việc xem xét giới hạn trong môi trường triển khai. Doanh nghiệp nên dùng mẫu khó để thử nghiệm và chỉ mở rộng khi có quy trình xử lý ngoại lệ rõ ràng."
+      },
+      {
+        "t": "h2",
+        "x": "Nguồn tham khảo"
+      },
+      {
+        "t": "link",
+        "href": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/contract?view=doc-intel-4.0.0",
+        "x": "Microsoft Learn — Document Intelligence contract model"
+      },
+      {
+        "t": "link",
+        "href": "https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/document-intelligence/transparency-note",
+        "x": "Microsoft Learn — Transparency note and use cases for Document Intelligence"
+      }
+    ]
+  },
+  {
+    "slug": "ai-ban-hang-quan-ly-co-hoi-crm",
+    "title": "AI trong bán hàng: theo sát cơ hội, chuẩn bị tốt từng cuộc gặp",
+    "date": "2026-12-10",
+    "description": "Cách doanh nghiệp dùng AI để tóm tắt hồ sơ CRM, chuẩn bị cuộc gặp và theo dõi cơ hội bán hàng với dữ liệu có kiểm chứng.",
+    "topic": "AI trong doanh nghiệp",
+    "blocks": [
+      {
+        "t": "lead",
+        "x": "Một cơ hội bán hàng thường đi qua nhiều cuộc gọi, email và lần sửa báo giá. Khi thông tin nằm rải rác, nhân viên dễ quên cam kết với khách hoặc tiếp cận sai thời điểm. AI có thể hỗ trợ sắp xếp những dữ kiện này để người bán hiểu tình huống trước khi hành động."
+      },
+      {
+        "t": "h2",
+        "x": "Bắt đầu từ hồ sơ khách hàng đáng tin cậy"
+      },
+      {
+        "t": "p",
+        "x": "Microsoft mô tả khả năng tóm tắt hồ sơ khách hàng tiềm năng, cơ hội và tài khoản trong Dynamics 365 Sales. Đây là một ví dụ về cách AI đọc dữ liệu CRM để hỗ trợ người bán. Với doanh nghiệp nhỏ, ứng dụng nên bắt đầu bằng những việc có thể kiểm tra: tổng hợp nhu cầu đã trao đổi, liệt kê câu hỏi còn bỏ ngỏ và nhắc hạn phản hồi."
+      },
+      {
+        "t": "p",
+        "x": "Mỗi cơ hội cần có người phụ trách, giai đoạn, nguồn liên hệ, lần cập nhật gần nhất và việc tiếp theo. Những nhận định như khách rất quan tâm phải được tách khỏi dữ kiện như khách yêu cầu báo giá. AI không thể biết một thỏa thuận miệng chưa được ghi vào hệ thống."
+      },
+      {
+        "t": "h2",
+        "x": "Ví dụ minh họa: công ty cung cấp thiết bị văn phòng"
+      },
+      {
+        "t": "p",
+        "x": "Giả sử một công ty đang trao đổi với nhiều doanh nghiệp cần thay máy in. Trước cuộc gặp, nhân viên yêu cầu AI tổng hợp số máy dự kiến, nhu cầu bảo trì và những điểm khách chưa xác nhận. Bản tóm tắt cho thấy thời gian giao hàng mới là câu hỏi của khách, chưa phải ngày đã cam kết. Nhân viên kiểm tra với kho rồi mới đưa phương án. Sau cuộc gặp, họ xác nhận lại ghi chú trước khi cập nhật CRM."
+      },
+      {
+        "t": "h2",
+        "x": "Quy trình từ dữ liệu đến việc cần làm"
+      },
+      {
+        "t": "ol",
+        "items": [
+          "Chuẩn hóa các trường thông tin bắt buộc và loại bản ghi trùng. Giữ lại nguồn, ngày ghi nhận của những yêu cầu có ảnh hưởng đến báo giá.",
+          "Yêu cầu AI tạo bản tóm tắt theo mẫu: nhu cầu, người liên hệ, vướng mắc, cam kết và bước tiếp theo. Cho phép ghi chưa có thông tin thay vì tự điền.",
+          "Người phụ trách đối chiếu bản tóm tắt với trao đổi gốc, sửa những điểm hiểu nhầm và xác nhận hạn xử lý.",
+          "Dùng bản đã duyệt để chuẩn bị cuộc gặp hoặc soạn thư nháp. Người bán quyết định nội dung gửi, giá chào và điều kiện thương mại."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Giữ quyền quyết định ở đội ngũ bán hàng"
+      },
+      {
+        "t": "p",
+        "x": "Không giao cho AI tự hứa chiết khấu, thay thời hạn bảo hành hoặc xác nhận năng lực giao hàng. Danh sách khách và lịch sử thương lượng chỉ nên mở cho nhóm có nhiệm vụ liên quan. Khi thử nghiệm bằng công cụ bên ngoài, cần dùng dữ liệu đã ẩn thông tin nhận diện và kiểm tra cách nhà cung cấp lưu trữ dữ liệu. Nếu có điểm ưu tiên cơ hội, nhân viên phải nhìn thấy lý do và có thể sửa lại; điểm số không phải bằng chứng về khả năng mua của khách."
+      },
+      {
+        "t": "h2",
+        "x": "Đo chất lượng chăm sóc cơ hội"
+      },
+      {
+        "t": "p",
+        "x": "Theo dõi tỷ lệ cơ hội có bước tiếp theo rõ ràng, số việc quá hạn, thời gian chuẩn bị cuộc gặp và số lỗi trong bản tóm tắt. Tỷ lệ chuyển giai đoạn cần được so sánh giữa những nhóm khách tương đương. Khi kết quả chưa cải thiện, hãy xem lại độ đầy đủ của dữ liệu và cách nhân viên sử dụng gợi ý trước khi mở rộng tự động hóa."
+      },
+      {
+        "t": "h2",
+        "x": "Nguồn tham khảo"
+      },
+      {
+        "t": "link",
+        "href": "https://learn.microsoft.com/en-us/dynamics365/sales/copilot-summarize-records",
+        "x": "Microsoft Learn — Summarize records with Copilot"
+      },
+      {
+        "t": "link",
+        "href": "https://learn.microsoft.com/en-us/dynamics365/sales/faqs-sales-copilot-for-summarization",
+        "x": "Microsoft Learn — Responsible AI FAQ about summarization in Copilot"
+      }
+    ]
+  },
+  {
+    "slug": "ai-marketing-san-xuat-noi-dung-doanh-nghiep",
+    "title": "AI trong marketing: xây nội dung hữu ích từ thông tin sản phẩm thật",
+    "date": "2026-12-10",
+    "description": "Quy trình dùng AI lập kế hoạch, soạn và kiểm duyệt nội dung marketing, giữ đúng thông tin sản phẩm và đo chất lượng chuyển đổi.",
+    "topic": "AI trong doanh nghiệp",
+    "blocks": [
+      {
+        "t": "lead",
+        "x": "Đội marketing nhỏ thường phải cùng lúc viết bài, chuẩn bị hình ảnh và trả lời yêu cầu từ bộ phận bán hàng. AI có thể hỗ trợ khâu phác thảo, nhưng nội dung chỉ có giá trị khi giải đáp đúng câu hỏi của khách. Điểm khởi đầu vì vậy là hồ sơ sản phẩm và mục tiêu truyền thông rõ ràng."
+      },
+      {
+        "t": "h2",
+        "x": "Giao cho AI một đề bài có căn cứ"
+      },
+      {
+        "t": "p",
+        "x": "Một đề bài tốt gồm đối tượng đọc, vấn đề cần giải quyết, đặc điểm sản phẩm đã xác nhận, giọng văn và hành động mong muốn. Có thể yêu cầu AI đề xuất các góc bài, chuyển bài dài thành bản ngắn hoặc tạo phương án tiêu đề. Người biên tập cần loại những câu nghe hấp dẫn nhưng không giúp khách hiểu thêm về sản phẩm."
+      },
+      {
+        "t": "p",
+        "x": "Google Ads có công cụ tạo hình ảnh bằng AI và yêu cầu nhà quảng cáo xem lại nội dung trước khi xuất bản. Khả năng tạo nhanh nhiều phương án không làm giảm trách nhiệm kiểm tra. Hình minh họa đẹp vẫn có thể sai màu sản phẩm, thêm phụ kiện hoặc thể hiện công dụng chưa được chứng minh."
+      },
+      {
+        "t": "h2",
+        "x": "Ví dụ minh họa: doanh nghiệp bán nội thất văn phòng"
+      },
+      {
+        "t": "p",
+        "x": "Giả sử doanh nghiệp muốn giới thiệu một mẫu bàn cho không gian nhỏ. Nhóm cung cấp cho AI kích thước thật, vật liệu, ảnh chụp và điều kiện lắp đặt. AI đề xuất bài hướng dẫn đo diện tích, bài so sánh cách bố trí và câu hỏi thường gặp. Người phụ trách sản phẩm kiểm tra từng thông số. Nhóm thiết kế giữ hình bàn thật khi tạo bối cảnh, đồng thời bỏ những lời quảng cáo về tác dụng sức khỏe chưa có căn cứ."
+      },
+      {
+        "t": "h2",
+        "x": "Tổ chức quy trình biên tập có người duyệt"
+      },
+      {
+        "t": "ol",
+        "items": [
+          "Lập thư mục nguồn đã duyệt gồm bảng thông số, chính sách, ảnh được phép sử dụng và những thông tin không được tự suy diễn.",
+          "Chọn một mục tiêu cho mỗi nội dung, chẳng hạn giải thích cách lựa chọn hoặc hướng dẫn sử dụng. Yêu cầu AI ghi rõ dữ kiện còn thiếu.",
+          "Biên tập bản nháp về tính chính xác, sự dễ hiểu và giọng thương hiệu. Kiểm tra số điện thoại, đường dẫn, mức giá và thời hạn ưu đãi từ nguồn hiện hành.",
+          "Duyệt riêng hình ảnh và câu chữ trước khi đăng. Lưu phiên bản đã công bố cùng người chịu trách nhiệm để sửa nhanh khi thông tin sản phẩm thay đổi."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Bảo vệ thương hiệu và dữ liệu khách hàng"
+      },
+      {
+        "t": "p",
+        "x": "Không đưa danh sách khách, hợp đồng hoặc kế hoạch chưa công bố vào công cụ tạo nội dung khi chưa kiểm tra quyền truy cập và điều kiện xử lý dữ liệu. Không tạo lời chứng thực giả hay gán phát ngôn cho khách hàng. Với ảnh con người, cần có quyền sử dụng phù hợp. Hình AI không nên làm người xem hiểu rằng sản phẩm có cấu tạo, chứng nhận hoặc kết quả sử dụng mà doanh nghiệp chưa xác nhận."
+      },
+      {
+        "t": "h2",
+        "x": "Đánh giá bằng phản hồi và hành động có ý nghĩa"
+      },
+      {
+        "t": "p",
+        "x": "Ngoài lượt xem, hãy đo số yêu cầu tư vấn phù hợp, tỷ lệ điền biểu mẫu và tỷ lệ nội dung phải sửa vì sai dữ kiện. Theo dõi thời gian từ đề bài đến bản được duyệt để biết AI đang hỗ trợ ở bước nào. Khi thử hai tiêu đề, cần giữ bối cảnh phân phối tương đối ổn định. Nhiều bài hơn chỉ có ích nếu người đọc nhận được thông tin rõ hơn và đội bán hàng nhận được nhu cầu phù hợp hơn."
+      },
+      {
+        "t": "h2",
+        "x": "Nguồn tham khảo"
+      },
+      {
+        "t": "link",
+        "href": "https://support.google.com/google-ads/answer/14150986?hl=en",
+        "x": "Google Ads Help — About generated images in Google Ads"
+      }
+    ]
+  },
+  {
+    "slug": "ai-cham-soc-khach-hang-ban-giao-yeu-cau",
+    "title": "AI chăm sóc khách hàng: trả lời có căn cứ, bàn giao không mất thông tin",
+    "date": "2026-12-10",
+    "description": "Ứng dụng AI để tra cứu hướng dẫn, soạn câu trả lời và tóm tắt yêu cầu hỗ trợ, với quy tắc chuyển người xử lý rõ ràng.",
+    "topic": "AI trong doanh nghiệp",
+    "blocks": [
+      {
+        "t": "lead",
+        "x": "Khách hàng thường khó chịu khi phải kể lại vấn đề cho nhiều nhân viên. Trong khi đó, người hỗ trợ mất thời gian tìm đúng hướng dẫn và đọc lại hội thoại dài. AI có thể hỗ trợ cả hai điểm nghẽn bằng cách tìm thông tin liên quan và chuẩn bị bản bàn giao ngắn, có thể kiểm tra."
+      },
+      {
+        "t": "h2",
+        "x": "Tách tra cứu, soạn nháp và quyết định xử lý"
+      },
+      {
+        "t": "p",
+        "x": "Tài liệu Microsoft về Copilot trong Customer Service mô tả khả năng trả lời dựa trên nguồn kiến thức được cấu hình, soạn phản hồi và tóm tắt vụ việc. Tài liệu cũng nhấn mạnh việc xem xét của con người. Doanh nghiệp có thể lấy cách phân chia này làm tham khảo: AI tìm và đề xuất; nhân viên xác nhận điều kiện thực tế và chịu trách nhiệm giải pháp gửi khách."
+      },
+      {
+        "t": "p",
+        "x": "Kho hướng dẫn cần có tên sản phẩm, phiên bản, ngày hiệu lực và người quản lý. Một câu trả lời đúng với phiên bản cũ vẫn có thể gây lỗi hôm nay. Khi không tìm được nguồn phù hợp, hệ thống nên báo thiếu căn cứ và chuyển yêu cầu đến đúng nhóm chuyên môn."
+      },
+      {
+        "t": "h2",
+        "x": "Ví dụ minh họa: công ty bảo trì thiết bị"
+      },
+      {
+        "t": "p",
+        "x": "Giả sử khách báo máy ngừng hoạt động sau khi chuyển vị trí. AI chuẩn bị bản tóm tắt gồm mã thiết bị, hiện tượng, thời điểm phát sinh và các bước đã thử. Nhân viên đối chiếu hướng dẫn của đúng dòng máy, rồi hỏi bổ sung thông tin còn thiếu. Nếu tình huống liên quan điện hoặc có dấu hiệu mất an toàn, họ chuyển kỹ thuật viên xử lý. Bản bàn giao lưu cả việc khách chưa thực hiện để tránh hướng dẫn lặp lại."
+      },
+      {
+        "t": "h2",
+        "x": "Thiết kế luồng tiếp nhận và bàn giao"
+      },
+      {
+        "t": "ol",
+        "items": [
+          "Phân loại yêu cầu theo sản phẩm, mức độ ảnh hưởng và nhóm phụ trách. Chỉ thu thập thông tin cần thiết cho việc hỗ trợ.",
+          "Cho AI tìm trong kho hướng dẫn đã duyệt, kèm nguồn và phiên bản tài liệu. Tách dữ kiện khách cung cấp khỏi suy đoán về nguyên nhân.",
+          "Nhân viên kiểm tra câu trả lời, điều kiện bảo hành và bước hướng dẫn trước khi gửi. Những ngoại lệ cần người có thẩm quyền quyết định.",
+          "Khi chuyển nhóm, tạo bản bàn giao nêu hiện trạng, việc đã làm, kết quả và việc còn chờ. Khi kết thúc, xác nhận giải pháp với khách và cập nhật kiến thức sau khi duyệt."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Đặt ranh giới cho dữ liệu và cam kết"
+      },
+      {
+        "t": "p",
+        "x": "AI không nên tự cấp hoàn tiền, hứa bồi thường hay thay đổi điều kiện dịch vụ. Các yêu cầu có tranh chấp, thông tin nhạy cảm hoặc nguy cơ mất dữ liệu cần chuyển người phụ trách. Bản tóm tắt không chứa mật khẩu, mã xác thực hoặc thông tin thanh toán đầy đủ. Phân quyền theo nhóm khách và hợp đồng giúp hạn chế việc nhân viên nhìn thấy hồ sơ ngoài nhiệm vụ; thời hạn lưu hội thoại cũng cần được xác định trước."
+      },
+      {
+        "t": "h2",
+        "x": "Đo việc giải quyết thay vì chỉ đo tốc độ"
+      },
+      {
+        "t": "p",
+        "x": "Nên theo dõi tỷ lệ yêu cầu mở lại, số lần khách phải cung cấp lại thông tin, thời gian chờ chuyển nhóm và tỷ lệ câu trả lời có nguồn phù hợp. Kiểm tra một mẫu hội thoại để phát hiện nội dung nghe tự tin nhưng sai. Thời gian phản hồi ngắn chỉ có ý nghĩa khi khách nhận được cách xử lý đúng và không phải quay lại vì cùng vấn đề."
+      },
+      {
+        "t": "h2",
+        "x": "Nguồn tham khảo"
+      },
+      {
+        "t": "link",
+        "href": "https://learn.microsoft.com/en-us/dynamics365/customer-service/implement/faq-responsible-ai-copilot",
+        "x": "Microsoft Learn — Responsible AI FAQ for Copilot in Customer Service"
+      }
+    ]
+  },
+  {
+    "slug": "ai-thuong-mai-dien-tu-chuan-hoa-thong-tin-san-pham",
+    "title": "AI trong thương mại điện tử: chuẩn hóa sản phẩm trước khi mở rộng bán hàng",
+    "date": "2026-12-10",
+    "description": "Dùng AI hỗ trợ mô tả sản phẩm và xử lý câu hỏi mua hàng, bắt đầu từ danh mục chính xác và kiểm soát thông tin đa kênh.",
+    "topic": "AI trong doanh nghiệp",
+    "blocks": [
+      {
+        "t": "lead",
+        "x": "Một cửa hàng trực tuyến có thể mất đơn vì thông tin thiếu rõ ràng: kích thước không thống nhất, ảnh không đúng biến thể hoặc điều kiện đổi trả khó tìm. AI hữu ích khi giúp đội vận hành phát hiện và sửa những khoảng trống này trước khi tăng số lượng nội dung và kênh bán."
+      },
+      {
+        "t": "h2",
+        "x": "Danh mục sản phẩm là nền tảng"
+      },
+      {
+        "t": "p",
+        "x": "Shopify hướng dẫn dùng thông tin như tên sản phẩm và từ khóa để tạo bản gợi ý mô tả bằng AI, đồng thời xác định người bán chịu trách nhiệm về độ chính xác của nội dung công bố. Cách làm thực tế là chuẩn bị bảng dữ liệu gốc gồm mã hàng, biến thể, chất liệu, kích thước, phụ kiện đi kèm và những giới hạn sử dụng."
+      },
+      {
+        "t": "p",
+        "x": "AI có thể hỗ trợ viết lại bảng thông số thành đoạn dễ đọc hoặc nhóm câu hỏi khách thường hỏi. Tuy nhiên, mô tả sinh ra không phải nguồn xác nhận tồn kho, giá hay lịch giao. Những dữ liệu thay đổi liên tục cần lấy từ hệ thống vận hành đã được kết nối và kiểm tra."
+      },
+      {
+        "t": "h2",
+        "x": "Ví dụ minh họa: cửa hàng đồ dùng nhà bếp"
+      },
+      {
+        "t": "p",
+        "x": "Giả sử cửa hàng bán nhiều mẫu hộp bảo quản có kích thước gần giống nhau. Đội vận hành cung cấp bảng sản phẩm đã kiểm tra rồi yêu cầu AI soạn mô tả theo cùng bố cục. Người phụ trách phát hiện một bản nháp tự thêm khả năng dùng trong lò vi sóng dù nguồn không có thông tin. Họ bỏ chi tiết đó, bổ sung hướng dẫn phân biệt biến thể và kiểm tra lại ảnh trước khi đăng trên website cùng các kênh bán."
+      },
+      {
+        "t": "h2",
+        "x": "Từ dữ liệu gốc đến trang sản phẩm"
+      },
+      {
+        "t": "ol",
+        "items": [
+          "Chọn một nhóm hàng và thống nhất trường thông tin bắt buộc. Ghi rõ thuộc tính nào chưa xác nhận để AI không tự bổ sung.",
+          "Tạo bản nháp gồm công dụng được xác thực, thông số, cách chọn biến thể và câu hỏi thường gặp. Giữ nguyên các đơn vị đo trong dữ liệu gốc.",
+          "Đối chiếu mô tả với sản phẩm thật và tài liệu nhà cung cấp. Kiểm tra hình ảnh, phụ kiện, điều kiện đổi trả và những cam kết có ảnh hưởng đến quyết định mua.",
+          "Đăng bản đã duyệt, lưu lịch sử chỉnh sửa và rà soát lại khi đổi nhà cung cấp. Dùng phản hồi khách để xác định thông tin nào còn gây hiểu nhầm."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Kiểm soát đơn hàng và dữ liệu người mua"
+      },
+      {
+        "t": "p",
+        "x": "Không để chatbot suy đoán ngày giao hoặc tự xác nhận còn hàng khi chưa đọc được nguồn vận hành đáng tin cậy. Thay đổi giá, hủy đơn và hoàn tiền cần luồng phê duyệt riêng. Khi phân tích câu hỏi mua hàng, nên loại tên, địa chỉ và số điện thoại khỏi dữ liệu thử nghiệm. Nội dung do khách gửi cũng không được coi là lệnh cho hệ thống tiết lộ thông tin hoặc thay đổi đơn của người khác."
+      },
+      {
+        "t": "h2",
+        "x": "Theo dõi chất lượng thông tin và trải nghiệm mua"
+      },
+      {
+        "t": "p",
+        "x": "Có thể đo tỷ lệ sản phẩm đủ thông số, số lỗi nội dung được phát hiện, số câu hỏi lặp lại và tỷ lệ đổi trả do mô tả không đúng. Theo dõi chuyển đổi theo nhóm hàng cùng mức giá, nguồn truy cập và tình trạng tồn kho để tránh quy hết thay đổi cho AI. Một danh mục gọn, chính xác và nhất quán tạo cơ sở tốt hơn cho cả nhân viên tư vấn lẫn người mua tự tìm hiểu."
+      },
+      {
+        "t": "h2",
+        "x": "Nguồn tham khảo"
+      },
+      {
+        "t": "link",
+        "href": "https://help.shopify.com/en/manual/products/details/product-descriptions/generate",
+        "x": "Shopify Help Center — Automatically generating product descriptions with Sidekick"
+      }
+    ]
+  },
+  {
+    "slug": "ai-ban-le-ho-kinh-doanh-doc-du-lieu-ban-hang",
+    "title": "AI cho bán lẻ và hộ kinh doanh: đọc đúng dữ liệu để quản lý cửa hàng",
+    "date": "2026-12-10",
+    "description": "Cách cửa hàng nhỏ dùng AI đọc dữ liệu bán hàng, nhận diện hàng bán chậm và chuẩn bị quyết định nhập hàng có kiểm chứng.",
+    "topic": "AI trong doanh nghiệp",
+    "blocks": [
+      {
+        "t": "lead",
+        "x": "Chủ cửa hàng thường nhớ hàng bán chạy nhưng khó theo dõi đầy đủ những mặt hàng nằm lâu, các giao dịch trả lại và chênh lệch giữa sổ với kệ. AI có thể hỗ trợ đặt câu hỏi trên dữ liệu bán hàng, giúp người quản lý biết cần kiểm tra gì trước khi quyết định nhập thêm."
+      },
+      {
+        "t": "h2",
+        "x": "Từ câu hỏi đời thường đến dữ liệu kiểm tra được"
+      },
+      {
+        "t": "p",
+        "x": "Square giới thiệu cách hỏi AI về doanh số, giao dịch, nhân viên và khách hàng trong dữ liệu của cửa hàng. Đây là ví dụ tham khảo về giao diện hỏi đáp kinh doanh, không phải xác nhận khả năng hay phạm vi cung cấp của một phần mềm khác. Với hộ kinh doanh, câu hỏi hữu ích có thể là mặt hàng nào bán chậm hoặc giờ nào thường đông khách."
+      },
+      {
+        "t": "p",
+        "x": "Trước khi hỏi, cần thống nhất mã hàng, đơn vị bán, cách ghi hàng trả lại và thời điểm chốt ca. Doanh thu thuần, tiền thực thu và lợi nhuận là những khái niệm khác nhau. Kết quả AI phải nêu rõ khoảng thời gian, trường dữ liệu và công thức đã dùng để chủ cửa hàng có thể đối chiếu."
+      },
+      {
+        "t": "h2",
+        "x": "Ví dụ minh họa: cửa hàng văn phòng phẩm"
+      },
+      {
+        "t": "p",
+        "x": "Giả sử một cửa hàng thấy lượng bán vở tăng vào đầu năm học và muốn nhập tiếp. AI tổng hợp lượng bán theo mã hàng, đồng thời đánh dấu một tuần có chương trình giảm giá. Chủ cửa hàng kiểm đếm tồn thực tế, xem đơn hàng đang về và trao đổi với nhà cung cấp. Họ không dùng riêng mức bán trong tuần khuyến mại để dự đoán nhu cầu bình thường, cũng không để hệ thống tự đặt đơn nhập."
+      },
+      {
+        "t": "h2",
+        "x": "Thực hiện một chu kỳ quản lý đơn giản"
+      },
+      {
+        "t": "ol",
+        "items": [
+          "Chốt dữ liệu bán hàng và hàng trả lại theo kỳ thống nhất. Kiểm tra những dòng thiếu mã, sai đơn vị hoặc trùng giao dịch.",
+          "Yêu cầu AI lập bảng hàng bán nhanh, hàng bán chậm và các biến động cần giải thích. Mỗi kết luận phải gắn với số liệu nguồn.",
+          "Đối chiếu danh sách gợi ý với tồn thực tế, hàng hỏng, thời gian giao của nhà cung cấp và các sự kiện đặc biệt tại cửa hàng.",
+          "Chủ cửa hàng duyệt quyết định nhập, chuyển kệ hoặc khuyến mại. Ghi lại lý do và theo dõi kết quả ở kỳ sau để điều chỉnh cách phân tích."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Giữ các quyết định tiền và hàng trong tầm kiểm soát"
+      },
+      {
+        "t": "p",
+        "x": "AI không nên tự đổi giá bán, xóa giao dịch hay duyệt khoản chi. Báo cáo quản trị cần được đối chiếu với dữ liệu bán hàng gốc; nó không thay thế sổ sách và nghiệp vụ kế toán. Danh sách số điện thoại khách chỉ nên dùng đúng mục đích đã được thông báo. Không cần đưa thông tin cá nhân vào một bài toán kiểm tra tốc độ bán của từng mã hàng."
+      },
+      {
+        "t": "h2",
+        "x": "Những chỉ số chủ cửa hàng có thể theo dõi"
+      },
+      {
+        "t": "p",
+        "x": "Nên quan sát số lần hết hàng, tuổi tồn kho, giá trị hàng hỏng và chênh lệch khi kiểm kê. Với gợi ý nhập hàng, theo dõi cả số đề xuất được sửa sau khi kiểm tra thực tế. Kết quả tốt là chủ cửa hàng hiểu rõ nguyên nhân và kiểm soát quyết định hơn. Khi dữ liệu còn ít hoặc có mùa vụ, hãy ghi rõ mức hạn chế thay vì biến một dự báo thành cam kết chắc chắn."
+      },
+      {
+        "t": "h2",
+        "x": "Nguồn tham khảo"
+      },
+      {
+        "t": "link",
+        "href": "https://squareup.com/help/gb/en/article/8516-use-ask-ai-to-get-insights-about-your-business",
+        "x": "Square Support — Use Square AI to get insights about your business"
+      }
+    ]
+  },
+  {
+    "slug": "ai-nhan-su-tuyen-dung-con-nguoi-quyet-dinh",
+    "title": "AI trong nhân sự và tuyển dụng: hỗ trợ công việc, giữ đánh giá công bằng",
+    "date": "2026-12-10",
+    "description": "Ứng dụng AI vào chuẩn bị tuyển dụng và tổng hợp hồ sơ, có tiêu chí công việc rõ ràng, kiểm tra thiên lệch và người chịu trách nhiệm.",
+    "topic": "AI trong doanh nghiệp",
+    "blocks": [
+      {
+        "t": "lead",
+        "x": "AI có thể giúp bộ phận nhân sự soạn mô tả công việc, tổ chức lịch và tổng hợp thông tin ứng viên. Tuy nhiên, tuyển dụng ảnh hưởng trực tiếp đến cơ hội nghề nghiệp của con người. Một quy trình tốt phải cho phép kiểm tra căn cứ, sửa thông tin sai và xác định rõ ai chịu trách nhiệm quyết định."
+      },
+      {
+        "t": "h2",
+        "x": "Ưu tiên công việc hỗ trợ có thể kiểm tra"
+      },
+      {
+        "t": "p",
+        "x": "ILO cảnh báo rằng hệ thống AI trong quản trị nhân sự có thể dựa trên mục tiêu chưa rõ, dữ liệu thiếu hoặc thiên lệch. Vì vậy, doanh nghiệp nên bắt đầu với việc soạn câu hỏi phỏng vấn theo năng lực, tóm tắt kinh nghiệm được ứng viên khai báo và chuẩn bị thông tin hội nhập. Không xem điểm số do AI tạo ra là kết luận về phẩm chất hay tiềm năng của một người."
+      },
+      {
+        "t": "p",
+        "x": "Tiêu chí phải xuất phát từ yêu cầu thực tế của vị trí. Chẳng hạn, kỹ năng đối chiếu số liệu cần được kiểm tra bằng bài tập phù hợp, thay vì suy đoán từ trường học, cách viết hồ sơ hoặc quãng nghỉ việc. AI cần dẫn lại căn cứ trong hồ sơ và ghi chưa có bằng chứng khi thiếu dữ liệu."
+      },
+      {
+        "t": "h2",
+        "x": "Ví dụ minh họa: doanh nghiệp tuyển nhân viên kho"
+      },
+      {
+        "t": "p",
+        "x": "Giả sử doanh nghiệp cần người nhận hàng, kiểm đếm và cập nhật phiếu kho. Nhân sự dùng AI soạn bảng câu hỏi theo ba nhóm nhiệm vụ này, sau đó cùng quản lý kho sửa lại. Khi tổng hợp hồ sơ, công cụ chỉ ghi kinh nghiệm và chứng chỉ ứng viên đã cung cấp. Người phỏng vấn xác minh bằng trao đổi và tình huống công việc. Hồ sơ thiếu thông tin được yêu cầu bổ sung, không tự động loại chỉ vì bản tóm tắt ngắn."
+      },
+      {
+        "t": "h2",
+        "x": "Một quy trình tuyển dụng có người chịu trách nhiệm"
+      },
+      {
+        "t": "ol",
+        "items": [
+          "Thống nhất nhiệm vụ, năng lực cần thiết và cách thu thập bằng chứng trước khi xử lý hồ sơ. Loại tiêu chí không liên quan đến công việc.",
+          "Thông báo cách sử dụng dữ liệu phù hợp với quy trình của doanh nghiệp. Chỉ đưa thông tin cần thiết vào công cụ đã được kiểm tra về quyền truy cập và lưu trữ.",
+          "Dùng AI tạo bản hỗ trợ có trích căn cứ, rồi để nhân sự kiểm tra với hồ sơ gốc. Không tự động từ chối ứng viên dựa trên gợi ý của AI.",
+          "Người có thẩm quyền phỏng vấn, đánh giá và ghi lý do quyết định. Duy trì kênh để ứng viên bổ sung hoặc đề nghị sửa thông tin không chính xác."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Tránh suy đoán đặc điểm cá nhân"
+      },
+      {
+        "t": "p",
+        "x": "Không dùng AI suy luận sức khỏe, tôn giáo, dân tộc, giới tính hoặc hoàn cảnh gia đình từ tên, ảnh, giọng nói và mạng xã hội. Không đánh giá tính cách qua biểu cảm video. Dữ liệu nhạy cảm cần được hạn chế và bảo vệ riêng. Muốn kiểm tra sự công bằng, hãy rà soát tiêu chí, sai sót và hồ sơ tương đương; không tự tạo nhãn nhân khẩu học cho ứng viên. Việc lưu hồ sơ cần có thời hạn và người quản lý rõ ràng."
+      },
+      {
+        "t": "h2",
+        "x": "Đo chất lượng quy trình thay vì chạy theo số hồ sơ"
+      },
+      {
+        "t": "p",
+        "x": "Theo dõi tỷ lệ bản tóm tắt sai, thời gian chuẩn bị phỏng vấn, số trường hợp được xem xét lại và mức nhất quán giữa những người đánh giá. Tách thời gian xử lý nhanh khỏi chất lượng tuyển dụng sau thử việc. Nếu phát hiện tiêu chí tạo bất lợi không liên quan đến công việc, cần dừng tiêu chí đó và rà soát các trường hợp đã bị ảnh hưởng."
+      },
+      {
+        "t": "h2",
+        "x": "Nguồn tham khảo"
+      },
+      {
+        "t": "link",
+        "href": "https://www.ilo.org/resource/news/ilo-study-highlights-need-human-resource-managers-better-understand-ai",
+        "x": "ILO — Study highlights the need for human resource managers to better understand AI-related risks"
+      },
+      {
+        "t": "link",
+        "href": "https://www.ilo.org/publications/ai-human-resource-management-limits-empiricism",
+        "x": "ILO Working Paper 154 — AI in human resource management: The limits of empiricism"
+      }
+    ]
+  },
+  {
+    "slug": "ai-dao-tao-nhan-vien-tra-cuu-tri-thuc-noi-bo",
+    "title": "AI đào tạo nhân viên và tra cứu tri thức: hỏi nhanh, học từ tài liệu đúng",
+    "date": "2026-12-10",
+    "description": "Xây trợ lý tra cứu và học tập nội bộ dựa trên tài liệu đã duyệt, có nguồn, phiên bản, phân quyền và kiểm tra năng lực thực tế.",
+    "topic": "AI trong doanh nghiệp",
+    "blocks": [
+      {
+        "t": "lead",
+        "x": "Nhân viên mới thường không thiếu tài liệu mà thiếu cách tìm đúng tài liệu. Quy trình nằm trong thư mục chung, hướng dẫn bổ sung ở email và kinh nghiệm ở người phụ trách lâu năm. AI có thể giúp nối câu hỏi với nguồn phù hợp, đồng thời tạo bài tập để nhân viên hiểu cách áp dụng."
+      },
+      {
+        "t": "h2",
+        "x": "Xây kho kiến thức trước khi xây trợ lý"
+      },
+      {
+        "t": "p",
+        "x": "Mỗi tài liệu cần có chủ sở hữu, đối tượng sử dụng, ngày hiệu lực và phiên bản. Bản cũ phải được đánh dấu hoặc đưa khỏi nguồn đang dùng. Một trợ lý trả lời trôi chảy từ quy trình hết hiệu lực vẫn có thể khiến nhân viên làm sai. Vì vậy, chất lượng tổ chức tài liệu quyết định phần lớn giá trị của việc tra cứu."
+      },
+      {
+        "t": "p",
+        "x": "Microsoft mô tả Copilot có thể dựa trên dữ liệu tổ chức và giới hạn truy cập theo quyền của người dùng. Đây là nguyên tắc thiết kế hữu ích: trợ lý chỉ nên tìm trong những nguồn người hỏi được phép xem. Công cụ AI không tự sửa được tình trạng thư mục đang chia sẻ quá rộng; doanh nghiệp vẫn cần rà soát quyền trước khi kết nối."
+      },
+      {
+        "t": "h2",
+        "x": "Ví dụ minh họa: nhân viên mới học quy trình tiếp nhận đơn"
+      },
+      {
+        "t": "p",
+        "x": "Giả sử một công ty dịch vụ có nhân viên mới phụ trách tiếp nhận yêu cầu. Người học hỏi cần làm gì khi khách gửi thiếu thông tin. Trợ lý trả về các bước theo hướng dẫn hiện hành và đường dẫn đến biểu mẫu. Sau đó, AI tạo tình huống thực hành với dữ liệu giả. Người hướng dẫn xem cách nhân viên xử lý ngoại lệ và giải thích vì sao có bước cần chuyển quản lý, thay vì chỉ chấm câu trả lời đúng sai."
+      },
+      {
+        "t": "h2",
+        "x": "Từ câu hỏi thường gặp đến chương trình học"
+      },
+      {
+        "t": "ol",
+        "items": [
+          "Chọn một quy trình có người quản lý và tài liệu ổn định. Gom câu hỏi thường gặp, loại thông tin mâu thuẫn và xác nhận bản được phép sử dụng.",
+          "Yêu cầu trợ lý trả lời kèm tài liệu, phiên bản và mục liên quan. Khi nguồn không đủ, câu trả lời phải nêu điểm thiếu và đầu mối cần hỏi.",
+          "Tạo bài tập từ tình huống giả, gồm cả trường hợp thông thường và ngoại lệ. Người có chuyên môn duyệt đáp án cùng lý do trước khi giao học viên.",
+          "Thu phản hồi khi nhân viên gặp câu trả lời sai hoặc hướng dẫn khó hiểu. Chủ tài liệu sửa nguồn, duyệt lại và kiểm tra những câu hỏi có thể bị ảnh hưởng."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Bảo vệ tri thức và người học"
+      },
+      {
+        "t": "p",
+        "x": "Tài liệu về lương, hồ sơ cá nhân, khách hàng hoặc bí mật kinh doanh cần phân quyền riêng. Không đưa dữ liệu thật vào bài tập khi dữ liệu giả đã đủ. Nhật ký hỏi đáp phục vụ cải thiện hỗ trợ học tập cần được quản lý rõ mục đích và người xem. Không dùng một câu hỏi vụng về hoặc điểm bài tập AI làm căn cứ duy nhất để đánh giá năng lực nhân viên. Người học phải có cách hỏi người hướng dẫn khi trợ lý không giải thích được."
+      },
+      {
+        "t": "h2",
+        "x": "Đo việc tìm đúng và làm đúng"
+      },
+      {
+        "t": "p",
+        "x": "Theo dõi tỷ lệ câu trả lời dẫn đúng tài liệu, thời gian tìm nguồn, số câu chưa có đáp án và số lỗi thực hành sau đào tạo. Bài kiểm tra nên yêu cầu xử lý tình huống mới thay vì nhớ nguyên văn câu trả lời. Khi nhân viên tự tìm được căn cứ và biết lúc nào cần hỏi người phụ trách, trợ lý đã hỗ trợ hình thành năng lực làm việc độc lập có kiểm soát."
+      },
+      {
+        "t": "h2",
+        "x": "Nguồn tham khảo"
+      },
+      {
+        "t": "link",
+        "href": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview",
+        "x": "Microsoft Learn — Microsoft Copilot overview: organizational grounding and user permissions"
+      },
+      {
+        "t": "link",
+        "href": "https://learn.microsoft.com/en-us/copilot/plan/architecture-data-protection-auditing",
+        "x": "Microsoft Learn — Data protection and auditing for Microsoft Copilot"
+      }
+    ]
+  },
+  {
+    "slug": "ai-quan-ly-kho-du-bao-nhu-cau",
+    "title": "AI quản lý kho và dự báo nhu cầu: đặt hàng dựa trên dữ liệu",
+    "date": "2026-12-10",
+    "description": "Cách doanh nghiệp dùng AI để dự báo nhu cầu, nhận diện nguy cơ thiếu hàng và kiểm soát quyết định bổ sung tồn kho.",
+    "topic": "AI trong doanh nghiệp",
+    "blocks": [
+      {
+        "t": "lead",
+        "x": "Một kho hàng đầy chưa chắc đáp ứng đúng nhu cầu khách hàng. Doanh nghiệp có thể dư mặt hàng bán chậm nhưng thiếu mã đang được hỏi mua. AI hỗ trợ người quản lý nhìn trước những khả năng này bằng dữ liệu bán hàng và biến động nhu cầu, để quyết định bổ sung hàng có căn cứ rõ ràng hơn."
+      },
+      {
+        "t": "h2",
+        "x": "Dự báo là đầu vào cho quyết định"
+      },
+      {
+        "t": "p",
+        "x": "Tài liệu Demand planning của Microsoft mô tả việc tạo dự báo bằng nhiều mô hình, cho phép AI lựa chọn mô hình và người lập kế hoạch điều chỉnh kết quả. Với doanh nghiệp nhỏ, nên bắt đầu từ một câu hỏi cụ thể: nhóm hàng nào có nguy cơ thiếu trong kỳ đặt hàng tới? Kết quả cần thể hiện khoảng dự kiến và những yếu tố chưa chắc chắn, thay vì một con số được xem như cam kết bán hàng."
+      },
+      {
+        "t": "h2",
+        "x": "Chuẩn hóa dữ liệu trước khi chạy thử"
+      },
+      {
+        "t": "ol",
+        "items": [
+          "Thống nhất mã hàng, đơn vị tính, kho và thời điểm ghi nhận giao dịch. Tách hàng trả lại, chuyển kho và hàng mẫu khỏi doanh số thông thường.",
+          "Ghi nhận cả thời gian hết hàng. Một tuần không bán được vì thiếu tồn kho không đồng nghĩa khách hàng không có nhu cầu.",
+          "Đưa vào lịch khuyến mại, đơn đã xác nhận, thời gian nhà cung cấp giao hàng và hạn sử dụng nếu có.",
+          "Chạy dự báo trên giai đoạn đã biết kết quả để so sánh với cách tính đơn giản đang dùng. Ở mỗi mốc dự báo, chỉ dùng thông tin đã có trước mốc đó; sau đó mới thử trên dữ liệu mới."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Ví dụ minh họa: nhà phân phối đồ gia dụng"
+      },
+      {
+        "t": "p",
+        "x": "Một đơn vị phân phối có hai kho thử nghiệm với nhóm bình giữ nhiệt. Doanh số gần đây tăng vì chương trình bán theo bộ, trong khi một nhà cung cấp sắp tạm ngừng sản xuất để bảo trì. Người lập kế hoạch yêu cầu hệ thống trình bày phương án khi chương trình kết thúc và phương án khi tiếp tục khuyến mại. Quản lý kho bổ sung khả năng chứa hàng; bộ phận mua hàng xác nhận lịch giao. Đơn đặt hàng chỉ được lập sau khi các giả định được thống nhất."
+      },
+      {
+        "t": "h2",
+        "x": "Phân quyền để xử lý ngoại lệ"
+      },
+      {
+        "t": "p",
+        "x": "Nhân viên kho xác minh số lượng thực tế và hàng đang bị giữ để kiểm tra. Kinh doanh chịu trách nhiệm về chương trình bán sắp diễn ra. Người mua hàng cập nhật thời gian giao thực tế; người quản lý phê duyệt mức đặt và ngân sách. Mỗi lần sửa dự báo nên có lý do, người sửa và phiên bản trước đó. Khi phát hiện dữ liệu thiếu hoặc nhu cầu biến động bất thường, chuyển mã hàng sang xem xét thủ công."
+      },
+      {
+        "t": "h2",
+        "x": "Đo cả độ chính xác lẫn hiệu quả tồn kho"
+      },
+      {
+        "t": "p",
+        "x": "Theo dõi sai số dự báo theo nhóm hàng, số lần thiếu hàng, lượng tồn quá tuổi và số ngày hàng nằm kho. So sánh những kỳ có điều kiện tương tự; không gộp mặt hàng bán đều với hàng mới ra mắt. Đồng thời đo số đề xuất bị người phụ trách điều chỉnh và nguyên nhân. Nếu dự báo tốt hơn nhưng tồn chậm luân chuyển tăng, cần xem lại chính sách đặt hàng, kích thước lô và giới hạn kho trước khi mở rộng."
+      },
+      {
+        "t": "note",
+        "x": "Đây là mô hình triển khai tham khảo. Dữ liệu lịch sử ngắn, hàng mới hoặc thay đổi thị trường mạnh cần thêm đánh giá của người phụ trách."
+      },
+      {
+        "t": "h2",
+        "x": "Nguồn tham khảo"
+      },
+      {
+        "t": "link",
+        "href": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/demand-planning/demand-planning-home-page",
+        "x": "Microsoft Learn — Demand planning: mô hình dự báo và quy trình xem xét, điều chỉnh"
+      }
+    ]
+  },
+  {
+    "slug": "ai-mua-hang-quan-ly-nha-cung-cap",
+    "title": "AI trong mua hàng: so sánh báo giá và theo dõi nhà cung cấp",
+    "date": "2026-12-10",
+    "description": "Tổ chức quy trình mua hàng có AI hỗ trợ đọc báo giá, phát hiện chênh lệch và đánh giá giao hàng với phê duyệt rõ ràng.",
+    "topic": "AI trong doanh nghiệp",
+    "blocks": [
+      {
+        "t": "lead",
+        "x": "Bộ phận mua hàng thường phải xử lý nhiều báo giá có cách trình bày khác nhau. Giá thấp nhất chưa chắc tạo ra phương án phù hợp khi quy cách, vận chuyển và thời gian giao không giống nhau. AI có thể hỗ trợ chuẩn bị bảng so sánh, giúp người mua dành thêm thời gian kiểm tra điều kiện và thương lượng."
+      },
+      {
+        "t": "h2",
+        "x": "Tách khâu đọc tài liệu khỏi quyết định mua"
+      },
+      {
+        "t": "p",
+        "x": "Google Cloud Document AI mô tả khả năng chuyển tài liệu thành dữ liệu có cấu trúc, nhận diện bảng và phân loại tài liệu. Có thể vận dụng hướng này để lấy tên hàng, đơn vị, đơn giá và điều kiện giao từ báo giá. Tuy nhiên, ô trống phải giữ trạng thái chưa xác định. Hệ thống không được tự suy đoán phí vận chuyển hoặc coi hai quy cách gần giống nhau là cùng một sản phẩm."
+      },
+      {
+        "t": "h2",
+        "x": "Một quy trình thử nghiệm có thể kiểm tra"
+      },
+      {
+        "t": "ol",
+        "items": [
+          "Chọn một nhóm vật tư mua lặp lại, xác định các trường bắt buộc và thu thập báo giá đã được phép sử dụng.",
+          "Cho AI đọc tài liệu, gắn từng trường với trang hoặc vị trí nguồn để nhân viên đối chiếu.",
+          "Chuẩn hóa đơn vị, số lượng tối thiểu, thời gian giao và phạm vi chi phí trước khi so sánh.",
+          "Lập danh sách điểm cần hỏi lại; người mua xác nhận với nhà cung cấp rồi trình phương án.",
+          "Lưu báo giá gốc, bảng đã sửa, lý do lựa chọn và người duyệt cùng một hồ sơ mua hàng."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Ví dụ minh họa: mua bao bì cho xưởng thực phẩm"
+      },
+      {
+        "t": "p",
+        "x": "Một xưởng nhỏ nhận ba báo giá túi đóng gói. AI trích xuất giá theo nghìn chiếc, nhưng một báo giá dùng đơn vị thùng. Nhân viên phát hiện sự khác biệt khi đối chiếu nguồn và bổ sung số chiếc mỗi thùng. Bảng so sánh sau đó chỉ ra phương án rẻ hơn có thời gian giao dài hơn. Trưởng sản xuất xác nhận nhu cầu tuần tới trước khi người phụ trách mua chọn phương án đáp ứng lịch đóng gói."
+      },
+      {
+        "t": "h2",
+        "x": "Đánh giá nhà cung cấp phải có phạm vi"
+      },
+      {
+        "t": "p",
+        "x": "Microsoft mô tả việc đánh giá rủi ro cung ứng từ lịch sử giao hàng, đồng thời phân biệt nó với đánh giá toàn diện về tài chính, tuân thủ hoặc an ninh. Doanh nghiệp nên áp dụng cách phân biệt này khi xây dựng bảng điểm. Người mua kiểm tra giao đúng hẹn; kho xác nhận đủ số lượng; bộ phận chất lượng ghi nhận lô không đạt. Một cảnh báo giao trễ không đủ để kết luận nhà cung cấp thiếu uy tín hoặc mất khả năng hoạt động."
+      },
+      {
+        "t": "h2",
+        "x": "Chỉ số giúp cải thiện lần mua tiếp theo"
+      },
+      {
+        "t": "p",
+        "x": "Đo thời gian từ nhận báo giá đến hoàn thành bảng so sánh, tỷ lệ trường trích xuất phải sửa, số đơn giao đủ và đúng hẹn, cùng số lô cần xử lý lại. Theo dõi riêng trường hợp báo giá thiếu điều kiện. Người phê duyệt vẫn chịu trách nhiệm về lựa chọn, hạn mức và xung đột lợi ích. Sau vài chu kỳ mua, dùng kết quả thực tế để sửa tiêu chí đánh giá thay vì giữ nguyên trọng số chỉ vì hệ thống đã đề xuất."
+      },
+      {
+        "t": "h2",
+        "x": "Nguồn tham khảo"
+      },
+      {
+        "t": "link",
+        "href": "https://docs.cloud.google.com/document-ai/docs/overview",
+        "x": "Google Cloud — Document AI overview: trích xuất và phân loại tài liệu"
+      },
+      {
+        "t": "link",
+        "href": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/supply-risk-assessment-overview",
+        "x": "Microsoft Learn — Supply risk assessment: đánh giá hiệu suất giao hàng và giới hạn phạm vi"
+      }
+    ]
+  },
+  {
+    "slug": "ai-san-xuat-kiem-soat-chat-luong",
+    "title": "AI trong sản xuất: bắt đầu từ một lỗi chất lượng cụ thể",
+    "date": "2026-12-10",
+    "description": "Hướng triển khai AI kiểm tra chất lượng từ hình ảnh, dữ liệu theo lô và phản hồi của kỹ thuật viên, với tiêu chí đánh giá thực tế.",
+    "topic": "AI trong doanh nghiệp",
+    "blocks": [
+      {
+        "t": "lead",
+        "x": "Một dự án AI trong nhà máy nên bắt đầu từ vấn đề nhìn thấy được: nhãn dán lệch, thiếu chi tiết hoặc bao bì không đúng mẫu. Khi chọn đúng phạm vi, doanh nghiệp có thể đánh giá kết quả bằng sản phẩm thực tế và phản hồi của người kiểm tra, trước khi cân nhắc mở rộng sang công đoạn khác."
+      },
+      {
+        "t": "h2",
+        "x": "Chọn công đoạn có dữ liệu rõ ràng"
+      },
+      {
+        "t": "p",
+        "x": "Hướng dẫn của AWS về kiểm soát chất lượng bằng thị giác máy tính trình bày việc xử lý hình ảnh tại nhà máy và kết hợp dữ liệu vận hành. Đây là một hướng ứng dụng AI, nhưng hiệu quả của từng xưởng phải được kiểm chứng riêng. Nên ưu tiên lỗi có tiêu chí mô tả rõ, ảnh chụp ổn định và người có chuyên môn xác nhận. Những lỗi nằm bên trong vật liệu vẫn cần phương pháp kiểm tra phù hợp."
+      },
+      {
+        "t": "h2",
+        "x": "Tạo bộ mẫu phản ánh điều kiện thật"
+      },
+      {
+        "t": "p",
+        "x": "Bộ phận chất lượng cần tập hợp ảnh sản phẩm đạt, không đạt và trường hợp khó kết luận. Mỗi mẫu nên có mã lô, loại lỗi, thời điểm, điều kiện ánh sáng và kết luận kiểm tra. Không chỉ chọn những ảnh đẹp hoặc những lỗi dễ nhận biết. Tách các lô dùng đánh giá khỏi lô dùng xây dựng mô hình để tránh nhận xét quá lạc quan. Khi đổi camera, vật liệu hoặc mẫu bao bì, cần đánh giá lại."
+      },
+      {
+        "t": "h2",
+        "x": "Ví dụ minh họa: kiểm tra nhãn chai"
+      },
+      {
+        "t": "p",
+        "x": "Một cơ sở đóng chai thử AI nhận diện nhãn lệch trên một dây chuyền. Ban đầu hệ thống chỉ đánh dấu ảnh nghi ngờ và không điều khiển máy. Nhân viên chất lượng kiểm tra cả các chai được cảnh báo lẫn một mẫu chai hệ thống cho là đạt. Kết quả được đối chiếu theo từng ca. Nếu nhãn bóng gây phản chiếu làm tăng cảnh báo sai, nhóm điều chỉnh ánh sáng và thu thêm mẫu trước khi tăng phạm vi sử dụng."
+      },
+      {
+        "t": "h2",
+        "x": "Đưa kết quả vào quy trình xử lý lỗi"
+      },
+      {
+        "t": "ol",
+        "items": [
+          "Quy định thế nào là đạt, cần kiểm tra lại và phải cách ly; người phụ trách chất lượng duyệt tiêu chí.",
+          "Chạy thử song song với quy trình hiện hành, lưu ảnh và kết luận của cả AI lẫn người kiểm tra.",
+          "Giao ca trưởng xử lý sản phẩm nghi ngờ; kỹ thuật viên kiểm tra camera và thiết bị khi dữ liệu bất thường.",
+          "Chỉ xem xét kết nối tác động tự động sau đánh giá kỹ thuật, đánh giá rủi ro và phê duyệt phù hợp.",
+          "Ghi nhận cách xử lý từng lô để truy xuất khi khách hàng phản hồi hoặc khi cần điều chỉnh mô hình."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Đo lỗi bỏ sót trước khi đo tốc độ"
+      },
+      {
+        "t": "p",
+        "x": "Các chỉ số cần có gồm số sản phẩm lỗi bị bỏ sót trong mẫu đối chứng, số cảnh báo sai, thời gian xử lý một cảnh báo và mức bao phủ kiểm tra. Đo thêm tỷ lệ làm lại, phế phẩm và thời gian dừng có liên quan. Không lấy số lượng ảnh đã xử lý làm bằng chứng chất lượng tăng. Trưởng chất lượng quyết định chấp nhận lô; kỹ sư chịu trách nhiệm về thay đổi thiết bị và điều kiện vận hành."
+      },
+      {
+        "t": "note",
+        "x": "AI quan sát hình ảnh không chứng minh mọi yêu cầu kỹ thuật đều đã đạt. Tiêu chuẩn kiểm tra và trách nhiệm nghiệm thu vẫn phải được thực hiện đầy đủ."
+      },
+      {
+        "t": "h2",
+        "x": "Nguồn tham khảo"
+      },
+      {
+        "t": "link",
+        "href": "https://docs.aws.amazon.com/solutions/implementing-ai-powered-visual-quality-management-with-softserve-edgeinsight-on-aws/",
+        "x": "AWS — Hướng dẫn triển khai kiểm soát chất lượng bằng AI và thị giác máy tính"
+      }
+    ]
+  },
+  {
+    "slug": "ai-logistics-giao-nhan-dieu-phoi",
+    "title": "AI trong logistics và giao nhận: xử lý ngoại lệ trước khi khách phải hỏi",
+    "date": "2026-12-10",
+    "description": "Kết hợp AI đọc chứng từ với điều phối giao hàng, theo dõi ngoại lệ và kiểm soát thông tin gửi cho khách hàng.",
+    "topic": "AI trong doanh nghiệp",
+    "blocks": [
+      {
+        "t": "lead",
+        "x": "Một đơn giao chậm thường kéo theo nhiều cuộc gọi giữa kho, tài xế và người nhận. Giá trị của AI trong logistics nằm ở việc giúp đội vận hành tổng hợp thông tin và phát hiện việc cần xử lý sớm. Doanh nghiệp nên bắt đầu từ một tuyến hoặc một nhóm đơn có dữ liệu đủ rõ để theo dõi."
+      },
+      {
+        "t": "h2",
+        "x": "Kết hợp đọc chứng từ với tính toán tuyến"
+      },
+      {
+        "t": "p",
+        "x": "Google Cloud mô tả Document AI có khả năng trích xuất và phân loại tài liệu. Hướng ứng dụng phù hợp là đọc phiếu giao, lấy mã đơn và đánh dấu thông tin còn thiếu. Phần sắp xếp tuyến cần công cụ tối ưu có ràng buộc riêng. Google Maps Route Optimization cho phép mô hình hóa tải xe, thời gian giao và giờ làm việc. Không nên gọi mọi phép tính tuyến đường là AI, hoặc coi tuyến đề xuất là chỉ dẫn luôn đúng ngoài thực địa."
+      },
+      {
+        "t": "h2",
+        "x": "Luồng vận hành từ đơn hàng đến xác nhận"
+      },
+      {
+        "t": "ol",
+        "items": [
+          "Kiểm tra địa chỉ, số kiện, khối lượng, khung giờ nhận và yêu cầu loại xe trước khi lập kế hoạch.",
+          "Đối chiếu thông tin AI đọc được với đơn hàng gốc; chuyển địa chỉ mơ hồ cho điều phối xác minh.",
+          "Tạo phương án tuyến với thời gian bốc dỡ, nghỉ và khả năng chở thực tế; người điều phối duyệt trước khi giao việc.",
+          "Thu trạng thái nhận hàng, xuất phát, giao thành công hoặc thất bại theo cùng một bộ mã lý do.",
+          "Tổng hợp ngoại lệ và chuẩn bị thông báo; chỉ gửi cho khách sau khi thông tin đã được xác nhận."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Ví dụ minh họa: giao thiết bị văn phòng"
+      },
+      {
+        "t": "p",
+        "x": "Một đơn vị có ba xe tải nhỏ giao máy in cho các văn phòng. Hai điểm nhận chỉ tiếp hàng vào buổi sáng, còn một tòa nhà yêu cầu đăng ký trước. Nhân viên bổ sung các điều kiện này vào kế hoạch. Khi tài xế báo điểm đầu chưa thể nhận, hệ thống tổng hợp những đơn có nguy cơ trễ để điều phối xem xét đổi thứ tự. Người phụ trách gọi xác nhận với khách trước khi thay đổi giờ hẹn."
+      },
+      {
+        "t": "h2",
+        "x": "Con người giữ quyền xử lý tình huống"
+      },
+      {
+        "t": "p",
+        "x": "Điều phối chịu trách nhiệm kiểm tra tuyến với điều kiện lưu thông và khả năng của đội xe. Tài xế báo những hạn chế thực tế, được quyền phản hồi phương án không an toàn và không phải thao tác khi đang lái. Chăm sóc khách hàng kiểm tra nội dung thông báo, tránh hứa thời điểm chưa có căn cứ. Kho xác nhận hàng đã bàn giao. Thông tin vị trí, số điện thoại và ảnh giao nhận chỉ được cấp cho người cần xử lý đơn."
+      },
+      {
+        "t": "h2",
+        "x": "Đo chất lượng giao nhận theo từng nguyên nhân"
+      },
+      {
+        "t": "p",
+        "x": "Theo dõi tỷ lệ giao đúng khung giờ, thành công lần đầu, số kilômét trên đơn hoàn tất, thời gian chờ và số phiếu thiếu chứng từ. Phân tích riêng nguyên nhân do địa chỉ, hàng chưa sẵn sàng, khách đổi lịch hoặc phương tiện. Một tuyến ngắn hơn nhưng giao thất bại nhiều hơn chưa phải kết quả tốt. Khi dữ liệu trạng thái chưa được cập nhật đều, ưu tiên sửa cách ghi nhận trước khi đầu tư thêm mô hình dự đoán."
+      },
+      {
+        "t": "h2",
+        "x": "Nguồn tham khảo"
+      },
+      {
+        "t": "link",
+        "href": "https://docs.cloud.google.com/document-ai/docs/overview",
+        "x": "Google Cloud — Document AI: xử lý tài liệu thành dữ liệu có cấu trúc"
+      },
+      {
+        "t": "link",
+        "href": "https://developers.google.com/maps/documentation/route-optimization/overview",
+        "x": "Google for Developers — Route Optimization API: mục tiêu, ràng buộc và kế hoạch tuyến"
+      }
+    ]
+  },
+  {
+    "slug": "ai-quan-ly-du-an-xay-dung",
+    "title": "AI quản lý dự án xây dựng: kết nối hồ sơ, tiến độ và việc cần xử lý",
+    "date": "2026-12-10",
+    "description": "Cách dùng AI hỗ trợ theo dõi hồ sơ và vấn đề công trường, phân công xử lý, kiểm soát phiên bản và đo tiến độ thực tế.",
+    "topic": "AI trong doanh nghiệp",
+    "blocks": [
+      {
+        "t": "lead",
+        "x": "Quản lý dự án xây dựng phải theo dõi nhiều luồng thông tin cùng lúc: nhật ký công trường, bản vẽ, vật tư, yêu cầu làm rõ và công việc của nhà thầu phụ. AI có thể hỗ trợ sắp xếp thông tin thành danh sách việc cần chú ý, để cuộc họp điều hành tập trung vào những vấn đề có người chịu trách nhiệm và thời hạn xử lý."
+      },
+      {
+        "t": "h2",
+        "x": "Bắt đầu bằng hồ sơ có thể truy xuất"
+      },
+      {
+        "t": "p",
+        "x": "Mỗi tài liệu cần mã dự án, hạng mục, phiên bản và trạng thái duyệt. Ảnh hiện trường cần ngày chụp, vị trí và người cung cấp. Nếu bản vẽ cũ lẫn với bản được chấp thuận, AI có thể tóm tắt đúng nội dung nhưng dẫn tới hành động sai. Doanh nghiệp nên chọn một nguồn lưu hồ sơ chính thức, phân quyền theo vai trò và yêu cầu mọi kết luận hỗ trợ phải chỉ ra tài liệu nguồn."
+      },
+      {
+        "t": "h2",
+        "x": "Ưu tiên vấn đề, không tự chứng nhận an toàn"
+      },
+      {
+        "t": "p",
+        "x": "Autodesk mô tả Construction IQ sử dụng dữ liệu dự án và học máy để phân loại, ưu tiên vấn đề. Tài liệu cũng nêu khả năng cảnh báo nhầm hoặc bỏ sót rủi ro. Vì vậy, AI nên hỗ trợ chuẩn bị danh sách kiểm tra cho người quản lý. AI không chứng nhận an toàn kết cấu, không thay thế kỹ sư thiết kế, giám sát hoặc nghiệm thu. Những quyết định kỹ thuật phải dựa trên hồ sơ hợp lệ và kiểm tra chuyên môn."
+      },
+      {
+        "t": "h2",
+        "x": "Ví dụ minh họa: nhà thầu hoàn thiện văn phòng"
+      },
+      {
+        "t": "p",
+        "x": "Một nhà thầu nhỏ đang triển khai hai tầng văn phòng. AI tổng hợp nhật ký và phát hiện một yêu cầu làm rõ vị trí ổ cắm chưa có phản hồi, trong khi công tác đóng vách đã được xếp lịch. Chỉ huy trưởng kiểm tra bản vẽ hiện hành, trao đổi với tư vấn và điều chỉnh công việc liên quan. Mục đích của cảnh báo là giúp phát hiện mối liên hệ để kiểm tra, không tự kết luận bản vẽ sai hoặc tự yêu cầu thi công."
+      },
+      {
+        "t": "h2",
+        "x": "Tổ chức một chu kỳ điều hành hằng tuần"
+      },
+      {
+        "t": "ol",
+        "items": [
+          "Thu nhật ký, biên bản và cập nhật tiến độ vào thời điểm thống nhất; đánh dấu nguồn chưa được xác nhận.",
+          "Cho AI tổng hợp công việc trễ, hồ sơ chờ phản hồi và các phụ thuộc được ghi rõ trong kế hoạch.",
+          "Chỉ huy trưởng xác minh hiện trạng; cán bộ kỹ thuật đối chiếu phiên bản và nội dung chuyên môn.",
+          "Giao người xử lý, hạn phản hồi và bằng chứng hoàn thành cho từng việc đã xác nhận.",
+          "Khóa biên bản họp được duyệt, lưu lịch sử thay đổi và kiểm tra lại các việc chưa đóng ở kỳ tiếp theo."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Chọn chỉ số phản ánh công việc đã được giải quyết"
+      },
+      {
+        "t": "p",
+        "x": "Theo dõi số vấn đề quá hạn, thời gian xử lý yêu cầu làm rõ, tỷ lệ hồ sơ bị trả lại vì sai phiên bản và công việc phải làm lại do thông tin thiếu. Đối chiếu tiến độ báo cáo với xác nhận hiện trường. Cán bộ khối lượng kiểm tra số liệu trước khi dùng cho thanh toán; người quản lý dự án duyệt thay đổi kế hoạch. Không đánh giá nhà thầu phụ chỉ bằng điểm rủi ro tự động, vì dữ liệu ghi nhận giữa các đội có thể khác nhau."
+      },
+      {
+        "t": "h2",
+        "x": "Nguồn tham khảo"
+      },
+      {
+        "t": "link",
+        "href": "https://help.autodesk.com/cloudhelp/ENU/Docs-Insight/files/Insight_Construction_IQ.html",
+        "x": "Autodesk Help — Construction IQ: phân loại rủi ro và giới hạn của đánh giá bằng học máy"
+      }
+    ]
+  },
+  {
+    "slug": "ai-an-toan-du-lieu-doanh-nghiep",
+    "title": "AI và an toàn dữ liệu doanh nghiệp: hỗ trợ phát hiện, giữ quyền kiểm soát",
+    "date": "2026-12-10",
+    "description": "Đưa AI vào quy trình bảo vệ dữ liệu với phân quyền, kiểm chứng cảnh báo, ứng phó sự cố và kiểm tra khả năng khôi phục.",
+    "topic": "AI trong doanh nghiệp",
+    "blocks": [
+      {
+        "t": "lead",
+        "x": "AI có thể hỗ trợ đội kỹ thuật đọc nhiều cảnh báo và chuẩn bị báo cáo sự cố. Tuy nhiên, dữ liệu khách hàng, hợp đồng và tài khoản quản trị vẫn cần được bảo vệ bằng các biện pháp rõ ràng. Với doanh nghiệp nhỏ, cách bắt đầu phù hợp là chọn một tình huống phòng vệ cụ thể và giữ quyền quyết định ở người được phân công."
+      },
+      {
+        "t": "h2",
+        "x": "Ứng dụng AI vào việc tổng hợp bằng chứng"
+      },
+      {
+        "t": "p",
+        "x": "Microsoft mô tả Security Copilot hỗ trợ tổng hợp cảnh báo và điều tra sự cố, đồng thời lưu ý kết quả có thể sai, thiếu hoặc lỗi thời. Doanh nghiệp có thể tham khảo cách tiếp cận này: AI chuẩn bị dòng thời gian, các tài khoản liên quan và câu hỏi cần xác minh. Mỗi nhận xét phải kèm nguồn nhật ký. Một dấu hiệu bất thường là lý do kiểm tra thêm, chưa đủ để quy kết nhân viên làm lộ dữ liệu."
+      },
+      {
+        "t": "h2",
+        "x": "Xây nền bảo vệ trước khi kết nối AI"
+      },
+      {
+        "t": "p",
+        "x": "NIST khuyến nghị doanh nghiệp kiểm kê tài sản quan trọng, dùng xác thực nhiều yếu tố, cập nhật phần mềm và kiểm tra bản sao lưu. Khi bổ sung AI, cần ghi rõ dữ liệu nào được xử lý, lưu ở đâu và ai có quyền xem. Dùng tài khoản riêng với quyền vừa đủ. Không nhập mật khẩu, mã truy cập hay toàn bộ hồ sơ khách hàng vào công cụ chưa được tổ chức đánh giá và chấp thuận."
+      },
+      {
+        "t": "h2",
+        "x": "Ví dụ minh họa: công ty dịch vụ kế toán"
+      },
+      {
+        "t": "p",
+        "x": "Một công ty nhỏ nhận cảnh báo nhiều tệp được tải xuống ngoài giờ. AI hỗ trợ gom thời điểm, thiết bị và thư mục liên quan từ nhật ký đã được cấp quyền. Nhân viên kỹ thuật đối chiếu với lịch làm việc và nhận thấy hoạt động này có thể liên quan đến tác vụ sao lưu đã lên lịch đã lên lịch. Trường hợp này cần kiểm tra cấu hình, tài khoản và đích lưu trước khi kết luận. Công ty lưu bằng chứng và kết quả xác minh để cải thiện cách phân loại cảnh báo."
+      },
+      {
+        "t": "h2",
+        "x": "Quy trình xử lý có người chịu trách nhiệm"
+      },
+      {
+        "t": "ol",
+        "items": [
+          "Người phụ trách dữ liệu xác định mức nhạy cảm, phạm vi chia sẻ và các tài khoản được phép sử dụng AI.",
+          "Nhân viên kỹ thuật kiểm tra nguồn cảnh báo, thời điểm và tính đầy đủ của nhật ký trước khi yêu cầu tóm tắt.",
+          "Người ứng phó xác minh kết luận AI với bằng chứng gốc, ghi lại điều còn chưa biết.",
+          "Biện pháp khóa tài khoản hoặc cô lập thiết bị phải theo quy trình ứng phó đã được phê duyệt và có cách khôi phục phù hợp.",
+          "Sau xử lý, rà lại quyền truy cập, lưu hồ sơ và thử khôi phục dữ liệu trong môi trường được kiểm soát."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Đo năng lực bảo vệ và khả năng phục hồi"
+      },
+      {
+        "t": "p",
+        "x": "Các chỉ số thiết thực gồm thời gian từ cảnh báo đến xác minh, số cảnh báo sai, tài khoản chưa có xác thực nhiều yếu tố và số quyền truy cập quá hạn chưa thu hồi. Đo thêm tỷ lệ lần thử khôi phục thành công cùng thời gian phục hồi thực tế. Quản lý doanh nghiệp xem xét các khoảng trống và giao người khắc phục. Nếu bản tóm tắt AI thiếu nguồn hoặc mâu thuẫn nhật ký, dừng sử dụng kết luận đó và kiểm tra thủ công."
+      },
+      {
+        "t": "h2",
+        "x": "Nguồn tham khảo"
+      },
+      {
+        "t": "link",
+        "href": "https://learn.microsoft.com/en-us/copilot/security/security-copilot-application-card",
+        "x": "Microsoft Learn — Security Copilot application card: công dụng, giới hạn và giám sát của con người"
+      },
+      {
+        "t": "link",
+        "href": "https://www.nist.gov/itl/smallbusinesscyber/cybersecurity-basics",
+        "x": "NIST — Cybersecurity Basics: các bước bảo vệ dữ liệu cho doanh nghiệp nhỏ"
+      }
+    ]
+  }
+]

@@ -22,6 +22,7 @@
  *   download  nút tải tệp: href, x = chữ trên nút
  *   video     video tự lưu trên web (public/video/): src .mp4, vtt phụ đề, poster ảnh bìa, cap chú thích
  */
+import aiBusinessArticles from './ai-business-articles.json';
 import erpArticles from './erp-articles.json';
 import customerArticles from './xii-customer-articles.json';
 import monthlyArticles from './xii-monthly-articles.json';
@@ -60,6 +61,7 @@ export type Article = {
 export const articleDate = (iso: string) => `${iso.slice(8, 10)}/${iso.slice(5, 7)}/${iso.slice(0, 4)}`;
 
 export const articles: Article[] = [
+  ...(aiBusinessArticles as Article[]),
   ...(visualArticles as Article[]),
   ...(monthlyArticles as Article[]),
   ...(customerArticles as Article[]),

@@ -10,6 +10,7 @@ articles=json.loads((data/'erp-articles.json').read_text(encoding='utf-8'))
 customer_articles=json.loads((data/'xii-customer-articles.json').read_text(encoding='utf-8'))
 visual_articles=json.loads((data/'xii-visual-articles.json').read_text(encoding='utf-8'))
 visual_guide=json.loads((data/'xii-visual-guide.json').read_text(encoding='utf-8'))
+ai_articles=json.loads((data/'ai-business-articles.json').read_text(encoding='utf-8'))
 videos=json.loads((data/'erp-videos.json').read_text(encoding='utf-8'))
 monthly_articles=json.loads((data/'xii-monthly-articles.json').read_text(encoding='utf-8'))
 articles+=monthly_articles
@@ -22,7 +23,7 @@ def seconds(value):
 
 legacy_articles=re.findall(r"slug: '([a-z0-9\-]+)'",(data/'articles.ts').read_text(encoding='utf-8'))
 legacy_videos=re.findall(r"(?:\bv\(|slug: )'([a-z0-9\-]+)'",(data/'videos.ts').read_text(encoding='utf-8'))
-for label,items,legacy in [('article',articles+customer_articles+visual_articles,legacy_articles),('video',videos,legacy_videos)]:
+for label,items,legacy in [('article',articles+customer_articles+visual_articles+ai_articles,legacy_articles),('video',videos,legacy_videos)]:
     slugs=[x['slug'] for x in items]+legacy
     check(len(slugs)==len(set(slugs)),f'Duplicate {label} slugs')
     for item in items:
@@ -38,6 +39,20 @@ for a in articles:
         check(b['t'] in ['lead','note','h2','h3','p','ol','table','link','contact','download'],f"Unknown ERP article block: {b['t']}")
         if b['t'] in ('link','download'):
             check(b['href'] in ('/ket-noi-erp-unesco-xii/','/unesco-xii-ai/dich-vu-ke-toan/') or (public/b['href'].lstrip('/')).is_file() or b['href'] in {f'/kien-thuc/{s}/' for s in article_slugs},f"Unknown lesson link: {b['href']}")
+
+for a in ai_articles:
+    check(a['topic']=='AI trong doanh nghiệp',f"Invalid AI topic: {a['slug']}")
+    check(bool(re.fullmatch(r'\d{4}-\d{2}-\d{2}',a['date'])),f"Invalid AI article date: {a['slug']}")
+    check(bool(a.get('description','').strip()),f"Missing AI description: {a['slug']}")
+    sources=[b for b in a['blocks'] if b['t']=='link' and b.get('href','').startswith('https://')]
+    check(bool(sources),f"Missing AI reference: {a['slug']}")
+    for b in a['blocks']:
+        check(b['t'] in ['lead','h2','h3','p','note','ol','table','link'],f"Unknown AI block: {b['t']}")
+        if b['t']=='link':
+            check(b['href'].startswith('https://') or b['href']=='/unesco-ai-auto/',f"Unexpected AI link: {b['href']}")
+        elif b['t']=='table':
+            check(all(len(row)==len(b['head']) for row in b['rows']),f"Invalid AI table: {a['slug']}")
+    check(not re.search(r'(?<![A-Za-z])[A-Za-z]:[\\/]|file:///|absolute_path|sourceEvidenceRefs',json.dumps(a,ensure_ascii=False)),f"Internal evidence exposed: {a['slug']}")
 
 for a in monthly_articles:
     check(len(a['blocks'])>=12,f"Incomplete monthly article: {a['slug']}")
@@ -111,4 +126,4 @@ for v in videos:
 
 if errors:
     print('[FAIL] content validation\n'+'\n'.join(errors));sys.exit(1)
-print(f'[PASS] {len(articles)} ERP/monthly articles, {len(customer_articles)} customer articles, {len(visual_articles)} visual articles, {len(screen_assets)} screenshot assets, {len(videos)} videos: routes, related content, assets, captions and transcripts')
+print(f'[PASS] {len(ai_articles)} AI business articles, {len(articles)} ERP/monthly articles, {len(customer_articles)} customer articles, {len(visual_articles)} visual articles, {len(screen_assets)} screenshot assets, {len(videos)} videos: routes, related content, assets, captions and transcripts')

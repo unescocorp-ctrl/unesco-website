@@ -5,10 +5,10 @@
  */
 export type NavLink = { label: string; href: string; icon: string };
 /** mega: true → menu xổ xuống dạng nhiều cột, các cột sản phẩm lấy từ data/products.ts; `items` là cột "Tính năng UNESCO AI" và danh sách trên điện thoại. */
-export type NavGroup = { label: string; href: string; items?: NavLink[]; mega?: boolean };
+export type NavGroup = { label: string; href: string; items?: NavLink[]; mega?: boolean; mobileLabel?: string };
 
 export const mainNav: NavGroup[] = [
-  { label: 'UNESCO AI AUTO', href: '/unesco-ai-auto/' },
+  { label: 'UNESCO AI AUTO', mobileLabel: 'AI_ Quản lý_ Điều hành Doanh nghiệp', href: '/unesco-ai-auto/' },
   {
     label: 'Sản phẩm', href: '/san-pham/', mega: true, items: [
       { label: 'Tất cả sản phẩm', href: '/san-pham/', icon: 'layers' },
@@ -47,6 +47,7 @@ export const mainNav: NavGroup[] = [
       { label: 'Video hướng dẫn', href: '/video/', icon: 'play-circle' },
       { label: 'UNESCO Security · Video & tài liệu', href: '/san-pham/unesco-security/tai-lieu/', icon: 'shield-check' },
       { label: 'Kiến thức kế toán', href: '/kien-thuc/', icon: 'lightbulb' },
+      { label: 'AI trong doanh nghiệp', href: '/kien-thuc/#ai-doanh-nghiep', icon: 'bot' },
       { label: 'Có gì mới', href: '/release-notes/', icon: 'history' },
       { label: 'Bản quyền & pháp lý', href: '/ban-quyen/', icon: 'award' },
     ],

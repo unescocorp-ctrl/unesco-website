@@ -47,7 +47,7 @@ import Icon from './Icon.astro';
   </div>
   <div class="container mobile-panel" id="mobilePanel">
     {mainNav.map((g) => (
-      <div class="m-grp"><b>{g.label}</b>{(g.items ?? [{ label: g.label, href: g.href, icon: '' }]).map((it) => <a href={url(it.href)}>{it.label}</a>)}</div>
+      <div class="m-grp"><b>{g.label}</b>{(g.items ?? [{ label: g.mobileLabel ?? g.label, href: g.href, icon: '' }]).map((it) => <a href={url(it.href)}>{it.label}</a>)}</div>
     ))}
     <a class="btn btn-primary" href={url('/lien-he/#demo')}>Đăng ký xem demo</a>
   </div>

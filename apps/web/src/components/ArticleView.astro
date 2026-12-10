@@ -12,7 +12,10 @@ interface Props { slug: string }
 const { slug } = Astro.props;
 const a = articles.find((x) => x.slug === slug);
 if (!a) throw new Error(`Không tìm thấy bài viết: ${slug}`);
-const others = articles.filter((x) => x.slug !== slug);
+const isBusinessAI = a.topic === 'AI trong doanh nghiệp';
+const others = isBusinessAI
+  ? articles.filter((x) => x.slug !== slug && x.topic === a.topic).slice(0, 6)
+  : articles.filter((x) => x.slug !== slug);
 const relatedVideo = a.relatedVideo ? videoBySlug(a.relatedVideo) : undefined;
 const firstImg = a.blocks.find((b) => b.t === 'img') as { src: string } | undefined;
 const firstScreen = a.blocks.find((b) => b.t === 'screen');
@@ -54,7 +57,7 @@ const articleSchema = {
   )}
   {relatedVideo && <aside class="article-more"><h2>Video cùng chủ đề</h2><VideoCard video={relatedVideo} /></aside>}
   <div class="actions" style="margin-top:30px"><a class="btn btn-primary" href={url('/lien-he/#demo')}>ĐĂNG KÝ XEM DEMO</a><a class="btn btn-secondary" href={url('/lien-he/')}>NHẬN TƯ VẤN</a></div>
-  {others.length > 0 && <div class="article-more"><h3>Bài viết khác</h3>{others.map((o) => <p><a href={url(`/kien-thuc/${o.slug}/`)}>{o.title}</a></p>)}</div>}
+  {others.length > 0 && <div class="article-more"><h3>{isBusinessAI ? 'Khám phá thêm ứng dụng AI' : 'Bài viết khác'}</h3>{others.map((o) => <p><a href={url(`/kien-thuc/${o.slug}/`)}>{o.title}</a></p>)}</div>}
   <p style="margin-top:22px"><a class="link-arrow" href={url('/kien-thuc/')}>Về Trung tâm kiến thức</a></p>
 </div></section>
 {a.visualGuide && <ScreenViewer />}
