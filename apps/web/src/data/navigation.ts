@@ -8,7 +8,7 @@ export type NavLink = { label: string; href: string; icon: string };
 export type NavGroup = { label: string; href: string; items?: NavLink[]; mega?: boolean; mobileLabel?: string };
 
 export const mainNav: NavGroup[] = [
-  { label: 'UNESCO AI AUTO', mobileLabel: 'AI_ Quản lý_ Điều hành Doanh nghiệp', href: '/unesco-ai-auto/' },
+  { label: 'Mô hình AI Unesco', href: '/unesco-ai-auto/' },
   {
     label: 'Sản phẩm', href: '/san-pham/', mega: true, items: [
       { label: 'Tất cả sản phẩm', href: '/san-pham/', icon: 'layers' },
