@@ -824,3 +824,8 @@
   body:has(.aim-hub) .shell { display:block; }
   body:has(.aim-hub) #content { padding:0; }
 }
+
+/* The accounting tab reuses the existing live HTML workflow. */
+#screen .aim-hub .aim-accounting { min-width:0; margin:22px 0; }
+#screen .aim-hub .aim-accounting .vp23-sd { margin:0; }
+#screen .aim-hub .aim-accounting[aria-busy="true"] { min-height:180px; }

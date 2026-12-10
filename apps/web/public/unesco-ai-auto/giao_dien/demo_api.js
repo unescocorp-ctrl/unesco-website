@@ -98,8 +98,9 @@
   }
 
   // ---------------------------------------------------------------- màn chào + thu liên hệ (chặn mọi /api cho tới khi vào)
-  // chờ mọi tệp .js trong trang chạy xong rồi mới trả dữ liệu (máy chủ thật chậm nên app.js không gặp tình trạng này)
-  const sanSang = document.readyState === 'complete' ? Promise.resolve() : new Promise(r => window.addEventListener('load', r, {once: true}));
+  // Các script defer chạy đúng thứ tự trước DOMContentLoaded; không chờ ảnh và tài nguyên phụ.
+  // Không dùng readyState !== loading: script defer đang chạy có trạng thái interactive.
+  const sanSang = document.readyState === 'complete' ? Promise.resolve() : new Promise(r => document.addEventListener('DOMContentLoaded', r, {once: true}));
   let vaoXong; const vao = new Promise(r => vaoXong = r);
   let daVao = false;
   daVao = true;   // 09/12: bỏ màn chào – khách đã nằm trên web liên hệ, vào thẳng bản xem thử

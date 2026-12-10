@@ -4,7 +4,7 @@ window.UNESCO_AI_MODELS = [
     "id": "dich-vu-ke-toan",
     "title": "Mô hình AI cho doanh nghiệp dịch vụ kế toán",
     "shortTitle": "Dịch vụ kế toán",
-    "eyebrow": "UNESCO AI · Mô hình đề xuất",
+    "eyebrow": "UNESCO AI · Quy trình điều phối và kiểm soát chất lượng",
     "intro": "Kết nối khách hàng, chứng từ, điều phối, xử lý nghiệp vụ và bàn giao trong một quy trình có kiểm soát. Mỗi công việc gắn với đúng khách hàng, sổ, kỳ, người phụ trách và phiên bản hồ sơ; AI hỗ trợ chuẩn bị, rà soát, nhắc việc, còn người có thẩm quyền quyết định kết quả được chấp nhận.",
     "fit": [
       "Công ty dịch vụ kế toán quản lý nhiều khách hàng và kỳ dịch vụ.",
@@ -13,49 +13,56 @@ window.UNESCO_AI_MODELS = [
     ],
     "stages": [
       {
-        "title": "1. Khách hàng và phạm vi dịch vụ",
-        "work": "Xác nhận hợp đồng, danh mục công việc, sổ và kỳ cần xử lý; ghi rõ hồ sơ khách cung cấp, đầu ra và lịch bàn giao đã thống nhất.",
-        "ai": "Tóm tắt phạm vi, gợi ý danh sách hồ sơ, phát hiện nội dung cần làm rõ trước khi nhận việc.",
-        "output": "Phạm vi đã xác nhận và danh sách trách nhiệm hai bên.",
-        "owner": "Phụ trách khách hàng, quản lý dịch vụ."
+        "title": "1. Khách · sổ · kỳ",
+        "work": "Chọn khách hàng, bộ sổ và kỳ; kiểm phạm vi hợp đồng; đối chiếu chứng từ đã nhận và chuyển phạm vi được xác nhận cho điều hành.",
+        "ai": "Tóm tắt phạm vi dịch vụ, phân loại hồ sơ và nhắc tài liệu còn thiếu hoặc nghi trùng để nhân viên kiểm tra.",
+        "output": "Đúng khách, sổ, kỳ và danh sách công việc, hồ sơ cần bổ sung.",
+        "owner": "Phụ trách khách hàng, nhân viên tiếp nhận."
       },
       {
-        "title": "2. Hồ sơ và chứng từ đầu vào",
-        "work": "Tiếp nhận hóa đơn, dữ liệu ngân hàng và tài liệu liên quan theo khách hàng, kỳ; lưu bản gốc, nguồn nhận và trạng thái kiểm tra.",
-        "ai": "Hỗ trợ phân loại, đọc thông tin, gắn cờ nghi trùng hoặc thiếu. Nhân viên đối chiếu lại thông tin quan trọng với bản gốc.",
-        "output": "Bộ hồ sơ được kiểm tra, danh sách cần bổ sung.",
-        "owner": "Nhân viên tiếp nhận, kế toán phụ trách."
-      },
-      {
-        "title": "3. BOT TỔNG điều phối",
+        "title": "2A. BOT TỔNG điều hành",
         "work": "Chuyển phạm vi thành danh sách việc, hạn nội bộ, quan hệ phụ thuộc và người nhận; chỉ giao nhiệm vụ khi đầu vào cần thiết đã sẵn sàng.",
         "ai": "Gợi ý phân công theo năng lực và tải công việc, nhắc quá hạn, tổng hợp các việc đang chờ người hoặc hồ sơ.",
         "output": "Kế hoạch có chủ việc, hạn và điều kiện hoàn thành.",
         "owner": "Quản lý nhóm, người điều phối."
       },
       {
-        "title": "4. Xử lý nghiệp vụ",
+        "title": "2B. Công việc & lịch",
+        "work": "Giao BOT và người phụ trách, đặt thời hạn, điều kiện đầu vào và quan hệ phụ thuộc; gửi nghĩa vụ, hạn và lần chạy cho bước kiểm soát.",
+        "ai": "Gợi ý lịch thực hiện, phát hiện xung đột, nhắc việc chậm và tổng hợp các nhiệm vụ đang chờ xử lý.",
+        "output": "Danh sách việc có người nhận, hạn và căn cứ theo dõi.",
+        "owner": "Quản lý dịch vụ, người điều phối."
+      },
+      {
+        "title": "3. BOT nghiệp vụ",
         "work": "Thực hiện hạch toán, đối chiếu và lập dự thảo trong phạm vi được giao. Lưu chứng từ nguồn, quy tắc áp dụng, kết quả và điểm chưa thống nhất.",
         "ai": "Đề xuất phân loại, hướng xử lý và nội dung giải thích kèm căn cứ; đánh dấu tình huống chưa đủ thông tin để người phụ trách kiểm tra.",
         "output": "Kết quả dự thảo và bộ bằng chứng đối chiếu.",
         "owner": "Kế toán phụ trách, người thực hiện nghiệp vụ."
       },
       {
-        "title": "5. Kiểm soát chất lượng",
+        "title": "4. Soát xét & thuế",
+        "work": "Rà số liệu với chứng từ, công nợ và sổ cái; kiểm điều kiện cuối kỳ; đối chiếu hồ sơ khai thuế với sổ trước khi chuyển kiểm soát.",
+        "ai": "Gợi ý điểm cần soát xét, phát hiện chỉ tiêu không khớp và tổng hợp hồ sơ cùng căn cứ để kế toán kiểm tra.",
+        "output": "Hồ sơ soát xét gắn khách, kỳ, phiên bản và bằng chứng đối chiếu.",
+        "owner": "Kế toán phụ trách, người soát xét."
+      },
+      {
+        "title": "5. BOT kiểm soát chất lượng",
         "work": "Rà tính đầy đủ, nhất quán giữa chứng từ, sổ và báo cáo theo bộ tiêu chí đã duyệt; kiểm tra đúng phiên bản trước khi chuyển tiếp.",
-        "ai": "Khoanh vùng chênh lệch, gom vấn đề theo nguyên nhân, đề xuất thứ tự xử lý. Thiếu hồ sơ trả bước 2; sai kết quả trả bước 4 rồi kiểm tra lại.",
+        "ai": "Khoanh vùng chênh lệch, gom vấn đề theo nguyên nhân, đề xuất thứ tự xử lý. Thiếu hồ sơ chuyển qua Trung tâm cần xử lý về Khách · sổ · kỳ để bổ sung; sai kết quả chuyển về Công việc & lịch để giao lại và kiểm tra lại.",
         "output": "Danh sách kiểm tra, vấn đề tồn đọng hoặc hồ sơ đủ điều kiện trình duyệt.",
         "owner": "Người soát xét, kế toán trưởng."
       },
       {
-        "title": "6. Người có thẩm quyền phê duyệt",
+        "title": "6. Người có quyền duyệt",
         "work": "Giám đốc, kế toán trưởng hoặc người được phân quyền xem kết quả và căn cứ đúng phiên bản; chấp nhận hoặc trả lại kèm lý do.",
         "ai": "Tóm tắt điểm cần chú ý và dẫn tới bằng chứng để người duyệt quyết định; không tự ký hay thay người phê duyệt.",
         "output": "Quyết định có người duyệt, thời điểm và phiên bản rõ ràng.",
         "owner": "Người được phân quyền phê duyệt theo loại công việc."
       },
       {
-        "title": "7. Báo cáo và bàn giao",
+        "title": "7. Báo cáo & bàn giao",
         "work": "Tập hợp kết quả đã duyệt đúng phạm vi, lưu biên nhận và phản hồi khách hàng. Công việc gửi hoặc nộp hồ sơ chỉ thực hiện theo quyền và bước xác nhận tương ứng.",
         "ai": "Soạn danh mục bàn giao, tổng hợp tiến độ và nhắc phần còn thiếu; hỗ trợ truy lại bản đã giao khi khách phản hồi.",
         "output": "Bộ bàn giao đã duyệt, biên nhận và nhật ký kết thúc.",
