@@ -388,7 +388,7 @@ async function vp23DoiNgu(tuyChon = {}) {
        <p class="vp23-banner-loi vp23-model-intro">Theo dõi đầy đủ quy trình ① → ⑦, các nhánh trả xử lý và bằng chứng. Bấm robot hoặc «Robot của bước» để xem chi tiết bên dưới.</p>`
     : `<div class="vp23-banner" role="img" aria-label="Đội ngũ AI UNESCO XII – Hỗ trợ vận hành toàn diện Công ty dịch vụ kế toán Ánh Mai"></div>
        <p class="vp23-banner-loi">Đủ ${ds.length} robot xếp theo dây chuyền quy trình ① → ⑦; ${noi} robot nối thẳng với việc tự động của BOT TỔNG${lam ? `, ${lam} đang làm` : ''}, ${chua} robot chưa có nội dung để cuối màn.</p>`;
-  return dau + vp23SoDo({dot, k, dg, soBuoc, chay: s => { const b = VP23_BUOC.find(x => x.so === s); return !!b && b.rb.some(id => VP23_RB.has(id) && vp23TrangThai(VP23_RB.get(id)).tt === 'running'); },
+  return (tuyChon.embedded ? '' : dau) + vp23SoDo({dot, k, dg, soBuoc, chay: s => { const b = VP23_BUOC.find(x => x.so === s); return !!b && b.rb.some(id => VP23_RB.has(id) && vp23TrangThai(VP23_RB.get(id)).tt === 'running'); },
       hep: `<nav class="vp23-day" aria-label="Dây chuyền quy trình">${day}</nav>${tra}`}) +
     (moHinh ? '' : `<div class="vp23-cong"><span class="vp23-h" style="margin:0">Văn phòng 3D</span><button type="button" class="btn" id="vp23Nut3D" aria-pressed="${vp23Bat3D()}">${vp23Bat3D() ? 'Ẩn phòng 3D' : 'Xem phòng 3D (tải ~2 MB)'}</button></div>
     <section class="vp23-3d" id="vp23_3d" aria-label="Văn phòng AI 3D"></section>`) +

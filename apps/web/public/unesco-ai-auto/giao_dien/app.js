@@ -1715,7 +1715,7 @@ async function ve() {
   else if (ROUTE.man === 'ho_so_khach') h = await scrHoSo();
   else if (ROUTE.man === 'khach_hang') h = await scrKhach();
   else if (ROUTE.man === 'nghiep_vu') h = await vp23NghiepVu();     // vp23.js
-  else if (ROUTE.man === 'mo_hinh_ai') h = await vp23DoiNgu({moHinh: true});
+  else if (ROUTE.man === 'mo_hinh_ai') h = aiModelsPage();
   else if (ROUTE.man === 'doi_ngu') h = await vp23DoiNgu();
   else if (ROUTE.man === 'tai_lieu') h = await vp23TaiLieu();
   else if (ROUTE.man === 'chat_luong' && typeof ksclMan === 'function') h = await ksclMan();   // kscl.js – 06/12/2026 KSCL Đợt 2
@@ -1724,7 +1724,8 @@ async function ve() {
   if (luot !== VE_LUOT || man !== ROUTE.man) return;
   $('#screen').innerHTML = h;
   if (man === 'van_phong') vpSauVe();
-  if (['nghiep_vu', 'mo_hinh_ai', 'doi_ngu', 'tai_lieu'].includes(man)) vp23SauVe(man);
+  if (['nghiep_vu', 'doi_ngu', 'tai_lieu'].includes(man)) vp23SauVe(man);
+  if (man === 'mo_hinh_ai') aiModelsAfterRender();
   if (man === 'chat_luong' && typeof ksclSauVe === 'function') ksclSauVe();
   if (man === 'ambctc' && typeof ambctcSauVe === 'function') ambctcSauVe();
 }
