@@ -1,9 +1,25 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-11 06:26",
+ "lap_luc": "2026-12-11 11:07",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD359",
+   "ngay": "11/12/2026",
+   "luc": "2026-12-11 11:07",
+   "ghi_chu": [
+    "Bang ke doanh thu - gia von (Bao cao > Quan tri): them cot Ty le % lai gop = Chenh lech / Tong gia ban x 100 o tung dong, dong nhom va dong Tong cong; doanh thu 0 de trong, am in trong ngoac.",
+    "Chi doi mau Reports\\giavon1.rpt; exe giu nguyen GD358 488D834E."
+   ],
+   "so_tep": 1257,
+   "kich_thuoc": 48131493,
+   "co_exe": true,
+   "exe_sha256": "3015e18ca1e27bef46f90204fd9782b3a6d61d62d990e430e62b26fee4d4482f",
+   "tep": "GD359.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD358",
    "ngay": "11/12/2026",

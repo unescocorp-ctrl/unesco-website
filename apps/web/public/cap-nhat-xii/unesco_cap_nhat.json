@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD358",
-    "goi":  "GD358",
+    "ten":  "GD359",
+    "goi":  "GD359",
     "ngay":  "11/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261211_GD358.zip",
-    "sha256":  "4b9917d3c86589ae67c57e6edd42d96901049a47335c6aa8a3e0cefd3370ab15",
-    "kich_thuoc":  48130701,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261211_GD359.zip",
+    "sha256":  "5e731447648780df79056ebbe3edae669f8ce1c1f3e8f8efd84f13e4f378697c",
+    "kich_thuoc":  48131493,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "GD358 (11/12/2026, QD.36 + 5 loi goi AM-RASOAT): ghep HD theo MST + ky hieu XML + so, khac ky hieu cho nguoi khong tu gop; do dang chua hoan thanh; nhap lai NVL tru xuat; dung sai khoa so 0,5 d; so phu khong sao ke can nguoi; canh bao [25] khi co [26]"
+                    "Bang ke doanh thu - gia von (Bao cao \u003e Quan tri): them cot Ty le % lai gop = Chenh lech / Tong gia ban x 100 o tung dong, dong nhom va dong Tong cong; doanh thu 0 de trong, am in trong ngoac.,Chi doi mau Reports\\giavon1.rpt; exe giu nguyen GD358 488D834E."
                 ],
     "so_tep":  1257,
     "tep_trong_goi":  [
@@ -3688,7 +3688,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "26257456a6d777862dbfed47e00c272b7c46135defffafebf3e1ed2e0ad1e9de"
+                              "sha256":  "2e907051c8c5d13c5d793011b7e095486a80e6883f62921df875446783680523"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -5097,8 +5097,8 @@
                           },
                           {
                               "duong_dan":  "Reports/giavon1.rpt",
-                              "kich_thuoc":  13824,
-                              "sha256":  "6dc94bdf576949c32214da43a55218d2003826efb9dded2eee77dc3cf329373f"
+                              "kich_thuoc":  14336,
+                              "sha256":  "6c626aa4dfbb2ee5c57000e3624527450672298116bad11a9172bb5165731104"
                           },
                           {
                               "duong_dan":  "Reports/GIAVON2.rpt",
