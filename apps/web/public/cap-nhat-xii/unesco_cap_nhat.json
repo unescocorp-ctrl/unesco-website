@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD359",
-    "goi":  "GD359",
+    "ten":  "GD361",
+    "goi":  "GD361",
     "ngay":  "11/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261211_GD359.zip",
-    "sha256":  "5e731447648780df79056ebbe3edae669f8ce1c1f3e8f8efd84f13e4f378697c",
-    "kich_thuoc":  48131493,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261211_GD361.zip",
+    "sha256":  "3433028300b4a799b40616f38126b344a322e828b192e123425fc2f16e108bc0",
+    "kich_thuoc":  48144681,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Bang ke doanh thu - gia von (Bao cao \u003e Quan tri): them cot Ty le % lai gop = Chenh lech / Tong gia ban x 100 o tung dong, dong nhom va dong Tong cong; doanh thu 0 de trong, am in trong ngoac.,Chi doi mau Reports\\giavon1.rpt; exe giu nguyen GD358 488D834E."
+                    "GD361: Giá thành gia công gồm NVL khách giao (menu Giá thành - Danh mục báo cáo); Đổi TK chỉ hiện chứng từ đã lọc; nút Lùi / Tiến ở màn sửa chứng từ"
                 ],
     "so_tep":  1257,
     "tep_trong_goi":  [
@@ -3688,7 +3688,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "2e907051c8c5d13c5d793011b7e095486a80e6883f62921df875446783680523"
+                              "sha256":  "4abe7157ef95439357c21e3013816606f775f60a619553907d43942cc0d46c64"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6287,8 +6287,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  36407296,
-                              "sha256":  "3015e18ca1e27bef46f90204fd9782b3a6d61d62d990e430e62b26fee4d4482f"
+                              "kich_thuoc":  36449792,
+                              "sha256":  "f641ff51b245d06429eefe7983e98933b8faaab94615fcdd1bac9d2408591d82"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
