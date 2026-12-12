@@ -46,6 +46,7 @@ const cta = p.download ? { t: 'Đăng ký tải miễn phí', h: p.download } : 
   </div>
   {p.download && p.href && <a class="pd-more" href={url(p.href)}>Hướng dẫn &amp; chi tiết →</a>}
 </article>
+{p.id === 'unesco-hotel-restaurant-ai' && <script is:inline defer src={url('/unesco-hotel-ai/labels.js')}></script>}
 <style>
 .pd-media.is-screenshot{cursor:zoom-in}.pd-media.is-screenshot img{object-fit:cover;object-position:left top;background:#eef5f2}.pd-media.is-screenshot:hover img,.pd-media.is-screenshot:focus-visible img{transform:none}.pd-media.is-screenshot:focus-visible{outline:3px solid #1679a8;outline-offset:3px}
 .pd-more{align-self:flex-start;font-weight:700;font-size:.9rem;color:var(--pd);text-decoration:none;margin-top:-4px}.pd-more:hover{text-decoration:underline}

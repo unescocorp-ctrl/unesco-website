@@ -17,3 +17,6 @@ apps/web/public/downloads/unesco-hddt/HUONG_DAN_VIDEO_HDDT.pdf binary
 apps/web/public/cshhl/vendor/** -text
 apps/web/public/cshhl/vendor/vendor-sources.json text eol=lf
 apps/web/public/cshhl/vendor/*-LICENSE.txt whitespace=-blank-at-eof
+
+apps/web/public/unesco-hotel-ai/huong-dan.pdf binary
+apps/web/public/unesco-hotel-ai/detail/*.woff binary

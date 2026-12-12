@@ -738,10 +738,10 @@ window.UNESCO_AI_MODELS = [
   },
   {
     "id": "unesco-hotel-restaurant-ai",
-    "shortTitle": "UNESCO HOTEL & RESTAURANT AI",
-    "title": "UNESCO HOTEL & RESTAURANT AI · Khách sạn và nhà hàng",
-    "eyebrow": "UNESCO AI · MÔ HÌNH ĐỀ XUẤT CHO KHÁCH SẠN VÀ NHÀ HÀNG",
-    "intro": "Mô hình đề xuất kết nối đặt phòng, đặt bàn, lễ tân, buồng phòng, nhà hàng, bếp, kho và kế toán. Quản lý trải nghiệm khách cùng doanh thu, chi phí; AI hỗ trợ tổng hợp, dự báo và nhắc việc theo dữ liệu được kiểm tra.",
+    "shortTitle": "Quản lý Nhà hàng – Khách sạn",
+    "title": "UNESCO HOTEL & RESTAURANT AI",
+    "eyebrow": "QUẢN LÝ NHÀ HÀNG – KHÁCH SẠN",
+    "intro": "Lễ tân và nhà hàng cùng theo dõi khoản khách đã trả, tiền cọc và dịch vụ ghi vào phòng. Xem tám bước vận hành từ thiết lập giá đến đối soát ca và chăm sóc khách.",
     "fit": [
       "Khách sạn, khu lưu trú có nhà hàng, quầy bar và dịch vụ bổ sung.",
       "Nhà hàng hoặc chuỗi cơ sở cần phối hợp đặt bàn, phục vụ, bếp, kho và thu ngân.",

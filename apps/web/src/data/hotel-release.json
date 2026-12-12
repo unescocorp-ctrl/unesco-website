@@ -1,0 +1,18 @@
+{
+  "product": "unesco-hotel-restaurant-ai",
+  "version": "1.2.0",
+  "updatedOn": "2026-12-12",
+  "demoSchema": 1,
+  "channel": "demo",
+  "summary": "Quản lý Nhà hàng – Khách sạn từ lúc nhận phòng, gọi món đến khi khách trả phòng và thu ngân bàn giao ca.",
+  "features": [
+    "Chia tiền một bàn cho nhiều phòng",
+    "Dự tính nguyên liệu cần mua từ phiếu bếp",
+    "Đối soát tiền mặt, QR và thẻ theo ca"
+  ],
+  "notes": [
+    "Có hướng dẫn từng bước tại bàn B06.",
+    "Có thể đảo từng khoản ghi phòng khi còn đủ điều kiện.",
+    "Tách tiền cọc chưa nhận phòng khi xác định số còn phải thu."
+  ]
+}
