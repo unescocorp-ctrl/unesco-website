@@ -22,7 +22,9 @@ function aiModelsPage() {
     heroIcon('<path d="m3 14 4-2 4 2v6l-4 2-4-2v-6Zm10 0 4-2 4 2v6l-4 2-4-2v-6ZM8 4l4-2 4 2v6l-4 2-4-2V4Z"/><path d="m3 14 4 2 4-2m-4 2v6m6-8 4 2 4-2m-4 2v6M8 4l4 2 4-2m-4 2v6"/>'),
     heroIcon('<path d="M4 21V3h3v18M2 5h19M5 2l14 3M18 5v5m-2 0h4M11 21V12h5v9m2 0v-6h4v6M2 21h21M13 15h1m-1 3h1m6 0h0"/>'),
     heroIcon('<path d="M2 21V11l6 3V9l6 4V6h5l2 15H2Z"/><path d="M14 6V3h4v3M5 17h2m3 0h2m4 0h2M17 1h4"/>'),
-    heroIcon('<path d="M12 2 3 6v6c0 5 4 8 9 10 5-2 9-5 9-10V6l-9-4Z"/><path d="m8 12 3 3 5-6"/>')
+    heroIcon('<path d="M12 2 3 6v6c0 5 4 8 9 10 5-2 9-5 9-10V6l-9-4Z"/><path d="m8 12 3 3 5-6"/>'),
+    heroIcon('<path d="M3 21h18M5 21V3h10v18M15 9h4v12M8 7h1m2 0h1M8 11h1m2 0h1M8 15h1m2 0h1M9 21v-3h3v3"/>'),
+    heroIcon('<path d="M3 21V5h18v16M1 21h22M7 5V2h10v3M7 9h2m6 0h2M7 13h2m6 0h2M9 21v-4h6v4"/>')
   ];
   return `<div class="aim-hub">
     <header class="aim-hero">
@@ -34,10 +36,10 @@ function aiModelsPage() {
       </div>
       <div class="aim-hero-art" aria-hidden="true"><img src="giao_dien/assets/industry-ai-metallic.webp?v=20261210-1" width="680" height="473" alt="" decoding="async" fetchpriority="low"></div>
     </header>
-    <nav class="aim-tabs" aria-label="Chọn mô hình theo ngành">${models.map((item, i) => `<a class="aim-tab" href="${href(item.id)}" ${item.id === model.id ? 'aria-current="page"' : ''}><span class="aim-tab-number">${String(i + 1).padStart(2, '0')}</span><span class="aim-tab-icon" aria-hidden="true">${industryIcons[i] || ''}</span><span class="aim-tab-label">${esc(item.shortTitle)}</span></a>`).join('')}</nav>
+    <nav class="aim-tabs" data-model-count="${models.length}" aria-label="Chọn mô hình theo ngành">${models.map((item, i) => `<a class="aim-tab" href="${href(item.id)}" ${item.id === model.id ? 'aria-current="page"' : ''}><span class="aim-tab-number">${String(i + 1).padStart(2, '0')}</span><span class="aim-tab-icon" aria-hidden="true">${industryIcons[i] || ''}</span><span class="aim-tab-label">${esc(item.shortTitle)}</span></a>`).join('')}</nav>
     <article class="aim-model" data-model-id="${esc(model.id)}" aria-labelledby="aimModelTitle">
       <header class="aim-model-head"><span class="aim-number">${String(number).padStart(2, '0')}</span><div><p class="aim-eyebrow">${esc(model.eyebrow)}</p><h2 id="aimModelTitle" tabindex="-1">${esc(model.title)}</h2><p>${esc(model.intro)}</p></div></header>
-      <div class="aim-tools">${model.demo ? `<a class="btn" href="${esc(model.demo.product)}">${ic('shield')} Giới thiệu sản phẩm</a>` : model.id !== 'dich-vu-ke-toan' ? `<a class="btn" href="${esc(model.image)}" download="${esc(model.id)}.png">${ic('download')} Tải ảnh tham khảo</a>` : `<a class="btn" href="#/doi_ngu">${ic('users')} Xem Đội ngũ AI</a>`}<button type="button" class="btn" data-aim-read>${ic('book')} Đọc phân tích</button></div>
+      <div class="aim-tools">${model.demo ? `<a class="btn" href="${esc(model.demo.product)}">${ic('shield')} Giới thiệu sản phẩm</a>` : model.image && model.id !== 'dich-vu-ke-toan' ? `<a class="btn" href="${esc(model.image)}" download="${esc(model.id)}.png">${ic('download')} Tải ảnh tham khảo</a>` : model.id === 'dich-vu-ke-toan' ? `<a class="btn" href="#/doi_ngu">${ic('users')} Xem Đội ngũ AI</a>` : ''}<button type="button" class="btn" data-aim-read>${ic('book')} Đọc phân tích</button></div>
       ${model.demo ? `<section class="aim-security-demo" aria-labelledby="aimDemoTitle"><div class="aim-security-copy"><p class="aim-eyebrow">TRẢI NGHIỆM PHẦN MỀM</p><h3 id="aimDemoTitle">UNESCO Security</h3><p>Khám phá trung tâm điều hành, nhân sự, lịch trực, theo dõi ca và báo cáo ngay trên web.</p><div class="aim-demo-actions"><a class="aim-demo-primary" href="${esc(model.demo.href)}">Mở demo UNESCO Security <span aria-hidden="true">↗</span></a><a class="aim-demo-secondary" href="${esc(model.demo.duty)}">Xem màn hình ca trực →</a></div><p class="aim-demo-note">Không cần đăng nhập · Dữ liệu minh họa · Không theo dõi nhân viên thật</p></div><dl class="aim-demo-stats" aria-label="Số liệu minh họa trong demo"><div><dt>Ca cần bố trí</dt><dd>26</dd></div><div><dt>Ca đã bố trí</dt><dd>24<span>/26</span></dd></div><div><dt>Ca đã xác minh</dt><dd>19<span>/26</span></dd></div></dl></section>` : ''}
       ${model.id === 'dich-vu-ke-toan' ? '<div class="aim-accounting" aria-busy="true"><p class="note-box" role="status">Đang tải quy trình điều phối và kiểm soát chất lượng…</p></div>' : renderIndustryFlow(model)}
       <section class="aim-section aim-fit"><header class="aim-section-head"><h3>Phù hợp với doanh nghiệp nào?</h3></header>${list(model.fit)}</section>

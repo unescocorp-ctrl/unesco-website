@@ -261,3 +261,7 @@
 @media (max-width: 1200px) { #screen .aim-security-demo { grid-template-columns:minmax(0,1fr); gap:22px; } }
 @media (max-width: 680px) { #screen .aim-security-demo { padding:21px 17px; border-radius:17px; } #screen .aim-demo-primary { width:100%; padding:12px; } #screen .aim-demo-stats { gap:7px; } #screen .aim-demo-stats div { padding:15px 10px; } #screen .aim-demo-stats dd { font-size:26px; } }
 @media print { #screen .aim-security-demo { break-inside:avoid; } #screen .aim-hub .aim-tabs { display:none; } }
+
+/* Eight named products use balanced rows while keeping each choice visible. */
+#screen .aim-hub .aim-tabs[data-model-count="8"] { grid-template-columns:repeat(2,minmax(0,1fr)); }
+@media (min-width:1200px) { #screen .aim-hub .aim-tabs[data-model-count="8"] { grid-template-columns:repeat(4,minmax(0,1fr)); } }

@@ -5,6 +5,54 @@
   const e = (from, to, kind = 'flow', label = '', via = [], start = 'r', end = 'l', labelAt = null) => ({from, to, kind, label, via, start, end, labelAt});
   const common = {width:1540, height:940};
   window.UNESCO_INDUSTRY_FLOWS = {
+    "unesco-property-ai": {
+      ...common, theme:'emerald', title:"Quy trình UNESCO PROPERTY AI",
+      promise:"Rõ tài sản · Đúng hợp đồng · Kiểm soát vận hành và công nợ",
+      nodes:[
+        n("assets","Bất động sản & tài sản","Danh mục · diện tích · tình trạng","Rà hồ sơ thiếu, nghi trùng",0,30,240,330,175),
+        n("leads","Khách hàng & nhu cầu","Tư vấn · lịch hẹn · chăm sóc","Gợi ý tài sản theo nhu cầu",1,410,240,330,175),
+        n("offer","Báo giá & giữ chỗ","Giá · ưu đãi · thời hạn","Nhắc xung đột, chờ duyệt",2,790,240,330,175),
+        n("contract","Hợp đồng & bàn giao","Điều kiện · cọc · tài sản","Rà thông tin, nhắc mốc",3,1170,240,330,175),
+        n("charges","Tiền thuê & dịch vụ","Kỳ · chỉ số · khoản phải thu","Rà bất thường, nghi trùng",4,1170,590,330,175),
+        n("maintenance","Vận hành & bảo trì","Yêu cầu · công việc · nghiệm thu","Gợi ý ưu tiên, nhắc hạn",5,790,590,330,175),
+        n("receipts","Thu tiền & đối soát","Tiền nhận · cọc · công nợ","Gợi ý ghép, rà chênh lệch",6,410,590,330,175),
+        n("insights","Hiệu quả & gia hạn","Khai thác · chi phí · kết thúc","Tổng hợp, nhắc hạn hợp đồng",7,30,590,330,175)
+      ],
+      edges:[
+        e("assets","leads",'flow','',[],"r","l"),
+        e("leads","offer",'flow','',[],"r","l"),
+        e("offer","contract",'flow','',[],"r","l"),
+        e("contract","charges",'flow','',[],"b","t"),
+        e("charges","maintenance",'flow','',[],"l","r"),
+        e("maintenance","receipts",'flow','',[],"l","r"),
+        e("receipts","insights",'flow','',[],"l","r"),
+        e('insights','offer','data','Gia hạn / khai thác lại',[[195,875],[1520,875],[1520,475],[955,475]],'b','b',[850,900])
+      ]
+    },
+    "unesco-hotel-restaurant-ai": {
+      ...common, theme:'emerald', title:"Quy trình UNESCO HOTEL & RESTAURANT AI",
+      promise:"Đặt chỗ · Đón khách · Phục vụ · Đối soát · Cải thiện",
+      nodes:[
+        n("catalog","Danh mục & chính sách","Phòng · bàn · thực đơn · giá","Rà bảng giá, gợi ý nhu cầu",0,30,240,330,175),
+        n("booking","Đặt phòng, bàn & tiệc","Thời gian · sức chứa · cọc","Rà xung đột, gợi ý lựa chọn",1,410,240,330,175),
+        n("arrival","Đón khách & phục vụ","Lễ tân · tiếp nhận · phân công","Tóm tắt yêu cầu, nhắc chuẩn bị",2,790,240,330,175),
+        n("rooms","Buồng phòng & dịch vụ","Dọn · kiểm tra · bảo trì","Gợi ý thứ tự, nhắc quá hạn",3,1170,240,330,175),
+        n("pos","Nhà hàng, bếp & bar","Gọi món · chế biến · phục vụ","Nhắc món chậm, gom yêu cầu",4,1170,590,330,175),
+        n("stock","Mua hàng & kho","Định lượng · hạn dùng · kiểm kê","Gợi ý mua, rà hao hụt",5,790,590,330,175),
+        n("checkout","Thu ngân & trả phòng","Phòng · món · dịch vụ · cọc","Rà thiếu, nghi trùng, lệch ca",6,410,590,330,175),
+        n("management","Quản trị & chăm sóc","Doanh thu · chi phí · phản hồi","Tổng hợp, gợi ý cải thiện",7,30,590,330,175)
+      ],
+      edges:[
+        e("catalog","booking",'flow','',[],"r","l"),
+        e("booking","arrival",'flow','',[],"r","l"),
+        e("arrival","rooms",'flow','',[],"r","l"),
+        e("rooms","pos",'flow','',[],"b","t"),
+        e("pos","stock",'flow','',[],"l","r"),
+        e("stock","checkout",'flow','',[],"l","r"),
+        e("checkout","management",'flow','',[],"l","r"),
+        e('stock','pos','data','Cấp nguyên liệu / đối chiếu',[[955,530],[1335,530]],'t','t',[1150,510])
+      ]
+    },
     'dich-vu-bao-ve': {
       ...common, theme:'emerald', title:'Quy trình điều hành dịch vụ bảo vệ',
       promise:'Đúng người · Đúng chốt · Có bằng chứng · Rõ trách nhiệm',

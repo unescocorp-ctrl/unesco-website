@@ -632,5 +632,211 @@ window.UNESCO_AI_MODELS = [
       "Kiểm tra mất mạng, GPS yếu, đổi ca, rời chốt được phép và sự cố; điều chỉnh cảnh báo.",
       "Nghiệm thu báo cáo, chất lượng bằng chứng và quyền truy cập trước khi mở rộng nhiều mục tiêu."
     ]
+  },
+  {
+    "id": "unesco-property-ai",
+    "shortTitle": "UNESCO PROPERTY AI",
+    "title": "UNESCO PROPERTY AI · Quản lý bất động sản",
+    "eyebrow": "UNESCO AI · MÔ HÌNH ĐỀ XUẤT CHO BẤT ĐỘNG SẢN",
+    "intro": "Mô hình đề xuất quản lý danh mục bất động sản, khách hàng, cho thuê, hợp đồng và vận hành tòa nhà. Kết nối tình trạng khai thác, dịch vụ, bảo trì và công nợ; AI gợi ý, người phụ trách kiểm tra và phê duyệt.",
+    "fit": [
+      "Doanh nghiệp sở hữu hoặc quản lý tòa nhà, văn phòng, căn hộ và mặt bằng cho thuê.",
+      "Đơn vị quản lý nhiều bất động sản cần theo dõi khách hàng, lịch hẹn và hồ sơ giao dịch.",
+      "Ban quản lý cần phối hợp bàn giao, dịch vụ, bảo trì và thu phí theo từng tài sản."
+    ],
+    "stages": [
+      {
+        "title": "Danh mục bất động sản & tài sản",
+        "work": "Chuẩn hóa dự án, tòa nhà, tầng, căn / mặt bằng, diện tích và tình trạng khai thác. Quản lý hồ sơ và tài sản kèm theo; phân quyền theo đơn vị quản lý.",
+        "ai": "Hỗ trợ chuẩn hóa dữ liệu, nhắc hồ sơ thiếu và phát hiện thông tin trùng để người phụ trách rà soát.",
+        "output": "Danh mục thống nhất và hồ sơ từng tài sản có người chịu trách nhiệm.",
+        "owner": "Quản lý tài sản và người phụ trách hồ sơ."
+      },
+      {
+        "title": "Khách hàng, nhu cầu & lịch hẹn",
+        "work": "Tiếp nhận nhu cầu thuê hoặc giao dịch, ngân sách, khu vực và thời gian; phân công người tư vấn, ghi nhận lịch hẹn và kết quả làm việc.",
+        "ai": "Gợi ý tài sản phù hợp từ tiêu chí khách cung cấp, tóm tắt trao đổi và nhắc lịch chăm sóc.",
+        "output": "Hồ sơ nhu cầu, danh sách tài sản phù hợp và lịch hẹn rõ người phụ trách.",
+        "owner": "Kinh doanh và chăm sóc khách hàng."
+      },
+      {
+        "title": "Báo giá, giữ chỗ & phê duyệt",
+        "work": "Đối chiếu tình trạng tài sản, bảng giá, ưu đãi và thời hạn giữ chỗ. Kiểm tra trùng trước khi xác nhận; thay đổi giá hoặc điều kiện phải được người có quyền duyệt.",
+        "ai": "So sánh phương án, phát hiện xung đột giữ chỗ và nhắc đề nghị sắp hết hạn.",
+        "output": "Báo giá được duyệt, trạng thái giữ chỗ và căn cứ xác nhận.",
+        "owner": "Kinh doanh và người duyệt chính sách."
+      },
+      {
+        "title": "Hợp đồng & bàn giao",
+        "work": "Lập dự thảo từ điều kiện đã duyệt; kiểm tra phiên bản, kỳ thanh toán, tiền cọc và các bên. Người có thẩm quyền xác nhận hợp đồng; lập biên bản bàn giao, chỉ số và tài sản.",
+        "ai": "Rà thông tin thiếu hoặc khác báo giá; soạn danh sách kiểm tra và nhắc mốc hợp đồng.",
+        "output": "Hợp đồng đã được xác nhận và biên bản bàn giao có bằng chứng.",
+        "owner": "Phụ trách hợp đồng, quản lý tài sản và khách hàng."
+      },
+      {
+        "title": "Tiền thuê, dịch vụ & phải thu",
+        "work": "Xác định kỳ tính tiền theo hợp đồng, ghi nhận chỉ số điện / nước và dịch vụ phát sinh. Kiểm tra đơn giá, thời gian sử dụng, miễn giảm và các khoản đã lập trước khi duyệt.",
+        "ai": "Rà chỉ số bất thường, gợi ý khoản cần kiểm tra và nhắc kỳ lập thông báo thanh toán.",
+        "output": "Bảng tính tiền và thông báo thanh toán có căn cứ, đúng phiên bản được duyệt.",
+        "owner": "Vận hành, kế toán và người duyệt khoản thu."
+      },
+      {
+        "title": "Vận hành, yêu cầu & bảo trì",
+        "work": "Tiếp nhận yêu cầu khách thuê, ghi vị trí, mức độ, người xử lý và hạn; lập lịch bảo trì tài sản. Theo dõi vật tư, chi phí và bằng chứng nghiệm thu.",
+        "ai": "Phân loại yêu cầu, gợi ý ưu tiên và nhắc quá hạn; tổng hợp sự cố lặp lại để quản lý xem xét.",
+        "output": "Lệnh công việc, lịch bảo trì và biên bản xác nhận kết quả.",
+        "owner": "Ban quản lý, kỹ thuật và đơn vị dịch vụ."
+      },
+      {
+        "title": "Thu tiền, đối soát & công nợ",
+        "work": "Đối chiếu tiền nhận với hợp đồng, khoản phải thu và kỳ; ghi nhận phân bổ, tiền cọc và chênh lệch. Điều chỉnh hoặc hoàn tiền theo quy trình duyệt.",
+        "ai": "Gợi ý ghép giao dịch, nhắc khoản quá hạn và giải thích các chênh lệch cần người kiểm tra.",
+        "output": "Công nợ đã đối soát, chứng từ thu và danh sách khoản cần xử lý.",
+        "owner": "Kế toán, thu ngân và người duyệt điều chỉnh."
+      },
+      {
+        "title": "Hiệu quả, gia hạn & kết thúc",
+        "work": "Theo dõi tình trạng khai thác, doanh thu, chi phí theo tài sản; rà hợp đồng sắp hết hạn. Gia hạn, trả tài sản hoặc quyết toán cọc phải có kiểm tra và xác nhận.",
+        "ai": "Tổng hợp hiệu quả, nhắc hạn và gợi ý phương án khai thác kèm số liệu để người quản lý quyết định.",
+        "output": "Báo cáo theo tài sản và hồ sơ gia hạn hoặc kết thúc hợp đồng.",
+        "owner": "Quản lý kinh doanh, quản lý tài sản và kế toán."
+      }
+    ],
+    "controls": [
+      "Một tài sản có trạng thái khai thác và lịch giữ chỗ thống nhất; xác nhận lại tình trạng trước khi chốt với khách.",
+      "Giá, ưu đãi, hợp đồng, miễn giảm và hoàn cọc có phân quyền duyệt; thay đổi lưu lịch sử.",
+      "Khoản thu gắn hợp đồng, kỳ và căn cứ; ngăn lập trùng, đối chiếu tiền nhận trước khi ghi đã thanh toán.",
+      "Hồ sơ khách hàng và tài sản chỉ hiển thị cho người có quyền; giới hạn dữ liệu khi chia sẻ báo cáo.",
+      "AI hỗ trợ đề xuất; quyết định giao dịch, ký hợp đồng và chi tiền thuộc người có thẩm quyền."
+    ],
+    "data": [
+      "Danh mục dự án, tòa nhà, đơn vị cho thuê, diện tích, hồ sơ và tình trạng khai thác.",
+      "Khách hàng, nhu cầu, lịch hẹn, báo giá và lịch giữ chỗ.",
+      "Hợp đồng, bảng giá, tiền cọc, kỳ thanh toán và biên bản bàn giao.",
+      "Chỉ số điện / nước, dịch vụ, yêu cầu xử lý và hồ sơ bảo trì.",
+      "Khoản phải thu, tiền nhận, chi phí, chứng từ đối soát và quyết định phê duyệt."
+    ],
+    "metrics": [
+      "Tỷ lệ diện tích đang khai thác trên diện tích sẵn sàng cho thuê.",
+      "Thời gian từ tiếp nhận nhu cầu đến ký hợp đồng và thời gian tài sản để trống.",
+      "Tỷ lệ thu đúng hạn, tuổi công nợ và khoản đối soát còn chênh lệch.",
+      "Thời gian phản hồi, hoàn tất yêu cầu và số sự cố lặp lại.",
+      "Doanh thu, chi phí vận hành và hiệu quả theo từng tài sản trên số liệu đã xác nhận."
+    ],
+    "scenario": {
+      "title": "Ví dụ minh họa: hai khách cùng quan tâm một mặt bằng",
+      "before": "Hai nhân viên đang tư vấn cùng một mặt bằng; một đề nghị giữ chỗ gần hết hạn và thông tin chưa được cập nhật chung.",
+      "withAI": "Hệ thống đối chiếu lịch giữ chỗ và trạng thái tài sản; AI nhắc xung đột, tổng hợp báo giá và gợi ý phương án khác theo nhu cầu.",
+      "decision": "Quản lý kiểm tra căn cứ, xác nhận thời hạn và khách được giữ chỗ; tư vấn chỉ gửi phương án đã được chấp nhận."
+    },
+    "rollout": [
+      "Chọn một tòa nhà hoặc nhóm tài sản; chuẩn hóa danh mục, trạng thái, bảng giá và quyền truy cập.",
+      "Thử từ tiếp nhận khách đến giữ chỗ, hợp đồng và bàn giao trên dữ liệu đã đối chiếu.",
+      "Kiểm tra tính tiền, bảo trì, thu tiền và các trường hợp thay đổi / gia hạn / kết thúc.",
+      "Xác nhận báo cáo, lịch sử phê duyệt và độ chính xác dữ liệu trước khi mở rộng."
+    ]
+  },
+  {
+    "id": "unesco-hotel-restaurant-ai",
+    "shortTitle": "UNESCO HOTEL & RESTAURANT AI",
+    "title": "UNESCO HOTEL & RESTAURANT AI · Khách sạn và nhà hàng",
+    "eyebrow": "UNESCO AI · MÔ HÌNH ĐỀ XUẤT CHO KHÁCH SẠN VÀ NHÀ HÀNG",
+    "intro": "Mô hình đề xuất kết nối đặt phòng, đặt bàn, lễ tân, buồng phòng, nhà hàng, bếp, kho và kế toán. Quản lý trải nghiệm khách cùng doanh thu, chi phí; AI hỗ trợ tổng hợp, dự báo và nhắc việc theo dữ liệu được kiểm tra.",
+    "fit": [
+      "Khách sạn, khu lưu trú có nhà hàng, quầy bar và dịch vụ bổ sung.",
+      "Nhà hàng hoặc chuỗi cơ sở cần phối hợp đặt bàn, phục vụ, bếp, kho và thu ngân.",
+      "Đơn vị cần đối soát doanh thu phòng, món ăn và dịch vụ theo ca, bộ phận, cơ sở."
+    ],
+    "stages": [
+      {
+        "title": "Danh mục, giá & kênh bán",
+        "work": "Chuẩn hóa loại phòng, phòng, bàn, khu vực, thực đơn, dịch vụ và chính sách giá. Quy định ưu đãi, quyền giảm giá và thời gian áp dụng.",
+        "ai": "Gợi ý nhu cầu theo lịch sử, rà bảng giá thiếu hoặc chồng thời gian; người phụ trách duyệt trước khi áp dụng.",
+        "output": "Danh mục thống nhất, bảng giá và chính sách có thời hạn, người duyệt.",
+        "owner": "Kinh doanh, quản lý khách sạn / nhà hàng."
+      },
+      {
+        "title": "Đặt phòng, đặt bàn & tiệc",
+        "work": "Tiếp nhận yêu cầu từ các kênh, kiểm phòng / bàn theo thời gian và sức chứa; ghi nhận tiền cọc, gói dịch vụ, thời hạn xác nhận hoặc hủy.",
+        "ai": "Tóm tắt nhu cầu, phát hiện xung đột và gợi ý lựa chọn còn phù hợp để nhân viên xác nhận với khách.",
+        "output": "Đơn đặt có trạng thái, thời gian, tài nguyên và điều kiện được xác nhận.",
+        "owner": "Đặt phòng, lễ tân và phụ trách đặt bàn / tiệc."
+      },
+      {
+        "title": "Đón khách & mở hồ sơ phục vụ",
+        "work": "Lễ tân hoặc nhân viên đón khách đối chiếu đặt chỗ, tình trạng phòng / bàn và dịch vụ. Ghi thông tin cần thiết, phân công phục vụ và chuyển yêu cầu tới bộ phận liên quan.",
+        "ai": "Tóm tắt yêu cầu đã ghi nhận, nhắc phần chuẩn bị còn thiếu và hỗ trợ thông tin phục vụ.",
+        "output": "Hồ sơ lưu trú hoặc lượt phục vụ được mở đúng khách, đúng đặt chỗ.",
+        "owner": "Lễ tân, nhân viên đón khách và quản lý ca."
+      },
+      {
+        "title": "Buồng phòng, dịch vụ & bảo trì",
+        "work": "Theo dõi phòng đang sử dụng, chờ dọn, đã kiểm tra hoặc ngưng phục vụ. Giao việc buồng phòng, ghi dịch vụ phát sinh và xử lý yêu cầu / hỏng hóc.",
+        "ai": "Gợi ý thứ tự dọn theo giờ khách đến, nhắc việc quá hạn và tổng hợp yêu cầu chưa hoàn thành.",
+        "output": "Tình trạng phòng được xác nhận, nhật ký phục vụ và lệnh bảo trì.",
+        "owner": "Buồng phòng, kỹ thuật và quản lý vận hành."
+      },
+      {
+        "title": "Nhà hàng, POS, bếp & bar",
+        "work": "Nhận món theo bàn / khách / phòng, chuyển lệnh bếp và bar; theo dõi chế biến, phục vụ, thay đổi hoặc hủy có lý do. Chuyển chi phí vào hồ sơ phòng khi đủ điều kiện.",
+        "ai": "Nhắc món chậm, tổng hợp yêu cầu đặc biệt đã được ghi nhận và gợi ý chuẩn bị theo nhu cầu dự kiến.",
+        "output": "Phiếu món, trạng thái phục vụ và khoản tính tiền có nguồn đối chiếu.",
+        "owner": "Phục vụ, bếp, bar và quản lý nhà hàng."
+      },
+      {
+        "title": "Mua hàng, kho & định lượng",
+        "work": "Đối chiếu tồn, nhu cầu và định lượng để lập đề nghị mua; kiểm nhận hàng, hạn dùng, xuất kho, hao hụt và kiểm kê. Điều chỉnh tồn có lý do và người duyệt.",
+        "ai": "Gợi ý lượng mua, cảnh báo thiếu / tồn lâu, rà chênh lệch sử dụng với định lượng để bếp và kho kiểm tra.",
+        "output": "Phiếu mua / nhập / xuất, tồn kho đã đối chiếu và báo cáo hao hụt.",
+        "owner": "Mua hàng, thủ kho, bếp trưởng và người duyệt."
+      },
+      {
+        "title": "Thu ngân, trả phòng & đối soát ca",
+        "work": "Tổng hợp tiền phòng, món, dịch vụ, cọc và ưu đãi; xác nhận tách / gộp khoản thu hoặc chuyển khoản vào phòng. Đối chiếu tiền mặt, thẻ, ngân hàng và kênh bán trước khi kết ca.",
+        "ai": "Rà khoản thiếu, nghi trùng và giao dịch lệch; nhắc chứng từ cần bổ sung trước khi hoàn tất.",
+        "output": "Hồ sơ thanh toán, bàn giao ca và danh sách chênh lệch có người xử lý.",
+        "owner": "Thu ngân, lễ tân, quản lý ca và kế toán."
+      },
+      {
+        "title": "Kế toán, hiệu quả & chăm sóc",
+        "work": "Tổng hợp doanh thu, giá vốn, chi phí và công nợ theo cơ sở, bộ phận; ghi phản hồi của khách và giao việc khắc phục. Chỉ sử dụng thông tin khách trong phạm vi được phép.",
+        "ai": "Tóm tắt phản hồi, giải thích biến động và gợi ý cải thiện từ dữ liệu đã được đối chiếu.",
+        "output": "Báo cáo quản trị, việc cải thiện dịch vụ và kế hoạch chăm sóc khách.",
+        "owner": "Kế toán, quản lý cơ sở và chăm sóc khách hàng."
+      }
+    ],
+    "controls": [
+      "Xác nhận tồn phòng / bàn theo cùng thời điểm trước khi chốt; quản lý thay đổi, hủy và hoàn cọc có lý do.",
+      "Phòng chờ dọn, chưa kiểm tra hoặc đang bảo trì không được coi là sẵn sàng giao khách.",
+      "Giảm giá, hủy món, chuyển chi phí vào phòng, hoàn tiền và sửa hóa đơn có phân quyền, lưu lịch sử.",
+      "Đối chiếu món đã phục vụ, dịch vụ, cọc và tiền nhận; kiểm tra ca thu ngân trước khi xác nhận báo cáo.",
+      "AI đề xuất để nhân viên kiểm tra; người có quyền duyệt giá, điều chỉnh tồn, thanh toán và phương án xử lý khách."
+    ],
+    "data": [
+      "Cơ sở, phòng, bàn, khu vực, thực đơn, công thức / định lượng và bảng giá.",
+      "Đặt phòng / bàn, gói dịch vụ, tiền cọc, lịch khách đến và trạng thái xác nhận.",
+      "Hồ sơ phục vụ, tình trạng buồng phòng, lệnh bếp / bar và dịch vụ phát sinh.",
+      "Nhà cung cấp, tồn kho, hạn dùng, phiếu nhập / xuất, kiểm kê và hao hụt.",
+      "Khoản tính tiền, ưu đãi đã duyệt, tiền nhận, đối soát ca và phản hồi khách."
+    ],
+    "metrics": [
+      "Tỷ lệ phòng bán trên phòng sẵn sàng khai thác; doanh thu phòng theo kỳ.",
+      "Tỷ lệ hủy / không đến và thời gian từ khách đến đến hoàn tất tiếp nhận.",
+      "Thời gian hoàn tất món, tỷ lệ bàn phục vụ đúng hẹn và doanh thu theo lượt khách.",
+      "Chênh lệch kho, hao hụt nguyên liệu và giá vốn món ăn theo số liệu đã kiểm tra.",
+      "Chênh lệch thu ngân, công nợ và phản hồi còn chờ xử lý theo ca / cơ sở."
+    ],
+    "scenario": {
+      "title": "Ví dụ minh họa: khách đoàn đến khi phòng và bàn chưa sẵn sàng",
+      "before": "Một đoàn khách đến sớm, một số phòng đang dọn và nhà hàng đã nhận đặt bàn; các bộ phận chưa có thông tin thống nhất.",
+      "withAI": "Hệ thống tổng hợp lịch đến, phòng đã kiểm tra và tình trạng bàn; AI gợi ý thứ tự chuẩn bị, nhắc nhiệm vụ và điểm còn thiếu để quản lý phối hợp.",
+      "decision": "Quản lý xác nhận phương án phòng / bàn, điều phối nhân viên và báo khách thời gian cụ thể; lễ tân chỉ bàn giao phòng đã đủ điều kiện."
+    },
+    "rollout": [
+      "Chọn một cơ sở; chuẩn hóa phòng, bàn, thực đơn, giá, bộ phận và quyền truy cập.",
+      "Thử luồng đặt chỗ, đón khách, phục vụ và thu ngân; đối chiếu hồ sơ giữa các bộ phận.",
+      "Kiểm tra hủy / đổi đặt chỗ, phòng bảo trì, hủy món, chuyển chi phí vào phòng và kết ca.",
+      "Nghiệm thu tồn kho, doanh thu và chất lượng cảnh báo trước khi kết nối thêm kênh, cơ sở."
+    ]
   }
 ];
