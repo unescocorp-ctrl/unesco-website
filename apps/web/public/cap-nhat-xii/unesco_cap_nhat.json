@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD363",
-    "goi":  "GD363",
-    "ngay":  "11/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261211_GD363.zip",
-    "sha256":  "cf191f94184970f62e4e841102a6ca8bce21ce3d7deec874f6338fb4403f4e3e",
-    "kich_thuoc":  48150504,
+    "ten":  "GD366",
+    "goi":  "GD366",
+    "ngay":  "12/12/2026",
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261212_GD366.zip",
+    "sha256":  "97f4881f2c4b49accfaaee5914dd09b308dd1d2cfd14ead9a6953a1e5ca73b3a",
+    "kich_thuoc":  48152559,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "GD363 = GD362 (nut Gan chi phi vao to khai HQ, sua Chuyen nam do dang NULL) + HD phi ngan hang ghi thue theo B15 (No 133 / Co TK phi) khong con bi chan boi kiem TK man hinh va khong bao lech tien."
+                    "GD366: gom GD364 (hop khau hao khong treo), GD365 (gia thanh theo ten hang + Tong quan), hop Them ma vat tu dung nhan, hop hoi so phu tieng Viet"
                 ],
     "so_tep":  1257,
     "tep_trong_goi":  [
@@ -3688,7 +3688,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "aff8f6e674c402167595a7948ddbc56360b146d62b7c206226b52bb1148bd505"
+                              "sha256":  "96f8e27f360b4b2252942bee95b8dd0996765324a70054722c727c464b0bb64d"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6287,8 +6287,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  36462080,
-                              "sha256":  "97e3c9c474edd26d9ad016d7653d16e067ed95b31e508cbc4c114bed45db43fe"
+                              "kich_thuoc":  36467200,
+                              "sha256":  "6d708bc41fd735635f8b9bd44d08df6307484b1cf7af5559168b8c8a8c6c67db"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",

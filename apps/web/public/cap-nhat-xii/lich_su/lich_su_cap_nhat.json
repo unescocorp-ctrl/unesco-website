@@ -1,9 +1,24 @@
 {
  "loai": "lich_su_cap_nhat_xii",
  "san_pham": "UNESCO_XII",
- "lap_luc": "2026-12-11 17:13",
+ "lap_luc": "2026-12-12 22:01",
  "ghi_chu_muc_luc": "Mục lục không ký. Gói có da_ky = true: nội dung lấy từ tệp mô tả đã ký <goi>.json (máy khách kiểm lại chữ ký).",
  "goi": [
+  {
+   "goi": "GD366",
+   "ngay": "12/12/2026",
+   "luc": "2026-12-12 22:01",
+   "ghi_chu": [
+    "GD366: gom GD364 (hop khau hao khong treo), GD365 (gia thanh theo ten hang + Tong quan), hop Them ma vat tu dung nhan, hop hoi so phu tieng Viet"
+   ],
+   "so_tep": 1257,
+   "kich_thuoc": 48152559,
+   "co_exe": true,
+   "exe_sha256": "6d708bc41fd735635f8b9bd44d08df6307484b1cf7af5559168b8c8a8c6c67db",
+   "tep": "GD366.json",
+   "nguon": "kenh",
+   "da_ky": true
+  },
   {
    "goi": "GD363",
    "ngay": "11/12/2026",
