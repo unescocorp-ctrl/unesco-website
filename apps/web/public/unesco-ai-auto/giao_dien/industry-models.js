@@ -9,27 +9,7 @@ function aimCurrentModel() {
 
 // One entry point per industry. Only link to demos and guides published on this site.
 function aimLauncher(model) {
-  const samples = {
-    'cung-ung-ban-le': {
-      title: 'Điều hàng giữa hai cửa hàng', label: 'Số hộp có thể chuyển từ cửa hàng B',
-      text: 'Cửa hàng A cần 60 hộp, đang có 18 hộp và sắp nhận thêm 12 hộp. Cửa hàng B có thể chuyển tối đa 40 hộp.',
-      need: 30, max: 40, start: 20, unit: 'hộp', source: 'Điều chuyển',
-      check: 'Kiểm tra hàng đang đi đường và xác nhận bàn giao tại cả hai cửa hàng.'
-    },
-    'xay-dung': {
-      title: 'Cấp gạch cho công trình', label: 'Số thùng nhà cung cấp giao đúng hạn',
-      text: 'Đội thi công cần 120 thùng gạch vào sáng mai. Kho công trình còn 45 thùng. Nhà cung cấp báo có thể giao trễ một phần.',
-      need: 75, max: 75, start: 50, unit: 'thùng', source: 'Nhận đúng hạn',
-      check: 'Xác nhận lịch giao với nhà cung cấp trước khi mua bù hoặc đổi lịch thi công.'
-    },
-    'san-xuat': {
-      title: 'Cân đối gỗ cho đơn bàn', label: 'Số tấm gỗ tận dụng đạt yêu cầu',
-      text: 'Một đơn gồm 40 bàn, mỗi bàn cần 2 tấm gỗ. Kho có 50 tấm mới và 35 tấm tận dụng chờ kiểm tra quy cách.',
-      need: 30, max: 35, start: 15, unit: 'tấm', source: 'Dùng lại',
-      check: 'Kỹ thuật xác nhận chất lượng và kích thước trước khi quản lý duyệt lượng mua.'
-    }
-  };
-  const sample = samples[model.id];
+  const sample = ['cung-ung-ban-le','xay-dung','san-xuat'].includes(model.id);
   const entries = {
     'dich-vu-ke-toan': { href: '#/doi_ngu', product: '/san-pham/erp-unesco/', note: 'Đội ngũ AI · Quy trình dịch vụ kế toán mẫu' },
     'thuong-mai': { href: '/salescrm/demo/index.html', product: '/san-pham/salescrm/', note: 'SalesCRM AI · Mô phỏng quy trình bán hàng' },
@@ -55,38 +35,132 @@ function aimLauncher(model) {
     (sample && !entry.href ? aimSampleDialog(sample) : '') + '</aside>';
 }
 
-function aimSampleDialog(s) {
-  return `<dialog class="aim-sample" aria-labelledby="aimSampleTitle">
-    <form method="dialog">
-      <div class="aim-sample-top"><strong>MÔ PHỎNG · DỮ LIỆU MẪU</strong><button type="submit" aria-label="Đóng bản demo" autofocus>×</button></div>
-      <h3 id="aimSampleTitle">${esc(s.title)}</h3><p>${esc(s.text)}</p>
-      <label for="aimQty">${esc(s.label)}</label>
-      <div class="aim-sample-input"><input type="range" id="aimQty" min="0" max="${s.max}" value="${s.start}" data-need="${s.need}" data-unit="${esc(s.unit)}"><output for="aimQty"></output></div>
-      <dl><div><dt>${esc(s.source)}</dt><dd></dd></div><div><dt>Còn thiếu</dt><dd></dd></div></dl>
-      <div role="status"></div><p>${esc(s.check)}</p>
-      <footer><button type="button" data-aim-reset>Đặt lại</button><button type="submit">Đóng</button></footer>
+// One isolated, in-memory trial per industry. No requests, orders or payments leave this tab.
+const aimTrials = new Map();
+function aimSampleDialog() {
+  return `<dialog class="aim-sample aim-trial" aria-labelledby="aimSampleTitle">
+    <form novalidate>
+      <div class="aim-sample-top"><strong>MÔ PHỎNG · DỮ LIỆU MẪU</strong>
+        <button type="button" data-close aria-label="Đóng bản demo" autofocus>×</button>
+      </div>
+      <h3 id="aimSampleTitle" tabindex="-1"></h3>
+      <div data-stage></div>
+      <footer><button type="button" data-aim-reset>Đặt lại</button>
+        <button type="submit"></button></footer>
     </form>
   </dialog>`;
 }
 
 function bindAimSample(hub) {
-  const open = hub.querySelector('[data-aim-sample]');
-  if (!open) return;
-  const dialog = hub.querySelector('.aim-sample'), input = dialog.querySelector('input');
-  const need = Number(input.dataset.need), unit = ' ' + input.dataset.unit;
-  const [used, missing] = dialog.querySelectorAll('dd');
-  const sync = () => {
-    const n = input.valueAsNumber;
-    dialog.querySelector('output').value = n + unit;
-    used.textContent = Math.min(n, need) + unit;
-    missing.textContent = Math.max(0, need - n) + unit;
-    dialog.querySelector('[role="status"]').textContent = n < need ? 'Cần bổ sung ' + (need - n) + unit + ' để đủ số lượng.' :
-      n === need ? 'Vừa đủ số lượng theo kế hoạch.' : 'Đã đủ số lượng. Giữ lại ' + (n - need) + unit + ' chưa cần dùng.';
-  };
-  const reset = () => { input.value = input.defaultValue; sync(); };
-  open.onclick = () => { reset(); dialog.showModal(); };
-  input.oninput = sync;
-  dialog.querySelector('[data-aim-reset]').onclick = reset;
+  const button = hub.querySelector('[data-aim-sample]');
+  if (!button) return;
+  const id = hub.querySelector('.aim-model').dataset.modelId;
+  const dialog = hub.querySelector('.aim-trial'), find = s => dialog.querySelector(s);
+  const money = n => Math.round(n).toLocaleString('vi-VN') + ' đ';
+  const qty = (n, unit) => n + ' ' + unit;
+  const price = (label, amount) => [label + ' (đồng)', amount, 1, 100000000];
+  const sale = id === 'cung-ung-ban-le', build = id === 'xay-dung';
+  const name = sale ? 'UNESCO SALE' : build ? 'Xây dựng' : 'Sản xuất';
+  const steps = sale ? ['Điều hàng','Bán tại quầy','Thu tiền','Báo cáo'] :
+    build ? ['Mua vật tư','Thi công','Nghiệm thu','Chi phí'] : ['Lệnh sản xuất','Vật tư','Nhập kho','Giá thành'];
+  let s = aimTrials.get(id) || {step:0, log:[]};
+  const heading = find('h3'), body = find('[data-stage]'), next = find('[type=submit]'), reset = find('[data-aim-reset]');
+  const stage = (stats, guide, fields, action, compute) => ({stats, guide, fields, action, compute});
+  // Only the confirmation handler commits the proposed snapshot.
+  function retail() {
+    const boxes = n => qty(n,'hộp');
+    if (!s.step) return stage([['Tồn A','18 hộp'],['Đang về A','12 hộp'],['Tồn B','40 hộp']],
+      'Cửa hàng A vừa nhận 12 hộp đang đi đường. Ghi nhận lô này cùng số hộp chuyển từ B để phục vụ đơn 60 hộp.',
+      [['Chuyển từ B sang A (hộp)',30,0,40]], 'Xác nhận nhập kho',
+      n => ({a:30+n,b:40-n, note:'Kho A có '+boxes(30+n)+', kho B còn '+boxes(40-n)+'.'}));
+    const stock = [['Tồn A',boxes(s.a)],['Tồn B',boxes(s.b)]];
+    if (s.step===1) return stage(stock,'Lập một đơn bán tại cửa hàng A. Giá vốn mẫu là 18.000 đ/hộp. Nếu lượng hàng chưa đủ, giảm số bán hoặc đặt lại để điều chuyển thêm.',
+      [['Số hộp bán',60,1,s.a],price('Giá bán mỗi hộp',25000)],'Xác nhận bán',
+      (n,p) => ({a:s.a-n,sold:n,total:n*p,paid:0,note:'Bán '+boxes(n)+' với tổng tiền '+money(n*p)+'. Kho A còn '+boxes(s.a-n)+'.'}));
+    const debt = s.total-s.paid;
+    if (s.step===2) return stage([['Đơn hàng',money(s.total)],['Đã thu',money(s.paid)],['Còn nợ',money(debt)]],
+      'Thử thu một phần hoặc thu đủ. Mỗi lần ghi thu chỉ giảm công nợ, không trừ kho lần nữa.',
+      [['Số tiền thu (đồng)',debt,1,debt]],'Xác nhận thu',
+      n => ({paid:s.paid+n,step:n===debt?3:2,note:'Thu '+money(n)+'. Còn nợ '+money(debt-n)+'.'}));
+    return stage([...stock,['Đã bán',boxes(s.sold)],['Doanh thu',money(s.total)],['Thực thu',money(s.paid)],['Còn nợ',money(debt)],['Giá vốn',money(s.sold*18000)],['Lãi gộp',money(s.total-s.sold*18000)]],
+      'Đã thu đủ. Tổng số hộp còn ở hai cửa hàng cộng số đã bán bằng 70 hộp.');
+  }
+  function construction() {
+    const crates = n => qty(n,'thùng');
+    if (!s.step) return stage([['Dự toán','120 thùng'],['Tồn kho','45 thùng'],['Thiếu','75 thùng']],
+      'Đặt mua và nhập thêm gạch cho công trình A. Kho có sẵn 45 thùng, giá vốn 120.000 đ/thùng.',
+      [['Số thùng mua',75,1,200],price('Đơn giá mua',125000)],'Xác nhận mua và nhập',
+      (n,p) => ({stock:45+n,price:p,bill:n*p,note:'Nhập '+crates(n)+' trị giá '+money(n*p)+'. Kho có '+crates(45+n)+'.'}));
+    if (s.step===1) return stage([['Kho công trình',crates(s.stock)],['Tiền mua',money(s.bill)]],
+      'Xuất gạch theo thứ tự nhập. Hạng mục cần tối đa 120 thùng. Nếu giao thiếu, có thể thi công từng phần.',
+      [['Số thùng xuất thi công',120,1,Math.min(120,s.stock)]],'Xác nhận xuất',
+      n => {const material=Math.min(45,n)*120000+Math.max(0,n-45)*s.price;
+        return {stock:s.stock-n,issued:n,material,note:'Xuất '+crates(n)+' cho công trình A. Chi phí vật tư '+money(material)+'.'};});
+    if (s.step===2) return stage([['Đã xuất',crates(s.issued)],['Vật tư',money(s.material)]],
+      'Một thùng lát được 2 m². Chỉ nghiệm thu phần đã hoàn thành. Đơn giá nhân công mẫu là 45.000 đ/m².',
+      [['Diện tích nghiệm thu (m²)',s.issued*2,1,s.issued*2]],'Xác nhận nghiệm thu',
+      n => ({area:n,labor:n*45000,note:'Nghiệm thu '+n+' m², ghi nhận nhân công '+money(n*45000)+'.'}));
+    return stage([['Nghiệm thu',s.area+' / 240 m²'],['Còn lại',240-s.area+' m²'],['Tồn kho',crates(s.stock)],['Đã xuất',crates(s.issued)],['Vật tư đã xuất',money(s.material)],['Nhân công',money(s.labor)],['Chi phí lũy kế',money(s.material+s.labor)]],
+      'Tổng chi phí gồm toàn bộ vật tư đã xuất và nhân công đã nghiệm thu. Tiền mua vật tư không cộng lần hai.');
+  }
+  function production() {
+    const sheets = n => qty(n,'tấm');
+    if (!s.step) return stage([['Gỗ mới','50 tấm'],['Gỗ chờ kiểm','35 tấm']],
+      'Lập lệnh sản xuất bàn gỗ. Mỗi bàn cần 2 tấm gỗ và 80.000 đ nhân công.',
+      [['Số bàn cần sản xuất',40,1,100]],'Xác nhận lệnh',
+      n => ({order:n,need:n*2,note:'Lệnh sản xuất '+n+' bàn cần '+sheets(n*2)+' gỗ.'}));
+    if (s.step===1) return stage([['Theo lệnh',sheets(s.need)],['Tồn mới','50 tấm'],['Chờ kiểm','35 tấm']],
+      'Ưu tiên gỗ tận dụng đạt chuẩn, giá vốn 35.000 đ/tấm. Gỗ mới có giá 120.000 đ/tấm. Hệ thống chỉ mua bù đúng phần thiếu.',
+      [['Số tấm tận dụng đạt chuẩn',15,0,35]],'Xác nhận mua bù và xuất',
+      n => {const reused=Math.min(n,s.need), fresh=s.need-reused, buy=Math.max(0,fresh-50), material=reused*35000+fresh*120000;
+        return {buy,reused,material,left:50+buy-fresh+n-reused,note:'Tận dụng '+sheets(reused)+', mua bù '+sheets(buy)+'. Xuất '+sheets(s.need)+' trị giá '+money(material)+'.'};});
+    if (s.step===2) return stage([['Lệnh',s.order+' bàn'],['Vật tư',money(s.material)],['Nhân công',money(s.order*80000)]],
+      'Kiểm tra chất lượng và nhập kho số bàn đạt chuẩn. Bàn lỗi được ghi riêng và không nhập kho.',
+      [['Số bàn đạt chuẩn',s.order,1,s.order]],'Xác nhận nhập kho',
+      n => ({good:n,cost:s.material+s.order*80000,note:'Nhập kho '+n+' bàn. Có '+(s.order-n)+' bàn lỗi.'}));
+    return stage([['Mua bù',sheets(s.buy)],['Gỗ đạt chuẩn còn lại',sheets(s.left)],['Thành phẩm',s.good+' bàn'],['Bàn lỗi',s.order-s.good+' bàn'],['Vật tư',money(s.material)],['Nhân công',money(s.order*80000)],['Tổng chi phí',money(s.cost)],['Giá thành mỗi bàn',money(s.cost/s.good)]],
+      'Chi phí của lệnh mẫu được phân bổ cho số bàn đạt chuẩn, làm tròn đến đồng.');
+  }
+  function save(record) { s=record; aimTrials.set(id,s); }
+  function show(clearing=false) {
+    const d=sale?retail():build?construction():production();
+    const finished=s.step===3;
+    heading.textContent=name+' · '+steps[s.step];
+    reset.textContent=clearing?'Quay lại':'Đặt lại';
+    next.textContent=clearing?'Xóa lượt thử này':finished?'Đóng báo cáo':d.action;
+    next.disabled=false;
+    body.innerHTML=clearing?'<p>Đặt lại toàn bộ lượt thử '+name+'? Các ngành khác vẫn giữ nguyên.</p>':
+      '<ol>'+steps.map((step,i)=>'<li '+(s.step===i?'aria-current="step"':'')+'>'+(i<s.step?'✓ ':i+1+'. ')+step+'</li>').join('')+'</ol>'+
+      '<dl>'+d.stats.map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+v+'</dd></div>').join('')+'</dl><p>'+d.guide+'</p>'+
+      (d.fields||[]).map(([k,v,min,max])=>'<label>'+k+'<input type="number" inputmode="numeric" min="'+min+'" max="'+max+'" value="'+v+'" required></label>').join('')+
+      '<div role="status"></div>'+(s.log.length?'<details '+(finished?'open':'')+'><summary>Nhật ký · '+s.log.length+' thao tác</summary>'+s.log.map(line=>'<p>'+line+'</p>').join('')+'</details>':'');
+    const preview=()=>{
+      const inputs=[...body.querySelectorAll('input')], bad=inputs.find(el=>!el.validity.valid);
+      const data=bad?null:d.compute(...inputs.map(el=>el.valueAsNumber));
+      inputs.forEach(el=>el.setAttribute('aria-invalid',String(!el.validity.valid)));
+      next.disabled=!!bad;
+      find('[role="status"]').textContent=bad?'Nhập số nguyên từ '+bad.min+' đến '+Number(bad.max).toLocaleString('vi-VN')+'.':data.note;
+      return data;
+    };
+    body.oninput=null;
+    if (!clearing&&!finished) {body.oninput=preview;preview();}
+    reset.onclick=()=>show(!clearing);
+    find('form').onsubmit=e=>{
+      e.preventDefault();
+      if(clearing) save({step:0,log:[]});
+      else if(finished) return dialog.close();
+      else {
+        const patch=preview();
+        if(!patch)return;
+        save({...s,step:s.step+1,...patch,log:[...s.log,patch.note]});
+      }
+      show();
+    };
+    dialog.scrollTop=0;
+    if(dialog.open)heading.focus({preventScroll:true});
+  }
+  find('[data-close]').onclick=()=>dialog.close();
+  button.onclick=()=>{show();dialog.showModal();};
 }
 
 function aiModelsPage() {
