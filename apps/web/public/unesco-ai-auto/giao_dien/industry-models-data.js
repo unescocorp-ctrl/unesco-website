@@ -524,5 +524,113 @@ window.UNESCO_AI_MODELS = [
     "height": 964,
     "alt": "Sơ đồ sản xuất có AI: đơn hàng, kế hoạch, mua và cấp vật tư, nhân sự, sản xuất, kiểm soát chất lượng, thành phẩm, giao hàng và giá thành.",
     "caption": "Sơ đồ theo mô hình doanh nghiệp, giữ nguyên bản hình được lựa chọn."
+  },
+  {
+    "id": "dich-vu-bao-ve",
+    "shortTitle": "Dịch vụ bảo vệ",
+    "title": "Quy trình quản lý dịch vụ bảo vệ có AI",
+    "eyebrow": "UNESCO SECURITY · ĐIỀU HÀNH NHÂN SỰ VÀ CA TRỰC",
+    "intro": "Kết nối hợp đồng, mục tiêu bảo vệ, nhân sự, lịch trực và bằng chứng tại chốt. Theo dõi ca thiếu người, tiếp nhận sự cố và bàn giao rõ trách nhiệm; AI hỗ trợ tổng hợp, gợi ý để chỉ huy kiểm tra và quyết định.",
+    "demo": {
+      "href": "/san-pham/unesco-security/demo/#dashboard",
+      "product": "/san-pham/unesco-security/",
+      "duty": "/san-pham/unesco-security/demo/#duty"
+    },
+    "fit": [
+      "Công ty dịch vụ bảo vệ quản lý nhiều khách hàng, mục tiêu và chốt trực.",
+      "Đơn vị cần bố trí nhân sự theo năng lực, quản lý ca ngày / đêm và lực lượng thay thế.",
+      "Chỉ huy cần đối chiếu việc thực hiện, sự cố và báo cáo nghiệm thu bằng bằng chứng có thời điểm."
+    ],
+    "stages": [
+      {
+        "title": "Hợp đồng & mục tiêu bảo vệ",
+        "work": "Xác nhận phạm vi dịch vụ, số chốt, thời gian trực, định biên, nhiệm vụ và đầu mối khách hàng. Thiết lập khu vực làm việc cùng quy tắc xác minh được thống nhất.",
+        "ai": "Tóm tắt yêu cầu, nhắc thông tin còn thiếu và gợi ý danh sách nhiệm vụ để quản lý xác nhận.",
+        "output": "Hồ sơ mục tiêu, định biên và yêu cầu phục vụ đã được phê duyệt.",
+        "owner": "Kinh doanh, quản lý vận hành và đại diện khách hàng."
+      },
+      {
+        "title": "Nhân sự, năng lực & đào tạo",
+        "work": "Quản lý hồ sơ nhân viên, kỹ năng, đào tạo, lịch sẵn sàng và quyền truy cập theo mục tiêu. Xác nhận điều kiện trước khi bố trí.",
+        "ai": "Gợi ý nhân viên phù hợp, nhắc đào tạo hoặc hồ sơ cần bổ sung, nêu căn cứ của từng đề xuất.",
+        "output": "Danh sách nhân sự đủ điều kiện và kế hoạch bổ sung, đào tạo.",
+        "owner": "Nhân sự, phụ trách đào tạo và chỉ huy."
+      },
+      {
+        "title": "Xếp ca & bố trí thay thế",
+        "work": "Lập lịch theo chốt, thời gian và định biên; kiểm ca trùng, lịch nghỉ, tải công việc. Người quản lý duyệt và nhân viên xác nhận nhận lịch; bố trí người thay khi cần.",
+        "ai": "Gợi ý xếp ca và nhân sự dự phòng, phát hiện chốt còn thiếu người hoặc lịch xung đột.",
+        "output": "Lịch trực đã duyệt, trạng thái nhận lịch và phương án thay thế.",
+        "owner": "Điều phối, chỉ huy và nhân viên nhận ca."
+      },
+      {
+        "title": "Đăng nhập & xác minh nhận ca",
+        "work": "Nhân viên dùng tài khoản được cấp để nhận đúng ca, đúng chốt. Đối chiếu thời gian, vị trí, độ chính xác GPS và bằng chứng theo quy định của mục tiêu; cho phép chỉ huy kiểm tra trường hợp thiếu dữ liệu.",
+        "ai": "Tổng hợp bằng chứng, đánh dấu đến muộn hoặc dữ liệu chưa đủ căn cứ để chỉ huy xác minh.",
+        "output": "Phiếu nhận ca có người, thời điểm, chốt và trạng thái xác minh.",
+        "owner": "Nhân viên bảo vệ và chỉ huy ca."
+      },
+      {
+        "title": "Trực chốt, tuần tra & báo cáo",
+        "work": "Ghi nhận công việc trong ca, điểm tuần tra, nhật ký và sự cố. Theo dõi tín hiệu trong ca được giao; hiển thị lần cập nhật gần nhất, độ chính xác vị trí và trạng thái mất kết nối.",
+        "ai": "Tổng hợp nhật ký, nhắc nhiệm vụ và phát hiện dấu hiệu cần kiểm tra theo quy tắc đã cấu hình.",
+        "output": "Nhật ký ca, bằng chứng tuần tra và báo cáo hiện trường có thời điểm.",
+        "owner": "Nhân viên bảo vệ, tổ trưởng và trực điều hành."
+      },
+      {
+        "title": "Cảnh báo & xác minh sự cố",
+        "work": "Khi có dấu hiệu rời khu vực, bỏ lỡ điểm kiểm tra hoặc mất tín hiệu, tạo việc cần xử lý và giao người liên hệ xác minh. Phân biệt GPS yếu, mất mạng, nhiệm vụ được điều động và vi phạm đã được xác nhận.",
+        "ai": "Gom cảnh báo trùng, tóm tắt diễn biến và gợi ý mức ưu tiên; không tự kết luận bỏ ca hay tự trừ lương.",
+        "output": "Biên bản xác minh, hướng xử lý, người chịu trách nhiệm và bằng chứng đóng sự cố.",
+        "owner": "Trực điều hành, chỉ huy và quản lý có thẩm quyền."
+      },
+      {
+        "title": "Bàn giao ca & xác nhận công",
+        "work": "Nhân viên kết thúc ca, bàn giao tài sản và việc tồn; người nhận xác nhận. Chỉ huy đối chiếu lịch, nhận ca, nhật ký, nghỉ được duyệt và ngoại lệ trước khi xác nhận công.",
+        "ai": "Soạn tóm tắt bàn giao, chỉ ra chứng cứ còn thiếu và chênh lệch cần người kiểm tra.",
+        "output": "Biên bản bàn giao và bảng công đã được kiểm tra, phê duyệt.",
+        "owner": "Nhân viên giao / nhận ca, chỉ huy và nhân sự."
+      },
+      {
+        "title": "Nghiệm thu, công nợ & hiệu quả",
+        "work": "Tổng hợp ca đã xác nhận, chất lượng dịch vụ và sự cố theo hợp đồng. Đối chiếu khối lượng nghiệm thu, chi phí và công nợ trước khi gửi khách hàng.",
+        "ai": "Soạn báo cáo, giải thích biến động và gợi ý điểm cần cải thiện; người phụ trách kiểm tra số liệu trước khi duyệt.",
+        "output": "Báo cáo dịch vụ, hồ sơ nghiệm thu và chỉ số hiệu quả theo mục tiêu.",
+        "owner": "Quản lý vận hành, kế toán và người duyệt nghiệm thu."
+      }
+    ],
+    "controls": [
+      "Đăng nhập hoặc thiết bị đang trực tuyến không đủ để kết luận nhân viên đang làm việc; cần đối chiếu ca, chốt, thời điểm và bằng chứng.",
+      "Cảnh báo rời vị trí phải xét độ chính xác GPS, thời gian tín hiệu, mất mạng và nhiệm vụ được phép; chỉ huy xác minh trước khi kết luận.",
+      "Chỉ thu thập vị trí trong phạm vi ca làm và mục đích đã thông báo; phân quyền người xem, thời hạn lưu và nhật ký truy cập.",
+      "Thay đổi lịch, xác nhận công và nghiệm thu phải có người duyệt; chỉnh sửa sau duyệt lưu lý do và lịch sử.",
+      "AI hỗ trợ đề xuất. Quyết định xử lý nhân sự, xác nhận công và thanh toán thuộc người có thẩm quyền."
+    ],
+    "data": [
+      "Khách hàng, hợp đồng, mục tiêu, chốt trực, định biên và yêu cầu nhiệm vụ.",
+      "Hồ sơ nhân viên, kỹ năng, kết quả đào tạo, lịch sẵn sàng và phân quyền.",
+      "Lịch ca, xác nhận nhận lịch, phương án dự phòng và lệnh điều động.",
+      "Thời điểm nhận / kết thúc ca, vị trí kèm độ chính xác, nhật ký và bằng chứng theo quy định.",
+      "Cảnh báo, biên bản xác minh, bàn giao, công được duyệt và số liệu nghiệm thu."
+    ],
+    "metrics": [
+      "Tỷ lệ ca đã bố trí = số ca đủ người / tổng số ca cần bố trí.",
+      "Tỷ lệ nhận ca đúng hạn và tỷ lệ ca có đủ bằng chứng xác minh.",
+      "Thời gian phản hồi, xác minh và xử lý sự cố; số cảnh báo sai sau kiểm tra.",
+      "Tỷ lệ bàn giao đầy đủ, chênh lệch công cần xử lý và mức đáp ứng hợp đồng.",
+      "Doanh thu, chi phí và công nợ theo mục tiêu, dựa trên số liệu đã được duyệt."
+    ],
+    "scenario": {
+      "title": "Ví dụ minh họa: một chốt mất tín hiệu trong ca đêm",
+      "before": "Điều hành thấy lần cập nhật gần nhất đã quá hạn; chưa biết nhân viên rời chốt, mất mạng hay đang xử lý nhiệm vụ.",
+      "withAI": "Hệ thống đối chiếu ca, tín hiệu trước đó và nhiệm vụ, tạo việc cần xác minh. AI hỗ trợ tóm tắt; điều hành liên hệ nhân viên và kiểm tra bằng chứng.",
+      "decision": "Chỉ huy ghi nhận nguyên nhân, điều người thay nếu cần và phê duyệt kết quả. Mất tín hiệu đơn lẻ không tự động trở thành kết luận bỏ ca hoặc khoản trừ lương."
+    },
+    "rollout": [
+      "Chuẩn hóa một mục tiêu: chốt, lịch trực, nhân sự, nhiệm vụ, quyền và quy tắc xác minh.",
+      "Thử nhận ca, tuần tra, báo cáo và bàn giao; đối chiếu dữ liệu với xác nhận thực tế của chỉ huy.",
+      "Kiểm tra mất mạng, GPS yếu, đổi ca, rời chốt được phép và sự cố; điều chỉnh cảnh báo.",
+      "Nghiệm thu báo cáo, chất lượng bằng chứng và quyền truy cập trước khi mở rộng nhiều mục tiêu."
+    ]
   }
 ];

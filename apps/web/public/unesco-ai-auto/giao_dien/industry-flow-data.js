@@ -5,6 +5,29 @@
   const e = (from, to, kind = 'flow', label = '', via = [], start = 'r', end = 'l', labelAt = null) => ({from, to, kind, label, via, start, end, labelAt});
   const common = {width:1540, height:940};
   window.UNESCO_INDUSTRY_FLOWS = {
+    'dich-vu-bao-ve': {
+      ...common, theme:'emerald', title:'Quy trình điều hành dịch vụ bảo vệ',
+      promise:'Đúng người · Đúng chốt · Có bằng chứng · Rõ trách nhiệm',
+      nodes:[
+        n('contract','Hợp đồng & mục tiêu','Chốt · định biên · nhiệm vụ','Rà yêu cầu, nhắc đầu vào thiếu',0,30,240,330,175),
+        n('people','Nhân sự & đào tạo','Năng lực · lịch sẵn sàng','Gợi ý bố trí theo điều kiện',1,410,240,330,175),
+        n('roster','Xếp ca & thay thế','Lịch trực · nhận lịch · dự phòng','Nhắc ca thiếu người, trùng lịch',2,790,240,330,175),
+        n('checkin','Xác minh nhận ca','Tài khoản · chốt · thời điểm','Tổng hợp bằng chứng nhận ca',3,1170,240,330,175),
+        n('duty','Trực chốt & tuần tra','Nhiệm vụ · nhật ký · hiện trường','Nhắc việc, tổng hợp báo cáo',4,1170,590,330,175),
+        n('incident','Cảnh báo & xác minh','Rời khu vực · mất tín hiệu · sự cố','Gom cảnh báo, gợi ý ưu tiên',5,790,590,330,175),
+        n('handover','Bàn giao & công','Tài sản · việc tồn · công cần duyệt','Rà thiếu bằng chứng, chênh lệch',6,410,590,330,175),
+        n('report','Nghiệm thu & hiệu quả','Dịch vụ · chi phí · công nợ','Soạn báo cáo để người kiểm tra',7,30,590,330,175)
+      ],
+      edges:[
+        e('contract','people'), e('people','roster'), e('roster','checkin'),
+        e('checkin','duty','flow','Nhận đúng ca',[],'b','t',[1410,520]),
+        e('duty','incident','data','Theo dõi / cần kiểm tra',[],'l','r',[1145,570]),
+        e('incident','handover','flow','Đã xác minh',[],'l','r',[765,570]),
+        e('handover','report','flow','Công đã duyệt',[],'l','r',[385,570]),
+        e('incident','roster','return','Cần người thay → điều phối duyệt',[[955,510]],'t','b',[890,495]),
+        e('duty','handover','flow','Bàn giao định kỳ',[[1335,850],[575,850]],'b','b',[955,875])
+      ]
+    },
     'thuong-mai': {
       ...common, theme:'gold', title:'Quy trình thương mại – bán lẻ có AI',
       promise:'Mua đúng · Bán tốt · Kiểm soát lãi lỗ',
