@@ -14,16 +14,18 @@ const needs: [string, string, string, string?][] = [
   ['Khách hàng dịch vụ kế toán tự theo dõi công nợ, hàng hoá, hoá đơn', 'UNESCO_TAX_Online', 'Tặng kèm UNESCO XII AI'],
   ['Trả lời khách đa kênh, báo giá, hợp đồng, thu tiền', 'UNESCO SalesCRM AI', 'Tặng kèm UNESCO XII AI'],
   ['Phần mềm bán hàng', 'UNESCO SALE', 'Mua riêng: 3.000.000 đ / MST · Tặng kèm UNESCO XII AI'],
+  ['Thi công xây dựng và hoàn thiện nội, ngoại thất', 'UNESCO Construction AI – bản thử nghiệm', 'Liên hệ', '/san-pham/unesco-construction-ai/'],
   ['Quản lý công ty dịch vụ bảo vệ', 'UNESCO SECURITY – có video demo và tài liệu', 'Liên hệ'],
   ['Quản lý căn hộ, nhà trọ và homestay', 'UNESCO PROPERTY AI – bản thử nghiệm 23 phân hệ', 'Liên hệ', '/san-pham/unesco-property-ai/'],
   ['Quản lý nhà hàng và khách sạn', 'UNESCO HOTEL & RESTAURANT AI', 'Liên hệ', '/unesco-hotel-ai/'],
 ];
 ---
-<ContentLayout title="Sản phẩm UNESCO – Phần mềm kế toán, dịch vụ kế toán, bán hàng" description="Các sản phẩm của Công ty TNHH Phần mềm UNESCO: UNESCO XII AI, UNESCO XI + AI, UNESCO XI, ERP_UNESCO, UNESCO_TAX_Online, UNESCO SalesCRM AI, UNESCO HĐĐT, UNESCO SALE, UNESCO SECURITY, UNESCO PROPERTY AI và UNESCO HOTEL & RESTAURANT AI. Chọn theo nhu cầu, giá công khai." eyebrow="Sản phẩm UNESCO" display="SẢN PHẨM |UNESCO" subtitle="Phần mềm cho kế toán, dịch vụ kế toán, bán hàng và quản lý chuyên ngành" pills={['Giá công khai', 'Trả phí 1 lần cho phần mềm kế toán', 'Triển khai miễn phí']}>
+<ContentLayout title="Sản phẩm UNESCO – Phần mềm kế toán, dịch vụ kế toán, bán hàng" description="Các sản phẩm của Công ty TNHH Phần mềm UNESCO: UNESCO XII AI, UNESCO XI + AI, UNESCO XI, ERP_UNESCO, UNESCO_TAX_Online, UNESCO SalesCRM AI, UNESCO HĐĐT, UNESCO SALE, UNESCO SECURITY, UNESCO Construction AI, UNESCO PROPERTY AI và UNESCO HOTEL & RESTAURANT AI. Chọn theo nhu cầu, giá công khai." eyebrow="Sản phẩm UNESCO" display="SẢN PHẨM |UNESCO" subtitle="Phần mềm cho kế toán, dịch vụ kế toán, bán hàng và quản lý chuyên ngành" pills={['Giá công khai', 'Trả phí 1 lần cho phần mềm kế toán', 'Triển khai miễn phí']}>
 <section class="section"><div class="container">
   <div class="pd-chips" role="group" aria-label="Lọc theo nhóm sản phẩm">
     <button type="button" class="pd-chip" data-f="all" aria-pressed="true">Tất cả</button>
     {families.map((f) => <button type="button" class="pd-chip" data-f={f.id} aria-pressed="false">{f.label}</button>)}
+    <button type="button" class="pd-chip" data-f="development" aria-pressed="false">Đang phát triển</button>
   </div>
   <div class="pd-grid" id="pdGrid">{products.map((p) => <ProductCard p={p} />)}</div>
 </div></section>
@@ -40,7 +42,9 @@ const needs: [string, string, string, string?][] = [
 <script is:inline>
 (function(){
   var chips=document.querySelectorAll('.pd-chip'),cards=document.querySelectorAll('#pdGrid .pd-card');
-  function show(f){chips.forEach(function(c){c.setAttribute('aria-pressed',String(c.dataset.f===f));});cards.forEach(function(c){c.hidden=!(f==='all'||c.dataset.family===f);});}
+  var developing = new Set(Array.from(cards).filter(function(c){return c.querySelector('.pd-badge')?.textContent.trim()==='Đang phát triển';}));
+  if(location.hash==='#dang-phat-trien') show('development');
+  function show(f){chips.forEach(function(c){c.setAttribute('aria-pressed',String(c.dataset.f===f));});cards.forEach(function(c){c.hidden=!(f==='all'||c.dataset.family===f||(f==='development'&&developing.has(c)));});}
   chips.forEach(function(c){c.addEventListener('click',function(){show(c.dataset.f);});});
 })();
 </script>
