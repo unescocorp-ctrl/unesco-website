@@ -1,10 +1,11 @@
 {
   "product": "unesco-property-ai",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "date": "2026-12-12",
   "notes": [
-    "Mở 23 phân hệ và thử quy trình từ đặt phòng đến dọn phòng.",
-    "Tách tiền cọc và tiền thu, kiểm tra mã giao dịch trùng.",
-    "Thêm logo UNESCO, trang giới thiệu và kiểm tra phiên bản tự động."
+    "Nối hồ sơ khách, báo giá, hợp đồng, lịch ở và phí phát sinh theo phòng.",
+    "Theo dõi thu, chi, hoàn cọc, công nợ và phần chi hộ chủ nhà.",
+    "Xử lý phản ánh, bảo trì, phân ca, nghiệm thu và dọn phòng.",
+    "Nhập phiếu thu CSV sau khi kiểm tra, lưu và xuất biên bản bàn giao ca."
   ]
 }
