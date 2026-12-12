@@ -221,10 +221,19 @@
   #screen .aim-hub .aim-tabs { display: none; }
 }
 
-/* Six industry choices remain visible on desktop; mobile keeps the swipe selector. */
+/* Keep every industry discoverable, including in a narrow browser panel. */
+#screen .aim-hub .aim-tabs { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); overflow:visible; }
+#screen .aim-hub .aim-tab { min-width:0; }
 @media (min-width: 1001px) {
-  #screen .aim-hub .aim-tabs { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); overflow:visible; }
-  #screen .aim-hub .aim-tab { min-width:0; }
+  #screen .aim-hub .aim-tabs { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+@media (max-width: 680px) {
+  #screen .aim-hub .aim-tab { display:grid; grid-template-columns:30px minmax(0,1fr); align-content:start; gap:7px; min-height:122px; padding:13px; font-size:13px; white-space:normal; }
+  #screen .aim-hub .aim-tab-number { width:28px; height:31px; font-size:13px; }
+  #screen .aim-hub .aim-tab-icon { justify-self:end; width:30px; height:31px; }
+  #screen .aim-hub .aim-tab-icon svg { width:28px; height:28px; }
+  #screen .aim-hub .aim-tab-label { grid-column:1 / -1; padding:7px 0 0; border-left:0; border-top:1px solid #6d9a7f65; }
+  #screen .aim-hub .aim-tab[aria-current="page"] .aim-tab-label { border-top-color:#b6ebc17d; }
 }
 @media (min-width: 1600px) {
   #screen .aim-hub .aim-tabs { grid-template-columns:repeat(6,minmax(0,1fr)); gap:9px; }
@@ -251,4 +260,4 @@
 #screen .aim-demo-stats dd span { font-size:14px; font-weight:600; color:#5b7866; }
 @media (max-width: 1200px) { #screen .aim-security-demo { grid-template-columns:minmax(0,1fr); gap:22px; } }
 @media (max-width: 680px) { #screen .aim-security-demo { padding:21px 17px; border-radius:17px; } #screen .aim-demo-primary { width:100%; padding:12px; } #screen .aim-demo-stats { gap:7px; } #screen .aim-demo-stats div { padding:15px 10px; } #screen .aim-demo-stats dd { font-size:26px; } }
-@media print { #screen .aim-security-demo { break-inside:avoid; } }
+@media print { #screen .aim-security-demo { break-inside:avoid; } #screen .aim-hub .aim-tabs { display:none; } }
