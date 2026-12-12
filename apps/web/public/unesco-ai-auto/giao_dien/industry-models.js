@@ -7,6 +7,88 @@ function aimCurrentModel() {
   return models.find(model => model.id === ROUTE.q.nganh) || models[0];
 }
 
+// One entry point per industry. Only link to demos and guides published on this site.
+function aimLauncher(model) {
+  const samples = {
+    'cung-ung-ban-le': {
+      title: 'Điều hàng giữa hai cửa hàng', label: 'Số hộp có thể chuyển từ cửa hàng B',
+      text: 'Cửa hàng A cần 60 hộp, đang có 18 hộp và sắp nhận thêm 12 hộp. Cửa hàng B có thể chuyển tối đa 40 hộp.',
+      need: 30, max: 40, start: 20, unit: 'hộp', source: 'Điều chuyển',
+      check: 'Kiểm tra hàng đang đi đường và xác nhận bàn giao tại cả hai cửa hàng.'
+    },
+    'xay-dung': {
+      title: 'Cấp gạch cho công trình', label: 'Số thùng nhà cung cấp giao đúng hạn',
+      text: 'Đội thi công cần 120 thùng gạch vào sáng mai. Kho công trình còn 45 thùng. Nhà cung cấp báo có thể giao trễ một phần.',
+      need: 75, max: 75, start: 50, unit: 'thùng', source: 'Nhận đúng hạn',
+      check: 'Xác nhận lịch giao với nhà cung cấp trước khi mua bù hoặc đổi lịch thi công.'
+    },
+    'san-xuat': {
+      title: 'Cân đối gỗ cho đơn bàn', label: 'Số tấm gỗ tận dụng đạt yêu cầu',
+      text: 'Một đơn gồm 40 bàn, mỗi bàn cần 2 tấm gỗ. Kho có 50 tấm mới và 35 tấm tận dụng chờ kiểm tra quy cách.',
+      need: 30, max: 35, start: 15, unit: 'tấm', source: 'Dùng lại',
+      check: 'Kỹ thuật xác nhận chất lượng và kích thước trước khi quản lý duyệt lượng mua.'
+    }
+  };
+  const sample = samples[model.id];
+  const entries = {
+    'dich-vu-ke-toan': { href: '#/doi_ngu', product: '/san-pham/erp-unesco/', note: 'Đội ngũ AI · Quy trình dịch vụ kế toán mẫu' },
+    'thuong-mai': { href: '/salescrm/demo/index.html', product: '/san-pham/salescrm/', note: 'SalesCRM AI · Mô phỏng quy trình bán hàng' },
+    'cung-ung-ban-le': { product: '/san-pham/unesco-sale/' },
+    'xay-dung': { solution: '/giai-phap/xay-dung/' },
+    'san-xuat': { solution: '/giai-phap/san-xuat/' },
+    'dich-vu-bao-ve': { pdf: '/san-pham/unesco-security/tai-lieu/huong-dan-su-dung.pdf', note: 'Dữ liệu minh họa · Không theo dõi nhân viên thật' },
+    'unesco-property-ai': { href: '../san-pham/unesco-property-ai/demo/', product: '../san-pham/unesco-property-ai/', modules: '../san-pham/unesco-property-ai/#phan-he', note: 'Trợ lý AI theo kịch bản · Chỉ nhập dữ liệu mẫu' },
+    'unesco-hotel-restaurant-ai': { href: '../unesco-hotel-ai/demo/', product: '../unesco-hotel-ai/', pdf: '../unesco-hotel-ai/huong-dan.pdf', note: 'Không cần đăng nhập · Trợ lý theo quy tắc · Chỉ dùng dữ liệu mẫu' }
+  };
+  const entry = { ...entries[model.id], ...model.demo };
+  if (!entry.href && !sample) return '';
+  const demo = entry.href ? '<a class="aim-demo-primary" href="' + esc(entry.href) + '">Mở bản demo <span aria-hidden="true">↗</span></a>' :
+    '<button class="aim-demo-primary" type="button" data-aim-sample aria-haspopup="dialog">Mở bản demo <span aria-hidden="true">↗</span></button>';
+  const link = (url, text) => url ? '<a class="aim-demo-secondary" href="' + esc(url) + '">' + text + '</a>' : '';
+  const links = link(entry.product, 'Xem sản phẩm →') + link(entry.solution, 'Xem giải pháp →') +
+    link(entry.pdf, 'Hướng dẫn PDF') + link(entry.modules, '23 phân hệ') +
+    (model.image && model.id !== 'dich-vu-ke-toan' ? '<a class="aim-demo-secondary" href="' + esc(model.image) + '" download="' + esc(model.id) + '.png">Tải sơ đồ</a>' : '');
+  const note = entry.note || 'Mô phỏng tương tác · Chỉ dùng dữ liệu mẫu';
+  return '<aside class="aim-launch" aria-label="Dùng thử ' + esc(model.shortTitle) + '">' +
+    '<div class="aim-demo-actions">' + demo + '<div class="aim-links">' + links + '</div></div>' +
+    '<small class="aim-demo-note">' + esc(note) + '</small>' +
+    (sample && !entry.href ? aimSampleDialog(sample) : '') + '</aside>';
+}
+
+function aimSampleDialog(s) {
+  return `<dialog class="aim-sample" aria-labelledby="aimSampleTitle">
+    <form method="dialog">
+      <div class="aim-sample-top"><strong>MÔ PHỎNG · DỮ LIỆU MẪU</strong><button type="submit" aria-label="Đóng bản demo" autofocus>×</button></div>
+      <h3 id="aimSampleTitle">${esc(s.title)}</h3><p>${esc(s.text)}</p>
+      <label for="aimQty">${esc(s.label)}</label>
+      <div class="aim-sample-input"><input type="range" id="aimQty" min="0" max="${s.max}" value="${s.start}" data-need="${s.need}" data-unit="${esc(s.unit)}"><output for="aimQty"></output></div>
+      <dl><div><dt>${esc(s.source)}</dt><dd></dd></div><div><dt>Còn thiếu</dt><dd></dd></div></dl>
+      <div role="status"></div><p>${esc(s.check)}</p>
+      <footer><button type="button" data-aim-reset>Đặt lại</button><button type="submit">Đóng</button></footer>
+    </form>
+  </dialog>`;
+}
+
+function bindAimSample(hub) {
+  const open = hub.querySelector('[data-aim-sample]');
+  if (!open) return;
+  const dialog = hub.querySelector('.aim-sample'), input = dialog.querySelector('input');
+  const need = Number(input.dataset.need), unit = ' ' + input.dataset.unit;
+  const [used, missing] = dialog.querySelectorAll('dd');
+  const sync = () => {
+    const n = input.valueAsNumber;
+    dialog.querySelector('output').value = n + unit;
+    used.textContent = Math.min(n, need) + unit;
+    missing.textContent = Math.max(0, need - n) + unit;
+    dialog.querySelector('[role="status"]').textContent = n < need ? 'Cần bổ sung ' + (need - n) + unit + ' để đủ số lượng.' :
+      n === need ? 'Vừa đủ số lượng theo kế hoạch.' : 'Đã đủ số lượng. Giữ lại ' + (n - need) + unit + ' chưa cần dùng.';
+  };
+  const reset = () => { input.value = input.defaultValue; sync(); };
+  open.onclick = () => { reset(); dialog.showModal(); };
+  input.oninput = sync;
+  dialog.querySelector('[data-aim-reset]').onclick = reset;
+}
+
 function aiModelsPage() {
   if (typeof vp23Huy3D === 'function') vp23Huy3D();
   const models = window.UNESCO_AI_MODELS || [], model = aimCurrentModel();
@@ -38,20 +120,16 @@ function aiModelsPage() {
     </header>
     <nav class="aim-tabs" data-model-count="${models.length}" aria-label="Chọn mô hình theo ngành">${models.map((item, i) => `<a class="aim-tab" href="${href(item.id)}" ${item.id === model.id ? 'aria-current="page"' : ''}><span class="aim-tab-number">${String(i + 1).padStart(2, '0')}</span><span class="aim-tab-icon" aria-hidden="true">${industryIcons[i] || ''}</span><span class="aim-tab-label">${esc(item.shortTitle)}</span></a>`).join('')}</nav>
     <article class="aim-model" data-model-id="${esc(model.id)}" aria-labelledby="aimModelTitle">
-      <header class="aim-model-head"><span class="aim-number">${String(number).padStart(2, '0')}</span><div><p class="aim-eyebrow">${esc(model.eyebrow)}</p><h2 id="aimModelTitle" tabindex="-1">${esc(model.title)}</h2><p>${esc(model.intro)}</p></div></header>
-      <div class="aim-tools">${model.demo ? `<a class="btn" href="${esc(model.demo.product)}">${ic('shield')} Giới thiệu sản phẩm</a>` : model.image && model.id !== 'dich-vu-ke-toan' ? `<a class="btn" href="${esc(model.image)}" download="${esc(model.id)}.png">${ic('download')} Tải ảnh tham khảo</a>` : model.id === 'dich-vu-ke-toan' ? `<a class="btn" href="#/doi_ngu">${ic('users')} Xem Đội ngũ AI</a>` : ''}<button type="button" class="btn" data-aim-read>${ic('book')} Đọc phân tích</button></div>
-      ${model.demo ? `<section class="aim-security-demo" aria-labelledby="aimDemoTitle"><div class="aim-security-copy"><p class="aim-eyebrow">TRẢI NGHIỆM PHẦN MỀM</p><h3 id="aimDemoTitle">UNESCO Security</h3><p>Khám phá trung tâm điều hành, nhân sự, lịch trực, theo dõi ca và báo cáo ngay trên web.</p><div class="aim-demo-actions"><a class="aim-demo-primary" href="${esc(model.demo.href)}">Mở demo UNESCO Security <span aria-hidden="true">↗</span></a><a class="aim-demo-secondary" href="${esc(model.demo.duty)}">Xem màn hình ca trực →</a></div><p class="aim-demo-note">Không cần đăng nhập · Dữ liệu minh họa · Không theo dõi nhân viên thật</p></div><dl class="aim-demo-stats" aria-label="Số liệu minh họa trong demo"><div><dt>Ca cần bố trí</dt><dd>26</dd></div><div><dt>Ca đã bố trí</dt><dd>24<span>/26</span></dd></div><div><dt>Ca đã xác minh</dt><dd>19<span>/26</span></dd></div></dl></section>` : ''}
+      <header class="aim-model-head"><span class="aim-number">${String(number).padStart(2, '0')}</span><div><p class="aim-eyebrow">${esc(model.eyebrow)}</p><h2 id="aimModelTitle" tabindex="-1">${esc(model.title)}</h2><p>${esc(model.intro)}</p></div>
+        ${aimLauncher(model)}
+      </header>
+      <div class="aim-tools">${model.demo?.duty ? `<a class="btn" href="${esc(model.demo.duty)}">${ic('shield')} Xem màn hình ca trực →</a>` : ''}<button type="button" class="btn" data-aim-read>${ic('book')} Đọc phân tích</button></div>
+      ${model.id === 'dich-vu-bao-ve' ? `<section class="aim-security-demo" aria-labelledby="aimDemoTitle"><div class="aim-security-copy"><p class="aim-eyebrow">TRẢI NGHIỆM PHẦN MỀM</p><h3 id="aimDemoTitle">UNESCO Security</h3><p>Khám phá trung tâm điều hành, nhân sự, lịch trực, theo dõi ca và báo cáo ngay trên web.</p></div><dl class="aim-demo-stats" aria-label="Số liệu minh họa trong demo"><div><dt>Ca cần bố trí</dt><dd>26</dd></div><div><dt>Ca đã bố trí</dt><dd>24<span>/26</span></dd></div><div><dt>Ca đã xác minh</dt><dd>19<span>/26</span></dd></div></dl></section>` : ''}
       ${model.id === 'unesco-hotel-restaurant-ai' ? `<section class="aim-security-demo" aria-labelledby="hotelDemoTitle">
         <div class="aim-security-copy">
           <p class="aim-eyebrow">BẢN THỬ <span data-uhr-version>1.2.0</span> · DỮ LIỆU MẪU</p>
           <h3 id="hotelDemoTitle">Từ bàn B06 đến lúc trả phòng</h3>
           <p>Thu 200.000 đ tại bàn, ghi 400.000 đ còn lại vào phòng 301 rồi chuyển khách sang phòng 502. Khi trả phòng, trừ 500.000 đ tiền cọc và thu thêm 1.900.000 đ. Đối chiếu ba khoản thu với tổng 2.600.000 đ.</p>
-          <div class="aim-demo-actions">
-            <a class="aim-demo-primary" href="../unesco-hotel-ai/demo/">Mở bản demo <span aria-hidden="true">↗</span></a>
-            <a class="aim-demo-secondary" href="../unesco-hotel-ai/">Xem sản phẩm →</a>
-            <a class="aim-demo-secondary" href="../unesco-hotel-ai/huong-dan.pdf">Hướng dẫn PDF</a>
-          </div>
-          <p class="aim-demo-note">Không cần đăng nhập · Trợ lý theo quy tắc · Chỉ dùng dữ liệu mẫu</p>
         </div>
         <dl class="aim-demo-stats" aria-label="Dữ liệu mẫu Nhà hàng – Khách sạn">
           <div><dt>Phòng</dt><dd>40</dd></div>
@@ -63,8 +141,6 @@ function aiModelsPage() {
       ${model.id === 'unesco-property-ai' ? `<section class="aim-security-demo" aria-labelledby="propertyDemoTitle">
         <div class="aim-security-copy"><p class="aim-eyebrow">TRẢI NGHIỆM PHẦN MỀM</p><h3 id="propertyDemoTitle">UNESCO PROPERTY AI</h3>
           <p>Thử quản lý căn hộ, nhà trọ và homestay trong một ca. Xếp phòng, nhận khách, đối chiếu tiền cọc, thu tiền và giao việc dọn phòng.</p>
-          <div class="aim-demo-actions"><a class="aim-demo-primary" href="../san-pham/unesco-property-ai/demo/">Mở bản demo <span aria-hidden="true">↗</span></a><a class="aim-demo-secondary" href="../san-pham/unesco-property-ai/">Khám phá 23 phân hệ →</a></div>
-          <p class="aim-demo-note">Bản đang phát triển · Trợ lý AI theo kịch bản · Chỉ nhập dữ liệu mẫu</p>
         </div>
         <dl class="aim-demo-stats" aria-label="Dữ liệu mẫu PROPERTY AI"><div><dt>Cơ sở</dt><dd>3</dd></div><div><dt>Phòng</dt><dd>150</dd></div><div><dt>Phân hệ</dt><dd>23</dd></div></dl>
       </section>` : ''}
@@ -85,6 +161,7 @@ function aiModelsPage() {
 function aiModelsAfterRender() {
   const hub = document.querySelector('.aim-hub'), model = aimCurrentModel();
   if (!hub || !model) return;
+  bindAimSample(hub);
   document.title = model.shortTitle + ' · Mô hình hệ thống AI · UNESCO';
   const tabs = hub.querySelector('.aim-tabs'), selected = tabs.querySelector('[aria-current]');
   if (selected) tabs.scrollLeft = Math.max(0, selected.offsetLeft - tabs.offsetLeft - 16);
