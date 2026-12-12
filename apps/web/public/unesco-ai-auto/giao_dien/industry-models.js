@@ -21,7 +21,7 @@ function aimLauncher(model) {
     'dich-vu-ke-toan': { href: '#/doi_ngu', product: '/san-pham/erp-unesco/', note: 'Đội ngũ AI · Quy trình dịch vụ kế toán mẫu' },
     'thuong-mai': { href: '/salescrm/demo/index.html', product: '/san-pham/salescrm/', note: 'SalesCRM AI · Mô phỏng quy trình bán hàng' },
     'cung-ung-ban-le': { href: '#/mo_hinh_ai?nganh=unesco-sale', product: '/san-pham/unesco-sale/' },
-    'xay-dung': { solution: '/giai-phap/xay-dung/' },
+    'xay-dung': { product: '../san-pham/unesco-construction-ai/', solution: '/giai-phap/xay-dung/', pdf: '../san-pham/unesco-construction-huong-dan.pdf', note: 'UNESCO Construction AI · Mô phỏng bằng dữ liệu mẫu' },
     'san-xuat': { solution: '/giai-phap/san-xuat/' },
     'dich-vu-bao-ve': { pdf: '/san-pham/unesco-security/tai-lieu/huong-dan-su-dung.pdf', note: 'Dữ liệu minh họa · Không theo dõi nhân viên thật' },
     'unesco-property-ai': { href: '../san-pham/unesco-property-ai/demo/', product: '../san-pham/unesco-property-ai/', modules: '../san-pham/unesco-property-ai/#phan-he', note: 'Trợ lý AI theo kịch bản · Chỉ nhập dữ liệu mẫu' },
@@ -69,7 +69,7 @@ function bindAimSample(hub) {
   const qty = (n, unit) => n + ' ' + unit;
   const price = (label, amount) => [label + ' (đồng)', amount, 1, 100000000];
   const sale = id === 'cung-ung-ban-le', build = id === 'xay-dung';
-  const name = sale ? 'UNESCO SALE' : build ? 'Xây dựng' : 'Sản xuất';
+  const name = sale ? 'UNESCO SALE' : build ? 'UNESCO Construction AI' : 'Sản xuất';
   const steps = sale ? ['Điều hàng','Bán tại quầy','Thu tiền','Báo cáo'] :
     build ? ['Mua vật tư','Thi công','Nghiệm thu','Chi phí'] : ['Lệnh sản xuất','Vật tư','Nhập kho','Giá thành'];
   let s = aimTrials.get(id) || {step:0, log:[]};
@@ -229,7 +229,7 @@ function aiModelsPage() {
       <header class="aim-model-head"><span class="aim-number">${String(number).padStart(2, '0')}</span><div><p class="aim-eyebrow">${esc(model.eyebrow)}</p><h2 id="aimModelTitle" tabindex="-1">${esc(model.title)}</h2><p>${esc(model.intro)}</p></div>
         ${aimLauncher(model)}
       </header>
-      <div class="aim-tools">${model.id === 'thuong-mai' ? `<a class="btn primary" href="${href('unesco-sale')}">Thử bán hàng với UNESCO SALE →</a>` : ''}${model.demo?.duty ? `<a class="btn" href="${esc(model.demo.duty)}">${ic('shield')} Xem màn hình ca trực →</a>` : ''}<button type="button" class="btn" data-aim-read>${ic('book')} Đọc phân tích</button></div>
+      <div class="aim-tools">${model.id === 'xay-dung' ? '<a class="btn primary" href="../san-pham/unesco-construction-ai/#thu-nghiem">Thử dự báo lãi gộp</a><a class="btn" href="../san-pham/unesco-construction-ai/#tai-ve">Bản Windows và cập nhật</a>' : ''}${model.id === 'thuong-mai' ? `<a class="btn primary" href="${href('unesco-sale')}">Thử bán hàng với UNESCO SALE →</a>` : ''}${model.demo?.duty ? `<a class="btn" href="${esc(model.demo.duty)}">${ic('shield')} Xem màn hình ca trực →</a>` : ''}<button type="button" class="btn" data-aim-read>${ic('book')} Đọc phân tích</button></div>
       ${model.id === 'dich-vu-bao-ve' ? `<section class="aim-security-demo" aria-labelledby="aimDemoTitle"><div class="aim-security-copy"><p class="aim-eyebrow">TRẢI NGHIỆM PHẦN MỀM</p><h3 id="aimDemoTitle">UNESCO Security</h3><p>Khám phá trung tâm điều hành, nhân sự, lịch trực, theo dõi ca và báo cáo ngay trên web.</p></div><dl class="aim-demo-stats" aria-label="Số liệu minh họa trong demo"><div><dt>Ca cần bố trí</dt><dd>26</dd></div><div><dt>Ca đã bố trí</dt><dd>24<span>/26</span></dd></div><div><dt>Ca đã xác minh</dt><dd>19<span>/26</span></dd></div></dl></section>` : ''}
       ${model.id === 'unesco-hotel-restaurant-ai' ? `<section class="aim-security-demo" aria-labelledby="hotelDemoTitle">
         <div class="aim-security-copy">

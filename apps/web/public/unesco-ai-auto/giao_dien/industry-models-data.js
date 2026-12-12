@@ -317,10 +317,10 @@ window.UNESCO_AI_MODELS = [
   },
   {
     "id": "xay-dung",
-    "title": "Mô hình quản lý xây dựng có AI",
+    "title": "UNESCO Construction AI · Quản lý xây dựng",
     "shortTitle": "Xây dựng",
-    "eyebrow": "UNESCO AI · Mô hình đề xuất",
-    "intro": "Mô hình đề xuất kết nối yêu cầu, dự toán, thi công và chi phí theo công trình. AI rà hồ sơ, cảnh báo, gợi ý; con người xác nhận hiện trường và phê duyệt.",
+    "eyebrow": "Xây dựng và hoàn thiện nội, ngoại thất · Đang phát triển",
+    "intro": "Đối chiếu nhật ký thi công với kế hoạch, theo dõi nghiệm thu, công nợ và dự báo lỗ theo công trình. BOT cảnh báo theo quy tắc, người phụ trách xác minh và phê duyệt.",
     "fit": [
       "Nhà thầu quản lý nhiều công trình, hạng mục.",
       "Đơn vị cần phối hợp tổ đội, máy, vật tư.",

@@ -15,6 +15,10 @@
         "href": "/san-pham/"
       },
       {
+        "label": "UNESCO Construction AI",
+        "href": "/san-pham/unesco-construction-ai/"
+      },
+      {
         "label": "UNESCO PROPERTY AI",
         "href": "/san-pham/unesco-property-ai/"
       },
