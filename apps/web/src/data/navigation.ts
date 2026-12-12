@@ -12,6 +12,7 @@ export const mainNav: NavGroup[] = [
     label: 'Mô hình AI Unesco', href: '/unesco-ai-auto/', items: [
       { label: 'Mô hình hệ thống AI', href: '/unesco-ai-auto/#/mo_hinh_ai', icon: 'layers' },
       { label: 'UNESCO PROPERTY AI', href: '/unesco-ai-auto/#/mo_hinh_ai?nganh=unesco-property-ai', icon: 'building' },
+      { label: 'Quản lý Nhà hàng – Khách sạn', href: '/unesco-ai-auto/#/mo_hinh_ai?nganh=unesco-hotel-restaurant-ai', icon: 'building' },
       { label: 'BOT TỔNG', href: '/unesco-ai-auto/', icon: 'sparkles' },
     ],
   },

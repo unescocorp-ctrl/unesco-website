@@ -6,6 +6,7 @@
  * THÊM SẢN PHẨM: thêm một mục vào `products`, chọn `family` có sẵn; có trang riêng thì điền `href`.
  * Giá theo bảng giá ngày 17/11/2026. MST = mã số thuế (mỗi công ty / bộ sổ một MST).
  */
+import hotel from './hotel-release.json';
 import { productScreens } from './product-screens';
 import { hddtRelease } from './hddt';
 export type FamilyId = 'ke-toan' | 'dich-vu-ke-toan' | 'ban-hang' | 'chuyen-nganh';
@@ -130,6 +131,14 @@ export const products: Product[] = [
     price: 'Liên hệ', priceNote: 'Bản demo dùng dữ liệu mẫu và trợ lý AI theo kịch bản.',
     href: '/san-pham/unesco-property-ai/', demo: '/san-pham/unesco-property-ai/demo/',
     media: { img: '/san-pham/unesco-property-ai/cover.svg', alt: 'UNESCO PROPERTY AI với ba cơ sở lưu trú minh họa', width: 1280, height: 720 },
+  },
+  {
+    id: 'unesco-hotel-restaurant-ai', name: 'UNESCO HOTEL & RESTAURANT AI',
+    family: 'chuyen-nganh', badge: 'Bản thử ' + hotel.version, short: 'Quản lý Nhà hàng – Khách sạn',
+    tagline: hotel.summary, points: hotel.features,
+    price: 'Liên hệ', priceNote: 'Dùng thử ngay trên trình duyệt với dữ liệu mẫu.',
+    href: '/unesco-hotel-ai/', demo: '/unesco-hotel-ai/demo/',
+    media: { img: '/unesco-hotel-ai/detail/1350-0.png', alt: 'Tổng quan vận hành nhà hàng và khách sạn', width: 1350, height: 960 },
   },
 ];
 
