@@ -140,6 +140,15 @@ export const products: Product[] = [
     href: '/unesco-hotel-ai/', demo: '/unesco-hotel-ai/demo/',
     media: { img: '/unesco-hotel-ai/detail/1350-0.png', alt: 'Tổng quan vận hành nhà hàng và khách sạn', width: 1350, height: 960 },
   },
+  {
+    id: 'unesco-construction-ai', name: 'UNESCO Construction AI', family: 'chuyen-nganh', badge: 'Đang phát triển',
+    short: 'Quản lý xây dựng và hoàn thiện nội, ngoại thất',
+    tagline: 'Theo dõi tiến độ, hồ sơ, nghiệm thu và chi phí theo từng công trình. Dùng thử trên một máy Windows 64-bit.',
+    points: ['Đối chiếu nhật ký với kế hoạch đã duyệt', 'Cảnh báo công nợ và dự báo lỗ gộp', 'Kiểm tra phiên bản tự động, phê duyệt nghiệp vụ theo vai trò'],
+    price: 'Liên hệ', priceNote: 'Bản thử nghiệm sử dụng dữ liệu mẫu',
+    href: '/san-pham/unesco-construction-ai/', demo: '/san-pham/unesco-construction-ai/#thu-nghiem',
+    media: { img: '/san-pham/unesco-construction-ai.png', alt: 'UNESCO Construction AI với số liệu minh họa tại Nhà phố An Phú', width: 1440, height: 960 },
+  },
 ];
 
 export const familyOf = (id: FamilyId) => families.find((f) => f.id === id)!;

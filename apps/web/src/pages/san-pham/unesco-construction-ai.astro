@@ -1,0 +1,163 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { url } from '../../utils/url';
+const title = 'UNESCO Construction AI – Quản lý xây dựng và nội ngoại thất';
+const description = 'Theo dõi kế hoạch, nhật ký thi công, hồ sơ, nghiệm thu, công nợ và dự báo lãi gộp theo công trình. Trải nghiệm với dữ liệu mẫu và tải bản thử Windows x64.';
+const screen = '/san-pham/unesco-construction-ai.png';
+const model = '/unesco-ai-auto/#/mo_hinh_ai?nganh=xay-dung';
+---
+<BaseLayout title={title} description={description} image={screen}>
+  <div class="uc-site">
+    <div class="container">
+      <nav aria-label="Đường dẫn" class="uc-path"><a href={url('/')}>Trang chủ</a> / <a href={url('/san-pham/')}>Sản phẩm</a> / Xây dựng</nav>
+      <section class="uc-intro">
+        <div>
+          <div class="uc-label">Quản lý chuyên ngành · Đang phát triển</div>
+          <h1>UNESCO<br/><span>Construction AI</span></h1>
+          <p>Đối chiếu khối lượng thi công với kế hoạch, theo dõi số tiền còn phải thu và nhận cảnh báo khi chi phí dự kiến vượt giá trị hợp đồng.</p>
+          <div class="uc-links"><a class="uc-primary" href="#tai-ve">Tải bản thử Windows ↓</a><a href="#thu-nghiem">Thử tính giá thành</a></div>
+          <a class="uc-back" href={url(model)}>Xem mô hình AI ngành xây dựng →</a>
+        </div>
+        <a class="uc-picture" href={url(screen)} target="_blank" rel="noopener" aria-label="Phóng to ảnh màn hình điều hành">
+          <img src={url(screen)} width="1440" height="960" fetchpriority="high" alt="Tổng quan công trình Nhà phố An Phú với dữ liệu minh họa"/>
+          <small>Giao diện điều hành · Dữ liệu mẫu <span>Phóng to ↗</span></small>
+        </a>
+      </section>
+      <section class="uc-flow" aria-label="Các chức năng của bản thử">
+        <article><b>01</b><h2>Kế hoạch và hiện trường</h2><p>Chia hạng mục theo đội, lập tiến độ theo trọng số và ghi nhận sản lượng từng ca. Nhật ký cần được xác nhận trước khi tính tiến độ.</p></article>
+        <article><b>02</b><h2>Hồ sơ và nghiệm thu</h2><p>Phát hành đúng phiên bản bản vẽ. Kiểm tra khối lượng trước khi nghiệm thu, theo dõi tiền giữ lại và các khoản đã thu.</p></article>
+        <article><b>03</b><h2>Chi phí và cảnh báo</h2><p>BOT phát hiện chênh lệch theo quy tắc. Quản lý giao việc, kiểm tra bằng chứng và xác minh kết quả bằng tài khoản độc lập.</p></article>
+      </section>
+      <section id="thu-nghiem" class="uc-demo">
+        <div><div class="uc-label">Thử trực tuyến · Nhà phố An Phú</div>
+          <h2>Dự báo lãi gộp của công trình</h2>
+          <p>Giá trị hợp đồng là 1 tỷ đồng. Đã phát sinh 600 triệu đồng chi phí và còn 150 triệu đồng đơn mua chưa ghi nhận. Kéo thanh bên dưới để thử các mức chi phí còn lại.</p>
+          <label for="uc-etc">Chi phí chưa cam kết <strong id="uc-value">280 triệu đồng</strong></label>
+          <input type="range" id="uc-etc" min="0" max="450" value="280" step="5" aria-describedby="uc-help"/>
+          <div class="uc-range"><span>0 đ</span><button id="uc-reset" type="button">Đặt lại số mẫu</button><span>450 triệu đ</span></div>
+          <small id="uc-help">Phép tính diễn ra trên thiết bị, chỉ dùng số liệu minh họa.</small>
+        </div>
+        <div class="uc-kpi" aria-live="polite">
+          <span>Tổng chi phí dự kiến</span><strong id="uc-total">1.030 triệu đồng</strong>
+          <hr/><span id="uc-kind">Lỗ gộp dự kiến</span><strong id="uc-profit" class="loss">30 triệu đồng</strong>
+          <p id="uc-action">Hãy đối chiếu đơn mua và phần việc còn lại trước khi duyệt điều chỉnh.</p>
+        </div>
+      </section>
+      <section class="uc-download" id="tai-ve" data-feed={url('/san-pham/unesco-construction-latest.json')}>
+        <div>
+          <div class="uc-label">Windows 64-bit · Cài đặt trên một máy</div>
+          <h2>Bản thử nghiệm <span id="uc-ver"></span></h2>
+          <p id="uc-info" role="status">Đang kiểm tra phiên bản phát hành…</p>
+          <div class="uc-links">
+            <a id="uc-dl" class="uc-primary" hidden>Tải phần mềm</a>
+            <a href={url('/san-pham/unesco-construction-huong-dan.pdf')} target="_blank" rel="noopener">Hướng dẫn PDF</a>
+            <button type="button" id="uc-refresh">Kiểm tra lại</button>
+          </div>
+          <details id="uc-more" hidden><summary>Điểm mới và mã kiểm tra tệp</summary><ul id="uc-notes"></ul><p>SHA-256</p><code id="uc-digest"></code></details>
+          <noscript>Bật JavaScript để xem phiên bản và liên kết tải.</noscript>
+        </div>
+        <div class="uc-instructions"><h3>Cách chạy và cập nhật</h3>
+          <p>Giải nén toàn bộ ZIP, mở <b>UNESCO.Construction.exe</b>, tạo tài khoản Giám đốc và chọn công trình mẫu. Khi nâng cấp từ 1.1, hãy tắt bản cũ, sao lưu dữ liệu rồi giải nén vào thư mục mới.</p>
+          <p>Trong <b>Hướng dẫn → Cập nhật phần mềm</b>, Giám đốc có thể bật kiểm tra lúc mở và mỗi 24 giờ. Tự tải và áp dụng khi mở lại chỉ dành cho gói có chữ ký hợp lệ trên máy đã cấu hình khóa công khai.</p>
+          <p>Bản thử chưa ký số cho Windows. Chỉ dùng dữ liệu mẫu. BOT dùng quy tắc và câu hỏi mẫu, chưa kết nối mô hình ngôn ngữ hoặc sổ kế toán.</p>
+        </div>
+      </section>
+    </div>
+  </div>
+</BaseLayout>
+<script is:inline>
+(() => {
+  const byId = id => document.getElementById('uc-' + id);
+  const range = byId('etc');
+  const money = n => n.toLocaleString('vi-VN') + ' triệu đồng';
+  function recalc() {
+    const extra = Number(range.value), cost = 750+extra, profit = 1000-cost;
+    byId('value').textContent = money(extra);
+    range.setAttribute('aria-valuetext', money(extra));
+    byId('total').textContent = money(cost);
+    byId('kind').textContent = profit<0 ? 'Lỗ gộp dự kiến' : profit===0 ? 'Hòa vốn' : 'Lãi gộp dự kiến';
+    byId('profit').textContent = money(Math.abs(profit));
+    byId('profit').classList.toggle('loss', profit<0);
+    byId('action').textContent = profit<0 ? 'Hãy đối chiếu đơn mua và phần việc còn lại trước khi duyệt điều chỉnh.' :
+      profit===0 ? 'Tổng chi phí dự kiến bằng giá trị hợp đồng.' : 'Chi phí dự kiến thấp hơn giá trị hợp đồng. Tiếp tục kiểm tra các khoản phát sinh.';
+  }
+  range.addEventListener('input',recalc);
+  byId('reset').onclick = () => { range.value='280'; recalc(); };
+  recalc();
+  let busy = false;
+  async function refresh() {
+    if (busy) return;
+    busy = true;
+    const dl = byId('dl'), btn = byId('refresh'), info = byId('info');
+    btn.disabled = true;
+    const control = new AbortController(), timer = setTimeout(()=>control.abort(),10000);
+    try {
+      const response = await fetch(document.getElementById('tai-ve').dataset.feed,{cache:'no-store',signal:control.signal,redirect:'error',credentials:'omit'});
+      if (!response.ok) throw Error();
+      const m = await response.json();
+      const target = 'https://github.com/unescocorp-ctrl/unesco-website/releases/download/construction-v'+m.version+'/UNESCO_Construction_AI_'+m.version+'_win-x64.zip';
+      if (m.product!=='unesco-construction-ai'||m.channel!=='stable'||!/^\d{1,9}\.\d{1,9}\.\d{1,9}$/.test(m.version)||m.url!==target||
+          !/^[a-f0-9]{64}$/.test(m.sha256)||!/^\d{4}-\d{2}-\d{2}$/.test(m.published)||!Number.isSafeInteger(m.size)||m.size<=0||m.size>134217728||!Array.isArray(m.notes)) throw Error();
+      byId('ver').textContent = m.version;
+      info.textContent = 'Ngày phát hành '+m.published.split('-').reverse().join('/')+' · ZIP '+(m.size/1048576).toLocaleString('vi-VN',{maximumFractionDigits:1})+' MiB'+(m.signature ? '' : ' · Tải thủ công');
+      dl.href=target; dl.textContent='Tải bản '+m.version+' ↓'; dl.hidden=false;
+      byId('digest').textContent=m.sha256;
+      byId('notes').replaceChildren(...m.notes.slice(0,10).map(t=>{const item=document.createElement('li');item.textContent=String(t);return item;}));
+      byId('more').hidden=false;
+    } catch {
+      dl.hidden=true; dl.removeAttribute('href'); byId('more').hidden=true; byId('ver').textContent='';
+      info.textContent='Chưa đọc được kênh phát hành. Bạn có thể thử lại hoặc xem hướng dẫn PDF.';
+    } finally {clearTimeout(timer);btn.disabled=false;busy=false;}
+  }
+  byId('refresh').onclick=refresh;
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
+  refresh();
+})();
+</script>
+<style>
+.uc-site{--ink:#103545;--green:#006443;color:var(--ink);background:linear-gradient(#eff9f4,#fff 35%);padding-bottom:56px}
+.uc-site [hidden]{display:none!important}
+.uc-site section{scroll-margin-top:124px}
+.uc-path,.uc-links,.uc-range,.uc-picture small,.uc-demo label{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.uc-path{padding:20px 0;font-size:.91rem;color:#466265}
+.uc-path a,.uc-back,.uc-range button,.uc-links button,.uc-download summary{color:var(--green);font-weight:700;cursor:pointer}
+.uc-intro,.uc-flow,.uc-demo,.uc-download{display:grid;gap:clamp(22px,3vw,48px);align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,1.23fr)}
+.uc-intro{padding:32px 0 46px}
+.uc-label{color:var(--green);font-weight:800;text-transform:uppercase;font-size:.8rem;letter-spacing:.065em}
+.uc-intro h1{font-size:clamp(2rem,3.7vw,3.8rem);letter-spacing:-.045em;line-height:1.08;margin:15px 0;color:var(--ink)}
+.uc-intro h1 span{color:var(--green)}
+.uc-site p{font-size:1rem;color:#435d67;line-height:1.68;margin:11px 0}
+.uc-links{margin:22px 0 14px}
+.uc-links a,.uc-links button,.uc-range button{font:inherit;font-weight:700;font-size:.94rem;padding:12px 16px;border:1px solid #acc9be;border-radius:10px;background:white;color:#075d44;text-decoration:none;cursor:pointer}
+.uc-links a.uc-primary{color:white;border-color:var(--green);background:var(--green)}
+.uc-links a:hover,.uc-links button:hover,.uc-range button:hover{background:#e1f6ec;color:#143f34}
+.uc-back{display:inline-block;font-size:.96rem}
+.uc-picture{display:block;border:1px solid #c5d7d5;border-radius:16px;overflow:hidden;box-shadow:0 14px 34px #093e3614;background:white;text-decoration:none}
+.uc-picture img{display:block;width:100%;height:auto}
+.uc-picture small,.uc-range,.uc-demo label{justify-content:space-between}
+.uc-picture small{color:#536870;padding:10px 16px}
+.uc-picture small span{color:var(--green);font-weight:700}
+.uc-flow{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.uc-flow article{padding:22px;border:1px solid #d6e5e3;border-radius:16px;background:#fff}
+.uc-flow b{font-size:.9rem;color:#936c27;letter-spacing:.13em}
+.uc-site h2,.uc-site h3{line-height:1.22;margin:10px 0;font-size:clamp(1.4rem,2.2vw,2rem);letter-spacing:-.025em}
+.uc-flow h2,.uc-site h3{font-size:1.25rem}
+.uc-flow p,.uc-instructions p{font-size:.96rem}
+.uc-demo{margin:32px 0;padding:clamp(19px,3vw,40px);background:#edf8f2;border-radius:21px;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.uc-demo label{margin-top:23px;font-weight:700}
+.uc-demo input{width:100%;accent-color:var(--green);cursor:pointer;min-height:32px}
+.uc-range{font-size:.89rem}
+.uc-range button{padding:6px 12px;font-size:.85rem}
+.uc-demo small{display:block;color:#4b6565;margin-top:14px}
+.uc-kpi{border-radius:15px;background:#0e3442;color:#dbf1ea;padding:26px}
+.uc-kpi strong{display:block;color:#8df2cb;line-height:1.22;font-size:clamp(1.4rem,2.2vw,2rem);margin-top:7px}
+.uc-kpi strong.loss{color:#ffba99}
+.uc-kpi hr{border:none;border-top:1px solid #ffffff45;margin:19px 0}
+.uc-kpi p{color:#e1edf0;font-size:.95rem}
+.uc-download{align-items:start;padding:18px 0;grid-template-columns:1.05fr 1fr}
+.uc-download>*{min-width:0;overflow-wrap:anywhere}
+.uc-download details{font-size:.94rem;margin-top:17px}
+.uc-download code{font-size:.84rem;white-space:normal;overflow-wrap:anywhere}
+.uc-instructions{border-left:3px solid #b8ddcb;padding-left:22px}
+@media(max-width:920px){.uc-intro,.uc-flow,.uc-download,.uc-demo{grid-template-columns:minmax(0,1fr)}.uc-intro{padding:12px 0 25px}.uc-flow article{padding:16px}.uc-intro h1{font-size:clamp(2rem,8vw,3rem)}.uc-links{gap:9px}.uc-kpi{padding:20px}.uc-path{font-size:.84rem;gap:6px}}
+</style>

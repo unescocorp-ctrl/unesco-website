@@ -11,6 +11,7 @@ export const mainNav: NavGroup[] = [
   {
     label: 'Mô hình AI Unesco', href: '/unesco-ai-auto/', items: [
       { label: 'Mô hình hệ thống AI', href: '/unesco-ai-auto/#/mo_hinh_ai', icon: 'layers' },
+      { label: 'UNESCO Construction AI', href: '/unesco-ai-auto/#/mo_hinh_ai?nganh=xay-dung', icon: 'crane' },
       { label: 'UNESCO PROPERTY AI', href: '/unesco-ai-auto/#/mo_hinh_ai?nganh=unesco-property-ai', icon: 'building' },
       { label: 'Quản lý Nhà hàng – Khách sạn', href: '/unesco-ai-auto/#/mo_hinh_ai?nganh=unesco-hotel-restaurant-ai', icon: 'building' },
       { label: 'BOT TỔNG', href: '/unesco-ai-auto/', icon: 'sparkles' },
@@ -19,6 +20,7 @@ export const mainNav: NavGroup[] = [
   {
     label: 'Sản phẩm', href: '/san-pham/', mega: true, items: [
       { label: 'Tất cả sản phẩm', href: '/san-pham/', icon: 'layers' },
+      { label: 'UNESCO Construction AI', href: '/san-pham/unesco-construction-ai/', icon: 'crane' },
       { label: 'UNESCO HĐĐT · Miễn phí', href: '/san-pham/unesco-hddt/', icon: 'download' },
       { label: 'Tính năng ưu việt', href: '/tinh-nang-uu-viet/', icon: 'star' },
       { label: 'AI Hóa đơn', href: '/ai-ke-toan/ai-hoa-don/', icon: 'receipt' },

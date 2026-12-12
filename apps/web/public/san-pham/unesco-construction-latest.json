@@ -1,0 +1,15 @@
+{
+  "product": "unesco-construction-ai",
+  "version": "1.1.1",
+  "published": "2026-12-12",
+  "channel": "stable",
+  "url": "https://github.com/unescocorp-ctrl/unesco-website/releases/download/construction-v1.1.1/UNESCO_Construction_AI_1.1.1_win-x64.zip",
+  "size": 55419210,
+  "sha256": "4c2847abc7c2f822056cc23291c68cda47e66fde1cb8e034583bffbf9247efc4",
+  "notes": [
+    "Thêm mục Cập nhật phần mềm trong Hướng dẫn. Giám đốc có thể bật kiểm tra tự động hoặc kiểm tra ngay.",
+    "Kiểm tra chữ ký và mã SHA-256 trước khi áp dụng bản mới đã ký. Bản thử 1.1.1 tải thủ công.",
+    "Giữ nguyên dữ liệu và quy trình quản lý công trình của bản 1.1."
+  ],
+  "signature": ""
+}
