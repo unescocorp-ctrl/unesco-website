@@ -524,5 +524,107 @@ window.UNESCO_AI_MODELS = [
     "height": 964,
     "alt": "Sơ đồ sản xuất có AI: đơn hàng, kế hoạch, mua và cấp vật tư, nhân sự, sản xuất, kiểm soát chất lượng, thành phẩm, giao hàng và giá thành.",
     "caption": "Sơ đồ theo mô hình doanh nghiệp, giữ nguyên bản hình được lựa chọn."
+  },
+  {
+    "id": "unesco-property-ai",
+    "title": "UNESCO PROPERTY AI · Quản lý căn hộ, nhà trọ và homestay",
+    "shortTitle": "Căn hộ & nhà trọ",
+    "eyebrow": "UNESCO PROPERTY AI · Đang phát triển",
+    "intro": "Từ lúc khách đặt phòng đến khi giao lại phòng sạch, quản lý theo dõi lịch ở, tiền thu và việc trong ca. Bản demo có 23 phân hệ, 150 phòng mẫu và trợ lý mô phỏng theo kịch bản. Mọi thao tác chỉ dùng dữ liệu minh họa.",
+    "fit": [
+      "Chủ căn hộ dịch vụ quản lý nhiều cơ sở, hợp đồng và khoản thu theo kỳ.",
+      "Chủ nhà trọ cần theo dõi điện nước, công nợ và tiền cọc riêng cho từng phòng.",
+      "Quản lý homestay điều phối khách đến, khách đi và thời gian dọn phòng giữa hai lượt ở."
+    ],
+    "stages": [
+      {
+        "title": "1. Sơ đồ phòng",
+        "work": "Kiểm tra cơ sở, mã căn, phòng, lịch khách và khoảng thời gian cần để dọn. Loại các phòng đang bảo trì.",
+        "ai": "Chỉ ra phòng có thể giao đúng giờ và các khoảng thời gian xung đột giữa đặt nguyên căn với đặt từng phòng.",
+        "output": "Danh sách phòng có thể nhận khách theo ngày và giờ.",
+        "owner": "Lễ tân, quản lý ca"
+      },
+      {
+        "title": "2. Đặt phòng hoặc ký hợp đồng",
+        "work": "Chọn thuê theo đêm hoặc theo tháng. Xác nhận giá, thời hạn, khách đặt, kênh đặt và tiền cọc.",
+        "ai": "Cảnh báo đặt trùng, nhắc điều khoản còn thiếu và hợp đồng sắp hết hạn.",
+        "output": "Lịch đặt hoặc hợp đồng có kỳ thu và phiếu cọc riêng.",
+        "owner": "Nhân viên đặt phòng, quản lý"
+      },
+      {
+        "title": "3. Nhận phòng và bàn giao",
+        "work": "Xác nhận khách cũ đã trả phòng, phòng sạch và sẵn sàng. Kiểm tra tài sản, chỉ số đầu kỳ rồi lập biên bản giao nhận.",
+        "ai": "So giờ đến với thời gian dọn còn lại và báo nguy cơ trễ cho người trực.",
+        "output": "Lượt ở đang hoạt động, biên bản bàn giao và số đầu kỳ.",
+        "owner": "Lễ tân, buồng phòng"
+      },
+      {
+        "title": "4. Điện nước và dịch vụ",
+        "work": "Ghi chỉ số, đối chiếu với kỳ trước, kiểm tra đơn giá và xác nhận các dịch vụ phát sinh.",
+        "ai": "Gắn cờ khi chỉ số giảm hoặc mức dùng tăng bất thường. Gợi ý kiểm tra ảnh công tơ và số ngày ở.",
+        "output": "Bảng chi tiết tiền thuê, điện nước và dịch vụ đã xác nhận.",
+        "owner": "Nhân viên vận hành, kế toán"
+      },
+      {
+        "title": "5. Thu tiền và theo dõi nợ",
+        "work": "Kiểm tra chứng từ, ghi nhận số tiền thực thu, phân bổ cho từng khoản và đối chiếu số còn thiếu.",
+        "ai": "Phát hiện tham chiếu trùng và gợi ý danh sách cần nhắc thu. Kế toán kiểm tra trước khi xác nhận.",
+        "output": "Phiếu thu và dư nợ theo phòng, tách riêng tiền cọc.",
+        "owner": "Thu ngân, kế toán"
+      },
+      {
+        "title": "6. Trả phòng và xử lý cọc",
+        "work": "Kiểm tra tình trạng phòng, chốt chỉ số và khoản còn thiếu. Lập biên bản trả phòng rồi chuyển đề nghị hoàn hoặc khấu trừ cọc cho người duyệt.",
+        "ai": "Đối chiếu khoản cọc đã nhận với chứng từ và chỉ ra khoản chênh cần giải thích.",
+        "output": "Biên bản trả phòng, yêu cầu xử lý cọc và việc dọn phòng.",
+        "owner": "Lễ tân, quản lý duyệt cọc"
+      },
+      {
+        "title": "7. Dọn phòng và bảo trì",
+        "work": "Phân công nhân viên dọn, kiểm tra giường, phòng tắm và thiết bị. Nếu phát sinh hỏng hóc, khóa phòng và lập yêu cầu sửa.",
+        "ai": "Ưu tiên công việc theo giờ khách tiếp theo đến và nhắc kiểm tra lại trước khi mở phòng.",
+        "output": "Phòng sẵn sàng sau khi kiểm tra hoặc phiếu sửa có người phụ trách.",
+        "owner": "Buồng phòng, kỹ thuật"
+      },
+      {
+        "title": "8. Đối chiếu cuối ca",
+        "work": "Đối chiếu doanh thu, thực thu, dư nợ, cọc còn giữ và công việc chưa xong theo cơ sở. Chuyển việc còn vướng cho ca sau.",
+        "ai": "Tổng hợp các khoản chưa khớp và nêu phòng có nguy cơ lỡ lịch giao.",
+        "output": "Báo cáo cuối ca, danh sách ngoại lệ và người tiếp nhận.",
+        "owner": "Kế toán, trưởng ca"
+      }
+    ],
+    "controls": [
+      "Kiểm tra cả căn và từng phòng trước khi nhận đặt chỗ. Chỉ bàn giao sau khi xác nhận vệ sinh và xử lý xong hỏng hóc.",
+      "Mọi khoản thu cần có chứng từ. Tách tiền cọc khỏi tiền thuê và kiểm tra mã giao dịch trước khi ghi nhận.",
+      "Thay giá, khấu trừ hoặc hoàn cọc cần căn cứ và người duyệt. Nhân viên xác nhận trước khi gửi nội dung cho khách."
+    ],
+    "data": [
+      "Danh mục cơ sở, tầng, căn, phòng, trạng thái và thời gian cần cho mỗi lượt vệ sinh.",
+      "Lịch khách, kênh đặt, hợp đồng, đơn giá, kỳ thu và điều kiện hoàn cọc.",
+      "Chỉ số đầu kỳ và cuối kỳ, phiếu dịch vụ, khoản thu, tham chiếu giao dịch và biên bản bàn giao.",
+      "Ca trực, người phụ trách, hạn xử lý và quyền duyệt theo từng cơ sở."
+    ],
+    "metrics": [
+      "Công suất phòng theo cơ sở, tính bằng số đêm đã ở chia cho số đêm có thể cho thuê trong kỳ.",
+      "Tỷ lệ bàn giao đúng giờ và thời gian trung bình từ trả phòng đến xác nhận sạch.",
+      "Số dư quá hạn, số tiền cọc còn giữ và số giao dịch chưa đối chiếu được."
+    ],
+    "scenario": {
+      "title": "Phòng HS-203 có kịp đón khách lúc 14 giờ?",
+      "before": "Lúc 13 giờ 15, khách cũ chưa trả phòng HS-203. Ca buồng phòng cần 60 phút để dọn và kiểm tra.",
+      "withAI": "Nếu nhận lại phòng ngay, thời điểm sớm nhất có thể bàn giao là 14 giờ 15. Trợ lý cảnh báo trễ ít nhất 15 phút và đề xuất kiểm tra phòng thay thế.",
+      "decision": "Quản lý kiểm tra khả năng đổi phòng, điều phối nhân viên và thống nhất phương án với khách. Lễ tân chỉ giao chìa khóa khi phòng đã được xác nhận sạch."
+    },
+    "rollout": [
+      "Mở bản demo, chọn “Thử một ca” và đặt phòng AM-503 bằng thông tin mẫu.",
+      "Thử thu một phần cho MT-105 rồi kiểm tra số dư và cọc. Xem cảnh báo của HS-203 trên màn hình điều hành.",
+      "Đối chiếu báo cáo cuối ca với các phiếu vừa lập. Chỉ thử quy trình thật sau khi kiểm tra phân quyền và kết nối cần thiết."
+    ],
+    "image": "../san-pham/unesco-property-ai/cover.svg",
+    "width": 1280,
+    "height": 720,
+    "alt": "Ba cơ sở mẫu gồm căn hộ, nhà trọ và homestay.",
+    "caption": "UNESCO PROPERTY AI · Mô phỏng vận hành lưu trú."
   }
 ];

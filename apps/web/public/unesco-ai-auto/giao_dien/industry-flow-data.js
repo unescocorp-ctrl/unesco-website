@@ -123,6 +123,28 @@
         e('delivery','account','data','Thông tin giao nhận',[[1395,745],[1170,745]],'b','t:0.833',[1300,765]),
         e('order','account','data','Đơn hàng / công nợ',[[380,852]],'b','l',[515,839])
       ]
+    },
+    'unesco-property-ai': {
+      width:1450, height:735, theme:'emerald', title:'Quy trình quản lý lưu trú có AI',
+      promise:'Xếp phòng · Kiểm tra khoản thu · Bàn giao đúng giờ',
+      nodes:[
+        n('room','Sơ đồ phòng','Cơ sở · lịch trống · bảo trì','Tìm phòng có thể bàn giao',0,30,220,290,165),
+        n('booking','Đặt phòng & hợp đồng','Ngày ở · đơn giá · tiền cọc','Cảnh báo trùng lịch thuê',1,395,220,290,165),
+        n('in','Nhận phòng','Phòng sạch · tài sản · chỉ số','Báo nguy cơ trễ giờ giao',2,760,220,290,165),
+        n('usage','Điện nước & dịch vụ','Chỉ số · số ngày · đơn giá','Rà mức dùng bất thường',3,1125,220,290,165),
+        n('pay','Thu tiền & công nợ','Phiếu thu · số còn thiếu','Rà giao dịch trùng',4,1125,520,290,165),
+        n('out','Trả phòng & tiền cọc','Biên bản · phê duyệt cọc','Đối chiếu khoản cần hoàn',5,760,520,290,165),
+        n('clean','Dọn phòng & bảo trì','Vệ sinh · sửa chữa · kiểm tra','Ưu tiên theo giờ khách đến',6,395,520,290,165),
+        n('report','Bàn giao ca','Thực thu · dư nợ · việc tồn','Tổng hợp chênh lệch',7,30,520,290,165)
+      ],
+      edges:[
+        e('room','booking'), e('booking','in'), e('in','usage'),
+        e('usage','pay','flow','Chốt phí',[],'b','t',[1325,468]),
+        e('pay','out','flow','',[],'l','r'), e('out','clean','flow','',[],'l','r'),
+        e('clean','report','flow','',[],'l','r'),
+        e('clean','room','return','Cập nhật tình trạng phòng',[[540,455],[175,455]],'t','b',[357,445]),
+        e('booking','out','data','Đối chiếu tiền cọc',[[627,478],[905,478]],'b:0.8','t',[765,468])
+      ]
     }
   };
 })();
