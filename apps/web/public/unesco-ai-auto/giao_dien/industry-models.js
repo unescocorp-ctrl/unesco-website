@@ -41,6 +41,24 @@ function aiModelsPage() {
       <header class="aim-model-head"><span class="aim-number">${String(number).padStart(2, '0')}</span><div><p class="aim-eyebrow">${esc(model.eyebrow)}</p><h2 id="aimModelTitle" tabindex="-1">${esc(model.title)}</h2><p>${esc(model.intro)}</p></div></header>
       <div class="aim-tools">${model.demo ? `<a class="btn" href="${esc(model.demo.product)}">${ic('shield')} Giới thiệu sản phẩm</a>` : model.image && model.id !== 'dich-vu-ke-toan' ? `<a class="btn" href="${esc(model.image)}" download="${esc(model.id)}.png">${ic('download')} Tải ảnh tham khảo</a>` : model.id === 'dich-vu-ke-toan' ? `<a class="btn" href="#/doi_ngu">${ic('users')} Xem Đội ngũ AI</a>` : ''}<button type="button" class="btn" data-aim-read>${ic('book')} Đọc phân tích</button></div>
       ${model.demo ? `<section class="aim-security-demo" aria-labelledby="aimDemoTitle"><div class="aim-security-copy"><p class="aim-eyebrow">TRẢI NGHIỆM PHẦN MỀM</p><h3 id="aimDemoTitle">UNESCO Security</h3><p>Khám phá trung tâm điều hành, nhân sự, lịch trực, theo dõi ca và báo cáo ngay trên web.</p><div class="aim-demo-actions"><a class="aim-demo-primary" href="${esc(model.demo.href)}">Mở demo UNESCO Security <span aria-hidden="true">↗</span></a><a class="aim-demo-secondary" href="${esc(model.demo.duty)}">Xem màn hình ca trực →</a></div><p class="aim-demo-note">Không cần đăng nhập · Dữ liệu minh họa · Không theo dõi nhân viên thật</p></div><dl class="aim-demo-stats" aria-label="Số liệu minh họa trong demo"><div><dt>Ca cần bố trí</dt><dd>26</dd></div><div><dt>Ca đã bố trí</dt><dd>24<span>/26</span></dd></div><div><dt>Ca đã xác minh</dt><dd>19<span>/26</span></dd></div></dl></section>` : ''}
+      ${model.id === 'unesco-hotel-restaurant-ai' ? `<section class="aim-security-demo" aria-labelledby="hotelDemoTitle">
+        <div class="aim-security-copy">
+          <p class="aim-eyebrow">BẢN THỬ <span data-uhr-version>1.2.0</span> · DỮ LIỆU MẪU</p>
+          <h3 id="hotelDemoTitle">Từ bàn B06 đến lúc trả phòng</h3>
+          <p>Thu 200.000 đ tại bàn, ghi 400.000 đ còn lại vào phòng 301 rồi chuyển khách sang phòng 502. Khi trả phòng, trừ 500.000 đ tiền cọc và thu thêm 1.900.000 đ. Đối chiếu ba khoản thu với tổng 2.600.000 đ.</p>
+          <div class="aim-demo-actions">
+            <a class="aim-demo-primary" href="../unesco-hotel-ai/demo/">Mở bản demo <span aria-hidden="true">↗</span></a>
+            <a class="aim-demo-secondary" href="../unesco-hotel-ai/">Xem sản phẩm →</a>
+            <a class="aim-demo-secondary" href="../unesco-hotel-ai/huong-dan.pdf">Hướng dẫn PDF</a>
+          </div>
+          <p class="aim-demo-note">Không cần đăng nhập · Trợ lý theo quy tắc · Chỉ dùng dữ liệu mẫu</p>
+        </div>
+        <dl class="aim-demo-stats" aria-label="Dữ liệu mẫu Nhà hàng – Khách sạn">
+          <div><dt>Phòng</dt><dd>40</dd></div>
+          <div><dt>Bàn</dt><dd>20</dd></div>
+          <div><dt>Vai trò</dt><dd>6</dd></div>
+        </dl>
+      </section>` : ''}
       ${model.id === 'dich-vu-ke-toan' ? '<div class="aim-accounting" aria-busy="true"><p class="note-box" role="status">Đang tải quy trình điều phối và kiểm soát chất lượng…</p></div>' : renderIndustryFlow(model)}
       ${model.id === 'unesco-property-ai' ? `<section class="aim-security-demo" aria-labelledby="propertyDemoTitle">
         <div class="aim-security-copy"><p class="aim-eyebrow">TRẢI NGHIỆM PHẦN MỀM</p><h3 id="propertyDemoTitle">UNESCO PROPERTY AI</h3>

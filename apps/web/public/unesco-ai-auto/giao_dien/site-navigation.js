@@ -19,6 +19,10 @@
         "href": "/san-pham/unesco-property-ai/"
       },
       {
+        "label": "UNESCO HOTEL & RESTAURANT AI",
+        "href": "/unesco-hotel-ai/"
+      },
+      {
         "label": "UNESCO HĐĐT · Miễn phí",
         "href": "/san-pham/unesco-hddt/"
       },
