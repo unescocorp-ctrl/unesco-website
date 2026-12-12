@@ -15,6 +15,10 @@
         "href": "/san-pham/"
       },
       {
+        "label": "UNESCO PROPERTY AI",
+        "href": "/san-pham/unesco-property-ai/"
+      },
+      {
         "label": "UNESCO HĐĐT · Miễn phí",
         "href": "/san-pham/unesco-hddt/"
       },
