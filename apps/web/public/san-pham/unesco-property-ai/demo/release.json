@@ -1,11 +1,12 @@
 {
   "product": "unesco-property-ai",
-  "version": "2.1.0",
-  "date": "2026-12-12",
+  "version": "2.2.0",
+  "date": "2026-12-13",
   "notes": [
-    "Nối hồ sơ khách, báo giá, hợp đồng, lịch ở và phí phát sinh theo phòng.",
-    "Theo dõi thu, chi, hoàn cọc, công nợ và phần chi hộ chủ nhà.",
-    "Xử lý phản ánh, bảo trì, phân ca, nghiệm thu và dọn phòng.",
-    "Nhập phiếu thu CSV sau khi kiểm tra, lưu và xuất biên bản bàn giao ca."
+    "Thiết lập thông tin và giá phòng, tra cứu phòng trống theo kỳ.",
+    "Chuyển phòng trong cùng cơ sở, theo dõi cọc và biên bản bàn giao.",
+    "Quản lý thiết bị, luân chuyển, sửa chữa và thanh lý.",
+    "Phân nhóm nợ theo hạn, in bảng kê và giao việc đối chiếu.",
+    "Xem báo cáo đúng ngày ghi, tạo điểm khôi phục dữ liệu mẫu."
   ]
 }
