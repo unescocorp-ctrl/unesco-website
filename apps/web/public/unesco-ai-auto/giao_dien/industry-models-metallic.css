@@ -252,7 +252,6 @@
 #screen .aim-demo-primary:hover { background:#07502b; }
 #screen .aim-demo-secondary { padding:10px 0; color:#07502b; font-weight:700; text-underline-offset:4px; }
 #screen .aim-demo-actions a:focus-visible { outline:3px solid #1686c4; outline-offset:4px; }
-#screen .aim-security-copy .aim-demo-note { margin:15px 0 0; font-size:12px; color:#486755; }
 #screen .aim-demo-stats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:0; }
 #screen .aim-demo-stats div { display:flex; flex-direction:column; justify-content:space-between; gap:15px; min-width:0; padding:20px 13px; border:1px solid #c3d8ca; border-radius:15px; background:linear-gradient(150deg,#fff,#edf5ef); box-shadow:inset 0 0 0 2px #fff; }
 #screen .aim-demo-stats dt { color:#42624f; font-size:12px; font-weight:650; line-height:1.6; }
@@ -265,3 +264,77 @@
 /* Eight named products use balanced rows while keeping each choice visible. */
 #screen .aim-hub .aim-tabs[data-model-count="8"] { grid-template-columns:repeat(2,minmax(0,1fr)); }
 @media (min-width:1200px) { #screen .aim-hub .aim-tabs[data-model-count="8"] { grid-template-columns:repeat(4,minmax(0,1fr)); } }
+
+/* Demo and related links share the heading, independent of the model's content below. */
+#screen .aim-hub .aim-model { container: aim-card / inline-size; }
+#screen .aim-hub .aim-model-head { grid-template-columns: 52px minmax(0,1fr) auto; gap: 8px 20px; }
+#screen .aim-hub .aim-model-head > div { display: contents; }
+#screen .aim-hub .aim-model-head .aim-eyebrow { grid-area: 1 / 2 / 2 / -1; }
+#screen .aim-hub .aim-model-head > div h2 { grid-area: 2 / 2 / 3 / -1; margin: 0 0 4px; }
+#screen .aim-hub .aim-model-head > div > p:not(.aim-eyebrow) { grid-area: 3 / 2 / 4 / 3; }
+#screen .aim-model-head .aim-launch {
+  grid-area: 3 / 3 / 4 / 4; justify-self: end; align-self: start; min-width: 0;
+  padding: 18px 22px; border: 1px solid #c3e2d0; border-radius: 17px;
+  background: linear-gradient(115deg,#f8fdf9,#edf8f1); color: #124b2d;
+}
+#screen .aim-launch .aim-demo-actions, #screen .aim-launch .aim-links {
+  display: flex; justify-content: flex-end; align-items: center; flex-wrap: wrap; gap: 4px 18px; margin: 0;
+}
+#screen .aim-launch .aim-demo-primary {
+  width: auto; min-height: 50px; padding: 12px 18px; gap: 12px; cursor: pointer;
+  font: 800 16px/1.4 Inter, 'Segoe UI', Arial, sans-serif; white-space: nowrap;
+  color: white; background: linear-gradient(120deg,#0e873e,#06532c);
+}
+#screen .aim-launch .aim-demo-primary:hover { background: #064625; box-shadow: 0 4px 12px #0c502a38; }
+#screen .aim-launch .aim-demo-secondary {
+  display:inline-flex; align-items:center; min-height:44px; font-size:15px; text-decoration:underline;
+  text-decoration-color:#34765380; white-space:nowrap;
+}
+#screen .aim-launch .aim-demo-secondary:hover { color: #06391c; text-decoration-thickness: 2px; }
+#screen .aim-launch .aim-demo-note { display: block; color: #436653; margin: 10px 0 0; font-size: 12px; line-height: 1.6; }
+#screen .aim-launch :is(a,button,input):focus-visible { outline: 3px solid #1686c4; outline-offset: 3px; }
+@container aim-card (max-width: 890px) {
+  #screen .aim-hub .aim-model-head { grid-template-columns: 46px minmax(0,1fr) 264px; column-gap: 14px; }
+  #screen .aim-hub .aim-model-head .aim-number { width: 46px; min-height: 46px; }
+  #screen .aim-hub .aim-model-head .aim-eyebrow, #screen .aim-hub .aim-model-head > div h2 { grid-column: 2; }
+  #screen .aim-hub .aim-model-head > div h2 { font-size: 25px; }
+  #screen .aim-hub .aim-model-head > div > p:not(.aim-eyebrow) { grid-column: 1 / -1; }
+  #screen .aim-model-head .aim-launch { grid-row: 1 / 3; width: 100%; padding: 13px; }
+  #screen .aim-launch .aim-demo-actions, #screen .aim-launch .aim-links { gap: 0 14px; justify-content: center; }
+  #screen .aim-launch .aim-demo-primary { width: 100%; }
+  #screen .aim-launch .aim-demo-secondary { font-size: 13px; }
+  #screen .aim-launch .aim-demo-note { margin: 0; text-align: center; }
+}
+@container aim-card (max-width: 655px) {
+  #screen .aim-hub .aim-model-head { grid-template-columns: 42px minmax(0,1fr); column-gap: 8px; row-gap: 5px; }
+  #screen .aim-hub .aim-model-head .aim-number { grid-area: 1 / 1; width:42px; min-height:44px; }
+  #screen .aim-model-head .aim-launch, #screen .aim-launch .aim-demo-actions { display:contents; }
+  #screen .aim-launch .aim-demo-primary { grid-area: 1 / 2; justify-self:end; width: auto; min-height: 44px; padding: 10px 14px; font-size: 15px; gap: 8px; }
+  #screen .aim-launch .aim-links { grid-area: 2 / 1 / 3 / -1; justify-content: flex-end; }
+  #screen .aim-launch .aim-demo-note { grid-area: 3 / 1 / 4 / -1; text-align:right; padding-bottom:12px; margin: -4px 0 9px; border-bottom:1px solid #dcece2; }
+  #screen .aim-hub .aim-model-head .aim-eyebrow { grid-area: 4 / 1 / 5 / -1; }
+  #screen .aim-hub .aim-model-head > div h2 { grid-area: 5 / 1 / 6 / -1; font-size: clamp(21px, 5.8vw, 26px); }
+  #screen .aim-hub .aim-model-head > div > p:not(.aim-eyebrow) { grid-area: 6 / 1 / 7 / -1; }
+}
+@media print { #screen .aim-model-head .aim-launch { display:none; } #screen .aim-hub .aim-model-head > div > p:not(.aim-eyebrow) { grid-column: 1 / -1; } }
+
+/* Local examples for industries without a standalone app. */
+#screen dialog.aim-sample { width:min(510px, calc(100vw - 24px)); max-width:none; max-height:90dvh; margin:auto; padding:0; border:0; border-radius:20px; box-shadow:0 20px 90px #112e2959; color:#18364a; background:white; overscroll-behavior:contain; }
+#screen dialog.aim-sample::backdrop { background:#09273599; }
+#screen .aim-sample form { display:block; padding:clamp(16px,4vw,28px); margin:0; }
+#screen .aim-sample .aim-sample-top, #screen .aim-sample .aim-sample-input, #screen .aim-sample footer { display:flex; align-items:center; gap:14px; justify-content:space-between; }
+#screen .aim-sample .aim-sample-top strong { font-size:12px; color:#116739; letter-spacing:.06em; }
+#screen .aim-sample h3 { margin:10px 0; font-size:clamp(22px,4vw,28px); line-height:1.3; }
+#screen .aim-hub .aim-sample p { margin:10px 0 16px; line-height:1.6; color:#405c66; font-size:15px; }
+#screen .aim-sample label { display:block; color:#14394b; font-size:15px; font-weight:700; }
+#screen .aim-sample input { flex:1; width:auto; min-width:0; height:44px; padding:0; accent-color:#08753c; cursor:pointer; }
+#screen .aim-sample output { font-weight:750; color:#09582b; }
+#screen .aim-sample dl { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:8px 0 14px; }
+#screen .aim-sample dl div { background:#eef8f1; border:1px solid #cee4d6; border-radius:14px; padding:12px; }
+#screen .aim-sample dt { font-size:14px; color:#38614b; }
+#screen .aim-sample dd { margin:0; font-size:22px; font-weight:800; color:#07502b; }
+#screen .aim-sample [role=status] { color:#155b32; font-size:16px; font-weight:750; }
+#screen .aim-sample button { min-width:44px; min-height:44px; border:1px solid #bdd7c6; border-radius:10px; background:white; color:#07502b; padding:8px 16px; font:inherit; font-weight:700; cursor:pointer; }
+#screen .aim-sample .aim-sample-top button { font-size:24px; line-height:1; padding:0; }
+#screen .aim-sample footer button[type=submit] { color:white; background:#07502b; }
+#screen .aim-sample button:hover { box-shadow:0 2px 8px #0c502a33; }
