@@ -366,3 +366,28 @@
   #screen .aim-trial dl div { padding:9px; }
   #screen .aim-trial dd { font-size:16px; }
 }
+
+/* UNESCO SALE sits alongside the existing industry workflows. */
+@media screen and (min-width: 1001px) {
+  #screen .aim-hub .aim-tabs[data-model-count="9"] {grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+  #screen .aim-hub .aim-tabs[data-model-count="9"] .aim-tab {min-height:66px;padding:12px 14px;font-size:15px;gap:9px}
+}
+@media screen and (max-width: 1000px) {
+  #screen .aim-hub .aim-tabs[data-model-count="9"] .aim-tab:last-child {grid-column:1/-1;justify-content:center}
+}
+@media screen and (max-width: 680px) {
+  #screen .aim-hub .aim-tabs[data-model-count="9"] .aim-tab {display:flex;align-items:center;padding:10px;gap:7px;min-height:66px;border-radius:14px}
+  #screen .aim-hub .aim-tabs[data-model-count="9"] .aim-tab-number {display:none}
+  #screen .aim-hub .aim-tabs[data-model-count="9"] .aim-tab-icon {flex:0 0 24px}
+  #screen .aim-hub .aim-tabs[data-model-count="9"] .aim-tab-icon svg {width:24px}
+  #screen .aim-hub .aim-tabs[data-model-count="9"] .aim-tab-label {padding:0;border:0}
+}
+#screen .aim-hub .sale-model .aim-number svg {width:31px;height:31px}
+#screen .aim-launch .sale-retail {padding:0;border:none;background:transparent;cursor:pointer;color:#0a5937}
+#screen .aim-hub unesco-sale-model {display:block;margin:18px 0 22px;scroll-margin-top:88px}
+#screen .aim-hub .sale-model h2 {scroll-margin-top:120px}
+#screen .aim-hub .sale-versions {display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;font-size:13px;color:#425d70;margin:16px 0}
+#screen .aim-hub .sale-versions summary {cursor:pointer;color:#115b49;font-weight:700}
+#screen .aim-hub .sale-versions [role=status] {margin-right:auto}
+#screen .aim-hub .sale-versions ul {padding-left:18px;max-width:520px}
+#screen .aim-hub .sale-versions [hidden] {display:none}

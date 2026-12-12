@@ -2,8 +2,15 @@
 'use strict';
 let aimNavigation = '';
 
+// Keep the existing industry IDs, order, process diagrams and deep links intact.
+const aimSale = {id:'unesco-sale', shortTitle:'UNESCO SALE'};
+function aimEntries() {
+  const source = window.UNESCO_AI_MODELS || [];
+  return source.some(item => item.id === aimSale.id) ? source : [...source, aimSale];
+}
+
 function aimCurrentModel() {
-  const models = window.UNESCO_AI_MODELS || [];
+  const models = aimEntries();
   return models.find(model => model.id === ROUTE.q.nganh) || models[0];
 }
 
@@ -13,7 +20,7 @@ function aimLauncher(model) {
   const entries = {
     'dich-vu-ke-toan': { href: '#/doi_ngu', product: '/san-pham/erp-unesco/', note: 'Đội ngũ AI · Quy trình dịch vụ kế toán mẫu' },
     'thuong-mai': { href: '/salescrm/demo/index.html', product: '/san-pham/salescrm/', note: 'SalesCRM AI · Mô phỏng quy trình bán hàng' },
-    'cung-ung-ban-le': { product: '/san-pham/unesco-sale/' },
+    'cung-ung-ban-le': { href: '#/mo_hinh_ai?nganh=unesco-sale', product: '/san-pham/unesco-sale/' },
     'xay-dung': { solution: '/giai-phap/xay-dung/' },
     'san-xuat': { solution: '/giai-phap/san-xuat/' },
     'dich-vu-bao-ve': { pdf: '/san-pham/unesco-security/tai-lieu/huong-dan-su-dung.pdf', note: 'Dữ liệu minh họa · Không theo dõi nhân viên thật' },
@@ -25,14 +32,16 @@ function aimLauncher(model) {
   const demo = entry.href ? '<a class="aim-demo-primary" href="' + esc(entry.href) + '">Mở bản demo <span aria-hidden="true">↗</span></a>' :
     '<button class="aim-demo-primary" type="button" data-aim-sample aria-haspopup="dialog">Mở bản demo <span aria-hidden="true">↗</span></button>';
   const link = (url, text) => url ? '<a class="aim-demo-secondary" href="' + esc(url) + '">' + text + '</a>' : '';
-  const links = link(entry.product, 'Xem sản phẩm →') + link(entry.solution, 'Xem giải pháp →') +
+  const trial = model.id === 'cung-ung-ban-le' ?
+    '<button class="aim-demo-secondary sale-retail" type="button" data-aim-sample aria-haspopup="dialog">Thử điều hàng</button>' : '';
+  const links = trial + link(entry.product, 'Xem sản phẩm →') + link(entry.solution, 'Xem giải pháp →') +
     link(entry.pdf, 'Hướng dẫn PDF') + link(entry.modules, '23 phân hệ') +
     (model.image && model.id !== 'dich-vu-ke-toan' ? '<a class="aim-demo-secondary" href="' + esc(model.image) + '" download="' + esc(model.id) + '.png">Tải sơ đồ</a>' : '');
   const note = entry.note || 'Mô phỏng tương tác · Chỉ dùng dữ liệu mẫu';
   return '<aside class="aim-launch" aria-label="Dùng thử ' + esc(model.shortTitle) + '">' +
     '<div class="aim-demo-actions">' + demo + '<div class="aim-links">' + links + '</div></div>' +
     '<small class="aim-demo-note">' + esc(note) + '</small>' +
-    (sample && !entry.href ? aimSampleDialog(sample) : '') + '</aside>';
+    (sample && (!entry.href || trial) ? aimSampleDialog() : '') + '</aside>';
 }
 
 // One isolated, in-memory trial per industry. No requests, orders or payments leave this tab.
@@ -165,7 +174,7 @@ function bindAimSample(hub) {
 
 function aiModelsPage() {
   if (typeof vp23Huy3D === 'function') vp23Huy3D();
-  const models = window.UNESCO_AI_MODELS || [], model = aimCurrentModel();
+  const models = aimEntries(), model = aimCurrentModel();
   if (!model) return '<p class="note-box">Chưa tải được mô hình. Vui lòng tải lại trang.</p>';
   const number = models.indexOf(model) + 1;
   const href = id => '#/mo_hinh_ai?nganh=' + encodeURIComponent(id);
@@ -182,7 +191,8 @@ function aiModelsPage() {
     heroIcon('<path d="M3 21h18M5 21V3h10v18M15 9h4v12M8 7h1m2 0h1M8 11h1m2 0h1M8 15h1m2 0h1M9 21v-3h3v3"/>'),
     heroIcon('<path d="M3 21V5h18v16M1 21h22M7 5V2h10v3M7 9h2m6 0h2M7 13h2m6 0h2M9 21v-4h6v4"/>')
   ];
-  return `<div class="aim-hub">
+  const saleIcon = heroIcon('<path d="M3 10v10h18V10M2 10l2-7h16l2 7M2 10q2 5 5 0 2 5 5 0 3 5 5 0 3 5 5 0M8 20v-5h5v5"/>');
+  const head = `<div class="aim-hub">
     <header class="aim-hero">
       <div class="aim-hero-copy">
         <p class="aim-eyebrow">UNESCO AI · TỪ QUY TRÌNH ĐẾN ỨNG DỤNG</p>
@@ -192,12 +202,34 @@ function aiModelsPage() {
       </div>
       <div class="aim-hero-art" aria-hidden="true"><img src="giao_dien/assets/industry-ai-metallic.webp?v=20261210-1" width="680" height="473" alt="" decoding="async" fetchpriority="low"></div>
     </header>
-    <nav class="aim-tabs" data-model-count="${models.length}" aria-label="Chọn mô hình theo ngành">${models.map((item, i) => `<a class="aim-tab" href="${href(item.id)}" ${item.id === model.id ? 'aria-current="page"' : ''}><span class="aim-tab-number">${String(i + 1).padStart(2, '0')}</span><span class="aim-tab-icon" aria-hidden="true">${industryIcons[i] || ''}</span><span class="aim-tab-label">${esc(item.shortTitle)}</span></a>`).join('')}</nav>
-    <article class="aim-model" data-model-id="${esc(model.id)}" aria-labelledby="aimModelTitle">
+    <nav class="aim-tabs" data-model-count="${models.length}" aria-label="Chọn mô hình theo ngành">${models.map((item, i) => `<a class="aim-tab" href="${href(item.id)}" ${item.id === model.id ? 'aria-current="page"' : ''}><span class="aim-tab-number">${String(i + 1).padStart(2, '0')}</span><span class="aim-tab-icon" aria-hidden="true">${item.id === aimSale.id ? saleIcon : industryIcons[i] || ''}</span><span class="aim-tab-label">${esc(item.shortTitle)}</span></a>`).join('')}</nav>
+    `;
+  if (model.id === aimSale.id) {
+    return head + `<article class="aim-model sale-model" data-model-id="unesco-sale" aria-labelledby="aimModelTitle">
+      <header class="aim-model-head"><span class="aim-number">${saleIcon}</span><div>
+        <p class="aim-eyebrow">BÁN HÀNG ĐA KÊNH</p>
+        <h2 id="aimModelTitle" tabindex="-1">UNESCO SALE</h2>
+        <p>So sánh một đơn bán tại quầy và qua sàn. Xem tồn kho, công nợ và lãi sau phí thay đổi theo từng lần bán.</p>
+      </div>
+      <aside class="aim-launch" aria-label="Dùng thử UNESCO SALE">
+        <div class="aim-demo-actions"><button class="aim-demo-primary" type="button" data-sale-open>Mở bản demo <span aria-hidden="true">↘</span></button>
+          <div class="aim-links"><a class="aim-demo-secondary" href="../san-pham/unesco-sale/">Xem sản phẩm →</a>
+          <a class="aim-demo-secondary" href="../san-pham/unesco-sale/#dang-ky">Đăng ký tư vấn</a></div></div>
+        <small class="aim-demo-note">Dữ liệu mẫu · Có video hướng dẫn 16 phân hệ</small>
+      </aside></header>
+      <unesco-sale-model tabindex="-1" aria-label="Bản demo bán hàng"><p role="status">Đang tải mô hình bán hàng…</p></unesco-sale-model>
+      <div class="aim-tools"><a class="btn" href="../san-pham/unesco-sale/#video">Video hướng dẫn sử dụng</a>
+        <a class="btn" href="../kien-thuc/huong-dan-su-dung-unesco-sale/">Đọc hướng dẫn</a>
+        <a class="btn" href="${href('cung-ung-ban-le')}">Quy trình điều hàng giữa hai cửa hàng</a></div>
+      <nav class="aim-next" aria-label="Chuyển mô hình"><a href="${href(models[number - 2]?.id || 'thuong-mai')}">← ${esc(models[number - 2]?.shortTitle || 'Thương mại')}</a>
+        <a href="${href('cung-ung-ban-le')}">Chuỗi cung ứng &amp; Bán lẻ →</a></nav>
+    </article></div>`;
+  }
+  return head + `<article class="aim-model" data-model-id="${esc(model.id)}" aria-labelledby="aimModelTitle">
       <header class="aim-model-head"><span class="aim-number">${String(number).padStart(2, '0')}</span><div><p class="aim-eyebrow">${esc(model.eyebrow)}</p><h2 id="aimModelTitle" tabindex="-1">${esc(model.title)}</h2><p>${esc(model.intro)}</p></div>
         ${aimLauncher(model)}
       </header>
-      <div class="aim-tools">${model.demo?.duty ? `<a class="btn" href="${esc(model.demo.duty)}">${ic('shield')} Xem màn hình ca trực →</a>` : ''}<button type="button" class="btn" data-aim-read>${ic('book')} Đọc phân tích</button></div>
+      <div class="aim-tools">${model.id === 'thuong-mai' ? `<a class="btn primary" href="${href('unesco-sale')}">Thử bán hàng với UNESCO SALE →</a>` : ''}${model.demo?.duty ? `<a class="btn" href="${esc(model.demo.duty)}">${ic('shield')} Xem màn hình ca trực →</a>` : ''}<button type="button" class="btn" data-aim-read>${ic('book')} Đọc phân tích</button></div>
       ${model.id === 'dich-vu-bao-ve' ? `<section class="aim-security-demo" aria-labelledby="aimDemoTitle"><div class="aim-security-copy"><p class="aim-eyebrow">TRẢI NGHIỆM PHẦN MỀM</p><h3 id="aimDemoTitle">UNESCO Security</h3><p>Khám phá trung tâm điều hành, nhân sự, lịch trực, theo dõi ca và báo cáo ngay trên web.</p></div><dl class="aim-demo-stats" aria-label="Số liệu minh họa trong demo"><div><dt>Ca cần bố trí</dt><dd>26</dd></div><div><dt>Ca đã bố trí</dt><dd>24<span>/26</span></dd></div><div><dt>Ca đã xác minh</dt><dd>19<span>/26</span></dd></div></dl></section>` : ''}
       ${model.id === 'unesco-hotel-restaurant-ai' ? `<section class="aim-security-demo" aria-labelledby="hotelDemoTitle">
         <div class="aim-security-copy">
@@ -244,6 +276,16 @@ function aiModelsAfterRender() {
   aimNavigation = '';
   hub.querySelectorAll('.aim-tab').forEach(link => link.addEventListener('click', () => { aimNavigation = 'tab'; }));
   hub.querySelectorAll('.aim-next a').forEach(link => link.addEventListener('click', () => { aimNavigation = 'next'; }));
+  if (model.id === aimSale.id) {
+    const target = hub.querySelector('unesco-sale-model');
+    const move = element => {element.focus({preventScroll:true});element.scrollIntoView({block:'start'});};
+    hub.querySelector('[data-sale-open]').onclick = () => move(target);
+    requestAnimationFrame(() => {if (target.isConnected) move(hub.querySelector('#aimModelTitle'));});
+    import('./sale-loader.js?v=1').catch(() => {
+      if (target?.isConnected) target.innerHTML = '<p role="alert">Không tải được mô hình. Hãy kiểm tra mạng và tải lại trang.</p>';
+    });
+    return;
+  }
   const steps = [...hub.querySelectorAll('.aim-step')], expand = hub.querySelector('[data-aim-expand]');
   const syncExpand = () => { const all = steps.every(step => step.open); expand.textContent = all ? 'Thu gọn tất cả' : 'Mở tất cả ' + steps.length + ' bước'; expand.setAttribute('aria-expanded', String(all)); };
   expand.onclick = () => { const open = !steps.every(step => step.open); steps.forEach(step => { step.open = open; }); syncExpand(); };

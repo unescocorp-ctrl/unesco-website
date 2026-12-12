@@ -1,0 +1,403 @@
+WEBVTT
+
+00:00.000 --> 00:04.056
+Chào mừng bạn đến với video demo hướng dẫn sử dụng UNESCO Sale.
+
+00:04.056 --> 00:09.785
+Đây là bản mô phỏng giao diện mục tiêu, được xây dựng theo phong cách thương mại hiện đại
+
+00:09.785 --> 00:12.747
+thống nhất màu xanh lam, xanh lá và nền trắng.
+
+00:12.747 --> 00:19.442
+Video sẽ đi qua toàn bộ mười sáu module, từ hàng hóa, mua hàng, kho, bán hàng tại quầy, đơn hàng đa kênh
+
+00:19.442 --> 00:23.175
+đến hóa đơn điện tử, kế toán UNESCO mười hai và trợ lý AI.
+
+00:23.175 --> 00:30.128
+Mỗi phần đều minh họa các thao tác chính, nút thêm, sửa, xóa, quay về, thoát và quy trình kiểm soát dữ liệu.
+
+00:30.128 --> 00:33.428
+Trước tiên, người dùng đăng nhập bằng tài khoản được cấp.
+
+00:33.428 --> 00:37.308
+Sau khi xác thực, hãy chọn công ty, chi nhánh và kho đang làm việc.
+
+00:37.308 --> 00:41.940
+Phạm vi này quyết định dữ liệu nào được xem và thao tác nào được phép thực hiện.
+
+00:41.940 --> 00:47.093
+Trên thanh đầu màn hình, người dùng có thể đổi chi nhánh hoặc kho mà không cần đăng xuất.
+
+00:47.093 --> 00:53.867
+Nút Quay về đưa bạn trở lại màn hình trước, còn nút Thoát chỉ đóng màn hình hiện tại, không đồng nghĩa với đăng xuất.
+
+00:53.867 --> 00:58.094
+Khi có dữ liệu chưa lưu, hệ thống luôn yêu cầu xác nhận trước khi rời đi.
+
+00:58.094 --> 01:00.821
+Module M không không là trung tâm điều hành.
+
+01:00.821 --> 01:04.973
+Trước khi xem số liệu, chọn kỳ báo cáo, chi nhánh, kho và kênh bán.
+
+01:04.973 --> 01:11.542
+Các thẻ chỉ tiêu hiển thị doanh thu, số đơn, giá vốn, lợi nhuận sau phí, công nợ và tiền thu hộ chưa nhận.
+
+01:11.542 --> 01:13.649
+Bên dưới là biểu đồ theo thời gian
+
+01:13.649 --> 01:17.987
+doanh thu theo kênh và danh sách công việc cần xử lý như đơn giao chậm
+
+01:17.987 --> 01:20.900
+hóa đơn chưa phát hành hoặc đối soát chưa khớp.
+
+01:20.900 --> 01:23.689
+Nhấp vào một chỉ tiêu để mở báo cáo chi tiết.
+
+01:23.689 --> 01:27.841
+Nút AI phân tích sẽ giải thích biến động và dẫn tới chứng từ nguồn.
+
+01:27.841 --> 01:34.207
+Trong module Hàng hóa, dùng nút Thêm mới để tạo sản phẩm, hoặc Nhập dữ liệu để nạp danh mục từ Excel.
+
+01:34.207 --> 01:41.519
+Mỗi sản phẩm có thể có nhiều biến thể, mã hàng S K U, barcode, đơn vị tính, thuế suất và tài khoản kế toán mặc định.
+
+01:41.519 --> 01:47.948
+Tab Bảng giá cho phép thiết lập giá theo chi nhánh, nhóm khách hàng, số lượng hoặc thời gian hiệu lực.
+
+01:47.948 --> 01:52.675
+Trên danh sách, các nút Xem, Sửa, Nhân bản và Xóa chỉ xuất hiện theo quyền.
+
+01:52.675 --> 02:00.112
+Hàng đã phát sinh giao dịch không bị xóa vật lý; hệ thống chuyển sang trạng thái ngừng kinh doanh để bảo toàn lịch sử.
+
+02:00.112 --> 02:03.203
+Module Mua hàng tổ chức quy trình theo từng bước.
+
+02:03.203 --> 02:08.563
+Người dùng lập đơn mua, chọn nhà cung cấp, kho nhận, mặt hàng, số lượng, giá và thuế.
+
+02:08.563 --> 02:11.779
+Sau khi lưu, gửi đơn cho người có thẩm quyền duyệt.
+
+02:11.779 --> 02:17.833
+Khi hàng về, chọn Nhận hàng; hệ thống cho phép nhận một phần nhiều lần và tự tạo phiếu nhập kho.
+
+02:17.833 --> 02:21.428
+Tiếp theo là ghi nhận hóa đơn mua, công nợ và thanh toán.
+
+02:21.428 --> 02:24.960
+Nếu hàng không đạt yêu cầu, dùng chức năng Trả hàng mua.
+
+02:24.960 --> 02:31.266
+Mọi lần sửa giá, số lượng hoặc điều khoản đều được lưu lịch sử và có thể truy ngược về chứng từ gốc.
+
+02:31.266 --> 02:37.060
+Module Kho hiển thị đồng thời tồn thực tế, tồn đang giữ, tồn đang vận chuyển và tồn khả dụng.
+
+02:37.060 --> 02:39.427
+Người dùng không sửa trực tiếp số tồn.
+
+02:39.427 --> 02:42.106
+Mọi thay đổi đều phát sinh từ sổ nhập xuất.
+
+02:42.106 --> 02:48.647
+Khi chuyển kho, hệ thống tạo phiếu xuất tại kho đi, trạng thái đang vận chuyển và phiếu nhập tại kho đến.
+
+02:48.647 --> 02:54.005
+Khi kiểm kho, nhập số lượng thực tế, xem chênh lệch và gửi duyệt trước khi điều chỉnh.
+
+02:54.005 --> 02:58.553
+Với hàng theo lô, hạn sử dụng hoặc số sê ri, có thể truy vết từng đơn vị.
+
+02:58.553 --> 03:02.540
+Nút Thẻ kho cho biết toàn bộ lịch sử tăng giảm của một mặt hàng.
+
+03:02.540 --> 03:06.654
+Tại màn hình P O S, quét barcode hoặc tìm sản phẩm theo mã và tên.
+
+03:06.654 --> 03:11.454
+Chọn khách hàng để áp dụng bảng giá, hạng thành viên, điểm thưởng và công nợ.
+
+03:11.454 --> 03:16.566
+Trong giỏ hàng, người dùng có thể đổi số lượng, chiết khấu, ghi chú hoặc xóa dòng.
+
+03:16.566 --> 03:23.548
+Nhấn Thanh toán để chọn tiền mặt, chuyển khoản, mã Q R, thẻ, ví điện tử, công nợ hoặc kết hợp nhiều phương thức.
+
+03:23.548 --> 03:26.727
+Các nút Giữ đơn và Gọi lại đơn hỗ trợ giờ cao điểm.
+
+03:26.727 --> 03:34.083
+Khi mất mạng, màn hình hiển thị trạng thái offline và tự đồng bộ giao dịch khi kết nối trở lại mà không tạo đơn trùng.
+
+03:34.083 --> 03:36.370
+Module Đơn hàng là trung tâm O M S.
+
+03:36.370 --> 03:41.990
+Tất cả đơn từ P O S, website, sàn và mạng xã hội được đưa về một danh sách thống nhất.
+
+03:41.990 --> 03:46.956
+Bộ lọc cho phép chọn kênh bán, gian hàng, chi nhánh, kho và từng trạng thái.
+
+03:46.956 --> 03:53.752
+Một đơn có trạng thái đơn hàng, giữ hàng, giao hàng, thanh toán, hóa đơn, đối soát và kế toán riêng biệt
+
+03:53.752 --> 03:57.346
+tránh hiểu nhầm rằng giao thành công là đã thu đủ tiền.
+
+03:57.346 --> 04:03.685
+Trong chi tiết đơn, timeline thể hiện các bước tiếp nhận, xác nhận, phân kho, đóng gói, giao hàng
+
+04:03.685 --> 04:05.188
+xuất hóa đơn và ghi sổ.
+
+04:05.188 --> 04:08.390
+Mỗi thao tác đều có người thực hiện và thời gian.
+
+04:08.390 --> 04:13.446
+Module Sàn thương mại điện tử quản lý các gian hàng Shopee, TikTok Shop, Lazada
+
+04:13.446 --> 04:16.135
+Tiki và các kênh khác qua connector riêng.
+
+04:16.135 --> 04:21.831
+Sau khi kết nối, người dùng ánh xạ mã sản phẩm của sàn với S K U chuẩn trong UNESCO Sale.
+
+04:21.831 --> 04:26.376
+Đơn hàng, sản phẩm và tồn khả dụng được đồng bộ theo lịch hoặc webhook.
+
+04:26.376 --> 04:30.856
+Nếu một mã chưa ánh xạ, đơn được đưa vào hàng chờ thay vì tự suy đoán.
+
+04:30.856 --> 04:34.697
+Màn hình Nhật ký đồng bộ lưu payload, lỗi và số lần thử lại.
+
+04:34.697 --> 04:40.266
+Nút Chạy lại xử lý có kiểm soát và khóa chống trùng để không nhân đôi đơn hoặc tồn kho.
+
+04:40.266 --> 04:44.554
+Social Commerce tập trung tin nhắn và bình luận từ các kênh đã kết nối.
+
+04:44.554 --> 04:49.447
+Chọn một hội thoại để xem hồ sơ khách hàng, lịch sử mua và công nợ ngay bên cạnh.
+
+04:49.447 --> 04:56.635
+Từ bình luận hoặc tin nhắn, nhân viên có thể thêm sản phẩm, xác nhận địa chỉ và tạo đơn mà không phải nhập lại dữ liệu.
+
+04:56.635 --> 05:03.220
+Với livestream, hệ thống nhận diện từ khóa chốt đơn và đưa các trường hợp chưa rõ vào danh sách cần xác nhận.
+
+05:03.220 --> 05:08.052
+Các chiến dịch chăm sóc được gắn với doanh thu, chi phí, lợi nhuận và tỷ lệ hoàn
+
+05:08.052 --> 05:11.435
+giúp đánh giá hiệu quả thực tế thay vì chỉ đếm tin nhắn.
+
+05:11.435 --> 05:16.672
+Trong module Vận chuyển, chọn đơn đã đóng gói để lấy báo giá từ các hãng giao hàng.
+
+05:16.672 --> 05:21.341
+So sánh cước, thời gian dự kiến và dịch vụ, sau đó tạo vận đơn và in nhãn.
+
+05:21.341 --> 05:27.398
+Timeline hiển thị quá trình lấy hàng, trung chuyển, đang giao, giao thành công hoặc chuyển hoàn.
+
+05:27.398 --> 05:34.465
+Với đơn thu hộ, sổ C O D theo dõi số dự kiến, số đã giao, số đang chờ đối soát, số thực nhận và phần chênh lệch.
+
+05:34.465 --> 05:41.091
+Khi hãng vận chuyển cập nhật phí hoặc khối lượng, hệ thống lưu cả giá trị cũ và mới để phục vụ khiếu nại.
+
+05:41.091 --> 05:47.630
+Customer 360 tổng hợp toàn bộ thông tin khách hàng trên một hồ sơ:, đơn hàng, sản phẩm đã mua, doanh thu
+
+05:47.630 --> 05:51.654
+lợi nhuận, công nợ, điểm thưởng, voucher, tin nhắn và khiếu nại.
+
+05:51.654 --> 05:59.198
+Hệ thống tính R F M để nhận diện khách V I P, khách có nguy cơ rời bỏ, khách mua theo chu kỳ hoặc khách thường trả hàng.
+
+05:59.198 --> 06:03.348
+Điểm thưởng được ghi theo sổ giao dịch, không sửa trực tiếp số dư.
+
+06:03.348 --> 06:06.492
+Khi khách trả hàng, điểm đã cộng được đảo tự động.
+
+06:06.492 --> 06:12.465
+Các nút Tạo đơn, Thu công nợ, Gửi tin và Điều chỉnh điểm đều tuân theo phân quyền và lưu audit.
+
+06:12.465 --> 06:17.269
+Module Thu chi và Công nợ quản lý tiền mặt, ngân hàng, phải thu và phải trả.
+
+06:17.269 --> 06:22.769
+Khi lập phiếu thu hoặc chi, chọn đối tượng, phương thức, chứng từ liên quan và số tiền.
+
+06:22.769 --> 06:26.499
+Chứng từ có thể ở trạng thái nháp, chờ duyệt hoặc đã duyệt.
+
+06:26.499 --> 06:32.314
+Bảng công nợ hiển thị số phát sinh, số đã thanh toán, số còn lại, hạn thanh toán và tuổi nợ.
+
+06:32.314 --> 06:37.941
+Từ một khoản phải thu, người dùng có thể Thu tiền, Đối trừ, Gửi nhắc nợ hoặc In xác nhận.
+
+06:37.941 --> 06:42.682
+Mọi điều chỉnh giảm công nợ đều cần lý do, quyền phù hợp và lưu vết đầy đủ.
+
+06:42.682 --> 06:47.513
+Module Đối soát nhận bảng kê thanh toán từ sàn, hãng vận chuyển hoặc ngân hàng.
+
+06:47.513 --> 06:53.323
+Sau khi import, hệ thống tự ghép từng dòng với đơn hàng và tách rõ tiền hàng, voucher người bán
+
+06:53.323 --> 06:59.438
+trợ giá sàn, phí cố định, phí thanh toán, vận chuyển, quảng cáo, tiếp thị liên kết và thuế khấu trừ.
+
+06:59.438 --> 07:03.475
+Các dòng chưa ghép hoặc có chênh lệch được đưa sang khu vực xử lý.
+
+07:03.475 --> 07:08.612
+Báo cáo lợi nhuận tính từ doanh thu thuần, trừ giá vốn và toàn bộ chi phí liên quan.
+
+07:08.612 --> 07:13.627
+Người dùng có thể nhấp vào một con số để xem chính xác dòng phí và chứng từ nguồn.
+
+07:13.627 --> 07:17.700
+Module Hóa đơn điện tử bắt đầu từ hóa đơn nháp được tạo từ đơn bán.
+
+07:17.700 --> 07:22.869
+Người dùng kiểm tra thông tin người mua, mã số thuế, hàng hóa, thuế suất và tổng tiền
+
+07:22.869 --> 07:25.118
+sau đó xem trước trước khi gửi duyệt.
+
+07:25.118 --> 07:28.219
+Quyền Lưu nháp, Duyệt và Phát hành được tách riêng.
+
+07:28.219 --> 07:34.907
+Khi nhà cung cấp hóa đơn trả lỗi, hệ thống lưu request, response và cho phép thử lại mà không phát hành trùng.
+
+07:34.907 --> 07:39.163
+Các nghiệp vụ điều chỉnh, thay thế hoặc hủy luôn có xác nhận và lý do.
+
+07:39.163 --> 07:44.696
+Quy tắc thuế được quản lý theo phiên bản và ngày hiệu lực, không hard-code trong giao diện.
+
+07:44.696 --> 07:51.274
+Module Kế toán UNESCO mười hai tạo chứng từ nháp từ đơn hàng, xuất kho, thanh toán, phí sàn và hàng trả.
+
+07:51.274 --> 07:56.144
+Tài khoản Nợ, Có được lấy từ mapping cấu hình, không ghi cứng trong mã nguồn.
+
+07:56.144 --> 08:02.532
+Kế toán kiểm tra diễn giải, đối tượng, tài khoản và số tiền, sau đó gửi duyệt hoặc ghi sổ theo quyền.
+
+08:02.532 --> 08:09.805
+Chứng từ đã ghi sổ không bị sửa trực tiếp; nếu cần thay đổi, hệ thống tạo chứng từ điều chỉnh liên kết với bản gốc.
+
+08:09.805 --> 08:16.825
+Màn hình đối chiếu so sánh doanh thu, thuế, giá vốn, tiền, công nợ và phí giữa UNESCO Sale với UNESCO mười hai.
+
+08:16.825 --> 08:23.179
+Trong AI điều hành, người dùng đặt câu hỏi bằng tiếng Việt, ví dụ:, đơn nào tuần này bị lỗ sau phí sàn
+
+08:23.179 --> 08:26.355
+mặt hàng nào cần nhập, hoặc công nợ nào đã quá hạn.
+
+08:26.355 --> 08:32.522
+Mỗi câu trả lời phải ghi rõ công ty, kỳ dữ liệu, thời điểm cập nhật, nguồn chứng từ và mức tin cậy.
+
+08:32.522 --> 08:38.689
+AI có thể tạo nháp đề nghị mua, chuyển kho, hóa đơn hoặc bút toán, nhưng không tự phát hành hóa đơn
+
+08:38.689 --> 08:41.056
+hoàn tiền, điều chỉnh tồn hoặc ghi sổ.
+
+08:41.056 --> 08:45.353
+Người dùng xem bằng chứng, chỉnh sửa đề xuất, gửi duyệt hoặc từ chối.
+
+08:45.353 --> 08:47.970
+Toàn bộ hành động của AI được lưu nhật ký.
+
+08:47.970 --> 08:52.655
+Module Hệ thống quản lý người dùng, vai trò, quyền và phạm vi dữ liệu.
+
+08:52.655 --> 08:59.682
+Một người có thể được xem toàn công ty, chỉ một chi nhánh, một số kho hoặc chỉ dữ liệu do mình phụ trách.
+
+08:59.682 --> 09:05.438
+Ma trận quyền tách rõ Xem, Thêm, Sửa, Xóa bản nháp, Duyệt, Ghi sổ, Export và Cấu hình.
+
+09:05.438 --> 09:10.123
+Audit ghi người thao tác, thời gian, giá trị cũ, giá trị mới và lý do.
+
+09:10.123 --> 09:17.084
+Khu vực Tích hợp hiển thị trạng thái kết nối, lần đồng bộ cuối, lỗi gần nhất và ngày hết hạn credential.
+
+09:17.084 --> 09:20.966
+Secret luôn được che, mã hóa và không xuất hiện trong log.
+
+09:20.966 --> 09:28.913
+Trung tâm Báo cáo tập hợp báo cáo bán hàng, hàng hóa, kho, khách hàng, công nợ, đối soát, lợi nhuận, hóa đơn và kế toán.
+
+09:28.913 --> 09:33.217
+Chọn kỳ, chi nhánh, kho, kênh và trạng thái, sau đó nhấn Làm mới.
+
+09:33.217 --> 09:40.700
+Mọi chỉ tiêu đều có khả năng drill down, từ số tổng hợp xuống danh sách đơn, dòng hàng, dòng phí và chứng từ gốc.
+
+09:40.700 --> 09:45.998
+Người dùng có thể lưu bộ lọc thường dùng, chọn cột, in hoặc xuất Excel và P D F.
+
+09:45.998 --> 09:53.414
+File xuất ghi rõ công ty, kỳ báo cáo, thời điểm và người thực hiện, đồng thời tuân thủ phạm vi dữ liệu được cấp.
+
+09:53.414 --> 09:58.959
+Luồng xuyên suốt bắt đầu khi đơn được tiếp nhận từ P O S, website, sàn hoặc mạng xã hội.
+
+09:58.959 --> 10:02.676
+Hệ thống chống trùng, ánh xạ sản phẩm, giữ tồn và phân kho.
+
+10:02.676 --> 10:06.709
+Sau khi đóng gói, đơn được giao, thu tiền hoặc ghi nhận công nợ.
+
+10:06.709 --> 10:11.875
+Bảng kê từ sàn và hãng vận chuyển được đối soát để xác định tiền thực nhận và phí.
+
+10:11.875 --> 10:15.215
+Tiếp theo, UNESCO Sale lập hóa đơn nháp, tính giá vốn
+
+10:15.215 --> 10:19.499
+tạo bút toán nháp và chuyển sang UNESCO mười hai sau khi được duyệt.
+
+10:19.499 --> 10:22.587
+Cuối cùng, báo cáo và AI kiểm tra các chênh lệch.
+
+10:22.587 --> 10:25.674
+Mọi bước đều truy ngược được về chứng từ ban đầu.
+
+10:25.674 --> 10:29.837
+Bạn vừa xem toàn bộ quy trình sử dụng các module chính của UNESCO Sale.
+
+10:29.837 --> 10:34.644
+Trong mọi màn hình, hãy dùng Quay về để trở lại màn hình cha và giữ nguyên bộ lọc;
+
+10:34.644 --> 10:38.104
+dùng Thoát để đóng màn hình hiện tại, không phải đăng xuất.
+
+10:38.104 --> 10:44.846
+Các thao tác xóa, hoàn tiền, điều chỉnh tồn, phát hành hóa đơn và ghi sổ luôn cần quyền phù hợp, xác nhận và audit.
+
+10:44.846 --> 10:48.012
+Bản video này là demo mô phỏng theo thiết kế mục tiêu.
+
+10:48.012 --> 10:50.533
+Khi có mã nguồn hoặc ảnh chụp phần mềm thật
+
+10:50.533 --> 10:57.921
+toàn bộ storyboard và lời thoại có thể được thay thế bằng video thao tác thực tế mà không phải xây dựng lại cấu trúc nội dung.

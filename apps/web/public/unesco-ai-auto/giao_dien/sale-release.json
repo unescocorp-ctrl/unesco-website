@@ -1,0 +1,206 @@
+{
+  "product": "unesco-sale",
+  "schema": 1,
+  "version": "1.0.0",
+  "published": "2026-12-12",
+  "notes": [
+    "Thử bán tại quầy hoặc qua sàn, đối chiếu tiền, hàng và lãi sau phí.",
+    "Ghi đơn thử, thu phần còn thiếu và xem báo cáo. Hoàn tác để trả lại hàng vào kho.",
+    "Chọn một trong 16 phân hệ để xem thao tác và video mô phỏng."
+  ],
+  "modules": [
+    {
+      "title": "Trung tâm điều hành",
+      "group": "Điều hành",
+      "summary": "Xem doanh thu, đơn chờ xử lý và các khoản thu hộ theo từng chi nhánh.",
+      "steps": [
+        "Chọn kỳ, chi nhánh và kênh bán.",
+        "Xem chỉ tiêu và cảnh báo nổi bật.",
+        "Mở một chỉ tiêu để xem các đơn liên quan."
+      ],
+      "check": "Kiểm tra thời điểm cập nhật và tổng tiền trên các đơn gốc.",
+      "chapter": 58
+    },
+    {
+      "title": "Hàng hóa và bảng giá",
+      "group": "Kho hàng",
+      "summary": "Quản lý mã hàng, biến thể và giá bán cho từng nhóm khách.",
+      "steps": [
+        "Thêm sản phẩm hoặc nhập danh mục từ Excel.",
+        "Khai báo mã hàng, mã vạch và đơn vị tính.",
+        "Chọn nhóm khách và thời gian áp dụng giá."
+      ],
+      "check": "Thử tra một mã vạch để kiểm tra đúng sản phẩm và giá đang áp dụng.",
+      "chapter": 88
+    },
+    {
+      "title": "Mua hàng và nhà cung cấp",
+      "group": "Kho hàng",
+      "summary": "Theo dõi hàng về từng đợt và số tiền còn phải trả nhà cung cấp.",
+      "steps": [
+        "Chọn nhà cung cấp, kho nhận và số lượng đặt.",
+        "Gửi duyệt đơn mua rồi ghi số lượng thực nhận.",
+        "Đối chiếu hóa đơn mua với phiếu nhập kho."
+      ],
+      "check": "So sánh tổng số đã nhận với số đặt và số còn chờ giao.",
+      "chapter": 120
+    },
+    {
+      "title": "Quản lý kho",
+      "group": "Kho hàng",
+      "summary": "Phân biệt hàng có thể bán với hàng đang giữ cho khách hoặc đang chuyển kho.",
+      "steps": [
+        "Chọn kho và tìm mặt hàng cần kiểm tra.",
+        "Nhập số đếm thực tế vào phiếu kiểm kho.",
+        "Xem chênh lệch trên thẻ kho và gửi duyệt."
+      ],
+      "check": "Tồn đầu kỳ cộng nhập, trừ xuất phải bằng tồn cuối kỳ.",
+      "chapter": 151
+    },
+    {
+      "title": "Bán hàng tại quầy",
+      "group": "Bán hàng",
+      "summary": "Tạo giỏ hàng, thu tiền và theo dõi phần khách còn nợ.",
+      "steps": [
+        "Quét mã vạch hoặc tìm theo tên hàng.",
+        "Chọn khách và kiểm tra số lượng, giá, giảm giá.",
+        "Chọn cách thanh toán, nhập số đã thu và in phiếu."
+      ],
+      "check": "Đối chiếu số thu thực tế và phần còn nợ với tổng đơn.",
+      "chapter": 183
+    },
+    {
+      "title": "Đơn hàng đa kênh",
+      "group": "Bán hàng",
+      "summary": "Theo dõi riêng tình trạng giao hàng, thu tiền và đối soát trên từng đơn.",
+      "steps": [
+        "Lọc đơn theo kênh bán và xác nhận đơn.",
+        "Chọn kho còn hàng và giữ số lượng cần giao.",
+        "Đóng gói, bàn giao và mở lịch sử đơn."
+      ],
+      "check": "Kiểm tra khoản phải thu kể cả khi đơn đã giao thành công.",
+      "chapter": 214
+    },
+    {
+      "title": "Sàn thương mại điện tử",
+      "group": "Bán hàng",
+      "summary": "Ghép mã sản phẩm trên từng gian hàng với mã hàng trong kho.",
+      "steps": [
+        "Chọn gian hàng cần đồng bộ.",
+        "Ghép từng biến thể với mã hàng tương ứng.",
+        "Mở nhật ký để xử lý các mã chưa khớp."
+      ],
+      "check": "Khi đồng bộ lại, kiểm tra mỗi mã đơn chỉ xuất hiện một lần.",
+      "chapter": 248
+    },
+    {
+      "title": "Mạng xã hội và livestream",
+      "group": "Bán hàng",
+      "summary": "Tạo đơn từ hội thoại hoặc bình luận đã được khách xác nhận.",
+      "steps": [
+        "Chọn tin nhắn hoặc bình luận chốt đơn.",
+        "Xác nhận mặt hàng, số lượng và địa chỉ giao.",
+        "Tạo đơn hoặc giao nhân viên liên hệ lại."
+      ],
+      "check": "Kiểm tra lịch sử hội thoại để tránh tạo hai đơn cho cùng một yêu cầu.",
+      "chapter": 280
+    },
+    {
+      "title": "Vận chuyển và thu hộ",
+      "group": "Bán hàng",
+      "summary": "Theo dõi tiền thu hộ (COD) từ lúc giao hàng đến khi hãng chuyển tiền.",
+      "steps": [
+        "Chọn dịch vụ theo cước và thời gian dự kiến.",
+        "Tạo vận đơn và in nhãn giao hàng.",
+        "So sánh bảng kê thu hộ với tiền đã nhận."
+      ],
+      "check": "Tách phí vận chuyển khỏi khoản tiền thu hộ còn thiếu.",
+      "chapter": 311
+    },
+    {
+      "title": "Khách hàng và điểm thưởng",
+      "group": "Bán hàng",
+      "summary": "Xem lịch sử mua, công nợ và từng lần cộng, trừ điểm trên một hồ sơ.",
+      "steps": [
+        "Tìm khách và mở các đơn đã mua.",
+        "Chọn nhóm khách cần chăm sóc.",
+        "Mở lịch sử điểm và xem chứng từ liên quan."
+      ],
+      "check": "Khi khách trả hàng, kiểm tra số điểm đã thu hồi theo đơn gốc.",
+      "chapter": 341
+    },
+    {
+      "title": "Thu chi và công nợ",
+      "group": "Tài chính",
+      "summary": "Theo dõi số đã thanh toán, số còn nợ và hạn trả của từng chứng từ.",
+      "steps": [
+        "Chọn đối tượng và lập phiếu thu hoặc chi.",
+        "Gắn khoản thanh toán với chứng từ tương ứng.",
+        "Xem số còn lại và các khoản quá hạn."
+      ],
+      "check": "Đối chiếu tổng tiền phân bổ cho các chứng từ với số tiền trên phiếu.",
+      "chapter": 372
+    },
+    {
+      "title": "Đối soát và lợi nhuận",
+      "group": "Tài chính",
+      "summary": "Tìm lý do tiền thực nhận khác tiền bán và xem lãi sau phí của từng đơn.",
+      "steps": [
+        "Chọn kỳ và nạp bảng kê thanh toán.",
+        "Ghép từng dòng với đơn bán, kiểm tra khoản lệch.",
+        "Mở chi tiết giá vốn và phí của đơn."
+      ],
+      "check": "Kiểm tra mỗi khoản phí chỉ được trừ một lần.",
+      "chapter": 403
+    },
+    {
+      "title": "Hóa đơn điện tử và thuế",
+      "group": "Tài chính",
+      "summary": "Rà soát hóa đơn nháp theo từng dòng hàng trước khi gửi duyệt.",
+      "steps": [
+        "Tạo bản nháp từ đơn bán.",
+        "Kiểm tra người mua, mã số thuế và từng thuế suất.",
+        "Xem trước tổng tiền rồi gửi người có quyền duyệt."
+      ],
+      "check": "Tra cứu trạng thái phát hành trước khi gửi lại yêu cầu bị gián đoạn.",
+      "chapter": 434
+    },
+    {
+      "title": "Kế toán UNESCO XII",
+      "group": "Tài chính",
+      "summary": "Đối chiếu chứng từ nháp với doanh thu, thuế và giá vốn của đơn gốc.",
+      "steps": [
+        "Mở chứng từ nháp từ giao dịch bán hàng.",
+        "Kiểm tra tài khoản Nợ, Có và số tiền.",
+        "Gửi duyệt rồi đối chiếu kết quả với UNESCO XII."
+      ],
+      "check": "Kiểm tra tổng Nợ bằng tổng Có và mỗi chứng từ có liên kết về nguồn.",
+      "chapter": 465
+    },
+    {
+      "title": "AI điều hành",
+      "group": "Điều hành",
+      "summary": "Tìm đơn lỗ sau phí và xem chứng từ làm căn cứ cho đề xuất của AI.",
+      "steps": [
+        "Hỏi “Tuần này đơn nào lỗ sau phí sàn?”.",
+        "Mở đơn gốc và kiểm tra các dòng phí.",
+        "Sửa đề xuất rồi gửi duyệt hoặc từ chối."
+      ],
+      "check": "Người có thẩm quyền quyết định việc ghi sổ và phát hành hóa đơn.",
+      "chapter": 497
+    },
+    {
+      "title": "Người dùng và phân quyền",
+      "group": "Hệ thống",
+      "summary": "Giới hạn dữ liệu theo vai trò, chi nhánh và kho của từng người dùng.",
+      "steps": [
+        "Chọn người dùng và gán vai trò.",
+        "Chọn chi nhánh, kho và thao tác được phép.",
+        "Xem quyền thực tế và nhật ký thay đổi."
+      ],
+      "check": "Kiểm tra quyền xem, sửa, duyệt và ghi sổ riêng cho từng vai trò.",
+      "chapter": 528
+    }
+  ],
+  "ui": "1.0.0"
+}

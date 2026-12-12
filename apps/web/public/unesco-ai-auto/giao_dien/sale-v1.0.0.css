@@ -1,0 +1,93 @@
+:host{display:block;container-type:inline-size;--ink:#103858;--muted:#4a6579;--line:#d3e2ea;--green:#006c50;--blue:#075c9b;color:var(--ink);font:15px/1.5 "Segoe UI",Arial,sans-serif;overflow-wrap:anywhere}
+*{box-sizing:border-box;min-width:0}
+p,h3,dl,dt,dd{margin:0}
+h3,strong,button,.row{display:flex;align-items:center;gap:9px}
+.row{justify-content:space-between;flex-wrap:wrap}
+svg{flex:none}
+h3{font-size:20px;letter-spacing:-.02em;font-weight:730;line-height:1.3}
+button,select,input{font:inherit;color:inherit;border-radius:9px;min-height:42px}
+button,summary,select{cursor:pointer}
+button{padding:6px 10px;justify-content:center;background:transparent;border:0;color:var(--blue);font-size:14px;font-weight:650}
+button:hover:not(:disabled){background:#e7f1fa}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #0283c8;outline-offset:3px}
+button:disabled{opacity:.45;cursor:default}
+.trial,.guide{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
+.entry,.result{padding:clamp(16px,2.2cqw,29px);border-radius:19px}
+.entry{border:1px solid var(--line);background:#fff}
+.entry h3 svg{color:var(--green)}
+.switch{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;margin:14px 0 18px;background:#f0f5f8;border-radius:12px}
+.switch button{color:#38556c}
+.switch button[aria-pressed=true],.switch button[aria-pressed=true]:hover{background:#057553;color:white;box-shadow:0 2px 6px #0a513421}
+label,.qty>span{font-weight:650;font-size:14px}
+input,select{display:block;border:1px solid #bed1dd;background-color:#fff;padding:9px 11px;width:100%;font-size:16px}
+select{margin-top:6px}
+#paid{font-weight:700;font-size:19px;text-align:right;font-variant-numeric:tabular-nums}
+#paid[aria-invalid=true]{border-color:#bb2811}
+#paid[aria-invalid=true]+.fine{color:#a12813}
+.fine,.limit,.learn p{color:var(--muted)}
+.fine,.limit{font-size:13px;margin-top:7px}
+.qty{margin:17px 0 8px;padding-top:14px;border-top:1px solid var(--line)}
+.counter{display:grid;align-items:center;grid-template-columns:43px 48px 43px;text-align:center;font-weight:700}
+.counter button{background:#f0f7fa;border:1px solid var(--line);font-size:21px;padding:0}
+.result{background:linear-gradient(128deg,#0c325a,#0b4d70 65%,#116766);color:#fff;display:flex;flex-direction:column;font-variant-numeric:tabular-nums}
+.result svg{color:#85ebc6}
+.result small{font-weight:600;color:#c7dfed;font-size:13px}
+.receipt{margin:18px 0;}
+.receipt>div{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px;justify-content:space-between;padding:9px 0}
+dt{color:#d3e8f6}
+dd{font-size:17px;font-weight:650}
+.receipt .profit{border-top:1px dashed #ffffff66;margin-top:9px;padding-top:13px}
+.profit dt{color:white;font-size:17px;font-weight:600}
+#profit{font-size:clamp(24px,3.3cqw,36px);line-height:1.2;color:#98ffcd;letter-spacing:-.02em}
+#profit.loss{color:#ffce9d}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto;}
+.pair div{display:flex;flex-direction:column;border-radius:12px;background:#fff1;border:1px solid #fff3;padding:13px}
+.pair span{font-size:13px;color:#d6edfc}
+.pair b{font-size:clamp(16px,1.9cqw,22px);margin-top:5px;line-height:1.3}
+details{margin:16px 0 0;font-size:14px}
+summary{width:max-content;max-width:100%;font-weight:600}
+details p{margin:7px 0 0;color:#d6edfc}
+aside{display:flex;gap:16px;align-items:center;padding:16px 20px;border-radius:13px;border:1px solid #bbe4d6;background:#effbf6;margin:16px 0 9px;color:#154b41}
+aside strong{flex:none;color:var(--green)}
+.limit{margin:8px 0}
+.learn{margin-top:28px;border-top:1px solid var(--line);padding-top:24px}
+.label{font-size:11.5px;font-weight:750;letter-spacing:.11em;color:var(--green)}
+.learn h3{font-size:clamp(22px,3cqw,29px);margin:5px 0 6px}
+.guide{margin-top:22px;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:clamp(16px,3cqw,40px)}
+#module{font-weight:650;background-color:#f7fbff}
+.learn .brief{margin-top:12px;color:var(--ink)}
+ol{list-style:none;counter-reset:step;padding:0;margin:16px 0}
+li{position:relative;counter-increment:step;padding-left:34px;margin-top:10px}
+li::before{content:counter(step);display:grid;place-items:center;background:#ddf3ed;border-radius:50%;height:24px;width:24px;position:absolute;left:0;font-size:13px;font-weight:700;color:var(--green)}
+.learn .check{border-left:3px solid #23885d;padding-left:12px;font-size:14px}
+.check b{display:block;color:var(--green)}
+video{display:block;width:100%;border-radius:14px;aspect-ratio:16/9;background:#0a2840;object-fit:contain}
+.tools{margin:12px 0 4px}
+.tools .go{background:#066aaa;color:white;padding:9px 14px}
+.tools .go:hover:not(:disabled){background:#00518c}
+@container (max-width:760px){
+ .trial,.guide{grid-template-columns:1fr;gap:15px}
+ aside{display:block;padding:14px}aside p{margin:6px 0 0}
+ .receipt{margin:9px 0}.pair div{padding:10px}
+ button{min-height:44px}
+}
+@container (max-width:350px){
+ .entry,.result{padding:12px}.entry>.row,.tools{gap:4px}h3{font-size:17px}
+ .pair{grid-template-columns:1fr}.switch button{font-size:13px;padding:4px}
+ select{font-size:15px} #reset,#intro{padding:4px}
+}
+
+.commit{background:var(--green);color:white;font-size:16px;min-height:46px;width:100%;margin-top:16px}
+.commit:hover:not(:disabled){background:#004c39}
+.book{margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:clamp(12px,2cqw,24px)}
+.book h3 span{color:var(--green)}
+.totals{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
+.totals div{padding:12px;background:#f1f7fb;color:var(--muted);font-size:14px;border-radius:12px}
+.totals b{display:block;color:#10446b;font-size:clamp(16px,2cqw,23px);font-variant-numeric:tabular-nums}
+.totals div:last-child{background:#e6f6ed}
+.totals div:last-child b{color:var(--green)}
+#journal-note{font-size:14px;color:var(--muted)}
+#rows{max-height:280px;overflow:auto}
+.order{margin-top:10px;border-top:1px solid var(--line);padding:12px 0 1px;font-size:14px}
+.order button{border:1px solid #b6d5e9}
+@container(max-width:690px){.totals{grid-template-columns:repeat(2,1fr)}.totals div{padding:9px}}
