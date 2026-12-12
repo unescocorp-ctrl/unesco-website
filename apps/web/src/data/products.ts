@@ -1,3 +1,4 @@
+import { erpSx } from './erp-sx';
 /**
  * DANH MỤC SẢN PHẨM VÀ BẢNG GIÁ – MỘT NGUỒN DUY NHẤT
  * ------------------------------------------------------------------
@@ -121,6 +122,15 @@ export const products: Product[] = [
     price: 'Liên hệ', priceNote: 'Đánh giá cùng đội vận hành trước khi triển khai',
     href: '/san-pham/unesco-security/',
     media: { img: '/san-pham/unesco-security/assets/video-poster.jpg', alt: 'UNESCO Security: giới thiệu quản lý dịch vụ bảo vệ với dữ liệu minh họa', video: '/san-pham/unesco-security/media/unesco-gioi-thieu-60-giay.mp4' },
+  },
+  {
+    id: erpSx.id, name: erpSx.name, family: 'chuyen-nganh', badge: erpSx.badge,
+    short: 'Điều hành sản xuất theo đơn hàng',
+    tagline: erpSx.description,
+    points: ['Thử 4 phương án vật tư và giờ máy', 'Xem quy trình và 30 phân hệ dự kiến', 'Mô phỏng giá thành và công nợ'],
+    price: 'Liên hệ', priceNote: 'Đang phát triển, dùng dữ liệu minh họa',
+    href: erpSx.href,
+    media: { img: erpSx.image, alt: 'UNESCO ERP Sản xuất AI', width: 1280, height: 853 },
   },
 ];
 

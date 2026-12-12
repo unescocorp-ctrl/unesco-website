@@ -1,0 +1,152 @@
+[
+  {
+    "id": "M00",
+    "name": "Trung tâm điều hành AI",
+    "goal": "Xác định đơn có thể trễ, nguyên nhân và việc cần giám đốc quyết định trước giờ chốt."
+  },
+  {
+    "id": "M01",
+    "name": "Quản lý tổ chức doanh nghiệp",
+    "goal": "Giao việc và duyệt đúng cấp theo xưởng, kho, ca và trung tâm chi phí."
+  },
+  {
+    "id": "M02",
+    "name": "Quản lý khách hàng và CRM",
+    "goal": "Thống nhất hồ sơ khách, tách nơi giao khỏi đơn vị thanh toán và theo dõi cơ hội bán hàng."
+  },
+  {
+    "id": "M03",
+    "name": "Báo giá, hợp đồng và đơn hàng",
+    "goal": "Xác định giá, lượng và hạn có thể cam kết dựa trên chi phí, tín dụng và năng lực giao."
+  },
+  {
+    "id": "M04",
+    "name": "Thiết kế sản phẩm và quy trình công nghệ",
+    "goal": "Chốt bản vẽ, tiêu chuẩn kiểm tra và thứ tự công đoạn trước khi tính vật tư hoặc xếp lịch."
+  },
+  {
+    "id": "M05",
+    "name": "Định mức nguyên vật liệu BOM",
+    "goal": "Tính vật tư chuẩn theo phiên bản và công đoạn để lập nhu cầu, cấp phát và đo chênh lệch."
+  },
+  {
+    "id": "M06",
+    "name": "Lập kế hoạch sản xuất",
+    "goal": "Tính lượng phải làm, lịch khả thi và ngày giao sớm nhất, tránh phân bổ trùng nguồn lực."
+  },
+  {
+    "id": "M07",
+    "name": "Hoạch định nhu cầu nguyên vật liệu MRP",
+    "goal": "Tính lượng cần mua và hạn đặt để vật tư đạt kiểm tra trước công đoạn cần dùng."
+  },
+  {
+    "id": "M08",
+    "name": "Quản lý mua hàng và nhà cung cấp",
+    "goal": "Chọn nguồn giao đủ vật tư đạt chuẩn trước giờ cấp liệu với chi phí về kho phù hợp."
+  },
+  {
+    "id": "M09",
+    "name": "Quản lý kho nguyên vật liệu",
+    "goal": "Tính lượng cấp được theo kho, vị trí và lô. Truy được vật tư đã tiêu dùng về từng phiếu nhập."
+  },
+  {
+    "id": "M10",
+    "name": "Quản lý lệnh sản xuất",
+    "goal": "Chuyển nhu cầu thành lệnh có định mức, sản lượng, tuyến công nghệ và nguồn lực xác định."
+  },
+  {
+    "id": "M11",
+    "name": "Quản lý phân xưởng và công đoạn",
+    "goal": "Theo dõi bán thành phẩm theo ca, tìm bước ùn tắc và xác định lượng có thể chuyển tiếp."
+  },
+  {
+    "id": "M12",
+    "name": "Quản lý máy móc và công suất",
+    "goal": "Tìm máy thay thế và tính phần công suất thiếu trước hạn từng lệnh."
+  },
+  {
+    "id": "M13",
+    "name": "Quản lý bảo trì, bảo dưỡng",
+    "goal": "Dự trù giờ ngừng máy, phụ tùng, nhân lực. Chỉ trả máy về lịch khi đủ xác nhận bàn giao."
+  },
+  {
+    "id": "M14",
+    "name": "Quản lý chất lượng sản phẩm",
+    "goal": "Xác định lượng được dùng, cách ly hoặc làm lại. Truy lô và khách hàng liên quan khi có lỗi."
+  },
+  {
+    "id": "M15",
+    "name": "Quản lý hao hụt, phế liệu, phế phẩm",
+    "goal": "Tách hao hụt, vật liệu thu hồi và sản phẩm loại. Xác định chênh lệch cần điều tra."
+  },
+  {
+    "id": "M16",
+    "name": "Quản lý sản phẩm dở dang",
+    "goal": "Chốt số lượng dở dang từng công đoạn khi bàn giao ca và khóa kỳ. Phân biệt hàng chờ kiểm, làm lại và đã loại."
+  },
+  {
+    "id": "M17",
+    "name": "Quản lý kho thành phẩm",
+    "goal": "Xác định lô có thể giao, vị trí và đơn đã giữ. Ngăn cấp trùng hoặc giao hàng cách ly."
+  },
+  {
+    "id": "M18",
+    "name": "Quản lý giao hàng và vận chuyển",
+    "goal": "Đối chiếu lượng xuất và lượng khách thực nhận. Tách hàng đang đi, giao thiếu, bị từ chối và chờ hoàn."
+  },
+  {
+    "id": "M19",
+    "name": "Quản lý nhân sự, chấm công, tiền lương",
+    "goal": "Xếp ca theo kỹ năng, tính lương theo quy chế và phân bổ chi phí đúng lệnh. Theo dõi thanh toán riêng."
+  },
+  {
+    "id": "M20",
+    "name": "Quản lý năng suất và KPI",
+    "goal": "So sánh năng suất tổ có cơ cấu sản phẩm khác nhau bằng giờ chuẩn. Tách ảnh hưởng lỗi, thiếu vật tư và dừng máy."
+  },
+  {
+    "id": "M21",
+    "name": "Tập hợp chi phí và tính giá thành",
+    "goal": "Xác định chi phí theo lệnh và lô, giải thích chênh lệch với chuẩn và chuyển đúng dở dang giữa kỳ."
+  },
+  {
+    "id": "M22",
+    "name": "Quản lý tài chính, kế toán, công nợ",
+    "goal": "Quản lý phải thu, phải trả. Tách chứng từ nguồn, dự thảo, ghi sổ và thanh toán."
+  },
+  {
+    "id": "M23",
+    "name": "Quản lý dòng tiền và ngân sách",
+    "goal": "Dự báo thiếu tiền, kiểm tra hạn mức trước cam kết. Tách thanh khoản và ngân sách."
+  },
+  {
+    "id": "M24",
+    "name": "Quản lý tài sản, công cụ dụng cụ",
+    "goal": "Xác định vị trí, người giữ và khả năng sử dụng máy, khuôn và dụng cụ cho từng lệnh."
+  },
+  {
+    "id": "M25",
+    "name": "Quản lý hồ sơ và chứng từ điện tử",
+    "goal": "Tìm bản chứng từ đã dùng khi ra quyết định và hồ sơ còn thiếu theo đơn hoặc lô."
+  },
+  {
+    "id": "M26",
+    "name": "Báo cáo quản trị và phân tích lợi nhuận",
+    "goal": "Xác định lãi gộp theo đơn, sản phẩm và khách hàng. Tách ảnh hưởng từ giá, tiêu hao và năng suất."
+  },
+  {
+    "id": "M27",
+    "name": "Kiểm soát nội bộ và cảnh báo rủi ro",
+    "goal": "Phát hiện sai lệch liên phòng ban và kiểm tra bằng chứng khắc phục trước khi đóng vụ việc."
+  },
+  {
+    "id": "M28",
+    "name": "Quản lý người dùng, phân quyền và nhật ký",
+    "goal": "Giới hạn quyền theo công ty, xưởng, hành động và thời gian. Truy vết người xem, lập, duyệt hoặc sửa, kể cả qua BOT."
+  },
+  {
+    "id": "M29",
+    "name": "Hệ thống AI Agent tự động điều hành",
+    "goal": "Gom cảnh báo thành vụ việc, giao kiểm tra có hạn và xác minh kết quả sau xử lý tại nguồn."
+  }
+]

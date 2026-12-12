@@ -1,3 +1,4 @@
+import { erpSx } from './erp-sx';
 /**
  * MENU CHÍNH – theo sơ đồ "Sitemap & Main Navigation" của bộ thiết kế website.
  * Mỗi nhóm có trang chính (href) và danh sách trang con (items) hiện khi rê chuột.
@@ -8,7 +9,10 @@ export type NavLink = { label: string; href: string; icon: string };
 export type NavGroup = { label: string; href: string; items?: NavLink[]; mega?: boolean; mobileLabel?: string };
 
 export const mainNav: NavGroup[] = [
-  { label: 'Mô hình AI Unesco', href: '/unesco-ai-auto/' },
+  { label: 'Mô hình AI Unesco', href: '/unesco-ai-auto/', items: [
+    { label: 'Trung tâm mô hình AI', href: '/unesco-ai-auto/', icon: 'layers' },
+    { label: erpSx.name, href: erpSx.href, icon: 'factory' },
+  ] },
   {
     label: 'Sản phẩm', href: '/san-pham/', mega: true, items: [
       { label: 'Tất cả sản phẩm', href: '/san-pham/', icon: 'layers' },
