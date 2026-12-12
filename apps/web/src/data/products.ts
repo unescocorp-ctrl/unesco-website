@@ -122,6 +122,15 @@ export const products: Product[] = [
     href: '/san-pham/unesco-security/',
     media: { img: '/san-pham/unesco-security/assets/video-poster.jpg', alt: 'UNESCO Security: giới thiệu quản lý dịch vụ bảo vệ với dữ liệu minh họa', video: '/san-pham/unesco-security/media/unesco-gioi-thieu-60-giay.mp4' },
   },
+  {
+    id: 'unesco-property-ai', name: 'UNESCO PROPERTY AI', family: 'chuyen-nganh', badge: 'Đang phát triển',
+    short: 'Quản lý căn hộ, nhà trọ và homestay',
+    tagline: 'Theo dõi phòng trống, lịch nhận khách và công nợ tại nhiều cơ sở. Thử một ca vận hành với 23 phân hệ trên dữ liệu mẫu.',
+    points: ['Kiểm tra trùng lịch và thời gian bàn giao phòng', 'Đối chiếu điện nước, tiền thuê và tiền cọc', 'Giao việc cho nhân viên và kiểm tra kết quả dọn phòng'],
+    price: 'Liên hệ', priceNote: 'Bản demo dùng dữ liệu mẫu và trợ lý AI theo kịch bản.',
+    href: '/san-pham/unesco-property-ai/', demo: '/san-pham/unesco-property-ai/demo/',
+    media: { img: '/san-pham/unesco-property-ai/cover.svg', alt: 'UNESCO PROPERTY AI với ba cơ sở lưu trú minh họa', width: 1280, height: 720 },
+  },
 ];
 
 export const familyOf = (id: FamilyId) => families.find((f) => f.id === id)!;
