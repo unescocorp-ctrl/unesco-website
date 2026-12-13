@@ -1,12 +1,12 @@
 {
   "product": "unesco-sale",
   "schema": 1,
-  "version": "1.0.0",
-  "published": "2026-12-12",
+  "version": "1.2.0",
+  "published": "2026-12-13",
   "notes": [
-    "Thử bán tại quầy hoặc qua sàn, đối chiếu tiền, hàng và lãi sau phí.",
-    "Ghi đơn thử, thu phần còn thiếu và xem báo cáo. Hoàn tác để trả lại hàng vào kho.",
-    "Chọn một trong 16 phân hệ để xem thao tác và video mô phỏng."
+    "Chuyển hàng giữa Kho chính và Kho chi nhánh. Tổng tồn và trị giá không đổi khi chuyển.",
+    "Chọn kho xuất để bán thử, thu công nợ và đối chiếu lãi sau phí. Có thể lọc đơn và báo cáo theo kho.",
+    "Giữ nguyên video hướng dẫn 16 phân hệ và các đơn mẫu đang mở khi cập nhật từ 1.0.0."
   ],
   "modules": [
     {
@@ -54,7 +54,7 @@
         "Nhập số đếm thực tế vào phiếu kiểm kho.",
         "Xem chênh lệch trên thẻ kho và gửi duyệt."
       ],
-      "check": "Tồn đầu kỳ cộng nhập, trừ xuất phải bằng tồn cuối kỳ.",
+      "check": "Đối chiếu lượng xuất ở kho nguồn với lượng nhận ở kho đích. Chuyển nội bộ không làm tăng tổng tồn hay doanh thu.",
       "chapter": 151
     },
     {
@@ -202,5 +202,5 @@
       "chapter": 528
     }
   ],
-  "ui": "1.0.0"
+  "ui": "1.2.0"
 }
