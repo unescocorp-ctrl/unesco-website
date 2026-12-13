@@ -1,5 +1,5 @@
 {
-  "passed": 54,
+  "passed": 56,
   "domTabChecks": 80,
   "checks": [
     "Bộ số gốc: 600 + 150 + 280 = 1030; phải thu 15",
@@ -50,6 +50,8 @@
     "DOM: mở đủ 20 phân hệ và 80 tab không lỗi",
     "DOM: lưu đơn, trình, chặn BOT, duyệt quản lý",
     "DOM: M08 ghi 50, M16 và M00 cùng dự báo",
+    "DOM: nhãn nguồn và chân trang theo đúng phiên",
+    "DOM: giữ đúng căn cứ tiến độ và mô phỏng quyền",
     "DOM: phụ lục và nghiệm thu cùng cập nhật công nợ",
     "DOM: thu 10 và chặn trùng, kết quả còn 14.5",
     "DOM: tải lại phiên giữ trạng thái và lịch sử",
