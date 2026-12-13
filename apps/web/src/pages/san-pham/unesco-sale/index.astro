@@ -17,6 +17,7 @@ const s = (name: string, title: string, caption: string, desc: string, width = 1
   src: `/screenshots/unesco-sale/${name}.webp`, width, height, title, caption, desc, alt: `${caption} – UNESCO Sale`,
 });
 const shots = {
+  dashboard: s('dieu-hanh-ai', 'UNESCO SALE · Trung tâm điều hành AI', 'Giao diện chính dự kiến · Dữ liệu minh họa', 'Theo dõi doanh thu, đơn hàng, lãi sau phí, khoản phải thu và đề xuất điều chuyển hàng.', 1586, 992),
   overview: s('tong-quan', 'UNESCO Sale – Tổng quan', 'Màn hình Tổng quan', 'Doanh thu thuần, lãi gộp, lợi nhuận trước thuế, tiền thực nhận và hiệu quả theo kênh bán.'),
   pos: s('ban-hang-pos', 'UNESCO Sale – Bán hàng tại quầy', 'Bán hàng tại quầy (POS)', 'Chọn hàng → giỏ hàng → ghi nhận tiền khách trả và hoàn tất đơn.'),
   products: s('hang-hoa-kho', 'UNESCO Sale – Hàng hóa & kho', 'Hàng hóa & tồn kho', 'Giá bán, tồn tốt, giữ chỗ, khả dụng, hàng hỏng và giá trị tồn từng mặt hàng.'),
@@ -70,7 +71,7 @@ const schema = [
   subtitle="Bán hàng, kho, công nợ – gọn trong một trình duyệt"
   description="Bán hàng tại quầy, theo dõi tồn kho, công nợ và lợi nhuận mỗi ngày trên máy tính, máy tính bảng hay điện thoại. Mọi nghiệp vụ liên thông: bán một đơn là tồn kho, công nợ và báo cáo cùng cập nhật."
   eyebrow="Sản phẩm mới · Quản lý bán hàng"
-  heroShot={shots.overview}
+  heroShot={shots.dashboard}
   pills={['Bán hàng POS 3 bước', 'Tồn kho & thẻ kho theo kỳ', 'Công nợ phải thu – phải trả']}
   schema={schema}
   crumbs={[['Sản phẩm', '/san-pham/unesco-xi-ai/'], ['UNESCO Sale', '/san-pham/unesco-sale/']]}

@@ -217,6 +217,13 @@ function aiModelsPage() {
           <a class="aim-demo-secondary" href="../san-pham/unesco-sale/#dang-ky">Đăng ký tư vấn</a></div></div>
         <small class="aim-demo-note">Dữ liệu mẫu · Có video hướng dẫn 16 phân hệ</small>
       </aside></header>
+      <figure style="margin:1rem auto;max-width:1040px;text-align:center">
+        <a href="../screenshots/unesco-sale/dieu-hanh-ai.webp" target="_blank" rel="noopener">
+          <img src="../screenshots/unesco-sale/dieu-hanh-ai.webp" alt="Màn hình chính UNESCO SALE với doanh thu, đơn hàng, lãi sau phí, công nợ và trợ lý AI" width="1586" height="992" style="display:block;width:100%;height:auto;border-radius:14px">
+          Xem ảnh toàn màn hình ↗
+        </a>
+        <figcaption>Thiết kế Trung tâm điều hành AI · Dữ liệu minh họa</figcaption>
+      </figure>
       <unesco-sale-model tabindex="-1" aria-label="Bản demo bán hàng"><p role="status">Đang tải mô hình bán hàng…</p></unesco-sale-model>
       <div class="aim-tools"><a class="btn" href="../san-pham/unesco-sale/#video">Video hướng dẫn sử dụng</a>
         <a class="btn" href="../kien-thuc/huong-dan-su-dung-unesco-sale/">Đọc hướng dẫn</a>
