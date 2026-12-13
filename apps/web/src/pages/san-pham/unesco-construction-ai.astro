@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import ConstructionWorkflowDemo from '../../components/ConstructionWorkflowDemo.astro';
 import { url } from '../../utils/url';
 const title = 'UNESCO Construction AI – Quản lý xây dựng và nội ngoại thất';
 const description = 'Theo dõi kế hoạch, nhật ký thi công, hồ sơ, nghiệm thu, công nợ và dự báo lãi gộp theo công trình. Trải nghiệm với dữ liệu mẫu và tải bản thử Windows x64.';
@@ -43,22 +44,25 @@ const model = '/unesco-ai-auto/#/mo_hinh_ai?nganh=xay-dung';
           <p id="uc-action">Hãy đối chiếu đơn mua và phần việc còn lại trước khi duyệt điều chỉnh.</p>
         </div>
       </section>
-      <section class="uc-download" id="tai-ve" data-feed={url('/san-pham/unesco-construction-latest.json')}>
+      <ConstructionWorkflowDemo/>
+      <section class="uc-download" id="tai-ve" data-feed={url('/san-pham/unesco-construction-1.2.0.json')}>
         <div>
           <div class="uc-label">Windows 64-bit · Cài đặt trên một máy</div>
           <h2>Bản thử nghiệm <span id="uc-ver"></span></h2>
           <p id="uc-info" role="status">Đang kiểm tra phiên bản phát hành…</p>
           <div class="uc-links">
             <a id="uc-dl" class="uc-primary" hidden>Tải phần mềm</a>
-            <a href={url('/san-pham/unesco-construction-huong-dan.pdf')} target="_blank" rel="noopener">Hướng dẫn PDF</a>
+            <a href="https://github.com/unescocorp-ctrl/unesco-website/releases/download/construction-v1.2.0/UNESCO_Construction_AI_1.2.0_Full_Source.zip">Tải mã nguồn 1.2.0</a>
+            <a href={url('/san-pham/unesco-construction-huong-dan.pdf')} target="_blank" rel="noopener">Hướng dẫn nền tảng 1.1 (PDF)</a>
             <button type="button" id="uc-refresh">Kiểm tra lại</button>
           </div>
           <details id="uc-more" hidden><summary>Điểm mới và mã kiểm tra tệp</summary><ul id="uc-notes"></ul><p>SHA-256</p><code id="uc-digest"></code></details>
           <noscript>Bật JavaScript để xem phiên bản và liên kết tải.</noscript>
         </div>
         <div class="uc-instructions"><h3>Cách chạy và cập nhật</h3>
-          <p>Giải nén toàn bộ ZIP, mở <b>UNESCO.Construction.exe</b>, tạo tài khoản Giám đốc và chọn công trình mẫu. Khi nâng cấp từ 1.1, hãy tắt bản cũ, sao lưu dữ liệu rồi giải nén vào thư mục mới.</p>
+          <p>Giải nén toàn bộ ZIP, mở <b>UNESCO.Construction.exe</b>, tạo tài khoản Giám đốc và chọn công trình mẫu. Khi nâng cấp từ 1.1 hoặc 1.1.1, hãy tắt bản cũ, sao lưu toàn bộ dữ liệu rồi giải nén vào thư mục mới. Nếu quay lại bản cũ, cần phục hồi bản sao lưu trước nâng cấp.</p>
           <p>Trong <b>Hướng dẫn → Cập nhật phần mềm</b>, Giám đốc có thể bật kiểm tra lúc mở và mỗi 24 giờ. Tự tải và áp dụng khi mở lại chỉ dành cho gói có chữ ký hợp lệ trên máy đã cấu hình khóa công khai.</p>
+          <p>Bản 1.2.0 bổ sung mua hàng và cam kết chi phí, dự báo truy về đơn mua và công nợ theo từng đợt nghiệm thu. Chưa hoàn tất toàn bộ thiết kế 20 phân hệ; bản Windows chưa chạy nghiệm thu trực tiếp.</p>
           <p>Bản thử chưa ký số cho Windows. Chỉ dùng dữ liệu mẫu. BOT dùng quy tắc và câu hỏi mẫu, chưa kết nối mô hình ngôn ngữ hoặc sổ kế toán.</p>
         </div>
       </section>
@@ -96,7 +100,7 @@ const model = '/unesco-ai-auto/#/mo_hinh_ai?nganh=xay-dung';
       if (!response.ok) throw Error();
       const m = await response.json();
       const target = 'https://github.com/unescocorp-ctrl/unesco-website/releases/download/construction-v'+m.version+'/UNESCO_Construction_AI_'+m.version+'_win-x64.zip';
-      if (m.product!=='unesco-construction-ai'||m.channel!=='stable'||!/^\d{1,9}\.\d{1,9}\.\d{1,9}$/.test(m.version)||m.url!==target||
+      if (m.product!=='unesco-construction-ai'||m.channel!=='manual-preview'||!/^\d{1,9}\.\d{1,9}\.\d{1,9}$/.test(m.version)||m.url!==target||
           !/^[a-f0-9]{64}$/.test(m.sha256)||!/^\d{4}-\d{2}-\d{2}$/.test(m.published)||!Number.isSafeInteger(m.size)||m.size<=0||m.size>134217728||!Array.isArray(m.notes)) throw Error();
       byId('ver').textContent = m.version;
       info.textContent = 'Ngày phát hành '+m.published.split('-').reverse().join('/')+' · ZIP '+(m.size/1048576).toLocaleString('vi-VN',{maximumFractionDigits:1})+' MiB'+(m.signature ? '' : ' · Tải thủ công');
