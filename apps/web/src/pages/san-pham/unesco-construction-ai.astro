@@ -4,7 +4,8 @@ import ConstructionWorkflowDemo from '../../components/ConstructionWorkflowDemo.
 import { url } from '../../utils/url';
 const title = 'UNESCO Construction AI – Quản lý xây dựng và nội ngoại thất';
 const description = 'Theo dõi kế hoạch, nhật ký thi công, hồ sơ, nghiệm thu, công nợ và dự báo lãi gộp theo công trình. Trải nghiệm với dữ liệu mẫu và tải bản thử Windows x64.';
-const screen = '/san-pham/unesco-construction-ai.png';
+const screen = '/san-pham/unesco-construction-main.jpg';
+const demo = '/san-pham/unesco-construction-demo.html';
 const model = '/unesco-ai-auto/#/mo_hinh_ai?nganh=xay-dung';
 ---
 <BaseLayout title={title} description={description} image={screen}>
@@ -16,12 +17,12 @@ const model = '/unesco-ai-auto/#/mo_hinh_ai?nganh=xay-dung';
           <div class="uc-label">Quản lý chuyên ngành · Đang phát triển</div>
           <h1>UNESCO<br/><span>Construction AI</span></h1>
           <p>Đối chiếu khối lượng thi công với kế hoạch, theo dõi số tiền còn phải thu và nhận cảnh báo khi chi phí dự kiến vượt giá trị hợp đồng.</p>
-          <div class="uc-links"><a class="uc-primary" href="#tai-ve">Tải bản thử Windows ↓</a><a href="#thu-nghiem">Thử tính giá thành</a></div>
+          <div class="uc-links"><a class="uc-primary" href={url(demo)}>Mở demo 20 phân hệ ↗</a><a href="#tai-ve">Tải bản thử Windows ↓</a><a href="#thu-nghiem">Thử tính giá thành</a></div>
           <a class="uc-back" href={url(model)}>Xem mô hình AI ngành xây dựng →</a>
         </div>
-        <a class="uc-picture" href={url(screen)} target="_blank" rel="noopener" aria-label="Phóng to ảnh màn hình điều hành">
+        <a class="uc-picture" href={url(demo)} target="_blank" rel="noopener" aria-label="Mở màn hình điều hành 20 phân hệ">
           <img src={url(screen)} width="1440" height="960" fetchpriority="high" alt="Tổng quan công trình Nhà phố An Phú với dữ liệu minh họa"/>
-          <small>Giao diện điều hành · Dữ liệu mẫu <span>Phóng to ↗</span></small>
+          <small>Giao diện điều hành · Dữ liệu mẫu <span>Mở demo ↗</span></small>
         </a>
       </section>
       <section class="uc-flow" aria-label="Các chức năng của bản thử">

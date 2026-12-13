@@ -146,8 +146,8 @@ export const products: Product[] = [
     tagline: 'Theo dõi tiến độ, hồ sơ, nghiệm thu và chi phí theo từng công trình. Dùng thử trên một máy Windows 64-bit.',
     points: ['Đối chiếu nhật ký với kế hoạch đã duyệt', 'Cảnh báo công nợ và dự báo lỗ gộp', 'Kiểm tra phiên bản tự động, phê duyệt nghiệp vụ theo vai trò'],
     price: 'Liên hệ', priceNote: 'Bản thử nghiệm sử dụng dữ liệu mẫu',
-    href: '/san-pham/unesco-construction-ai/', demo: '/san-pham/unesco-construction-ai/#thu-nghiem',
-    media: { img: '/san-pham/unesco-construction-ai.png', alt: 'UNESCO Construction AI với số liệu minh họa tại Nhà phố An Phú', width: 1440, height: 960 },
+    href: '/san-pham/unesco-construction-ai/', demo: '/san-pham/unesco-construction-demo.html',
+    media: { img: '/san-pham/unesco-construction-main.jpg', alt: 'UNESCO Construction AI với số liệu minh họa tại Nhà phố An Phú', width: 1440, height: 960 },
   },
 ];
 

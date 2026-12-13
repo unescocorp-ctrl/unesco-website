@@ -21,7 +21,7 @@ function aimLauncher(model) {
     'dich-vu-ke-toan': { href: '#/doi_ngu', product: '/san-pham/erp-unesco/', note: 'Đội ngũ AI · Quy trình dịch vụ kế toán mẫu' },
     'thuong-mai': { href: '/salescrm/demo/index.html', product: '/san-pham/salescrm/', note: 'SalesCRM AI · Mô phỏng quy trình bán hàng' },
     'cung-ung-ban-le': { href: '#/mo_hinh_ai?nganh=unesco-sale', product: '/san-pham/unesco-sale/' },
-    'xay-dung': { product: '../san-pham/unesco-construction-ai/', solution: '/giai-phap/xay-dung/', pdf: '../san-pham/unesco-construction-huong-dan.pdf', note: 'UNESCO Construction AI · Mô phỏng bằng dữ liệu mẫu' },
+    'xay-dung': { href: '../san-pham/unesco-construction-demo.html', cta: 'Mở demo 20 phân hệ', product: '../san-pham/unesco-construction-ai/', solution: '/giai-phap/xay-dung/', pdf: '../san-pham/unesco-construction-huong-dan.pdf', note: 'UNESCO Construction AI · Mô phỏng bằng dữ liệu mẫu' },
     'san-xuat': { solution: '/giai-phap/san-xuat/' },
     'dich-vu-bao-ve': { pdf: '/san-pham/unesco-security/tai-lieu/huong-dan-su-dung.pdf', note: 'Dữ liệu minh họa · Không theo dõi nhân viên thật' },
     'unesco-property-ai': { href: '../san-pham/unesco-property-ai/demo/', product: '../san-pham/unesco-property-ai/', modules: '../san-pham/unesco-property-ai/#phan-he', note: 'Trợ lý AI theo kịch bản · Chỉ nhập dữ liệu mẫu' },
@@ -32,7 +32,7 @@ function aimLauncher(model) {
   const demo = entry.href ? '<a class="aim-demo-primary" href="' + esc(entry.href) + '">' + esc(entry.cta || 'Mở bản demo') + ' <span aria-hidden="true">↗</span></a>' :
     '<button class="aim-demo-primary" type="button" data-aim-sample aria-haspopup="dialog">Mở bản demo <span aria-hidden="true">↗</span></button>';
   const link = (url, text) => url ? '<a class="aim-demo-secondary" href="' + esc(url) + '">' + text + '</a>' : '';
-  const trial = model.id === 'cung-ung-ban-le' ?
+  const trial = model.id === 'xay-dung' ? '<button class="aim-demo-secondary" type="button" data-aim-sample aria-haspopup="dialog">Thử mua vật tư</button>' : model.id === 'cung-ung-ban-le' ?
     '<button class="aim-demo-secondary sale-retail" type="button" data-aim-sample aria-haspopup="dialog">Thử điều hàng</button>' : '';
   const links = trial + link(entry.product, 'Xem sản phẩm →') + link(entry.solution, 'Xem giải pháp →') +
     link(entry.pdf, 'Hướng dẫn PDF') + link(entry.modules, esc(entry.modulesLabel || '23 phân hệ')) +
