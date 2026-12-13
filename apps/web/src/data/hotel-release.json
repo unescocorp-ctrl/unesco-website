@@ -1,18 +1,18 @@
 {
   "product": "unesco-hotel-restaurant-ai",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "updatedOn": "2026-12-13",
   "demoSchema": 1,
   "channel": "demo",
-  "summary": "Quản lý nhà hàng và khách sạn với 13 phân hệ. Từ màn hình chính, mở các nghiệp vụ theo vai trò và hỏi trợ lý về công việc trong ca.",
+  "summary": "Quản lý nhà hàng và khách sạn với 13 phân hệ. Thử một ca làm việc từ lúc đón khách đến khi bàn giao quỹ và đối chiếu sao kê.",
   "features": [
-    "Xem phòng trống, bàn đang phục vụ và việc cần làm",
-    "Hỏi trợ lý về phòng cần dọn và nguyên liệu sắp hết",
-    "Chia tiền bàn cho nhiều phòng, đối chiếu cọc và tiền thu"
+    "Theo dõi khách đến, khách đi và phòng chưa sẵn sàng",
+    "Đếm tiền theo mệnh giá, kiểm tra chênh lệch cuối ca",
+    "Đối chiếu giao dịch QR và thẻ với sao kê mẫu"
   ],
   "notes": [
-    "Màn hình chính hiển thị các phân hệ theo vai trò. Chọn Quản trị để xem đủ 13 phân hệ.",
-    "Hỏi trợ lý ngay trên màn hình chính. Câu trả lời dựa trên quy tắc và dữ liệu mẫu trong trình duyệt.",
-    "Mở nhanh sơ đồ phòng, nhà hàng hoặc danh sách việc cần xử lý trong ca."
+    "Lễ tân xem khách đến và đi trong ngày, tìm phòng và mở hồ sơ cần xử lý.",
+    "Thu ngân nhập số tờ của từng mệnh giá để so với số tiền dự kiến trong két.",
+    "Kế toán dán sao kê mẫu, kiểm tra từng khoản và xác nhận các dòng khớp. Bản thử không tự ghi sổ."
   ]
 }
