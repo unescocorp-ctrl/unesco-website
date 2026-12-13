@@ -17,13 +17,17 @@ const model = '/unesco-ai-auto/#/mo_hinh_ai?nganh=xay-dung';
           <div class="uc-label">Quản lý chuyên ngành · Đang phát triển</div>
           <h1>UNESCO<br/><span>Construction AI</span></h1>
           <p>Đối chiếu khối lượng thi công với kế hoạch, theo dõi số tiền còn phải thu và nhận cảnh báo khi chi phí dự kiến vượt giá trị hợp đồng.</p>
-          <div class="uc-links"><a class="uc-primary" href={url(demo)}>Mở demo 20 phân hệ ↗</a><a href="#tai-ve">Tải bản thử Windows ↓</a><a href="#thu-nghiem">Thử tính giá thành</a></div>
+          <div class="uc-links"><a class="uc-primary" href={url(demo)}>Mở giao diện 2.2 · 20 phân hệ ↗</a><a href={url('/san-pham/unesco-construction-ui-2.2.zip')} download>Tải ZIP giao diện ↓</a><a href="#tai-ve">Bản thử Windows</a></div>
           <a class="uc-back" href={url(model)}>Xem mô hình AI ngành xây dựng →</a>
         </div>
         <a class="uc-picture" href={url(demo)} target="_blank" rel="noopener" aria-label="Mở màn hình điều hành 20 phân hệ">
           <img src={url(screen)} width="1440" height="960" fetchpriority="high" alt="Tổng quan công trình Nhà phố An Phú với dữ liệu minh họa"/>
           <small>Giao diện điều hành · Dữ liệu mẫu <span>Mở demo ↗</span></small>
         </a>
+      </section>
+      <section class="uc-ui-release" aria-label="Giao diện bấm thử 2.2">
+        <div><div class="uc-label">Giao diện bấm thử 2.2 · Dữ liệu mẫu</div><h2>Từ bản vẽ đúng đến lệnh được kiểm soát</h2><p>Thử tiếp nhận TB-01 V3, đánh giá 8 tấm đã cắt theo V2, duyệt ngân sách làm lại và phát hành lệnh mới. Nhật ký thi công cần đối chiếu bản hiện hành và kiểm tra khắc phục an toàn trước khi xác nhận.</p><p>Luồng mua hàng, giá thành, phụ lục, nghiệm thu và thu tiền tiếp tục dùng chung phiên tài chính. Các khoản làm lại trong kịch bản bản vẽ được theo dõi riêng, chưa tự ghi thành chi phí kế toán.</p><small>Bản giao diện chạy trên trình duyệt và lưu trên thiết bị; AI đang dùng quy tắc mẫu, chưa kết nối API hay tài khoản thật. Bản Windows 1.2.0 có phạm vi riêng.</small></div>
+        <div class="uc-links"><a class="uc-primary" href={url(demo+'#M18')}>Thử hồ sơ và đội tiếp nhận ↗</a><a href={url(demo+'#M10')}>Thử xưởng và lệnh V3 ↗</a><a href={url(demo+'#M07')}>Thử nhật ký và an toàn ↗</a><a href={url('/san-pham/unesco-construction-ui-2.2.zip')} download>Tải ZIP dùng trên máy ↓</a></div>
       </section>
       <section class="uc-flow" aria-label="Các chức năng của bản thử">
         <article><b>01</b><h2>Kế hoạch và hiện trường</h2><p>Chia hạng mục theo đội, lập tiến độ theo trọng số và ghi nhận sản lượng từng ca. Nhật ký cần được xác nhận trước khi tính tiến độ.</p></article>
@@ -154,6 +158,7 @@ const model = '/unesco-ai-auto/#/mo_hinh_ai?nganh=xay-dung';
 .uc-range{font-size:.89rem}
 .uc-range button{padding:6px 12px;font-size:.85rem}
 .uc-demo small{display:block;color:#4b6565;margin-top:14px}
+.uc-ui-release{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(220px,1fr);gap:28px;padding:clamp(20px,3vw,38px);margin:24px 0 36px;border:1px solid #c7ddd5;border-radius:20px;background:#f4faf7}.uc-ui-release h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.25;margin:12px 0 16px}.uc-ui-release p{line-height:1.75;margin:12px 0;color:#3d5d5c}.uc-ui-release small{display:block;color:#55706e;line-height:1.7}.uc-ui-release>.uc-links{align-content:center;align-items:stretch;flex-direction:column}.uc-ui-release .uc-links a{text-align:center;padding:12px 14px;border-radius:9px;border:1px solid #bbd3cb}@media(max-width:760px){.uc-ui-release{grid-template-columns:1fr;gap:16px}}
 .uc-kpi{border-radius:15px;background:#0e3442;color:#dbf1ea;padding:26px}
 .uc-kpi strong{display:block;color:#8df2cb;line-height:1.22;font-size:clamp(1.4rem,2.2vw,2rem);margin-top:7px}
 .uc-kpi strong.loss{color:#ffba99}
