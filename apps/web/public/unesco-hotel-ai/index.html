@@ -14,6 +14,30 @@
 <link rel="preload" href="./detail/700.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="./detail/site.css">
 <script src="./detail/site.js" defer></script>
+<style>
+.nav .outline{display:inline-flex;color:#092638;background:#ffda8b;border:0;white-space:nowrap}
+.nav .outline:hover{background:#ffeaad}
+#phan-he{background:#f3f7fa;border-bottom:1px solid #dce7eb}
+#phan-he p{margin:8px 0 27px;color:var(--gray);font-size:15px}
+.h-mod{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.h-mod a{display:grid;grid-template-columns:38px 1fr 18px;align-items:center;gap:8px 11px;padding:17px 16px;border:1px solid var(--line);border-radius:15px;background:white;box-shadow:0 2px 3px #102f4804;transition:border-color .15s}
+.h-mod a:hover,.h-mod a:focus-visible{text-decoration:none;border-color:#008f7f;box-shadow:0 4px 12px #102f480d}
+.h-mod i{width:38px;height:38px;display:grid;place-items:center;border-radius:11px;color:#007769;background:#dff7ee}
+.h-mod a:nth-child(n+6) i{color:#1761bd;background:#e6f2ff}
+.h-mod a:nth-child(n+10) i{color:#6643ae;background:#f2edff}
+.h-mod a>svg{color:#4f7185;width:17px}
+.h-mod b{line-height:1.3;letter-spacing:-.02em;font-size:15px}
+.h-mod small{display:block;font-size:10px;color:#567386;letter-spacing:.08em;margin-bottom:4px}
+.h-mod span{grid-column:1/-1;font-size:13px;font-weight:400;color:var(--gray);line-height:1.6}
+.h-mod a:first-child{grid-column:1/-1;background:linear-gradient(110deg,#092539,#064e55);color:white;padding:19px;grid-template-columns:38px auto 1fr 22px}
+.h-mod a:first-child i{background:#99ffe622;color:#7df7de}
+.h-mod a:first-child small,.h-mod a:first-child>svg{color:#8af5d8}
+.h-mod a:first-child span{color:#d4eaf2;grid-column:3;grid-row:1;margin-left:20px}
+@media(max-width:1100px){.h-mod{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:830px){.h-mod{grid-template-columns:repeat(2,minmax(0,1fr))}.h-mod a:first-child span{margin-left:0}}
+@media(max-width:615px){.h-mod{grid-template-columns:1fr;gap:10px}.h-mod a,.h-mod a:first-child{grid-template-columns:38px 1fr 18px;padding:14px;gap:6px 12px}.h-mod a:first-child span{grid-column:1/-1;grid-row:auto}.h-mod b{font-size:16px}.h-mod small{display:inline-block;width:39px;margin:0;vertical-align:2px}.h-mod span{font-size:12px}.nav a[href="../san-pham/"]{display:none}.nav .outline{padding:11px 13px}}
+@media(max-width:360px){.nav a[href*="ai-auto"]{display:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#noi-dung">Đến nội dung chính</a>
@@ -28,26 +52,26 @@
   <a class="brand" href="../" aria-label="UNESCO · Trang chủ"></a>
   <a href="../san-pham/">Sản phẩm</a>
   <a href="../unesco-ai-auto/#/mo_hinh_ai?nganh=unesco-hotel-restaurant-ai">Mô hình AI</a>
-  <a class="jump" href="#tinh-nang">Tính năng</a>
+  <a class="jump" href="#phan-he">13 phân hệ</a>
   <a class="jump" href="#quy-trinh">Quy trình</a>
-  <a class="button outline" href="./demo/">Dùng thử <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  <a class="button outline" href="./demo/">MỞ DEMO <svg aria-hidden="true"><use href="#arrow"/></svg></a>
  </nav>
 </header>
 <main id="noi-dung">
  <section class="hero">
   <div class="wrap intro">
    <div class="hero-text">
-    <div class="release"><span class="pulse"></span>Bản thử <span data-version>1.2.0</span><span class="slash">/</span>Dữ liệu mẫu</div>
+    <div class="release"><span class="pulse"></span>Bản thử <span data-version>2.0.0</span><span class="slash">/</span>Dữ liệu mẫu</div>
     <h1>UNESCO Hotel<br>&amp; Restaurant <em>AI</em></h1>
-    <p>Chia tiền một bàn cho nhiều phòng, theo dõi chi phí bếp và kiểm tra từng khoản thu cuối ca. Khách đổi phòng vẫn giữ đúng số dư.</p>
+    <p>Theo dõi phòng trống, bàn đang phục vụ và những việc cần làm trong ca. Mở từng phân hệ hoặc thử hành trình của một vị khách từ lúc nhận phòng đến khi thanh toán.</p>
     <div class="buttons">
-     <a class="button teal" href="./demo/">Mở bản chạy thử <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+     <a class="button teal" href="./demo/">Mở demo <svg aria-hidden="true"><use href="#arrow"/></svg></a>
      <a class="button guide" href="./huong-dan.pdf"><svg aria-hidden="true"><use href="#book"/></svg>Hướng dẫn PDF</a>
     </div>
     <div class="stats">
      <div><strong>40</strong> phòng</div>
      <div><strong>20</strong> bàn ăn</div>
-     <div><strong>06</strong> vai trò</div>
+     <div><strong>13</strong> phân hệ</div>
     </div>
    </div>
    <div class="show">
@@ -55,8 +79,30 @@
      <img width="1350" height="960" src="./detail/1350-0.png" alt="Tổng quan vận hành với công suất phòng và các việc ưu tiên trong ca" fetchpriority="high">
      <span class="zoom"><svg aria-hidden="true"><use href="#plus"/></svg></span>
     </a>
-    <a class="phone" href="./detail/390-10.png" data-enlarge aria-label="Phóng to phiếu bàn B06 trên điện thoại"><img width="390" height="820" src="./detail/390-10.png" alt="Bàn B06 trên điện thoại có hai dòng món và tổng tiền 600.000 đồng"></a>
+    <a class="phone" href="./detail/390-10.png" data-enlarge aria-label="Phóng to sơ đồ bàn trên điện thoại"><img width="390" height="820" src="./detail/390-10.png" alt="Trạng thái bàn ăn và số tiền theo từng bàn trên điện thoại"></a>
    </div>
+  </div>
+ </section>
+ <section id="phan-he" aria-labelledby="phan-he-title">
+  <div class="wrap section">
+   <div class="eyebrow">Trải nghiệm trực tiếp</div>
+   <h2 id="phan-he-title">13 phân hệ khách sạn và nhà hàng</h2>
+   <p>Chọn phân hệ để mở ngay với dữ liệu mẫu. Dùng vai trò Quản trị để xem đủ 13 phân hệ.</p>
+   <nav class="h-mod" aria-label="Mở phân hệ trong bản thử">
+    <a href="./demo/?module=0"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg></i><b><small>M00</small>Tổng quan vận hành</b><svg aria-hidden="true"><use href="#arrow"/></svg><span>Công suất, bàn ăn và công việc cần ưu tiên trong ca.</span></a>
+    <a href="./demo/?module=1"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 19V6M21 19v-6H3m0 3h18M6 13V9h4v4m3 0V8h5q3 0 3 5"/></svg></i><b><small>M01</small>Phòng &amp; lưu trú</b><svg aria-hidden="true"><use href="#arrow"/></svg><span>Đặt phòng, nhận khách, dịch vụ phòng và kiểm tra buồng.</span></a>
+    <a href="./demo/?module=2"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3v6q3 5 6 0V3M7 3v18M19 21V3q-5 3-4 10h4"/></svg></i><b><small>M02</small>Nhà hàng</b><svg aria-hidden="true"><use href="#arrow"/></svg><span>Chọn bàn, gọi món, chuyển bàn và thanh toán.</span></a>
+    <a href="./demo/?module=3"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 15a5 5 0 0 1 0-10q6-6 12 0a5 5 0 0 1 0 10v6H6zM6 17h12"/></svg></i><b><small>M03</small>Bếp &amp; bar</b><svg aria-hidden="true"><use href="#arrow"/></svg><span>Xem phiếu theo khu vực và cập nhật tiến độ chế biến.</span></a>
+    <a href="./demo/?module=4"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 10h18M7 15h3"/></svg></i><b><small>M04</small>Tài khoản khách</b><svg aria-hidden="true"><use href="#arrow"/></svg><span>Đối chiếu tiền phòng, tiền ăn, cọc và phiếu thanh toán.</span></a>
+    <a href="./demo/?module=5"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10M7 5l9 5"/></svg></i><b><small>M05</small>Kho &amp; định lượng</b><svg aria-hidden="true"><use href="#arrow"/></svg><span>Kiểm tra tồn, công thức món và các lần nhập xuất.</span></a>
+    <a href="./demo/?module=6"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 4h3l3 12h11l3-9H6M9 20h1M18 20h1"/></svg></i><b><small>M06</small>Mua hàng</b><svg aria-hidden="true"><use href="#arrow"/></svg><span>Duyệt đơn, nhận hàng và đối chiếu chứng từ đầu vào.</span></a>
+    <a href="./demo/?module=7"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 8V5H3v15h18V9H3m18 4h-6v3h6"/></svg></i><b><small>M07</small>Ca &amp; quỹ</b><svg aria-hidden="true"><use href="#arrow"/></svg><span>Kiểm tra tiền thu, bàn giao két và chốt ca.</span></a>
+    <a href="./demo/?module=8"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h14v18H5zM9 8h6m-6 4h6m-6 4h3"/></svg></i><b><small>M08</small>Kế toán</b><svg aria-hidden="true"><use href="#arrow"/></svg><span>Đối soát doanh số, chứng từ và lô xuất cho kế toán.</span></a>
+    <a href="./demo/?module=9"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 20v-2a5 5 0 0 1 5-5h3a5 5 0 0 1 5 5v2M9.5 3a4 4 0 1 0 .1 0M17 4q6 3 0 7m1 3q4 1 4 6"/></svg></i><b><small>M09</small>Nhân sự &amp; lương</b><svg aria-hidden="true"><use href="#arrow"/></svg><span>Xếp ca, duyệt giờ công và tính lương dự kiến.</span></a>
+    <a href="./demo/?module=10"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 21v-2a5 5 0 0 0-5-5H9a5 5 0 0 0-5 5v2M12 3a4 4 0 1 0 .1 0"/></svg></i><b><small>M10</small>Khách hàng</b><svg aria-hidden="true"><use href="#arrow"/></svg><span>Hồ sơ, tích điểm và theo dõi phản ánh.</span></a>
+    <a href="./demo/?module=11"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3l2 6 6 2-6 2-2 7-2-7-6-2 6-2zM19 2v6m-3-3h6m-3 11v6m-3-3h6"/></svg></i><b><small>M11</small>AI điều hành</b><svg aria-hidden="true"><use href="#arrow"/></svg><span>Kiểm tra cảnh báo, dự tính nhu cầu và giao việc.</span></a>
+    <a href="./demo/?module=12"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2l9 4v6q-1 6-9 10-8-4-9-10V6zM8 12l3 3 5-6"/></svg></i><b><small>M12</small>Quản trị</b><svg aria-hidden="true"><use href="#arrow"/></svg><span>Quản lý nhân viên, danh mục và dữ liệu cơ sở.</span></a>
+   </nav>
   </div>
  </section>
  <section class="wrap section" id="tinh-nang">
@@ -65,7 +111,7 @@
   <div class="feature">
    <div class="choices" role="group" aria-label="Chọn giao diện nghiệp vụ">
     <button data-page="1" aria-pressed="true"><strong>Lễ tân</strong><span>Xem trạng thái phòng, nhận khách, gia hạn và đổi phòng.</span></button>
-    <button data-page="2" aria-pressed="false"><strong>Nhà hàng</strong><span>Thu tại bàn, chia tiền ăn cho nhiều phòng và đảo riêng từng khoản.</span></button>
+    <button data-page="2" aria-pressed="false"><strong>Nhà hàng</strong><span>Thu tại bàn, chia tiền ăn cho nhiều phòng và điều chỉnh từng khoản thu.</span></button>
     <button data-page="3" aria-pressed="false"><strong>Bếp và bar</strong><span>Theo dõi món chờ làm, hoàn thành và trả món cho khách.</span></button>
     <button data-page="5" aria-pressed="false"><strong>Kho nguyên liệu</strong><span>Xem định lượng, kiểm kê và phát hiện mặt hàng sắp hết.</span></button>
     <button data-page="8" aria-pressed="false"><strong>Kế toán</strong><span>Đối chiếu doanh số với thực thu, lập nháp và xuất lô JSON.</span></button>
@@ -117,7 +163,7 @@
 </main>
 <footer>
  <div class="wrap foot">
-  <div><strong>UNESCO Hotel &amp; Restaurant AI</strong><p>Bản thử <span data-version>1.2.0</span><span id="updated"></span></p></div>
+  <div><strong>UNESCO Hotel &amp; Restaurant AI</strong><p>Bản thử <span data-version>2.0.0</span><span id="updated"></span></p></div>
   <a href="./huong-dan.pdf">Hướng dẫn PDF</a><a href="../san-pham/">Danh mục sản phẩm</a>
  </div>
 </footer>
