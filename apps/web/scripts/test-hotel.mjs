@@ -43,7 +43,7 @@ test('Mô hình AI · dùng đúng ngành 08 và giữ bảy ngành hiện hữu
   assert.equal(html.split('class="aim-step"').length - 1, 8);
   for (const s of ['Quản lý Nhà hàng – Khách sạn', 'UNESCO HOTEL & RESTAURANT AI', 'B06', '301', '502',
      '2.600.000', '1.900.000', 'data-uhr-version>' + manifest.version, 'href="../unesco-hotel-ai/"',
-     '../unesco-hotel-ai/demo/', '../unesco-hotel-ai/huong-dan.pdf']) assert.ok(html.includes(s), s);
+     '../unesco-hotel-ai/demo/', '../unesco-hotel-ai/#thu-trong-ca', '../unesco-hotel-ai/huong-dan.pdf']) assert.ok(html.includes(s), s);
   for (const key of ids) {
     ctx.ROUTE.q.nganh = key;
     const page = ctx.aiModelsPage();
@@ -77,6 +77,11 @@ test('Đồng bộ phiên bản, demo, hướng dẫn và sitemap', () => {
   assert.equal(product.split('id="phan-he"').length - 1, 1);
   assert.deepEqual(Array.from(product.matchAll(/href="\.\/demo\/\?module=(\d+)"/g), m=>Number(m[1])),
     Array.from({length:13}, (_,i)=>i));
+  assert.equal(product.split('id="thu-trong-ca"').length - 1, 1);
+  const shift = product.split('id="thu-trong-ca"')[1].split('</section>')[0];
+  assert.deepEqual(Array.from(shift.matchAll(/href="\.\/demo\/\?module=(\d+)&amp;tab=(\d+)"/g),
+    match => [Number(match[1]), Number(match[2])]), [[1,7],[7,2],[8,4]]);
+  assert.ok(shift.includes('không dán sao kê thật'));
   assert.ok(product.includes('href="./demo/?huongDan=B06"'));
   assert.ok(dist('unesco-hotel-ai/huong-dan.pdf').startsWith('%PDF-'));
   assert.ok(dist('sitemap.xml').includes('/unesco-hotel-ai/</loc>'));
