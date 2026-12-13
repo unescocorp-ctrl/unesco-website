@@ -69,8 +69,11 @@ test('Đồng bộ phiên bản, demo, hướng dẫn và sitemap', () => {
   const demo = dist('unesco-hotel-ai/demo/index.html');
   assert.ok(demo.includes("DemoUpdate.attach(window,document,demoVm,'" + manifest.version + "'," + manifest.demoSchema + ")"));
   assert.ok(demo.includes('Bản thử ' + manifest.version));
+  assert.match(demo, /class="[^"]*\bhome-grid\b[^"]*"/);
+  assert.match(demo, /\bdata-launch=/);
   const product = dist('unesco-hotel-ai/index.html');
-  assert.ok(product.includes('data-version>' + manifest.version + '</span>'));
+  assert.equal(product.split('<span data-version>' + manifest.version + '</span>').length - 1, 2);
+  assert.equal(product.split('<span data-version>').length - 1, 2);
   assert.equal(product.split('id="phan-he"').length - 1, 1);
   assert.deepEqual(Array.from(product.matchAll(/href="\.\/demo\/\?module=(\d+)"/g), m=>Number(m[1])),
     Array.from({length:13}, (_,i)=>i));
