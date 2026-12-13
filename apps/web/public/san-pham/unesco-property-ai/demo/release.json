@@ -1,12 +1,9 @@
 {
   "product": "unesco-property-ai",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "date": "2026-12-13",
   "notes": [
-    "Thiết lập thông tin và giá phòng, tra cứu phòng trống theo kỳ.",
-    "Chuyển phòng trong cùng cơ sở, theo dõi cọc và biên bản bàn giao.",
-    "Quản lý thiết bị, luân chuyển, sửa chữa và thanh lý.",
-    "Phân nhóm nợ theo hạn, in bảng kê và giao việc đối chiếu.",
-    "Xem báo cáo đúng ngày ghi, tạo điểm khôi phục dữ liệu mẫu."
+    "Màn hình chính có trợ lý theo quy tắc, cảnh báo theo ca và 23 phân hệ.",
+    "Mở việc ưu tiên, xem số liệu và chuyển phân hệ theo cơ sở đang chọn."
   ]
 }
