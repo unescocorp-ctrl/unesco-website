@@ -36,7 +36,7 @@ Backend/Windows 1.2.0 giữ nguyên phạm vi riêng, chưa được nâng thàn
 - index.html: bản bấm thử một tệp, đã nhúng ảnh, phông chữ, CSS và JS.
 - apps/web/public/san-pham/: nguồn HTML và JavaScript dùng trên website.
 - scripts/test_construction_workflows.cjs: kiểm thử quy tắc và DOM.
-- KIEM_THU.json: kết quả 54 kiểm tra, gồm điều hướng 80 tab.
+- KIEM_THU.json: kết quả 56 kiểm tra, gồm điều hướng 80 tab.
 
 Kiểm thử quy tắc: node scripts/test_construction_workflows.cjs
 Kiểm thử cả DOM: cài jsdom 27.4.0 trong thư mục thử riêng, sau đó truyền đường dẫn tuyệt đối đến gói jsdom làm đối số cho lệnh trên. Kiểm tra DOM không chứng minh bố cục đã được nghiệm thu trên mọi thiết bị thực.
