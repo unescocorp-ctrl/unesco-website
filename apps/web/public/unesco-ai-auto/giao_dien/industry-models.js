@@ -240,11 +240,11 @@ function aiModelsPage() {
       ${model.id === 'dich-vu-bao-ve' ? `<section class="aim-security-demo" aria-labelledby="aimDemoTitle"><div class="aim-security-copy"><p class="aim-eyebrow">TRẢI NGHIỆM PHẦN MỀM</p><h3 id="aimDemoTitle">UNESCO Security</h3><p>Khám phá trung tâm điều hành, nhân sự, lịch trực, theo dõi ca và báo cáo ngay trên web.</p></div><dl class="aim-demo-stats" aria-label="Số liệu minh họa trong demo"><div><dt>Ca cần bố trí</dt><dd>26</dd></div><div><dt>Ca đã bố trí</dt><dd>24<span>/26</span></dd></div><div><dt>Ca đã xác minh</dt><dd>19<span>/26</span></dd></div></dl></section>` : ''}
       ${model.id === 'unesco-hotel-restaurant-ai' ? `<figure class="hotel-dashboard">
         <a href="../unesco-hotel-ai/demo/?module=0" aria-label="Mở màn hình chính với 13 phân hệ"><img src="../unesco-hotel-ai/detail/1350-0.png" width="1350" height="960" decoding="async" alt="Màn hình điều hành UNESCO Hotel &amp; Restaurant AI gồm sơ đồ phòng và 13 phân hệ"></a>
-        <figcaption><span>Giao diện chính · Dữ liệu mẫu</span><a href="../unesco-hotel-ai/detail/1350-0.png" target="_blank" rel="noopener">Xem ảnh đầy đủ ↗</a></figcaption>
+        <figcaption><span>Giao diện chính · Dữ liệu mẫu</span><a href="../unesco-hotel-ai/#thu-trong-ca">Thử đón khách, kiểm quỹ và đối chiếu sao kê →</a><a href="../unesco-hotel-ai/detail/1350-0.png" target="_blank" rel="noopener">Xem ảnh đầy đủ ↗</a></figcaption>
       </figure>
       <section class="aim-security-demo" aria-labelledby="hotelDemoTitle">
         <div class="aim-security-copy">
-          <p class="aim-eyebrow">BẢN THỬ <span data-uhr-version>2.1.0</span> · 13 PHÂN HỆ</p>
+          <p class="aim-eyebrow">BẢN THỬ <span data-uhr-version>2.2.0</span> · 13 PHÂN HỆ</p>
           <h3 id="hotelDemoTitle">Từ bàn B06 đến lúc trả phòng</h3>
           <p>Trên màn hình chính, hỏi trợ lý về bàn B06 hoặc chọn “Thử quy trình B06”. Thu 200.000 đ tại bàn, ghi 400.000 đ vào phòng 301 rồi chuyển khách sang phòng 502. Sau khi trừ cọc 500.000 đ, thu thêm 1.900.000 đ và đối chiếu tổng thu 2.600.000 đ.</p>
         </div>
