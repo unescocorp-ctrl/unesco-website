@@ -25,17 +25,17 @@ function aimLauncher(model) {
     'san-xuat': { solution: '/giai-phap/san-xuat/' },
     'dich-vu-bao-ve': { pdf: '/san-pham/unesco-security/tai-lieu/huong-dan-su-dung.pdf', note: 'Dữ liệu minh họa · Không theo dõi nhân viên thật' },
     'unesco-property-ai': { href: '../san-pham/unesco-property-ai/demo/', product: '../san-pham/unesco-property-ai/', modules: '../san-pham/unesco-property-ai/#phan-he', note: 'Trợ lý AI theo kịch bản · Chỉ nhập dữ liệu mẫu' },
-    'unesco-hotel-restaurant-ai': { href: '../unesco-hotel-ai/demo/', product: '../unesco-hotel-ai/', pdf: '../unesco-hotel-ai/huong-dan.pdf', note: 'Không cần đăng nhập · Trợ lý theo quy tắc · Chỉ dùng dữ liệu mẫu' }
+    'unesco-hotel-restaurant-ai': { href: '../unesco-hotel-ai/demo/', product: '../unesco-hotel-ai/', pdf: '../unesco-hotel-ai/huong-dan.pdf', modules: '../unesco-hotel-ai/#phan-he', modulesLabel: '13 phân hệ', cta: 'MỞ DEMO', note: 'Dữ liệu mẫu · Trợ lý AI theo quy tắc' }
   };
   const entry = { ...entries[model.id], ...model.demo };
   if (!entry.href && !sample) return '';
-  const demo = entry.href ? '<a class="aim-demo-primary" href="' + esc(entry.href) + '">Mở bản demo <span aria-hidden="true">↗</span></a>' :
+  const demo = entry.href ? '<a class="aim-demo-primary" href="' + esc(entry.href) + '">' + esc(entry.cta || 'Mở bản demo') + ' <span aria-hidden="true">↗</span></a>' :
     '<button class="aim-demo-primary" type="button" data-aim-sample aria-haspopup="dialog">Mở bản demo <span aria-hidden="true">↗</span></button>';
   const link = (url, text) => url ? '<a class="aim-demo-secondary" href="' + esc(url) + '">' + text + '</a>' : '';
   const trial = model.id === 'cung-ung-ban-le' ?
     '<button class="aim-demo-secondary sale-retail" type="button" data-aim-sample aria-haspopup="dialog">Thử điều hàng</button>' : '';
   const links = trial + link(entry.product, 'Xem sản phẩm →') + link(entry.solution, 'Xem giải pháp →') +
-    link(entry.pdf, 'Hướng dẫn PDF') + link(entry.modules, '23 phân hệ') +
+    link(entry.pdf, 'Hướng dẫn PDF') + link(entry.modules, esc(entry.modulesLabel || '23 phân hệ')) +
     (model.image && model.id !== 'dich-vu-ke-toan' ? '<a class="aim-demo-secondary" href="' + esc(model.image) + '" download="' + esc(model.id) + '.png">Tải sơ đồ</a>' : '');
   const note = entry.note || 'Mô phỏng tương tác · Chỉ dùng dữ liệu mẫu';
   return '<aside class="aim-launch" aria-label="Dùng thử ' + esc(model.shortTitle) + '">' +
@@ -233,9 +233,9 @@ function aiModelsPage() {
       ${model.id === 'dich-vu-bao-ve' ? `<section class="aim-security-demo" aria-labelledby="aimDemoTitle"><div class="aim-security-copy"><p class="aim-eyebrow">TRẢI NGHIỆM PHẦN MỀM</p><h3 id="aimDemoTitle">UNESCO Security</h3><p>Khám phá trung tâm điều hành, nhân sự, lịch trực, theo dõi ca và báo cáo ngay trên web.</p></div><dl class="aim-demo-stats" aria-label="Số liệu minh họa trong demo"><div><dt>Ca cần bố trí</dt><dd>26</dd></div><div><dt>Ca đã bố trí</dt><dd>24<span>/26</span></dd></div><div><dt>Ca đã xác minh</dt><dd>19<span>/26</span></dd></div></dl></section>` : ''}
       ${model.id === 'unesco-hotel-restaurant-ai' ? `<section class="aim-security-demo" aria-labelledby="hotelDemoTitle">
         <div class="aim-security-copy">
-          <p class="aim-eyebrow">BẢN THỬ <span data-uhr-version>1.2.0</span> · DỮ LIỆU MẪU</p>
+          <p class="aim-eyebrow">BẢN THỬ <span data-uhr-version>2.0.0</span> · 13 PHÂN HỆ</p>
           <h3 id="hotelDemoTitle">Từ bàn B06 đến lúc trả phòng</h3>
-          <p>Thu 200.000 đ tại bàn, ghi 400.000 đ còn lại vào phòng 301 rồi chuyển khách sang phòng 502. Khi trả phòng, trừ 500.000 đ tiền cọc và thu thêm 1.900.000 đ. Đối chiếu ba khoản thu với tổng 2.600.000 đ.</p>
+          <p>Trong bản demo, chọn quy trình B06. Thu 200.000 đ tại bàn và ghi 400.000 đ vào phòng 301. Chuyển khách sang phòng 502, trừ cọc 500.000 đ rồi thu 1.900.000 đ khi trả phòng. Kiểm tra xem tổng ba khoản thu có khớp 2.600.000 đ không.</p>
         </div>
         <dl class="aim-demo-stats" aria-label="Dữ liệu mẫu Nhà hàng – Khách sạn">
           <div><dt>Phòng</dt><dd>40</dd></div>
@@ -291,6 +291,15 @@ function aiModelsAfterRender() {
   expand.onclick = () => { const open = !steps.every(step => step.open); steps.forEach(step => { step.open = open; }); syncExpand(); };
   steps.forEach(step => step.addEventListener('toggle', syncExpand));
   hub.querySelector('[data-aim-read]').onclick = () => { const title = hub.querySelector('#aimAnalysisTitle'); title.focus({preventScroll:true}); title.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); };
+  if (model.id === 'unesco-hotel-restaurant-ai') {
+    // On phones the industry tiles alone can fill the first screen.
+    const heading = hub.querySelector('.aim-model-head');
+    requestAnimationFrame(() => {
+      if (heading?.isConnected && heading.getBoundingClientRect().top + 160 > window.innerHeight) {
+        heading.scrollIntoView({ block:'start', behavior:'instant' });
+      }
+    });
+  }
   if (model.id !== 'dich-vu-ke-toan') {
     bindIndustryFlow(hub);
     return;
