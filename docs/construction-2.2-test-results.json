@@ -64,7 +64,7 @@
     ]
   },
   "drawingControl": {
-    "passed": 66,
+    "passed": 67,
     "domTabChecks": 80,
     "checks": [
       "Gốc: 3/4 đội, chưa đánh giá, V1 chưa xác nhận",
@@ -117,6 +117,7 @@
       "Hồi phục giữ trạng thái, lịch sử và chống trùng",
       "Dữ liệu lỗi hoặc lệnh thiếu điều kiện không được hồi phục",
       "DOM: đủ 20 màn hình, 80 tab với hai bộ luồng",
+      "DOM: lỗi từ màn hình chính mở lại đúng ngăn sau khi đóng hồ sơ khác",
       "DOM: thử V2 bị chặn và lệnh V3 chưa đủ điều kiện",
       "DOM: chỉ đội trưởng xưởng tiếp nhận V3, cập nhật M03 và M18",
       "DOM: đánh giá và hai bước duyệt, chặn BOT",
@@ -135,6 +136,6 @@
       "DOM: ngoại tuyến chặn cả kiểm soát và tài chính"
     ]
   },
-  "passed": 122,
+  "passed": 123,
   "domTabChecks": 80
 }
