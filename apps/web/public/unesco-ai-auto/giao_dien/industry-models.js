@@ -238,11 +238,15 @@ function aiModelsPage() {
       </header>
       <div class="aim-tools">${model.id === 'xay-dung' ? '<a class="btn primary" href="../san-pham/unesco-construction-ai/#thu-nghiem">Thử dự báo lãi gộp</a><a class="btn" href="../san-pham/unesco-construction-ai/#tai-ve">Bản Windows và cập nhật</a>' : ''}${model.id === 'thuong-mai' ? `<a class="btn primary" href="${href('unesco-sale')}">Thử bán hàng với UNESCO SALE →</a>` : ''}${model.demo?.duty ? `<a class="btn" href="${esc(model.demo.duty)}">${ic('shield')} Xem màn hình ca trực →</a>` : ''}<button type="button" class="btn" data-aim-read>${ic('book')} Đọc phân tích</button></div>
       ${model.id === 'dich-vu-bao-ve' ? `<section class="aim-security-demo" aria-labelledby="aimDemoTitle"><div class="aim-security-copy"><p class="aim-eyebrow">TRẢI NGHIỆM PHẦN MỀM</p><h3 id="aimDemoTitle">UNESCO Security</h3><p>Khám phá trung tâm điều hành, nhân sự, lịch trực, theo dõi ca và báo cáo ngay trên web.</p></div><dl class="aim-demo-stats" aria-label="Số liệu minh họa trong demo"><div><dt>Ca cần bố trí</dt><dd>26</dd></div><div><dt>Ca đã bố trí</dt><dd>24<span>/26</span></dd></div><div><dt>Ca đã xác minh</dt><dd>19<span>/26</span></dd></div></dl></section>` : ''}
-      ${model.id === 'unesco-hotel-restaurant-ai' ? `<section class="aim-security-demo" aria-labelledby="hotelDemoTitle">
+      ${model.id === 'unesco-hotel-restaurant-ai' ? `<figure class="hotel-dashboard">
+        <a href="../unesco-hotel-ai/demo/?module=0" aria-label="Mở màn hình chính với 13 phân hệ"><img src="../unesco-hotel-ai/detail/1350-0.png" width="1350" height="960" decoding="async" alt="Màn hình điều hành UNESCO Hotel &amp; Restaurant AI gồm sơ đồ phòng và 13 phân hệ"></a>
+        <figcaption><span>Giao diện chính · Dữ liệu mẫu</span><a href="../unesco-hotel-ai/detail/1350-0.png" target="_blank" rel="noopener">Xem ảnh đầy đủ ↗</a></figcaption>
+      </figure>
+      <section class="aim-security-demo" aria-labelledby="hotelDemoTitle">
         <div class="aim-security-copy">
-          <p class="aim-eyebrow">BẢN THỬ <span data-uhr-version>2.0.0</span> · 13 PHÂN HỆ</p>
+          <p class="aim-eyebrow">BẢN THỬ <span data-uhr-version>2.1.0</span> · 13 PHÂN HỆ</p>
           <h3 id="hotelDemoTitle">Từ bàn B06 đến lúc trả phòng</h3>
-          <p>Trong bản demo, chọn quy trình B06. Thu 200.000 đ tại bàn và ghi 400.000 đ vào phòng 301. Chuyển khách sang phòng 502, trừ cọc 500.000 đ rồi thu 1.900.000 đ khi trả phòng. Kiểm tra xem tổng ba khoản thu có khớp 2.600.000 đ không.</p>
+          <p>Trên màn hình chính, hỏi trợ lý về bàn B06 hoặc chọn “Thử quy trình B06”. Thu 200.000 đ tại bàn, ghi 400.000 đ vào phòng 301 rồi chuyển khách sang phòng 502. Sau khi trừ cọc 500.000 đ, thu thêm 1.900.000 đ và đối chiếu tổng thu 2.600.000 đ.</p>
         </div>
         <dl class="aim-demo-stats" aria-label="Dữ liệu mẫu Nhà hàng – Khách sạn">
           <div><dt>Phòng</dt><dd>40</dd></div>
