@@ -21,6 +21,29 @@
 <link rel="stylesheet" href="giao_dien/industry-models-metallic.css?v=20261212-models8">
 <link rel="stylesheet" href="giao_dien/site-navigation.css?v=20261210-nav1">
 <style>
+/* Keep the selected industry and its demo above the fold, below the mobile navigation. */
+#screen [data-model-id="unesco-hotel-restaurant-ai"] .aim-model-head { scroll-margin-top:clamp(160px,33vh,305px); }
+#screen [data-model-id="unesco-hotel-restaurant-ai"] .aim-launch .aim-demo-primary {
+  border-color:#086559; background:linear-gradient(120deg,#07816f,#064945);
+  color:white; letter-spacing:.045em; box-shadow:0 5px 14px #074f4224,inset 0 1px #ffffff4a;
+}
+#screen [data-model-id="unesco-hotel-restaurant-ai"] .aim-launch .aim-demo-primary:hover { background:#05463f; }
+@media (max-width: 760px) {
+  #screen [data-model-id="unesco-hotel-restaurant-ai"] .aim-model-head { scroll-margin-top:160px; }
+}
+@container aim-card (min-width: 891px) {
+  #screen .aim-hub [data-model-id="unesco-hotel-restaurant-ai"] .aim-model-head {
+    grid-template-columns:52px minmax(0,1fr) 328px;
+  }
+  #screen [data-model-id="unesco-hotel-restaurant-ai"] .aim-model-head :is(.aim-eyebrow,h2) { grid-column:2; }
+  #screen [data-model-id="unesco-hotel-restaurant-ai"] .aim-model-head .aim-launch {
+    grid-area:1 / 3 / 4 / 4; width:100%; padding:13px 14px;
+  }
+  #screen [data-model-id="unesco-hotel-restaurant-ai"] .aim-launch .aim-demo-primary { width:100%; }
+  #screen [data-model-id="unesco-hotel-restaurant-ai"] .aim-launch .aim-links { gap:0 12px; justify-content:center; width:100%; }
+  #screen [data-model-id="unesco-hotel-restaurant-ai"] .aim-launch .aim-demo-secondary { font-size:12px; }
+  #screen [data-model-id="unesco-hotel-restaurant-ai"] .aim-launch .aim-demo-note { margin:0; text-align:center; }
+}
 /* Bổ sung riêng cho bản tích hợp BOT TỔNG (không thay CSS mẫu) */
 [hidden]{display:none!important}
 .login{max-width:400px;margin:9vh auto;padding:26px}.login .brand{border:0;justify-content:center;padding-bottom:6px}
@@ -125,10 +148,10 @@ pre.bc{white-space:pre-wrap;word-break:break-word;font-size:12.5px;max-height:50
 <script defer src="giao_dien/demo_man_b.js?v=202612092111"></script>
 <script defer src="giao_dien/demo_man_c.js?v=202612092111"></script>
 <script defer src="giao_dien/demo_man_d.js?v=202612092111"></script>
-<script defer src="giao_dien/industry-models-data.js?v=hotel-1.2.0"></script>
+<script defer src="giao_dien/industry-models-data.js?v=20261213"></script>
 <script defer src="giao_dien/industry-flow-data.js?v=20261212-models8"></script>
 <script defer src="giao_dien/industry-flow.js?v=20261210-perf1"></script>
-<script defer src="giao_dien/industry-models.js?v=hotel-1.2.0"></script>
+<script defer src="giao_dien/industry-models.js?v=hotel-2.0.0"></script>
 <script defer src="giao_dien/app.js?v=20261210-3"></script>
 <script defer src="giao_dien/vp23_du_lieu.js?v=202612092111"></script>
 <script defer src="giao_dien/vp23.js?v=20261210-perf1"></script>
@@ -137,6 +160,6 @@ pre.bc{white-space:pre-wrap;word-break:break-word;font-size:12.5px;max-height:50
 <script defer src="giao_dien/tro_ly.js?v=202612092111"></script>
 <script defer src="giao_dien/mobile-nav.js?v=20261210-1"></script>
 <script defer src="giao_dien/site-navigation.js?v=20261212-hotel"></script>
-<script src="../unesco-hotel-ai/labels.js?v=1.2.0" defer></script>
+<script src="../unesco-hotel-ai/labels.js?v=2.0.0" defer></script>
 </body>
 </html>
