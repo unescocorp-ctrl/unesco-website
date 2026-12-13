@@ -1,0 +1,15 @@
+{
+  "product": "unesco-construction-ai",
+  "version": "1.2.0",
+  "published": "2026-12-13",
+  "channel": "manual-preview",
+  "url": "https://github.com/unescocorp-ctrl/unesco-website/releases/download/construction-v1.2.0/UNESCO_Construction_AI_1.2.0_win-x64.zip",
+  "size": 55439601,
+  "sha256": "3052e514948d15a8124b67cefdb01381a41eb3dacadfba1f87768165b2ff9855",
+  "notes": [
+    "Mua hàng và cam kết nối dự báo giá thành có lưu nguồn.",
+    "Phân bổ thu theo đợt nghiệm thu và mã giao dịch, chặn ghi trùng.",
+    "Bản thử tải thủ công; chưa nghiệm thu Windows, chưa hoàn tất 20 phân hệ."
+  ],
+  "signature": ""
+}

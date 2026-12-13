@@ -1,0 +1,103 @@
+<section class="cw-demo" data-construction-workflow aria-labelledby="cw-title">
+  <header class="cw-heading">
+    <span class="cw-label">Trải nghiệm quy trình · Dữ liệu mẫu</span>
+    <h2 id="cw-title">Từ đơn mua đến chi phí và tiền thu</h2>
+    <p>Mô phỏng trên trình duyệt để xem cách đối chiếu nguồn và phê duyệt độc lập. Không tạo đơn mua, ghi sổ hay chuyển tiền thật.</p>
+  </header>
+  <div class="cw-columns">
+    <article class="cw-panel" aria-labelledby="cw-purchase-title">
+      <span class="cw-tag">Mua hàng → Giá thành</span>
+      <h3 id="cw-purchase-title">Ghi nhận chi phí, giữ đúng cam kết</h3>
+      <p class="cw-source"><b>PO-MAU-01</b> · Đơn vật tư 250 triệu đồng<br/>Người lập: Mai Lan · Nguồn: Công trình MAU-01</p>
+      <ol class="cw-steps" aria-label="Các bước của đơn mua">
+        <li data-cw-stage="0" aria-current="step">Lập đơn</li><li data-cw-stage="1">Chờ duyệt</li><li data-cw-stage="2">Đã duyệt</li><li data-cw-stage="3">Đối chiếu chi phí</li>
+      </ol>
+      <div class="cw-controls">
+        <button type="button" data-cw="submit">1. Trình đơn mua</button>
+        <label>Người duyệt mẫu<select data-cw="reviewer"><option value="director">Giám đốc — khác người lập</option><option value="creator">Mai Lan — người lập</option></select></label>
+        <button type="button" data-cw="approve" disabled>2. Duyệt đơn mua</button>
+        <button type="button" data-cw="recognize" disabled>3. Ghi nhận thêm 50 triệu</button>
+      </div>
+      <p class="cw-message" data-cw="purchase-status" role="status">Đơn đang ở bước lập. Trình đơn rồi chọn người khác duyệt.</p>
+      <dl class="cw-values">
+        <div><dt>Chi phí thực tế</dt><dd data-cw="actual">600 triệu đ</dd></div>
+        <div><dt>Phần đơn mua đã ghi nhận</dt><dd data-cw="recognized">100 triệu đ</dd></div>
+        <div><dt>Cam kết còn lại</dt><dd data-cw="open">150 triệu đ</dd></div>
+        <div><dt>Phần chưa cam kết</dt><dd>280 triệu đ</dd></div>
+      </dl>
+      <div class="cw-result"><span data-cw="forecast-label">Dự báo minh họa · chờ duyệt đơn</span><strong data-cw="forecast">1.030 triệu đ</strong><small>Hợp đồng 1.000 triệu đ · Lỗ gộp dự kiến <b>30 triệu đ</b></small></div>
+      <p class="cw-note">600 = 500 chi phí khác + 100 thuộc đơn mua. Khi ghi nhận thêm 50: thực tế tăng lên 650, cam kết còn 100; tổng dự báo vẫn 1.030 triệu đồng. Đây là số mẫu, không phải kết quả nghiệm thu phần mềm.</p>
+    </article>
+    <article class="cw-panel" aria-labelledby="cw-receipt-title">
+      <span class="cw-tag">Nghiệm thu → Công nợ</span>
+      <h3 id="cw-receipt-title">Phân bổ đúng đợt, chặn giao dịch trùng</h3>
+      <p class="cw-source"><b>NT-MAU-01</b> · Đợt nghiệm thu 100 triệu đồng<br/>Giữ lại 5 triệu · Mã giao dịch: <b>NH-MAU-001</b></p>
+      <dl class="cw-values">
+        <div><dt>Giá trị nghiệm thu</dt><dd>100 triệu đ</dd></div>
+        <div><dt>Giữ lại</dt><dd>5 triệu đ</dd></div>
+        <div><dt>Thu hồi ứng</dt><dd data-cw="advance">0 đ</dd></div>
+        <div><dt>Tiền thu thêm đã phân bổ</dt><dd data-cw="received">0 đ</dd></div>
+      </dl>
+      <div class="cw-result"><span>Còn phải thu của NT-MAU-01</span><strong data-cw="receivable">95 triệu đ</strong><small>100 − 5 − ứng đã thu hồi − tiền thu thêm</small></div>
+      <div class="cw-controls cw-receipt-controls">
+        <button type="button" data-cw="allocate">Phân bổ PT-MAU-01: ứng 20 + thu thêm 60</button>
+        <button type="button" data-cw="duplicate" disabled>Thử PT-MAU-02 cùng mã NH-MAU-001</button>
+      </div>
+      <p class="cw-message" data-cw="receipt-status" role="status">Chưa phân bổ giao dịch mẫu. Mỗi mã giao dịch chỉ dùng một lần trong tình huống này.</p>
+      <p class="cw-note">Phân bổ mẫu đại diện hồ sơ đã được người khác duyệt. Đổi số phiếu không làm giao dịch ngân hàng trở thành giao dịch mới. Tình huống này chỉ minh họa một giao dịch gắn với một đợt nghiệm thu.</p>
+    </article>
+  </div>
+  <div class="cw-bottom"><p>Chỉ mô phỏng quy tắc trên dữ liệu cố định, không kết nối ngân hàng hoặc UNESCO XII AI.</p><button type="button" class="cw-reset" data-cw="reset">Đặt lại toàn bộ số mẫu</button></div>
+  <noscript>Bật JavaScript để chạy các bước mô phỏng. Công thức mẫu: 600 + (250 − 100) + 280 = 1.030 triệu đồng; 100 − 5 − 20 − 60 = 15 triệu đồng.</noscript>
+</section>
+<script is:inline>
+(() => {
+  document.querySelectorAll('[data-construction-workflow]').forEach(root => {
+    if (root.dataset.ready) return;
+    root.dataset.ready = 'true';
+    const el = name => root.querySelector('[data-cw="'+name+'"]');
+    let stage = 0, allocated = false;
+    const money = n => n === 0 ? '0 đ' : n.toLocaleString('vi-VN') + ' triệu đ';
+    function render() {
+      root.querySelectorAll('[data-cw-stage]').forEach(item => {
+        const n = Number(item.dataset.cwStage);
+        item.classList.toggle('cw-done',n < stage);
+        item.classList.toggle('cw-current',n === stage);
+        if (n === stage) item.setAttribute('aria-current','step'); else item.removeAttribute('aria-current');
+      });
+      el('submit').disabled = stage !== 0;
+      el('approve').disabled = stage !== 1;
+      el('reviewer').disabled = stage >= 2;
+      el('recognize').disabled = stage !== 2;
+      const recognized = stage === 3 ? 150 : 100, actual = 500 + recognized, open = 250 - recognized;
+      el('actual').textContent = money(actual);
+      el('recognized').textContent = money(recognized);
+      el('open').textContent = money(open);
+      el('forecast').textContent = money(actual + open + 280);
+      el('forecast-label').textContent = stage >= 2 ? 'Dự báo từ đơn mua mẫu đã duyệt' : 'Dự báo minh họa · chờ duyệt đơn';
+      el('advance').textContent = money(allocated ? 20 : 0);
+      el('received').textContent = money(allocated ? 60 : 0);
+      el('receivable').textContent = money(allocated ? 15 : 95);
+      el('allocate').disabled = allocated;
+      el('duplicate').disabled = !allocated;
+    }
+    el('submit').addEventListener('click',() => { if(stage !== 0)return; stage = 1;el('purchase-status').textContent='PO-MAU-01 đã trình. Người lập Mai Lan không được tự duyệt.';render(); });
+    el('approve').addEventListener('click',() => {
+      if(stage !== 1)return;
+      if(el('reviewer').value === 'creator') {el('purchase-status').textContent='Đã chặn tự duyệt: Mai Lan là người lập PO-MAU-01. Hãy chọn người khác có thẩm quyền.';return;}
+      stage = 2; el('purchase-status').textContent='Giám đốc mẫu đã duyệt PO-MAU-01. Cam kết mở 150 triệu đồng được đưa vào dự báo.';render();
+    });
+    el('recognize').addEventListener('click',() => {if(stage !== 2)return;stage = 3;el('purchase-status').textContent='Đã đối chiếu thêm 50 triệu thuộc PO-MAU-01. Thực tế 650 + cam kết 100 + chưa cam kết 280 = 1.030 triệu đồng; không tính trùng 50 triệu.';render();});
+    el('allocate').addEventListener('click',() => {if(allocated)return;allocated=true;el('receipt-status').textContent='PT-MAU-01 đã phân bổ vào NT-MAU-01: ứng 20, thu thêm 60 triệu. Còn phải thu 15 triệu đồng; đã lưu mã NH-MAU-001 trong mô phỏng.';render();});
+    el('duplicate').addEventListener('click',() => {if(!allocated)return;el('receipt-status').textContent='Đã chặn PT-MAU-02: mã NH-MAU-001 đã có ở PT-MAU-01. Số còn phải thu giữ nguyên 15 triệu đồng.';render();});
+    el('reset').addEventListener('click',() => {stage=0;allocated=false;el('reviewer').value='director';el('purchase-status').textContent='Đã đặt lại số mẫu. Trình đơn rồi chọn người khác duyệt.';el('receipt-status').textContent='Đã đặt lại giao dịch mẫu, chưa phân bổ vào đợt nghiệm thu.';render();});
+    render();
+  });
+})();
+</script>
+<style>
+.cw-demo{margin:36px 0;padding:clamp(18px,3vw,32px);border:1px solid #c6ded5;border-radius:22px;background:#f5faf8;color:#143d4b;scroll-margin-top:124px}
+.cw-heading{max-width:800px}.cw-label{color:#006443;font-weight:800;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}.cw-heading h2{font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.2;letter-spacing:-.025em;margin:12px 0}.cw-demo p{color:#49616a;line-height:1.65;margin:10px 0}.cw-columns{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:24px}.cw-panel{min-width:0;padding:clamp(16px,2vw,24px);background:white;border:1px solid #d5e4df;border-radius:17px}.cw-tag{display:inline-block;padding:5px 10px;border-radius:20px;font-size:.78rem;font-weight:800;background:#e3f4eb;color:#006443}.cw-panel h3{font-size:1.3rem;line-height:1.25;margin:14px 0}.cw-source{padding-bottom:14px;border-bottom:1px solid #e1eae6;font-size:.91rem}.cw-steps{display:flex;flex-wrap:wrap;gap:7px;padding:0;list-style:none;font-size:.78rem;counter-reset:steps;margin:18px 0}.cw-steps li{padding:5px 8px;border-radius:6px;background:#f0f4f3;color:#5e7278}.cw-steps .cw-current{background:#0c5546;color:white}.cw-steps .cw-done{background:#e2f5ea;color:#155e41}.cw-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:end}.cw-controls label{font-size:.83rem;color:#4b626b;flex:1 1 180px}.cw-demo select,.cw-demo button{font:inherit;line-height:1.35;border:1px solid #bad2c8;border-radius:9px;background:white;color:#075b42;padding:10px 12px}.cw-demo select{display:block;width:100%;margin-top:5px;font-size:.88rem}.cw-demo button{font-size:.88rem;font-weight:750;cursor:pointer}.cw-demo button:hover:enabled{background:#e1f5e9}.cw-demo button:disabled{color:#73827e;background:#f1f4f2;cursor:default;opacity:.75}.cw-demo button:focus-visible,.cw-demo select:focus-visible{outline:3px solid #63b99b;outline-offset:2px}.cw-demo .cw-message{min-height:4.8em;padding:11px 13px;border-left:3px solid #36a77b;background:#edf7f2;border-radius:0 8px 8px 0;font-size:.89rem}.cw-values{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}.cw-values div{min-width:0}.cw-values dt{font-size:.8rem;color:#5e727a}.cw-values dd{font-size:1.1rem;font-weight:800;margin:4px 0;color:#143d4b}.cw-result{background:#103b49;color:#e6f4ef;padding:17px;border-radius:12px}.cw-result span,.cw-result small{display:block;font-size:.82rem}.cw-result strong{display:block;font-size:1.8rem;color:#91f1c6;margin:7px 0}.cw-result small b{color:#ffc7a4}.cw-demo .cw-note{font-size:.82rem;margin-top:15px}.cw-receipt-controls{margin-top:18px}.cw-bottom{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-top:20px}.cw-bottom p{font-size:.83rem;max-width:600px}.cw-reset{flex-shrink:0}.cw-demo noscript{display:block;padding:15px;font-size:.9rem}
+@media(max-width:900px){.cw-columns{grid-template-columns:1fr}.cw-bottom{align-items:start;flex-direction:column}.cw-panel h3{font-size:1.2rem}.cw-demo .cw-message{min-height:0}.cw-controls button{flex:1 1 160px}}
+@media(prefers-reduced-motion:reduce){.cw-demo *{scroll-behavior:auto!important}}
+</style>
