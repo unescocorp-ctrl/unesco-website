@@ -3,7 +3,7 @@
 let aimNavigation = '';
 
 // Keep the existing industry IDs, order, process diagrams and deep links intact.
-const aimSale = {id:'unesco-sale', shortTitle:'UNESCO SALE'};
+const aimSale = {id:'unesco-sale', shortTitle:'Quản lý bán hàng'};
 function aimEntries() {
   const source = window.UNESCO_AI_MODELS || [];
   return source.some(item => item.id === aimSale.id) ? source : [...source, aimSale];

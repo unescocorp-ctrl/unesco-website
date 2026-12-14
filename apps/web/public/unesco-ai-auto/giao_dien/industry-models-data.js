@@ -635,7 +635,7 @@ window.UNESCO_AI_MODELS = [
   },
   {
     "id": "unesco-property-ai",
-    "shortTitle": "UNESCO PROPERTY AI",
+    "shortTitle": "Quản lý Căn hộ dịch vụ – Phòng trọ",
     "title": "UNESCO PROPERTY AI · Quản lý bất động sản",
     "eyebrow": "UNESCO AI · MÔ HÌNH ĐỀ XUẤT CHO BẤT ĐỘNG SẢN",
     "intro": "Mô hình đề xuất quản lý danh mục bất động sản, khách hàng, cho thuê, hợp đồng và vận hành tòa nhà. Kết nối tình trạng khai thác, dịch vụ, bảo trì và công nợ; AI gợi ý, người phụ trách kiểm tra và phê duyệt.",
