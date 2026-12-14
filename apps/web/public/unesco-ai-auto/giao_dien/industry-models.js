@@ -22,7 +22,7 @@ function aimLauncher(model) {
     'thuong-mai': { href: '/salescrm/demo/index.html', product: '/san-pham/salescrm/', note: 'SalesCRM AI · Mô phỏng quy trình bán hàng' },
     'cung-ung-ban-le': { href: '#/mo_hinh_ai?nganh=unesco-sale', product: '/san-pham/unesco-sale/' },
     'xay-dung': { href: '../san-pham/unesco-construction-demo.html', cta: 'Mở demo 20 phân hệ', product: '../san-pham/unesco-construction-ai/', solution: '/giai-phap/xay-dung/', pdf: '../san-pham/unesco-construction-huong-dan.pdf', note: 'UNESCO Construction AI · Mô phỏng bằng dữ liệu mẫu' },
-    'san-xuat': { solution: '/giai-phap/san-xuat/' },
+    'san-xuat': { cta: 'Mở demo UNESCO SẢN XUẤT AI', href: '../san-pham/unesco-san-xuat-ai/demo/', product: '../san-pham/unesco-san-xuat-ai/', solution: '/giai-phap/san-xuat/', note: 'Dữ liệu mẫu lưu trên trình duyệt · Trợ lý theo quy tắc' },
     'dich-vu-bao-ve': { pdf: '/san-pham/unesco-security/tai-lieu/huong-dan-su-dung.pdf', note: 'Dữ liệu minh họa · Không theo dõi nhân viên thật' },
     'unesco-property-ai': { href: '../san-pham/unesco-property-ai/demo/', cta: 'Mở demo UNESCO PROPERTY AI', product: '../san-pham/unesco-property-ai/', modules: '../san-pham/unesco-property-ai/#phan-he', note: 'Demo trực tiếp trên web · Trợ lý AI theo kịch bản · Chỉ nhập dữ liệu mẫu' },
     'unesco-hotel-restaurant-ai': { href: '../unesco-hotel-ai/demo/', product: '../unesco-hotel-ai/', pdf: '../unesco-hotel-ai/huong-dan.pdf', modules: '../unesco-hotel-ai/#phan-he', modulesLabel: '13 phân hệ', cta: 'Mở demo UNESCO HOTEL & RESTAURANT AI', note: 'Demo trực tiếp trên web · Dữ liệu mẫu · Trợ lý AI theo quy tắc' }
@@ -32,11 +32,11 @@ function aimLauncher(model) {
   const demo = entry.href ? '<a class="aim-demo-primary" href="' + esc(entry.href) + '">' + esc(entry.cta || 'Mở bản demo') + ' <span aria-hidden="true">↗</span></a>' :
     '<button class="aim-demo-primary" type="button" data-aim-sample aria-haspopup="dialog">Mở bản demo <span aria-hidden="true">↗</span></button>';
   const link = (url, text) => url ? '<a class="aim-demo-secondary" href="' + esc(url) + '">' + text + '</a>' : '';
-  const trial = model.id === 'xay-dung' ? '<button class="aim-demo-secondary" type="button" data-aim-sample aria-haspopup="dialog">Thử mua vật tư</button>' : model.id === 'cung-ung-ban-le' ?
+  const trial = model.id === 'san-xuat' ? '<button class="aim-demo-secondary" type="button" data-aim-sample aria-haspopup="dialog">Thử cân đối gỗ</button>' : model.id === 'xay-dung' ? '<button class="aim-demo-secondary" type="button" data-aim-sample aria-haspopup="dialog">Thử mua vật tư</button>' : model.id === 'cung-ung-ban-le' ?
     '<button class="aim-demo-secondary sale-retail" type="button" data-aim-sample aria-haspopup="dialog">Thử điều hàng</button>' : '';
   const links = trial + link(entry.product, 'Xem sản phẩm →') + link(entry.solution, 'Xem giải pháp →') +
     link(entry.pdf, 'Hướng dẫn PDF') + link(entry.modules, esc(entry.modulesLabel || '23 phân hệ')) +
-    (model.image && model.id !== 'dich-vu-ke-toan' ? '<a class="aim-demo-secondary" href="' + esc(model.image) + '" download="' + esc(model.id) + '.png">Tải sơ đồ</a>' : '');
+    (model.image && model.id !== 'dich-vu-ke-toan' && model.id !== 'san-xuat' ? '<a class="aim-demo-secondary" href="' + esc(model.image) + '" download="' + esc(model.id) + '.png">Tải sơ đồ</a>' : '');
   const note = entry.note || 'Mô phỏng tương tác · Chỉ dùng dữ liệu mẫu';
   return '<aside class="aim-launch" aria-label="Dùng thử ' + esc(model.shortTitle) + '">' +
     '<div class="aim-demo-actions">' + demo + '<div class="aim-links">' + links + '</div></div>' +

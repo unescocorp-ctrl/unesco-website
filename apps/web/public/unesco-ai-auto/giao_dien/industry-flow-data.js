@@ -166,7 +166,7 @@
       ]
     },
     'san-xuat': {
-      ...common, theme:'emerald', title:'Quy trình quản lý sản xuất có AI',
+      ...common, theme:'brown', title:'Quy trình quản lý sản xuất có AI',
       promise:'Phân tích · Cảnh báo · Đề xuất theo công đoạn',
       nodes:[
         n('customer','Khách hàng','Yêu cầu / quy cách','Tổng hợp yêu cầu sản phẩm',0,20,280,210,150),

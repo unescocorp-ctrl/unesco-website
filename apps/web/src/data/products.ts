@@ -115,6 +115,15 @@ export const products: Product[] = [
     media: { img: '/screenshots/unesco-sale/ban-hang-pos.webp', alt: 'Giao diện bán hàng tại quầy UNESCO SALE', video: '/videos/unesco-sale-huong-dan.mp4' },
   },
   {
+    id: 'unesco-san-xuat-ai', name: 'UNESCO SẢN XUẤT AI', family: 'chuyen-nganh', badge: 'Bản dùng thử 1.0',
+    short: 'Đơn hàng, vật tư, sản xuất, QC và giá thành',
+    tagline: 'Theo dõi quy trình 11 công đoạn từ yêu cầu khách hàng đến giao nhận và giá thành. Thử trọn một đơn sản xuất trên trình duyệt.',
+    points: ['Đối chiếu định mức và vật tư trước khi sản xuất', 'Kiểm soát QC, xử lý lại và giao hàng từng phần', 'Nhật ký thao tác và báo cáo giá thành trên màn hình'],
+    price: 'Liên hệ', priceNote: 'Dữ liệu mẫu lưu trên trình duyệt; trợ lý theo quy tắc.',
+    href: '/san-pham/unesco-san-xuat-ai/', demo: '/san-pham/unesco-san-xuat-ai/demo/',
+    media: { img: '/san-pham/unesco-san-xuat-ai/process-brown.svg', alt: 'Sơ đồ quy trình UNESCO SẢN XUẤT AI với 11 công đoạn' },
+  },
+  {
     id: 'unesco-security', name: 'UNESCO SECURITY', family: 'chuyen-nganh', badge: 'Demo và tài liệu',
     short: 'Quản lý công ty dịch vụ bảo vệ',
     tagline: 'Kết nối nhân sự, lịch trực, xác minh tại mục tiêu và đối soát công/lương. Xem quy trình với dữ liệu minh họa.',
