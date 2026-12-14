@@ -77,7 +77,8 @@ const schema = [
   crumbs={[['Sản phẩm', '/san-pham/unesco-xi-ai/'], ['UNESCO Sale', '/san-pham/unesco-sale/']]}
 >
   <section class="section"><div class="container">
-    <div class="actions" style="margin-bottom:28px"><a class="btn btn-primary" href={url('/san-pham/unesco-sale/#video')}>XEM VIDEO HƯỚNG DẪN</a><a class="btn btn-secondary" href={url('/san-pham/unesco-sale/#dang-ky')}>ĐĂNG KÝ TƯ VẤN</a></div>
+    <div class="actions" style="margin-bottom:28px"><a class="btn btn-primary" href={url('/san-pham/unesco-sale/demo/')}>MỞ DEMO TRỰC TIẾP</a><a class="btn btn-secondary" href={url('/san-pham/unesco-sale/#video')}>XEM VIDEO HƯỚNG DẪN</a><a class="btn btn-secondary" href={url('/san-pham/unesco-sale/#dang-ky')}>ĐĂNG KÝ TƯ VẤN</a></div>
+    <p class="muted">Thử tạo đơn, chuyển hàng giữa hai kho và thu công nợ ngay trên trình duyệt. Không cần đăng nhập. Giao dịch mẫu chỉ lưu trên thiết bị của bạn.</p>
     <div class="section-head"><div><span class="eyebrow">Vì sao cần UNESCO Sale</span><h2>Bốn câu hỏi chủ cửa hàng gặp mỗi ngày</h2></div><p>Hôm nay bán được bao nhiêu, còn bao nhiêu hàng, ai đang nợ ai, nhân viên đã làm gì. Khi dữ liệu nằm rải rác ở sổ tay, Excel và tin nhắn, trả lời mất cả buổi. UNESCO Sale gom về một chỗ.</p></div>
     <div class="grid grid-4">{pains.map((m) => <div class={`card top-${m[3]}`}><span class={`ic ${m[3]}`} style="margin-bottom:14px"><Icon name={m[0]} /></span><h3>{m[1]}</h3><p class="muted" style="margin:0">{m[2]}</p></div>)}</div>
   </div></section>

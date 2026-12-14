@@ -24,8 +24,8 @@ function aimLauncher(model) {
     'xay-dung': { href: '../san-pham/unesco-construction-demo.html', cta: 'Mở demo 20 phân hệ', product: '../san-pham/unesco-construction-ai/', solution: '/giai-phap/xay-dung/', pdf: '../san-pham/unesco-construction-huong-dan.pdf', note: 'UNESCO Construction AI · Mô phỏng bằng dữ liệu mẫu' },
     'san-xuat': { solution: '/giai-phap/san-xuat/' },
     'dich-vu-bao-ve': { pdf: '/san-pham/unesco-security/tai-lieu/huong-dan-su-dung.pdf', note: 'Dữ liệu minh họa · Không theo dõi nhân viên thật' },
-    'unesco-property-ai': { href: '../san-pham/unesco-property-ai/demo/', product: '../san-pham/unesco-property-ai/', modules: '../san-pham/unesco-property-ai/#phan-he', note: 'Trợ lý AI theo kịch bản · Chỉ nhập dữ liệu mẫu' },
-    'unesco-hotel-restaurant-ai': { href: '../unesco-hotel-ai/demo/', product: '../unesco-hotel-ai/', pdf: '../unesco-hotel-ai/huong-dan.pdf', modules: '../unesco-hotel-ai/#phan-he', modulesLabel: '13 phân hệ', cta: 'MỞ DEMO', note: 'Dữ liệu mẫu · Trợ lý AI theo quy tắc' }
+    'unesco-property-ai': { href: '../san-pham/unesco-property-ai/demo/', cta: 'Mở demo UNESCO PROPERTY AI', product: '../san-pham/unesco-property-ai/', modules: '../san-pham/unesco-property-ai/#phan-he', note: 'Demo trực tiếp trên web · Trợ lý AI theo kịch bản · Chỉ nhập dữ liệu mẫu' },
+    'unesco-hotel-restaurant-ai': { href: '../unesco-hotel-ai/demo/', product: '../unesco-hotel-ai/', pdf: '../unesco-hotel-ai/huong-dan.pdf', modules: '../unesco-hotel-ai/#phan-he', modulesLabel: '13 phân hệ', cta: 'Mở demo UNESCO HOTEL & RESTAURANT AI', note: 'Demo trực tiếp trên web · Dữ liệu mẫu · Trợ lý AI theo quy tắc' }
   };
   const entry = { ...entries[model.id], ...model.demo };
   if (!entry.href && !sample) return '';
@@ -209,13 +209,13 @@ function aiModelsPage() {
       <header class="aim-model-head"><span class="aim-number">${saleIcon}</span><div>
         <p class="aim-eyebrow">BÁN HÀNG ĐA KÊNH</p>
         <h2 id="aimModelTitle" tabindex="-1">UNESCO SALE</h2>
-        <p>So sánh một đơn bán tại quầy và qua sàn. Xem tồn kho, công nợ và lãi sau phí thay đổi theo từng lần bán.</p>
+        <p>Thử bán tại quầy, nhập hàng, chuyển kho và thu công nợ. Theo dõi doanh thu và tồn kho thay đổi sau từng giao dịch.</p>
       </div>
       <aside class="aim-launch" aria-label="Dùng thử UNESCO SALE">
-        <div class="aim-demo-actions"><button class="aim-demo-primary" type="button" data-sale-open>Mở bản demo <span aria-hidden="true">↘</span></button>
+        <div class="aim-demo-actions"><a class="aim-demo-primary" href="../san-pham/unesco-sale/demo/">Mở demo UNESCO SALE <span aria-hidden="true">↗</span></a>
           <div class="aim-links"><a class="aim-demo-secondary" href="../san-pham/unesco-sale/">Xem sản phẩm →</a>
           <a class="aim-demo-secondary" href="../san-pham/unesco-sale/#dang-ky">Đăng ký tư vấn</a></div></div>
-        <small class="aim-demo-note">Dữ liệu mẫu · Có video hướng dẫn 16 phân hệ</small>
+        <small class="aim-demo-note">16 màn hình · Không cần đăng nhập · Dữ liệu minh họa lưu trên trình duyệt · Có video hướng dẫn</small>
       </aside></header>
       <figure style="margin:1rem auto;max-width:1040px;text-align:center">
         <a href="../screenshots/unesco-sale/dieu-hanh-ai.webp" target="_blank" rel="noopener">
@@ -224,7 +224,7 @@ function aiModelsPage() {
         </a>
         <figcaption>Thiết kế Trung tâm điều hành AI · Dữ liệu minh họa</figcaption>
       </figure>
-      <unesco-sale-model tabindex="-1" aria-label="Bản demo bán hàng"><p role="status">Đang tải mô hình bán hàng…</p></unesco-sale-model>
+      <section class="sale-web-demo" aria-label="Demo UNESCO SALE trực tiếp"><h3>Thao tác ngay trên giao diện phần mềm</h3><p>Bán thử, chuyển kho và thu tiền để xem tồn kho, công nợ, báo cáo thay đổi. Các kết nối sàn, ngân hàng, hóa đơn thật chưa hoạt động trong demo.</p><iframe src="../san-pham/unesco-sale/demo/" title="UNESCO SALE · Demo bán hàng tương tác" loading="lazy" style="width:100%;height:950px;border:1px solid #c4ded2;border-radius:16px;background:#effbf7"></iframe><p><a class="btn primary" href="../san-pham/unesco-sale/demo/">Mở demo toàn màn hình ↗</a></p></section>
       <div class="aim-tools"><a class="btn" href="../san-pham/unesco-sale/#video">Video hướng dẫn sử dụng</a>
         <a class="btn" href="../kien-thuc/huong-dan-su-dung-unesco-sale/">Đọc hướng dẫn</a>
         <a class="btn" href="${href('cung-ung-ban-le')}">Quy trình điều hàng giữa hai cửa hàng</a></div>
@@ -288,13 +288,8 @@ function aiModelsAfterRender() {
   hub.querySelectorAll('.aim-tab').forEach(link => link.addEventListener('click', () => { aimNavigation = 'tab'; }));
   hub.querySelectorAll('.aim-next a').forEach(link => link.addEventListener('click', () => { aimNavigation = 'next'; }));
   if (model.id === aimSale.id) {
-    const target = hub.querySelector('unesco-sale-model');
     const move = element => {element.focus({preventScroll:true});element.scrollIntoView({block:'start'});};
-    hub.querySelector('[data-sale-open]').onclick = () => move(target);
-    requestAnimationFrame(() => {if (target.isConnected) move(hub.querySelector('#aimModelTitle'));});
-    import('./sale-loader.js?v=1').catch(() => {
-      if (target?.isConnected) target.innerHTML = '<p role="alert">Không tải được mô hình. Hãy kiểm tra mạng và tải lại trang.</p>';
-    });
+    requestAnimationFrame(() => {if (hub.isConnected) move(hub.querySelector('#aimModelTitle'));});
     return;
   }
   const steps = [...hub.querySelectorAll('.aim-step')], expand = hub.querySelector('[data-aim-expand]');
@@ -302,7 +297,7 @@ function aiModelsAfterRender() {
   expand.onclick = () => { const open = !steps.every(step => step.open); steps.forEach(step => { step.open = open; }); syncExpand(); };
   steps.forEach(step => step.addEventListener('toggle', syncExpand));
   hub.querySelector('[data-aim-read]').onclick = () => { const title = hub.querySelector('#aimAnalysisTitle'); title.focus({preventScroll:true}); title.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); };
-  if (model.id === 'unesco-hotel-restaurant-ai') {
+  if (['unesco-property-ai','unesco-hotel-restaurant-ai'].includes(model.id)) {
     // On phones the industry tiles alone can fill the first screen.
     const heading = hub.querySelector('.aim-model-head');
     requestAnimationFrame(() => {
