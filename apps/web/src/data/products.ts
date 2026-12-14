@@ -112,7 +112,7 @@ export const products: Product[] = [
     points: ['POS: quét mã vạch, thu tiền, bản nháp', 'Tồn kho, thẻ kho theo kỳ', 'Bán một đơn: tồn kho, công nợ, báo cáo cùng cập nhật'],
     price: '3.000.000 đ', unit: '/ MST (khách hàng)', priceNote: 'Giá mua riêng · Tặng kèm khi mua UNESCO XII AI',
     href: '/san-pham/unesco-sale/',
-    media: { img: '/screenshots/unesco-sale/dieu-hanh-ai.webp', alt: 'Thiết kế màn hình điều hành AI của UNESCO SALE', video: '/videos/unesco-sale-huong-dan.mp4' },
+    media: { img: '/screenshots/unesco-sale/ban-hang-pos.webp', alt: 'Giao diện bán hàng tại quầy UNESCO SALE', video: '/videos/unesco-sale-huong-dan.mp4' },
   },
   {
     id: 'unesco-security', name: 'UNESCO SECURITY', family: 'chuyen-nganh', badge: 'Demo và tài liệu',
