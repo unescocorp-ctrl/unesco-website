@@ -36,3 +36,6 @@ Thumbs.db
 # Build artifacts
 artifacts/
 *.zip
+
+# 14/12/2026 chu DN: khong dua lich su cap nhat XII len web
+apps/web/public/cap-nhat-xii/lich_su/
