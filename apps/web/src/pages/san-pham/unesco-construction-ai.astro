@@ -3,10 +3,12 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import ConstructionWorkflowDemo from '../../components/ConstructionWorkflowDemo.astro';
 import { url } from '../../utils/url';
 const title = 'UNESCO Construction AI – Quản lý xây dựng và nội ngoại thất';
-const description = 'Theo dõi kế hoạch, nhật ký thi công, hồ sơ, nghiệm thu, công nợ và dự báo lãi gộp theo công trình. Trải nghiệm với dữ liệu mẫu và tải bản thử Windows x64.';
+const description = 'Theo dõi kế hoạch, nhật ký thi công, hồ sơ, nghiệm thu, công nợ và dự báo lãi gộp theo công trình. Trải nghiệm với dữ liệu mẫu.';
 const screen = '/san-pham/unesco-construction-main.jpg';
 const demo = '/san-pham/unesco-construction-demo.html';
 const model = '/unesco-ai-auto/#/mo_hinh_ai?nganh=xay-dung';
+// Tạm ẩn mọi nút tải bản thử (ZIP giao diện, bản Windows). Đặt true để hiện lại.
+const showTrialDownload = false;
 ---
 <BaseLayout title={title} description={description} image={screen}>
   <div class="uc-site">
@@ -17,7 +19,7 @@ const model = '/unesco-ai-auto/#/mo_hinh_ai?nganh=xay-dung';
           <div class="uc-label">Quản lý chuyên ngành · Đang phát triển</div>
           <h1>UNESCO<br/><span>Construction AI</span></h1>
           <p>Đối chiếu khối lượng thi công với kế hoạch, theo dõi số tiền còn phải thu và nhận cảnh báo khi chi phí dự kiến vượt giá trị hợp đồng.</p>
-          <div class="uc-links"><a class="uc-primary" href={url(demo)}>Mở giao diện 2.2 · 20 phân hệ ↗</a><a href={url('/san-pham/unesco-construction-ui-2.2.zip')} download>Tải ZIP giao diện ↓</a><a href="#tai-ve">Bản thử Windows</a></div>
+          <div class="uc-links"><a class="uc-primary" href={url(demo)}>Mở giao diện 2.2 · 20 phân hệ ↗</a>{showTrialDownload && <a href={url('/san-pham/unesco-construction-ui-2.2.zip')} download>Tải ZIP giao diện ↓</a>}{showTrialDownload && <a href="#tai-ve">Bản thử Windows</a>}</div>
           <a class="uc-back" href={url(model)}>Xem mô hình AI ngành xây dựng →</a>
         </div>
         <a class="uc-picture" href={url(demo)} target="_blank" rel="noopener" aria-label="Mở màn hình điều hành 20 phân hệ">
@@ -27,7 +29,7 @@ const model = '/unesco-ai-auto/#/mo_hinh_ai?nganh=xay-dung';
       </section>
       <section class="uc-ui-release" aria-label="Giao diện bấm thử 2.2">
         <div><div class="uc-label">Giao diện bấm thử 2.2 · Dữ liệu mẫu</div><h2>Từ bản vẽ đúng đến lệnh được kiểm soát</h2><p>Thử tiếp nhận TB-01 V3, đánh giá 8 tấm đã cắt theo V2, duyệt ngân sách làm lại và phát hành lệnh mới. Nhật ký thi công cần đối chiếu bản hiện hành và kiểm tra khắc phục an toàn trước khi xác nhận.</p><p>Luồng mua hàng, giá thành, phụ lục, nghiệm thu và thu tiền tiếp tục dùng chung phiên tài chính. Các khoản làm lại trong kịch bản bản vẽ được theo dõi riêng, chưa tự ghi thành chi phí kế toán.</p><small>Bản giao diện chạy trên trình duyệt và lưu trên thiết bị; AI đang dùng quy tắc mẫu, chưa kết nối API hay tài khoản thật. Bản Windows 1.2.0 có phạm vi riêng.</small></div>
-        <div class="uc-links"><a class="uc-primary" href={url(demo+'#M18')}>Thử hồ sơ và đội tiếp nhận ↗</a><a href={url(demo+'#M10')}>Thử xưởng và lệnh V3 ↗</a><a href={url(demo+'#M07')}>Thử nhật ký và an toàn ↗</a><a href={url('/san-pham/unesco-construction-ui-2.2.zip')} download>Tải ZIP dùng trên máy ↓</a></div>
+        <div class="uc-links"><a class="uc-primary" href={url(demo+'#M18')}>Thử hồ sơ và đội tiếp nhận ↗</a><a href={url(demo+'#M10')}>Thử xưởng và lệnh V3 ↗</a><a href={url(demo+'#M07')}>Thử nhật ký và an toàn ↗</a>{showTrialDownload && <a href={url('/san-pham/unesco-construction-ui-2.2.zip')} download>Tải ZIP dùng trên máy ↓</a>}</div>
       </section>
       <section class="uc-flow" aria-label="Các chức năng của bản thử">
         <article><b>01</b><h2>Kế hoạch và hiện trường</h2><p>Chia hạng mục theo đội, lập tiến độ theo trọng số và ghi nhận sản lượng từng ca. Nhật ký cần được xác nhận trước khi tính tiến độ.</p></article>
@@ -50,6 +52,7 @@ const model = '/unesco-ai-auto/#/mo_hinh_ai?nganh=xay-dung';
         </div>
       </section>
       <ConstructionWorkflowDemo/>
+      {showTrialDownload && (
       <section class="uc-download" id="tai-ve" data-feed={url('/san-pham/unesco-construction-1.2.0.json')}>
         <div>
           <div class="uc-label">Windows 64-bit · Cài đặt trên một máy</div>
@@ -71,6 +74,7 @@ const model = '/unesco-ai-auto/#/mo_hinh_ai?nganh=xay-dung';
           <p>Bản thử chưa ký số cho Windows. Chỉ dùng dữ liệu mẫu. BOT dùng quy tắc và câu hỏi mẫu, chưa kết nối mô hình ngôn ngữ hoặc sổ kế toán.</p>
         </div>
       </section>
+      )}
     </div>
   </div>
 </BaseLayout>
@@ -93,6 +97,7 @@ const model = '/unesco-ai-auto/#/mo_hinh_ai?nganh=xay-dung';
   range.addEventListener('input',recalc);
   byId('reset').onclick = () => { range.value='280'; recalc(); };
   recalc();
+  if (!document.getElementById('tai-ve')) return;
   let busy = false;
   async function refresh() {
     if (busy) return;

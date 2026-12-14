@@ -246,7 +246,6 @@ ${[["00","Tra cứu một phòng","Xem hồ sơ và chuyển tiếp công việc
  ${link("Nhật ký · "+state.log.length+" thao tác","historyView()","History")}
  ${link("Phiên bản và cập nhật","window.upaUpdates.open()","RefreshCw")}
  ${link("Giới thiệu sản phẩm","openIntroduction()","Building2")}
- <a class="linkrow" style="text-decoration:none;color:var(--teal)" href="https://www.unescosoft.com/san-pham/unesco-property-ai/UNESCO_PROPERTY_AI_${appRelease}.zip" download>${I("Download")}Tải bản ZIP ${appRelease}${I("ChevronRight")}</a>
  ${link("Bộ nhận diện UNESCO","brandLogo()","Sparkles")}
  ${link("Hướng dẫn một ca","guide()","BookOpen")}
  ${link("Tải báo cáo hiện tại","exportDlg()","Download")}
