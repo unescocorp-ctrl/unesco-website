@@ -217,13 +217,6 @@ function aiModelsPage() {
           <a class="aim-demo-secondary" href="../san-pham/unesco-sale/#dang-ky">Đăng ký tư vấn</a></div></div>
         <small class="aim-demo-note">16 màn hình · Không cần đăng nhập · Dữ liệu minh họa lưu trên trình duyệt · Có video hướng dẫn</small>
       </aside></header>
-      <figure style="margin:1rem auto;max-width:1040px;text-align:center">
-        <a href="../screenshots/unesco-sale/dieu-hanh-ai.webp" target="_blank" rel="noopener">
-          <img src="../screenshots/unesco-sale/dieu-hanh-ai.webp" alt="Màn hình chính UNESCO SALE với doanh thu, đơn hàng, lãi sau phí, công nợ và trợ lý AI" width="1586" height="992" style="display:block;width:100%;height:auto;border-radius:14px">
-          Xem ảnh toàn màn hình ↗
-        </a>
-        <figcaption>Thiết kế Trung tâm điều hành AI · Dữ liệu minh họa</figcaption>
-      </figure>
       <section class="sale-web-demo" aria-label="Demo UNESCO SALE trực tiếp"><h3>Thao tác ngay trên giao diện phần mềm</h3><p>Bán thử, chuyển kho và thu tiền để xem tồn kho, công nợ, báo cáo thay đổi. Các kết nối sàn, ngân hàng, hóa đơn thật chưa hoạt động trong demo.</p><iframe src="../san-pham/unesco-sale/demo/" title="UNESCO SALE · Demo bán hàng tương tác" loading="lazy" style="width:100%;height:950px;border:1px solid #c4ded2;border-radius:16px;background:#effbf7"></iframe><p><a class="btn primary" href="../san-pham/unesco-sale/demo/">Mở demo toàn màn hình ↗</a></p></section>
       <div class="aim-tools"><a class="btn" href="../san-pham/unesco-sale/#video">Video hướng dẫn sử dụng</a>
         <a class="btn" href="../kien-thuc/huong-dan-su-dung-unesco-sale/">Đọc hướng dẫn</a>
