@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD369",
-    "goi":  "GD369",
+    "ten":  "GD370",
+    "goi":  "GD370",
     "ngay":  "14/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261214_GD369.zip",
-    "sha256":  "0216ee3153172822c253dea6b0bf57806948724c1373d86a29ff1128638f7ef4",
-    "kich_thuoc":  47891500,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261214_GD370.zip",
+    "sha256":  "456eb72a20fa35b02c86cd64eaf344b04bcea4c10e153e2e5bec30f5e42cb4d5",
+    "kich_thuoc":  47892074,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Sửa lỗi ghi hoá đơn chi phí có dòng 0 đồng; trạm ghi sổ học tài khoản cho dòng hoá đơn không mã và tạo mã hàng mua mới có chốt chặn trùng."
+                    "Host sua duoc hoa don da ghi: ghi lai chung tu, quy doi don vi tinh"
                 ],
     "so_tep":  1257,
     "tep_trong_goi":  [
@@ -3688,7 +3688,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "7781dbb711dc43d445694af0de4ee10d634504710a18a5411f0851e3a919cc93"
+                              "sha256":  "cd7717f912043657ee7172006f329909713884ccfb489e617420035113783ae4"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6287,8 +6287,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  36477440,
-                              "sha256":  "a7cb7c71ab3f9acfbb790d6452b33bd5f5e243e3d4e13647a73809a9887b9e6b"
+                              "kich_thuoc":  36479488,
+                              "sha256":  "324b1fbbf35d87a25460f3e061f0f917f7348ddd4bc1aca4dfaf46fc0b9ee61c"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
