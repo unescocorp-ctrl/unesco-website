@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD371",
-    "goi":  "GD371",
+    "ten":  "GD372",
+    "goi":  "GD372",
     "ngay":  "15/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261215_GD371.zip",
-    "sha256":  "9f0e8f33b597d994bd59841e960e6fdf1f3743e4ab4aed1ee8e94c20b75f4fdf",
-    "kich_thuoc":  47925051,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261215_GD372.zip",
+    "sha256":  "7f6bfb962d2f9c72ebab03ccc15f8c37ca572ba5e6dcc60f6263049ec097ab33",
+    "kich_thuoc":  47933508,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Nhắc tiền thuế GTGT, TNDN chưa nộp và hạn gia hạn theo Nghị định 245/2026; quản trị tạo bộ sổ mới, sửa tên và mã số thuế sổ chưa có chứng từ"
+                    "Hoá đơn bán đã có chứng từ nhập tay thì máy gắn vào chứng từ đó và không lập trùng - lệch tiền hoặc khác ký hiệu thì chuyển Cần xem lại"
                 ],
     "so_tep":  1257,
     "tep_trong_goi":  [
@@ -3688,7 +3688,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "c4aeb65167941c292f3699efae207043b4dd00e2a4f7d34479a42128c4a20e30"
+                              "sha256":  "31859f2ac745fa78ec071cd0db20e44c4903a4656368ee4d31189a4db9cf40b6"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6287,8 +6287,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  36576256,
-                              "sha256":  "608bccec3da0d41669ec230ea21a2266e14a15c0c7dcb613a9d8c2688b2eb2d8"
+                              "kich_thuoc":  36600320,
+                              "sha256":  "46b4e0d660eeb08e094a2c82fc581589fc9f1e1c8ace06a843dc66b1277cdd6d"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
