@@ -185,7 +185,7 @@ function veNav() {
   const doKs = KS_TOM && KS_TOM.tong ? KS_TOM.tong.do : 0;
   const laCxl = ROUTE.man === 'hang_doi' && ROUTE.q.xem === 'can_nguoi';
   const nav = $('#nav');
-  const html = MAN.map(([nhom, ds]) => (nhom ? `<div class="nav-group">${nhom}</div>` : `<div class="nav-gap"></div>`) + ds.filter(([k]) => !['ho_so_khach', 'tai_lieu'].includes(k) || hsDuocXem()).map(([k, ten, g]) => {
+  const html = MAN.map(([nhom, ds]) => [nhom, ds.filter(([k]) => !(window.demoAn && demoAn(k)))]).filter(([, ds]) => ds.length).map(([nhom, ds]) => (nhom ? `<div class="nav-group">${nhom}</div>` : `<div class="nav-gap"></div>`) + ds.filter(([k]) => !['ho_so_khach', 'tai_lieu'].includes(k) || hsDuocXem()).map(([k, ten, g]) => {
     const di = k === 'can_xu_ly' ? 'hang_doi' : k, q = k === 'can_xu_ly' && dg ? ` data-q='${esc(JSON.stringify({dot: dg.dot, xem: 'can_nguoi'}))}'` : '';
     const on = k === 'can_xu_ly' ? laCxl : ROUTE.man === k && !(k === 'hang_doi' && laCxl);
     const badge = k === 'duyet' && choDuyet ? `<span class="nav-badge">${choDuyet}</span>`
@@ -193,7 +193,7 @@ function veNav() {
       : k === 'chat_luong' && doKs ? `<span class="nav-badge do" title="Sổ đỏ kỳ ${esc(KS_TOM.ky)}">${so(doKs)}</span>`
       : k === 'tien_do' && dangChay ? '<span class="nav-cham" title="Có đợt đang chạy"></span>' : '';
     return `<button class="nav-item ${on ? 'active' : ''}" data-go="${di}"${q} ${on ? 'aria-current="page"' : ''}>${ic(g)}<span>${ten}</span>${badge}</button>`;
-  }).join('')).join('');
+  }).join('')).join('') + (window.demoNavHtml ? demoNavHtml() : '');   // 15/12/2026 demo web: ẩn menu nâng cao (demo_cau_hinh.js)
   // Badge, quyền và màn không đổi: giữ DOM/focus, tránh đánh thức thanh menu di động.
   if (nav._unescoHtml !== html) { nav.innerHTML = html; nav._unescoHtml = html; }
 }
@@ -1696,6 +1696,7 @@ document.addEventListener('click', async e => {
 });
 
 async function ve() {
+  if (window.demoChan && demoChan()) return;   // 15/12/2026 demo web: màn tạm ẩn → Văn phòng AI (demo_cau_hinh.js)
   const luot = ++VE_LUOT, man = ROUTE.man;
   if (typeof vp23DungTheoDoiChuyenDong === 'function') vp23DungTheoDoiChuyenDong();
   veNav();
