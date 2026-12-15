@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD370",
-    "goi":  "GD370",
-    "ngay":  "14/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261214_GD370.zip",
-    "sha256":  "456eb72a20fa35b02c86cd64eaf344b04bcea4c10e153e2e5bec30f5e42cb4d5",
-    "kich_thuoc":  47892074,
+    "ten":  "GD371",
+    "goi":  "GD371",
+    "ngay":  "15/12/2026",
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261215_GD371.zip",
+    "sha256":  "9f0e8f33b597d994bd59841e960e6fdf1f3743e4ab4aed1ee8e94c20b75f4fdf",
+    "kich_thuoc":  47925051,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Host sua duoc hoa don da ghi: ghi lai chung tu, quy doi don vi tinh"
+                    "Nhắc tiền thuế GTGT, TNDN chưa nộp và hạn gia hạn theo Nghị định 245/2026; quản trị tạo bộ sổ mới, sửa tên và mã số thuế sổ chưa có chứng từ"
                 ],
     "so_tep":  1257,
     "tep_trong_goi":  [
@@ -3688,7 +3688,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "cd7717f912043657ee7172006f329909713884ccfb489e617420035113783ae4"
+                              "sha256":  "c4aeb65167941c292f3699efae207043b4dd00e2a4f7d34479a42128c4a20e30"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -4017,8 +4017,8 @@
                           },
                           {
                               "duong_dan":  "AIHoaDon/tham_so_nam.txt",
-                              "kich_thuoc":  11532,
-                              "sha256":  "79c40f4984a874e14f0ea551ba2f7f422a3852aa86c51e4f9c473af6aadcf115"
+                              "kich_thuoc":  14873,
+                              "sha256":  "d323805d5b6498dd100172a92535efcba05ddb7c1e61b5d122c9261a9a403c1f"
                           },
                           {
                               "duong_dan":  "AIHoaDon/thu_mua_tu_ban.py",
@@ -6287,8 +6287,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  36479488,
-                              "sha256":  "324b1fbbf35d87a25460f3e061f0f917f7348ddd4bc1aca4dfaf46fc0b9ee61c"
+                              "kich_thuoc":  36576256,
+                              "sha256":  "608bccec3da0d41669ec230ea21a2266e14a15c0c7dcb613a9d8c2688b2eb2d8"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
