@@ -115,10 +115,10 @@ export const products: Product[] = [
     media: { img: '/screenshots/unesco-sale/ban-hang-pos.webp', alt: 'Giao diện bán hàng tại quầy UNESCO SALE', video: '/videos/unesco-sale-huong-dan.mp4' },
   },
   {
-    id: 'unesco-san-xuat-ai', name: 'UNESCO SẢN XUẤT AI', family: 'chuyen-nganh', badge: 'Bản dùng thử 1.0',
+    id: 'unesco-san-xuat-ai', name: 'UNESCO SẢN XUẤT AI', family: 'chuyen-nganh', badge: 'Bản dùng thử 1.1',
     short: 'Đơn hàng, vật tư, sản xuất, QC và giá thành',
-    tagline: 'Theo dõi quy trình 11 công đoạn từ yêu cầu khách hàng đến giao nhận và giá thành. Thử trọn một đơn sản xuất trên trình duyệt.',
-    points: ['Đối chiếu định mức và vật tư trước khi sản xuất', 'Kiểm soát QC, xử lý lại và giao hàng từng phần', 'Nhật ký thao tác và báo cáo giá thành trên màn hình'],
+    tagline: 'Thử 11 phân hệ liên kết, từ báo giá và kế hoạch sản xuất đến giao hàng, công nợ và giá thành.',
+    points: ['Đặt mua phần thiếu, nhập theo lô và phân ca', 'Kiểm soát QC, xử lý lại và giao hàng từng phần', 'Đối chiếu phiếu thu, công nợ và giá thành'],
     price: 'Liên hệ', priceNote: 'Dữ liệu mẫu lưu trên trình duyệt; trợ lý theo quy tắc.',
     href: '/san-pham/unesco-san-xuat-ai/', demo: '/san-pham/unesco-san-xuat-ai/demo/',
     media: { img: '/san-pham/unesco-san-xuat-ai/process-brown.svg', alt: 'Sơ đồ quy trình UNESCO SẢN XUẤT AI với 11 công đoạn' },
