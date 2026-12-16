@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD372",
-    "goi":  "GD372",
-    "ngay":  "15/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261215_GD372.zip",
-    "sha256":  "7f6bfb962d2f9c72ebab03ccc15f8c37ca572ba5e6dcc60f6263049ec097ab33",
-    "kich_thuoc":  47933508,
+    "ten":  "GD374",
+    "goi":  "GD374",
+    "ngay":  "16/12/2026",
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261216_GD374.zip",
+    "sha256":  "59ca4cd07a0ea2db59b93bab705e3cab0149069240d13e6ff7ecb9d3069a011e",
+    "kich_thuoc":  47943571,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Hoá đơn bán đã có chứng từ nhập tay thì máy gắn vào chứng từ đó và không lập trùng - lệch tiền hoặc khác ký hiệu thì chuyển Cần xem lại"
+                    "Kiểm mã số thuế khi nhập hóa đơn; dùng thử một quý không giới hạn chứng từ; nhập sổ phụ ngân hàng ngoại tệ; sửa đọc sổ phụ có tiêu đề xuống dòng; lưới phiếu nhập xuất vật tư hiện đủ dòng; tờ khai phụ lục giảm thuế bỏ ký tự đặc biệt; cho xoá tài khoản máy ở công ty giải thể"
                 ],
     "so_tep":  1257,
     "tep_trong_goi":  [
@@ -3688,7 +3688,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "31859f2ac745fa78ec071cd0db20e44c4903a4656368ee4d31189a4db9cf40b6"
+                              "sha256":  "3dda17f94d0a13d74990140095f85e32c1fd74fc5578561f43b4dee0fd0b4e7d"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -4062,18 +4062,18 @@
                           },
                           {
                               "duong_dan":  "AIHoaDon/tool_htkk_unesco.py",
-                              "kich_thuoc":  168403,
-                              "sha256":  "7a9b7307c5f78c7de91b4f42721d24326c381ddd17a21bfb3b093773a714f59e"
+                              "kich_thuoc":  168441,
+                              "sha256":  "54d6e9bdd7740de4f0d142a88568bb63e483a50f28ba6b2be9e98b1fc948d3b9"
                           },
                           {
                               "duong_dan":  "AIHoaDon/tool_so_phu_unesco.py",
-                              "kich_thuoc":  121927,
-                              "sha256":  "42f8f0c4ba8a20d5e3b4a89a3b13a52fa7cd1119bb6797d6b6eeffb954cc133d"
+                              "kich_thuoc":  129087,
+                              "sha256":  "0a8b12ad99c44d2d23506bc808049d776a4318d53df78c21ff095854ac0d631f"
                           },
                           {
                               "duong_dan":  "AIHoaDon/tool_tai_hoa_don_unesco.py",
-                              "kich_thuoc":  478567,
-                              "sha256":  "6627b897acfda0dab8137836f1e91d8d2499be808151dbd9c9ae7307ca3603e7"
+                              "kich_thuoc":  479254,
+                              "sha256":  "20bfa3c244c75da0654f54d4e7e746e32da357bd368a7ef5ae1df6781abb5ce7"
                           },
                           {
                               "duong_dan":  "AIHoaDon/tool_trich_xuat_so_phu.py",
@@ -6287,8 +6287,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  36600320,
-                              "sha256":  "46b4e0d660eeb08e094a2c82fc581589fc9f1e1c8ace06a843dc66b1277cdd6d"
+                              "kich_thuoc":  36631040,
+                              "sha256":  "7a0365d94a6833dbbcc83a218f2cbbc3e6a52e55bc48bae5c33ec7e42a0d25ec"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
