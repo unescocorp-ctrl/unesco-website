@@ -1,19 +1,19 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD381",
-    "goi":  "GD381",
-    "ngay":  "18/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261218_GD381.zip",
-    "sha256":  "089b759ace4c454d80aadd8df6a6cd6cdc623a27ab68fe91dccbcf6c851f853e",
-    "kich_thuoc":  48013051,
+    "ten":  "GD382",
+    "goi":  "GD382",
+    "ngay":  "19/12/2026",
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261219_GD382.zip",
+    "sha256":  "c89e87b9cf01a0745a55ee92802b13be6520b02ced47d13687e4258dcd8b6ce3",
+    "kich_thuoc":  48086434,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Sắp xếp lại thư viện báo cáo: lọc Yêu thích, Gần đây, nút Xuất gom Excel và PDF; ô tìm lệnh và nhóm chức năng AI; bộ hồ sơ kỳ, tờ khai bổ sung; hoá đơn giảm thuế theo tỷ lệ; mở thẳng sổ và chứng từ"
+                    "Sổ kế toán, chứng từ theo 3 chế độ TT58 / TT133 / TT99 (hình thức Nhật ký chung): màn Xuất 1 lần mới, lập thêm 27 sổ và 32 chứng từ có đối chiếu với sổ; bảng cân đối tài khoản và bảng lương vào danh mục sổ; trang Báo cáo và thuế gọn lại; thanh ô nhỏ hơn 25 phần trăm; trang Hệ thống gom nút ít dùng vào Công cụ khác; sửa ngày chứng từ đảo ngày ở máy định dạng tháng/ngày."
                 ],
-    "so_tep":  1259,
+    "so_tep":  1262,
     "tep_trong_goi":  [
                           {
                               "duong_dan":  "AIHoaDon/ai_auto_dieu_phoi.py",
@@ -107,13 +107,13 @@
                           },
                           {
                               "duong_dan":  "AIHoaDon/bao_cao_bo_sung.py",
-                              "kich_thuoc":  92858,
-                              "sha256":  "ac2188383885ef5911d4ede6e0147d9dd802704caf86fb7b2ef294a2bce2f596"
+                              "kich_thuoc":  92857,
+                              "sha256":  "d460bd8447a9e1c9b0a2487e6e14f9dacf16ee8d9e12eff694129007f181ec19"
                           },
                           {
                               "duong_dan":  "AIHoaDon/bao_cao_nam.py",
-                              "kich_thuoc":  98842,
-                              "sha256":  "e16acf9f27a33e03cf761686b100eb26fd1ed2c44461f2e327c9aec3e5d52a95"
+                              "kich_thuoc":  100759,
+                              "sha256":  "672bfd2003ca1bddf76683c4786e969b5d935650625a528a61f943fa696c5a0a"
                           },
                           {
                               "duong_dan":  "AIHoaDon/bao_cao_quan_tri.py",
@@ -189,6 +189,11 @@
                               "duong_dan":  "AIHoaDon/chinh_sach_so.py",
                               "kich_thuoc":  10434,
                               "sha256":  "ad30295039f3c9ec28494c6c5a53004a47098f5e292b4a1f3269c582e28a9e44"
+                          },
+                          {
+                              "duong_dan":  "AIHoaDon/chung_tu_them.py",
+                              "kich_thuoc":  103111,
+                              "sha256":  "8b0f5aaa548f90e04713fc9eee9f3b5e4ce3c72755fe67eca30a5e8adb53bc13"
                           },
                           {
                               "duong_dan":  "AIHoaDon/cong_khach.py",
@@ -3693,7 +3698,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "6eadc176e477ffd873ac213e1b79f405b080a21ee3ab703d7c49247822ab5552"
+                              "sha256":  "a5064acff8e8f6cd51625f050f3486b5cbc31ae95be0b34cd1c67b1046d77d4a"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -3726,9 +3731,19 @@
                               "sha256":  "d27ceb1da261e624cc5495718a252c8cbb501b7cadc4f3e981a6397bb7be7929"
                           },
                           {
+                              "duong_dan":  "AIHoaDon/so_sach_it_gap.py",
+                              "kich_thuoc":  71235,
+                              "sha256":  "c85747656a6ff79e6d729fad499cb8d69f9b7b6a5ec16cf55787ebb87af10b19"
+                          },
+                          {
                               "duong_dan":  "AIHoaDon/so_sach_mau.py",
-                              "kich_thuoc":  108517,
-                              "sha256":  "2fb4b4b997be7ed1b8e00ea40a54210a6d648aede67b0fbd82a4a0ac285ac0bc"
+                              "kich_thuoc":  108794,
+                              "sha256":  "7bd5a4020aef85736561041544042f1ff8750866d8f6cc59366a51a174b9cec7"
+                          },
+                          {
+                              "duong_dan":  "AIHoaDon/so_sach_them.py",
+                              "kich_thuoc":  84929,
+                              "sha256":  "cca7be7ae02fe8eda55e8d6bd3a85def36ec4946f39e1bdefca8e98132fb2b13"
                           },
                           {
                               "duong_dan":  "AIHoaDon/so_sach_tt58.py",
@@ -3988,7 +4003,7 @@
                           {
                               "duong_dan":  "AIHoaDon/tham_khao/mau_so_sach_tt133.json",
                               "kich_thuoc":  104013,
-                              "sha256":  "dcdeb8dd15082573eced9bad6a5e1e0aea1d7255b85eb2c68cd3093037f7dce2"
+                              "sha256":  "82f18e65a08e5643093eab68ad3b450d3f60edc1de2f41b73860ed28753c7876"
                           },
                           {
                               "duong_dan":  "AIHoaDon/tham_khao/tncn/05_QTT_TNCN_TT80_293.xsd",
@@ -4042,8 +4057,8 @@
                           },
                           {
                               "duong_dan":  "AIHoaDon/tieu_de_tt.py",
-                              "kich_thuoc":  14463,
-                              "sha256":  "8a17e98a99e9ab079d45ce79faeee605c712fbe1331766baa837966b50849fda"
+                              "kich_thuoc":  15844,
+                              "sha256":  "bcfb084e887a79bcdfd1a4666ccec4d83020153d2fef806538703eefbf417b0a"
                           },
                           {
                               "duong_dan":  "AIHoaDon/tk_luu_tru.py",
@@ -4182,8 +4197,8 @@
                           },
                           {
                               "duong_dan":  "AIHoaDon/xuat_1_lan.py",
-                              "kich_thuoc":  7733,
-                              "sha256":  "3419f1aab7f7855a1380b6320fa12405e0b10808b8754f6826f077b6ac126b7a"
+                              "kich_thuoc":  8312,
+                              "sha256":  "3ad86e9cd18a4e1186ebaf4acc419c50b741177a704093980acc141226905e2e"
                           },
                           {
                               "duong_dan":  "AIHoaDon/xuat_thang_nvl.py",
@@ -6297,8 +6312,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  36784128,
-                              "sha256":  "b24984fe51a9f7721d18a0baf86748391cf4fe9f5d248b72d7b735416b474391"
+                              "kich_thuoc":  36815360,
+                              "sha256":  "cc2fbe3cc7a310ae112ff66221a1e364be1674a128d67f4197aed98cbc9bed7b"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
