@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD382",
-    "goi":  "GD382",
+    "ten":  "GD383",
+    "goi":  "GD383",
     "ngay":  "19/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261219_GD382.zip",
-    "sha256":  "c89e87b9cf01a0745a55ee92802b13be6520b02ced47d13687e4258dcd8b6ce3",
-    "kich_thuoc":  48086434,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261219_GD383.zip",
+    "sha256":  "65c5b890136e9e89ef139a78174012725e3fada6512f2a983d46492240c0914e",
+    "kich_thuoc":  48086573,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Sổ kế toán, chứng từ theo 3 chế độ TT58 / TT133 / TT99 (hình thức Nhật ký chung): màn Xuất 1 lần mới, lập thêm 27 sổ và 32 chứng từ có đối chiếu với sổ; bảng cân đối tài khoản và bảng lương vào danh mục sổ; trang Báo cáo và thuế gọn lại; thanh ô nhỏ hơn 25 phần trăm; trang Hệ thống gom nút ít dùng vào Công cụ khác; sửa ngày chứng từ đảo ngày ở máy định dạng tháng/ngày."
+                    "GD383: tam an loi Huvisoft tai ngam tren may chua co the BOT TONG; sua hop bao thieu the bi cat nut Dan the / Dong"
                 ],
     "so_tep":  1262,
     "tep_trong_goi":  [
@@ -3698,7 +3698,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "a5064acff8e8f6cd51625f050f3486b5cbc31ae95be0b34cd1c67b1046d77d4a"
+                              "sha256":  "aef2bb86d0c09cfc6d8506fde22b19a00e9c4010c395255b1c0b79e2182395b6"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6312,8 +6312,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  36815360,
-                              "sha256":  "cc2fbe3cc7a310ae112ff66221a1e364be1674a128d67f4197aed98cbc9bed7b"
+                              "kich_thuoc":  36815872,
+                              "sha256":  "a23f1b13ce27c514303349996bb694595538adb9e30e3e776b2e7102cdca6640"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
