@@ -1,0 +1,39 @@
+---
+import { url } from '../utils/url';
+import { zaloHref } from '../data/contact';
+/**
+ * Banner ưu đãi nâng cấp UNESCO XI → UNESCO AI.
+ * Tự ẩn sau thời điểm `until` (kiểm tra cả lúc build và trên trình duyệt người xem).
+ */
+interface Props { until?: string }
+const { until = '2026-12-31T23:59:59+07:00' } = Astro.props;
+const expired = Date.now() > Date.parse(until);
+---
+{!expired && (
+  <div class="promo-upgrade" data-until={until} role="note" aria-label="Ưu đãi nâng cấp UNESCO XI lên UNESCO AI">
+    <span class="promo-badge">ƯU ĐÃI</span>
+    <div class="promo-text">
+      <strong>Nâng cấp UNESCO XI lên UNESCO AI chỉ <span class="promo-price">200.000 đ / 1 MST</span></strong>
+      <span>Áp dụng đến hết <b>31/12/2026</b>.</span>
+    </div>
+    <div class="promo-actions">
+      <a class="btn btn-yellow" href={zaloHref} target="_blank" rel="noopener">Nhắn Zalo nâng cấp</a>
+      <a class="link-arrow" href={url('/lien-he/#demo')}>Đăng ký →</a>
+    </div>
+  </div>
+)}
+<script is:inline>
+  document.querySelectorAll('.promo-upgrade[data-until]').forEach(function (el) {
+    if (Date.now() > Date.parse(el.getAttribute('data-until'))) el.remove();
+  });
+</script>
+<style>
+  .promo-upgrade{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:0 0 22px;padding:14px 18px;border:1.5px solid #F0D98A;border-radius:14px;background:linear-gradient(90deg,#FFF6D6,#FFFBEA);box-shadow:0 6px 18px rgba(242,183,5,.18);max-width:860px}
+  .promo-badge{flex:none;font-family:var(--font-h);font-weight:800;letter-spacing:.06em;font-size:.8rem;color:#fff;background:var(--red);border-radius:999px;padding:6px 12px}
+  .promo-text{display:flex;flex-direction:column;gap:2px;flex:1 1 260px;color:#3A2A00}
+  .promo-text strong{font-family:var(--font-h);font-size:1.12rem;line-height:1.35}
+  .promo-price{color:var(--red);white-space:nowrap}
+  .promo-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .promo-actions .btn{padding:10px 16px}
+  @media(max-width:720px){.promo-upgrade{padding:12px 14px}.promo-actions{width:100%}}
+</style>
