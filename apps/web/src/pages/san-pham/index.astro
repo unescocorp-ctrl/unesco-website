@@ -28,7 +28,7 @@ const needs: [string, string, string, string?][] = [
     {families.map((f) => <button type="button" class="pd-chip" data-f={f.id} aria-pressed="false">{f.label}</button>)}
     <button type="button" class="pd-chip" data-f="development" aria-pressed="false">Đang phát triển</button>
   </div>
-  <div class="pd-grid" id="pdGrid">{products.map((p) => <ProductCard p={p} />)}</div>
+  <div class="pd-grid" id="pdGrid">{products.map((p) => <ProductCard p={p} showPromo />)}</div>
 </div></section>
 
 <section class="section surface-soft"><div class="container">

@@ -5,12 +5,12 @@ import { zaloHref } from '../data/contact';
  * Banner ưu đãi nâng cấp UNESCO XI → UNESCO AI.
  * Tự ẩn sau thời điểm `until` (kiểm tra cả lúc build và trên trình duyệt người xem).
  */
-interface Props { until?: string }
-const { until = '2026-12-31T23:59:59+07:00' } = Astro.props;
+interface Props { until?: string; compact?: boolean }
+const { until = '2026-12-31T23:59:59+07:00', compact = false } = Astro.props;
 const expired = Date.now() > Date.parse(until);
 ---
 {!expired && (
-  <div class="promo-upgrade" data-until={until} role="note" aria-label="Ưu đãi nâng cấp UNESCO XI lên UNESCO AI">
+  <div class={`promo-upgrade${compact ? ' compact' : ''}`} data-until={until} role="note" aria-label="Ưu đãi nâng cấp UNESCO XI lên UNESCO AI">
     <span class="promo-badge">ƯU ĐÃI</span>
     <div class="promo-text">
       <strong>Nâng cấp UNESCO XI lên UNESCO AI chỉ <span class="promo-price">200.000 đ / 1 MST</span></strong>
@@ -35,5 +35,9 @@ const expired = Date.now() > Date.parse(until);
   .promo-price{color:var(--red);white-space:nowrap}
   .promo-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
   .promo-actions .btn{padding:10px 16px}
+  .promo-upgrade.compact{gap:10px;margin:0;padding:12px 14px;box-shadow:none}
+  .promo-upgrade.compact .promo-text{flex-basis:100%}
+  .promo-upgrade.compact .promo-text strong{font-size:1rem}
+  .promo-upgrade.compact .promo-actions .btn{padding:8px 12px;font-size:.85rem}
   @media(max-width:720px){.promo-upgrade{padding:12px 14px}.promo-actions{width:100%}}
 </style>
