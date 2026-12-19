@@ -6,7 +6,8 @@ window.DEMO_CAU_HINH = {
   CHO_PHEP_3D: false,
   // 15/12/2026 ẩn menu nâng cao: dấu băm SHA-256 của mã xem demo (đặt bằng E:\ERP_ANMAI\DEMO_BOT_TONG_WEB\dat_ma_xem_demo.ps1 -TuSinh). Trống = chưa ai mở được.
   MA_XEM_SHA256: '89af43eee946bd114890dd55a3c4733b93a7c3035df93b66fabb161dcfc347d2',
-  MO_PHUT: 120
+  // 19/12/2026 chủ DN: «xem demo 5 phút thui» (trước 120).
+  MO_PHUT: 5
 };
 
 /* 15/12/2026 chủ DN: «tạm ẩn toàn bộ menu này … chỉ cho xem demo khi có xác nhận» – «Chỉ bản demo», «Ẩn trên web», «là ở đây» (www.unescosoft.com/unesco-ai-auto).
@@ -46,7 +47,7 @@ window.DEMO_CAU_HINH = {
   }
   function dongHop() { var d = document.getElementById('dialog'); if (d && d.open) d.close(); }
   function hopMo() {
-    var coMa = /^[0-9a-f]{64}$/i.test(CH().MA_XEM_SHA256 || ''), phut = +(CH().MO_PHUT || 120);
+    var coMa = /^[0-9a-f]{64}$/i.test(CH().MA_XEM_SHA256 || ''), phut = +(CH().MO_PHUT || 5);
     var than = coMa
       ? '<p>Các phần <b>Điều phối, Khách hàng, Báo cáo và bàn giao</b> chỉ mở khi Ánh Mai đã xác nhận anh/chị. Nhập <b>mã xem demo</b> nhân viên Ánh Mai gửi:</p>' +
         '<p><input id="demoMa" type="text" autocomplete="off" spellcheck="false" style="width:100%;text-transform:uppercase" aria-label="Mã xem demo" placeholder="XXXX-XXXX-XXXX"></p>' +
