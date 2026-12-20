@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD389",
-    "goi":  "GD389",
+    "ten":  "GD390",
+    "goi":  "GD390",
     "ngay":  "20/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261220_GD389.zip",
-    "sha256":  "161de5f5f46902566a9e982f6c6faa7eb20880890e0f9cb52ecbd24fbe533610",
-    "kich_thuoc":  45911575,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261220_GD390.zip",
+    "sha256":  "6378393b93ea02fbf89a2e68c482f2a230655281fce659cb7ecf7ca098193b21",
+    "kich_thuoc":  45912236,
     "co_exe":  true,
     "bat_buoc":  true,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Ban cap nhat bat buoc: khi mo phan mem tu cai truoc khi dang nhap, khong hoan duoc; cai loi thi van dung ban cu"
+                    "Sua giao dien man chung tu chi phi: hang nut nam gon trong cua so, hang o nhap dong deu nhau"
                 ],
     "so_tep":  1263,
     "tep_trong_goi":  [
@@ -3698,7 +3698,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "52eb74866d67fd7db3e366980850c47a8c2f1f7ec422e419be9b0c24f20051c3"
+                              "sha256":  "aa7451acf35d196340222f2b7fb36a2bbfe581cd62bc3e7d190d0eb2a61530b5"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6317,8 +6317,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35134976,
-                              "sha256":  "9b7949408ee82c93753c3f4e3e9b044655a4196c5b93f806823e7bbfb192c040"
+                              "kich_thuoc":  35136000,
+                              "sha256":  "c45ef2f1ca4a40c46099864426a81b98ada9703e1677482c16d0239dfe11811b"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
