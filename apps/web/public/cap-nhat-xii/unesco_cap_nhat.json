@@ -1,19 +1,19 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD385",
-    "goi":  "GD385",
-    "ngay":  "19/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261219_GD385.zip",
-    "sha256":  "fe004648b9c4452adde6f36595aacaf0b49861f11e0a89c7751713852186de79",
-    "kich_thuoc":  48088113,
+    "ten":  "GD387",
+    "goi":  "GD387",
+    "ngay":  "20/12/2026",
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261220_GD387.zip",
+    "sha256":  "b9209d2e3743f3816609875c5cf3dce6767a2c2a9726d1dcb51c190ff2304ff9",
+    "kich_thuoc":  45909577,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Lượt máy tự làm theo sổ không lập đè định mức nguyên vật liệu còn hiệu lực từ tháng trước; thêm lệnh xoá định mức do máy lập nhầm"
+                    "Giao dien moi dong bo mau, them man doi mau giao dien (bo mau, nen, bieu tuong); giu so do va bieu tuong cu; sua chu bi che o man bao cao; kiem ke luu so dem; ban quyen hai khoa"
                 ],
-    "so_tep":  1262,
+    "so_tep":  1263,
     "tep_trong_goi":  [
                           {
                               "duong_dan":  "AIHoaDon/ai_auto_dieu_phoi.py",
@@ -152,8 +152,8 @@
                           },
                           {
                               "duong_dan":  "AIHoaDon/bhxh_unesco.py",
-                              "kich_thuoc":  49837,
-                              "sha256":  "f9f9299a6e6b165e6985700be9c783a49094721e542705cc7a023121d139888c"
+                              "kich_thuoc":  51043,
+                              "sha256":  "28c638aa695d36c4547c151e5af82201330e00832567c91873fe0f8e78387698"
                           },
                           {
                               "duong_dan":  "AIHoaDon/but_toan_de_xuat.py",
@@ -3698,7 +3698,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "a66547cddc9b79d2504c1ab5dc47f94b8bd910f6c58a8c93c6e0cb545f3581e9"
+                              "sha256":  "59e5054b99ff495a466fd8ef4faee241b77deebc336aae4344c7f7032da7c5c2"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6311,9 +6311,14 @@
                               "sha256":  "39e51b600362a070fbc231272d167072ecf74b2bbf0fd80bb8b37287683b29ac"
                           },
                           {
+                              "duong_dan":  "Unesco.BanQuyen.dll",
+                              "kich_thuoc":  40960,
+                              "sha256":  "c4a372748778854125f0179a9ba406f4375c416f34265ca967d3967ec51a63fd"
+                          },
+                          {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  36823040,
-                              "sha256":  "2f244d0ae5394db4047db3bbfb4b486219496eb0135891cb0e847678d8980d3a"
+                              "kich_thuoc":  35132928,
+                              "sha256":  "6f991894ec46faa7ac084bdc2673be1e4112e47053f0b694cb23b768fc418d4d"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
