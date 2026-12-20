@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD387",
-    "goi":  "GD387",
+    "ten":  "GD388",
+    "goi":  "GD388",
     "ngay":  "20/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261220_GD387.zip",
-    "sha256":  "b9209d2e3743f3816609875c5cf3dce6767a2c2a9726d1dcb51c190ff2304ff9",
-    "kich_thuoc":  45909577,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261220_GD388.zip",
+    "sha256":  "6f72983b4d88878ecc96ffee64fb2787114f1b0ffbb5113230141c3ec7ee523d",
+    "kich_thuoc":  45911186,
     "co_exe":  true,
     "bat_buoc":  false,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Giao dien moi dong bo mau, them man doi mau giao dien (bo mau, nen, bieu tuong); giu so do va bieu tuong cu; sua chu bi che o man bao cao; kiem ke luu so dem; ban quyen hai khoa"
+                    "Bo cai cap nhat tu dong chep du cac tep chuong trinh theo danh sach da ky (ke ca thu vien ban quyen); cung chuong trinh voi GD387"
                 ],
     "so_tep":  1263,
     "tep_trong_goi":  [
@@ -182,8 +182,8 @@
                           },
                           {
                               "duong_dan":  "AIHoaDon/cap_nhat_tu_dong.py",
-                              "kich_thuoc":  18918,
-                              "sha256":  "117b1c8e21e3d1c16ff86128a9669efe22af5536bd4cce57c4eee3de1c01968b"
+                              "kich_thuoc":  24904,
+                              "sha256":  "2254643c80d8fe19d5a3050e997db5e9a5aa8539d2414911f26e057b42f9930e"
                           },
                           {
                               "duong_dan":  "AIHoaDon/chinh_sach_so.py",
@@ -3698,7 +3698,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "59e5054b99ff495a466fd8ef4faee241b77deebc336aae4344c7f7032da7c5c2"
+                              "sha256":  "3e7ff93ef474c241d46efeae2f594c5a280fad2b7669ec1d1aedace03ba263d0"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
