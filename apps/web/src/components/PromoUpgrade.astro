@@ -1,5 +1,5 @@
 ---
-import { url } from '../utils/url';
+import { quoteUrl } from '../utils/url';
 import { zaloHref } from '../data/contact';
 /**
  * Banner ưu đãi nâng cấp UNESCO XI → UNESCO AI.
@@ -13,13 +13,13 @@ const expired = Date.now() > Date.parse(until);
   <div class={`promo-upgrade${compact ? ' compact' : ''}`} data-until={until} role="note" aria-label="Ưu đãi nâng cấp UNESCO XI lên UNESCO AI">
     <span class="promo-badge">ƯU ĐÃI</span>
     <div class="promo-text">
-      <strong>Nâng cấp UNESCO XI lên UNESCO AI chỉ <span class="promo-price">200.000 đ / 1 MST</span></strong>
+      <strong>Nâng cấp UNESCO XI lên UNESCO XI + AI</strong>
       <span>Áp dụng đến hết <b>31/12/2026</b>.</span>
     </div>
-    <div class="promo-actions">
+    {!compact && <div class="promo-actions">
       <a class="btn btn-yellow" href={zaloHref} target="_blank" rel="noopener">Nhắn Zalo nâng cấp</a>
-      <a class="link-arrow" href={url('/lien-he/#demo')}>Đăng ký →</a>
-    </div>
+      <a class="link-arrow" href={quoteUrl('unesco-ai')}>Yêu cầu báo giá →</a>
+    </div>}
   </div>
 )}
 <script is:inline>
@@ -32,12 +32,10 @@ const expired = Date.now() > Date.parse(until);
   .promo-badge{flex:none;font-family:var(--font-h);font-weight:800;letter-spacing:.06em;font-size:.8rem;color:#fff;background:var(--red);border-radius:999px;padding:6px 12px}
   .promo-text{display:flex;flex-direction:column;gap:2px;flex:1 1 260px;color:#3A2A00}
   .promo-text strong{font-family:var(--font-h);font-size:1.12rem;line-height:1.35}
-  .promo-price{color:var(--red);white-space:nowrap}
   .promo-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
   .promo-actions .btn{padding:10px 16px}
   .promo-upgrade.compact{gap:10px;margin:0;padding:12px 14px;box-shadow:none}
   .promo-upgrade.compact .promo-text{flex-basis:100%}
   .promo-upgrade.compact .promo-text strong{font-size:1rem}
-  .promo-upgrade.compact .promo-actions .btn{padding:8px 12px;font-size:.85rem}
   @media(max-width:720px){.promo-upgrade{padding:12px 14px}.promo-actions{width:100%}}
 </style>

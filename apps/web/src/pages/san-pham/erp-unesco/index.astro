@@ -8,7 +8,7 @@ import ErpIntegration from "../../../components/ErpIntegration.astro";
  * ẢNH / VIDEO: khi có, chép ảnh vào public/screenshots/erp-unesco/<tên>.webp (00_banner…09_bao_cao_luong)
  * và video vào public/videos/erp-unesco-demo.mp4, rồi thay khối "đang cập nhật" bên dưới.
  */
-import { url } from '../../../utils/url';
+import { url, quoteUrl } from '../../../utils/url';
 import ContentLayout from '../../../layouts/ContentLayout.astro';
 import LeadForm from '../../../components/LeadForm.astro';
 import Screenshot from '../../../components/Screenshot.astro';
@@ -106,7 +106,7 @@ const roles: [string, string][] = [
   <section class="section surface-soft"><div class="container">
     <div class="section-head"><div><span class="eyebrow">Lợi ích</span><h2>Lợi ích cho từng vị trí</h2></div></div>
     <div class="table-wrap"><table class="article-table"><thead><tr><th>Vị trí</th><th>Lợi ích chính</th></tr></thead><tbody>{roles.map((r) => <tr><td data-label="Vị trí"><b>{r[0]}</b></td><td data-label="Lợi ích chính">{r[1]}</td></tr>)}</tbody></table></div>
-    <div class="quote-band" style="margin-top:32px"><div><h2>Giá: {p.price}</h2><p>{p.priceNote}</p></div><div class="actions"><a class="btn btn-primary" href={url('/bang-gia/#dich-vu-ke-toan')}>XEM BẢNG GIÁ</a></div></div>
+    <div class="quote-band" style="margin-top:32px"><div><h2>{p.name}</h2><p>{p.note}</p></div><div class="actions"><a class="btn btn-primary" href={quoteUrl(p.id)}>Yêu cầu báo giá</a></div></div>
   </div></section>
 
   <section class="section surface-soft" id="dang-ky"><div class="container split">

@@ -103,7 +103,7 @@
     ]
   },
   {
-    "label": "Bảng giá",
+    "label": "Báo giá",
     "href": "/bang-gia/"
   },
   {

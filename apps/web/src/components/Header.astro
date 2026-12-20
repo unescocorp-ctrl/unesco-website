@@ -28,7 +28,7 @@ import Icon from './Icon.astro';
               <span class="sub-h">Tính năng UNESCO AI</span>
               {(g.items ?? []).slice(1).map((it) => <a href={url(it.href)}><Icon name={it.icon} />{it.label}</a>)}
             </div>
-            <div class="mega-cta"><b>Chưa biết chọn sản phẩm nào?</b><span>So sánh theo nhu cầu và xem giá từng sản phẩm.</span><a href={url('/san-pham/')}>Xem tất cả sản phẩm →</a><a href={url('/bang-gia/')}>Bảng giá →</a></div>
+            <div class="mega-cta"><b>Chưa biết chọn sản phẩm nào?</b><span>So sánh theo nhu cầu và yêu cầu báo giá.</span><a href={url('/san-pham/')}>Xem tất cả sản phẩm →</a><a href={url('/bang-gia/')}>Báo giá →</a></div>
           </div>
         </div>
       ) : g.items ? (

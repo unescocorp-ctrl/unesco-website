@@ -26,3 +26,7 @@ export function ensureBase(pathname: string): string {
 export function absoluteUrl(path: string, site: string | URL): string {
   return new URL(ensureBase(path), site).toString();
 }
+
+export function quoteUrl(productId: string): string {
+  return url('/bang-gia/?san-pham=' + encodeURIComponent(productId) + '#bao-gia');
+}

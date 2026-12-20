@@ -44,7 +44,7 @@ export const mainNav: NavGroup[] = [
       { label: 'Xây dựng', href: '/giai-phap/xay-dung/', icon: 'crane' },
     ],
   },
-  { label: 'Bảng giá', href: '/bang-gia/' },
+  { label: 'Báo giá', href: '/bang-gia/' },
   {
     label: 'Tài nguyên', href: '/huong-dan/', items: [
       { label: 'Trung tâm tải về', href: '/download/', icon: 'download' },

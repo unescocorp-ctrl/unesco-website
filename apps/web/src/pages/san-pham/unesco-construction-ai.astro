@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ConstructionWorkflowDemo from '../../components/ConstructionWorkflowDemo.astro';
-import { url } from '../../utils/url';
+import { url, quoteUrl } from '../../utils/url';
 const title = 'UNESCO Construction AI – Quản lý xây dựng và nội ngoại thất';
 const description = 'Theo dõi kế hoạch, nhật ký thi công, hồ sơ, nghiệm thu, công nợ và dự báo lãi gộp theo công trình. Trải nghiệm với dữ liệu mẫu.';
 const screen = '/san-pham/unesco-construction-main.jpg';
@@ -19,7 +19,7 @@ const showTrialDownload = false;
           <div class="uc-label">Quản lý chuyên ngành · Đang phát triển</div>
           <h1>UNESCO<br/><span>Construction AI</span></h1>
           <p>Đối chiếu khối lượng thi công với kế hoạch, theo dõi số tiền còn phải thu và nhận cảnh báo khi chi phí dự kiến vượt giá trị hợp đồng.</p>
-          <div class="uc-links"><a class="uc-primary" href={url(demo)}>Mở giao diện 2.2 · 20 phân hệ ↗</a>{showTrialDownload && <a href={url('/san-pham/unesco-construction-ui-2.2.zip')} download>Tải ZIP giao diện ↓</a>}{showTrialDownload && <a href="#tai-ve">Bản thử Windows</a>}</div>
+          <div class="uc-links"><a class="uc-primary" href={url(demo)}>Mở giao diện 2.2 · 20 phân hệ ↗</a>{showTrialDownload && <a href={url('/san-pham/unesco-construction-ui-2.2.zip')} download>Tải ZIP giao diện ↓</a>}{showTrialDownload && <a href="#tai-ve">Bản thử Windows</a>}<a href={quoteUrl('unesco-construction-ai')}>Yêu cầu báo giá</a></div>
           <a class="uc-back" href={url(model)}>Xem mô hình AI ngành xây dựng →</a>
         </div>
         <a class="uc-picture" href={url(demo)} target="_blank" rel="noopener" aria-label="Mở màn hình điều hành 20 phân hệ">

@@ -2,12 +2,12 @@
 import OptimizedImage from './OptimizedImage.astro';
 import PromoUpgrade from './PromoUpgrade.astro';
 /** Thẻ một sản phẩm – dữ liệu từ data/products.ts. Dùng ở /san-pham/ và /bang-gia/. */
-import { url } from '../utils/url';
+import { url, quoteUrl } from '../utils/url';
 import { familyOf, type Product } from '../data/products';
-interface Props { p: Product; showService?: boolean; showPromo?: boolean }
-const { p, showService = false, showPromo = false } = Astro.props;
+interface Props { p: Product; showPromo?: boolean }
+const { p, showPromo = false } = Astro.props;
 const f = familyOf(p.family);
-const cta = p.download ? { t: 'Đăng ký tải miễn phí', h: p.download } : p.href ? { t: 'Xem chi tiết', h: p.href } : { t: p.comingSoon ? 'Đăng ký nhận tin' : 'Liên hệ mua', h: '/lien-he/#demo' };
+const cta = p.download ? { t: 'Đăng ký tải miễn phí', h: p.download } : p.href ? { t: 'Xem chi tiết', h: p.href } : null;
 ---
 <article class={`pd-card${p.featured ? ' is-feat' : ''}`} id={p.id} data-family={p.family} style={`--pc:${f.color};--pd:${f.dark};--ps:${f.soft}`}>
   {p.media?.full ? (
@@ -33,23 +33,25 @@ const cta = p.download ? { t: 'Đăng ký tải miễn phí', h: p.download } : 
   <h3>{p.name}</h3>
   <p>{p.tagline}</p>
   {p.points.length > 0 && <ul>{p.points.map((x) => <li>{x}</li>)}</ul>}
-  <div class="pd-price">
-    <span class="muted" style="font-size:.8rem">Giá</span>
-    <b>{p.price}{p.unit && <span style="font-size:.9rem;font-weight:500;color:var(--muted)"> {p.unit}</span>}</b>
-    {p.priceNote && <small>{p.priceNote}</small>}
-    {showService && p.serviceNote && <small><b style="font-size:.85rem;color:var(--ink)">Dịch vụ kế toán:</b> {p.serviceNote}</small>}
-  </div>
   {showPromo && p.id === 'unesco-ai' && <PromoUpgrade compact />}
-  <div class="actions">
-    <a class="btn btn-primary" href={url(cta.h)} download={p.download ? true : undefined}>{cta.t}</a>
+  <div class="pd-price">
+    <small>{p.note}</small>
+    <a class="btn btn-primary" href={quoteUrl(p.id)} aria-label={`Yêu cầu báo giá ${p.name}`}>Yêu cầu báo giá</a>
+  </div>
+  {(cta || p.demo || p.media?.video) && <div class="actions">
+    {cta && <a class="btn btn-secondary" href={url(cta.h)} download={p.download ? true : undefined}>{cta.t}</a>}
     {p.demo ? <a class="btn btn-secondary" href={url(p.demo)} target="_blank" rel="noopener">Xem demo</a>
       : p.media?.video ? <button type="button" class="btn btn-secondary" data-video={url(p.media.video)} data-title={p.name}>Xem video</button>
-      : p.href && !p.download ? <a class="btn btn-secondary" href={url('/lien-he/#demo')}>Liên hệ</a> : null}
-  </div>
+      : null}
+  </div>}
   {p.download && p.href && <a class="pd-more" href={url(p.href)}>Hướng dẫn &amp; chi tiết →</a>}
 </article>
 {p.id === 'unesco-hotel-restaurant-ai' && <script is:inline defer src={url('/unesco-hotel-ai/labels.js')}></script>}
 <style>
+.pd-card .pd-price{margin-top:auto;gap:10px;text-align:center}
+.pd-card .actions{margin-top:0}
+.pd-price .btn-primary{background:#13763c}
+.pd-price .btn-primary:hover{background:#105e31}
 .pd-media.is-screenshot{cursor:zoom-in}.pd-media.is-screenshot img{object-fit:cover;object-position:left top;background:#eef5f2}.pd-media.is-screenshot:hover img,.pd-media.is-screenshot:focus-visible img{transform:none}.pd-media.is-screenshot:focus-visible{outline:3px solid #1679a8;outline-offset:3px}
 .pd-more{align-self:flex-start;font-weight:700;font-size:.9rem;color:var(--pd);text-decoration:none;margin-top:-4px}.pd-more:hover{text-decoration:underline}
 </style>

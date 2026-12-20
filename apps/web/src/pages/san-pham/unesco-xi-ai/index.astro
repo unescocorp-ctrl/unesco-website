@@ -1,6 +1,6 @@
 ---
 import { softwareSchema } from '../../../data/seo';
-import { url } from '../../../utils/url';
+import { url, quoteUrl } from '../../../utils/url';
 import ContentLayout from '../../../layouts/ContentLayout.astro';
 import LeadForm from '../../../components/LeadForm.astro';
 import Screenshot from '../../../components/Screenshot.astro';
@@ -75,7 +75,7 @@ import PromoUpgrade from '../../../components/PromoUpgrade.astro';
   <div class="util-grid">{utilities.map((u) => <div class="module-mini"><div class="icon"><Icon name={u.ic} /></div><div><b>{u.title}</b><span>{u.text}</span></div></div>)}</div>
 </div></section>
 
-<section class="section surface-soft" id="kich-hoat-ai"><div class="container split"><div><span class="eyebrow">Kích hoạt AI</span><h2>Một mã kích hoạt cho mọi tính năng AI</h2><p class="lead">Máy mới mở màn hình AI lần đầu sẽ được hỏi mã kích hoạt. Phần kế toán vẫn dùng bình thường khi chưa kích hoạt.</p><a class="btn btn-primary" href={url('/bang-gia/')}>XEM CÁC GÓI</a></div><div class="card"><ul class="checks">{activation.map((a) => <li>{a}</li>)}</ul></div></div></section>
+<section class="section surface-soft" id="kich-hoat-ai"><div class="container split"><div><span class="eyebrow">Kích hoạt AI</span><h2>Một mã kích hoạt cho mọi tính năng AI</h2><p class="lead">Máy mới mở màn hình AI lần đầu sẽ được hỏi mã kích hoạt. Phần kế toán vẫn dùng bình thường khi chưa kích hoạt.</p><a class="btn btn-primary" href={quoteUrl('unesco-ai')}>Yêu cầu báo giá</a></div><div class="card"><ul class="checks">{activation.map((a) => <li>{a}</li>)}</ul></div></div></section>
 
 <section class="section"><div class="container"><div class="quote-band"><div><h2>Trải nghiệm đúng bài toán của doanh nghiệp, không chỉ xem giao diện mẫu.</h2><p>Đăng ký demo để chọn nhóm nghiệp vụ cần xem: hoá đơn, sổ phụ, tờ khai hải quan, giá thành, kế toán dịch vụ, sản xuất hoặc xây dựng.</p></div><div class="actions"><a class="btn btn-primary" href={url('/lien-he/#demo')}>XEM DEMO THỰC TẾ</a></div></div></div></section>
 <section class="section surface"><div class="container"><LeadForm kind="demo" heading="Đăng ký demo UNESCO AI"/></div></section>

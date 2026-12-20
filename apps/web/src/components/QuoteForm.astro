@@ -1,0 +1,180 @@
+---
+import { products, families } from '../data/products';
+import { contact, mailHref, zaloHref } from '../data/contact';
+import Icon from './Icon.astro';
+---
+<section id="bao-gia" aria-labelledby="quote-title">
+  <div class="container quote-grid">
+    <div class="intro">
+      <span class="eyebrow">Phần mềm UNESCO</span>
+      <h1 id="quote-title">Yêu cầu <span>báo giá</span></h1>
+      <p>Chọn sản phẩm và điền thông tin liên hệ. Bạn có thể gửi yêu cầu qua email hoặc Zalo.</p>
+      <div class="contacts">
+        <a href={mailHref}><Icon name="mail" />{contact.email}</a>
+        <a href={zaloHref} target="_blank" rel="noopener"><Icon name="chat" />Zalo {contact.zalo}</a>
+      </div>
+    </div>
+    <form id="quote-form" method="post" data-mail={mailHref}>
+      <label>Loại sản phẩm <span>*</span>
+        <select name="family" required>
+          <option value="all">Tất cả phần mềm</option>
+          {families.map(f => <option value={f.id}>{f.label}</option>)}
+        </select>
+      </label>
+      <label>Sản phẩm cần mua <span>*</span>
+        <select name="product" required>
+          <option value="">Chọn sản phẩm</option>
+          {products.map(p => <option value={p.id} data-family={p.family}>{p.name}</option>)}
+        </select>
+      </label>
+      <label>Mua cho <span>*</span>
+        <select name="buyer" required><option>Cá nhân</option><option>Công ty</option></select>
+      </label>
+      <label id="company-field" hidden>Tên công ty
+        <input name="company" autocomplete="organization" maxlength="120" />
+      </label>
+      <label>Họ và tên <span>*</span>
+        <input name="fullName" required autocomplete="name" maxlength="100" pattern=".*\S.*" />
+      </label>
+      <div class="pair">
+        <label>Email <span>*</span>
+          <input name="email" type="email" required autocomplete="email" maxlength="160" />
+        </label>
+        <label>Điện thoại <span>*</span>
+          <input name="phone" type="tel" required autocomplete="tel" maxlength="24" />
+        </label>
+      </div>
+      <label>Ghi chú
+        <textarea name="note" rows="2" maxlength="350" placeholder="Ví dụ: Cần nâng cấp phần mềm cho 3 công ty"></textarea>
+      </label>
+      <div class="pair">
+        <button class="btn btn-primary" type="submit" disabled value="email"><Icon name="mail" size={20} />Soạn email</button>
+        <button class="btn btn-secondary" type="submit" disabled value="zalo"><Icon name="chat" size={20} />Gửi qua Zalo</button>
+      </div>
+      <p class="hint">Kiểm tra thư rồi bấm gửi trong ứng dụng email. Với Zalo, hãy dán nội dung đã sao chép vào cuộc trò chuyện và gửi.</p>
+      <div id="quote-result" hidden>
+        <p role="status"></p>
+        <textarea rows="5" aria-label="Nội dung yêu cầu báo giá" readonly></textarea>
+        <a href={zaloHref} target="_blank" rel="noopener">Mở Zalo {contact.zalo} ↗</a>
+      </div>
+      <noscript>Vui lòng liên hệ trực tiếp qua email {contact.email} hoặc Zalo {contact.zalo}.</noscript>
+    </form>
+  </div>
+</section>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('#quote-form')!;
+  const family = form.querySelector<HTMLSelectElement>('[name=family]')!;
+  const product = form.querySelector<HTMLSelectElement>('[name=product]')!;
+  const buyer = form.querySelector<HTMLSelectElement>('[name=buyer]')!;
+  const company = form.querySelector<HTMLElement>('#company-field')!;
+  const phone = form.querySelector<HTMLInputElement>('[name=phone]')!;
+  const result = form.querySelector<HTMLElement>('#quote-result')!;
+  const feedback = result.querySelector('p')!;
+  const message = result.querySelector('textarea')!;
+  const chat = result.querySelector('a')!;
+  const options = Array.from(product.options);
+
+  function filterProducts(id: string) {
+    product.replaceChildren(...options.filter(o => !o.value || family.value === 'all' || o.dataset.family === family.value));
+    product.value = id;
+    if (product.selectedIndex < 0) product.selectedIndex = 0;
+    result.hidden = true;
+  }
+  function selectProduct(id: string | null) {
+    const option = options.find(o => o.value === id);
+    if (!option) return;
+    family.value = option.dataset.family || 'all';
+    filterProducts(option.value);
+  }
+  selectProduct(new URLSearchParams(location.search).get('san-pham'));
+  family.addEventListener('change', () => filterProducts(product.value));
+  buyer.addEventListener('change', () => { company.hidden = buyer.value !== 'Công ty'; });
+  // Giữ thông tin đang nhập khi chọn thẻ khác trên chính trang báo giá.
+  document.querySelectorAll<HTMLAnchorElement>('a[href*="?san-pham="]').forEach(link => {
+    if (link.pathname !== location.pathname || link.hash !== '#bao-gia') return;
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      selectProduct(new URL(link.href).searchParams.get('san-pham'));
+      history.replaceState(null, '', link.href);
+      product.focus({preventScroll:true});
+      document.getElementById('bao-gia')!.scrollIntoView();
+    });
+  });
+  form.addEventListener('input', () => {
+    result.hidden = true;
+    phone.setCustomValidity('');
+  });
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (!/^\+?[0-9]{9,15}$/.test(phone.value.replace(/[\s.()-]/g, ''))) {
+      phone.setCustomValidity('Vui lòng nhập số điện thoại hợp lệ, gồm 9 đến 15 chữ số.');
+      phone.reportValidity();
+      return;
+    }
+    const data = new FormData(form);
+    const read = (key: string) => String(data.get(key) || '').trim();
+    const subject = 'Yêu cầu báo giá ' + product.selectedOptions[0].text;
+    const body = [
+      'Kính gửi UNESCO,', subject,
+      'Loại sản phẩm: ' + Array.from(family.options).find(o => o.value === product.selectedOptions[0].dataset.family)!.text,
+      'Mua cho: ' + buyer.value,
+      !company.hidden && read('company') && 'Công ty: ' + read('company'),
+      'Họ và tên: ' + read('fullName'), 'Email: ' + read('email'), 'Điện thoại: ' + read('phone'),
+      read('note') && 'Ghi chú: ' + read('note'),
+    ].filter(Boolean).join('\r\n');
+    message.value = body;
+    const viaZalo = event.submitter?.getAttribute('value') === 'zalo';
+    result.hidden = false;
+    chat.hidden = !viaZalo;
+    if (!viaZalo) {
+      feedback.textContent = 'Nếu ứng dụng email không mở, hãy sao chép nội dung dưới đây và gửi đến ' + form.dataset.mail!.slice(7) + '.';
+      location.href = form.dataset.mail + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(body);
+      feedback.textContent = 'Đã sao chép. Dán nội dung vào Zalo rồi bấm gửi.';
+      window.open(chat.href, '_blank', 'noopener,noreferrer');
+    } catch {
+      feedback.textContent = 'Hãy sao chép nội dung dưới đây, sau đó mở Zalo để dán và gửi.';
+      message.select();
+    }
+    result.scrollIntoView({block:'nearest'});
+  });
+  form.querySelectorAll<HTMLButtonElement>('button[type=submit]').forEach(button => { button.disabled = false; });
+</script>
+
+<style>
+  #bao-gia{background:linear-gradient(115deg,#effaf3,#f4f8ff);padding:clamp(24px,4vw,60px) 0;scroll-margin-top:80px}
+  .quote-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);align-items:center;gap:5%;max-width:1160px}
+  h1{font:800 clamp(2.4rem,4.3vw,4rem)/1.1 var(--font-h);margin:12px 0 18px;letter-spacing:-.025em}
+  h1 span{color:#12783e}
+  .intro p{font-size:1.12rem;color:#354863;max-width:38ch}
+  .contacts{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:22px}
+  .contacts a,#quote-result a{display:inline-flex;align-items:center;gap:10px;font-weight:700;color:#154da1}
+  .contacts a:hover,#quote-result a:hover{text-decoration:underline}
+  form{display:grid;gap:14px;background:white;border:1px solid #dae6df;border-radius:18px;padding:clamp(16px,2.4vw,32px);box-shadow:0 16px 44px #143a6010}
+  form [hidden]{display:none}
+  label{display:block;font-size:.92rem;font-weight:650;color:#233955;min-width:0}
+  label span{color:#b52e28}
+  select,input,textarea{display:block;font:400 1rem/1.35 var(--font);width:100%;min-width:0;color:#142c42;background:#fff;border:1px solid #a9b9c8;border-radius:7px;min-height:43px;padding:9px 11px;margin-top:5px}
+  textarea{resize:vertical}
+  form :is(input,textarea,select):focus{outline:3px solid #1e9b4b30;border-color:#157a39}
+  .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .btn{padding:0 10px}
+  .btn-primary{background:#13763c}
+  .hint,#quote-result p{font-size:.88rem;line-height:1.5;color:#445770;margin:0}
+  #quote-result{padding:14px;background:#f0f8ff;border-radius:8px;overflow-wrap:anywhere}
+  #quote-result a{margin-top:12px}
+  @media(max-width:1320px){:global(main:has(#bao-gia) ~ .float-contact){display:none}}
+  @media(max-width:370px){select{font-family:var(--font-h);padding-inline:5px}}
+  @media(max-width:850px){
+    .quote-grid{grid-template-columns:minmax(0,1fr);gap:20px;max-width:650px}
+    .intro p{max-width:none;margin:0;font-size:1rem}
+    h1{margin:5px 0 10px}
+    .contacts{margin-top:12px;gap:6px 18px}
+  }
+  @media(max-width:540px){#bao-gia{scroll-margin-top:78px}.pair{grid-template-columns:minmax(0,1fr);gap:12px}}
+</style>
