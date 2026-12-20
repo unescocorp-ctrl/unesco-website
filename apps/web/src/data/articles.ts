@@ -62,6 +62,88 @@ export const articleDate = (iso: string) => `${iso.slice(8, 10)}/${iso.slice(5, 
 
 export const articles: Article[] = [
   ...(aiBusinessArticles as Article[]),
+  {
+    slug: 'unesco-xii-ai-tu-dong-hoa-quy-trinh-ke-toan',
+    title: 'Phần mềm kế toán UNESCO XII AI tự động hóa quy trình từ hóa đơn đến báo cáo',
+    date: '2026-12-20',
+    topic: 'Kế toán doanh nghiệp',
+    description: 'Theo dõi hai hóa đơn cùng số tiền qua các phân hệ của UNESCO XII AI để hiểu cách đối chiếu sao kê, xác định công nợ và kiểm tra trước khi khóa sổ.',
+    visualGuide: true,
+    blocks: [
+      { t: 'lead', x: 'Xưởng nội thất nhận hai hóa đơn mua gỗ, mỗi hóa đơn 12 triệu đồng. Sao kê chỉ có một khoản chuyển đi 12 triệu đồng. Giám đốc hỏi “Mình đã trả tiền lô nào?”' },
+      { t: 'p', x: 'Kế toán có thể tính ngay số tiền còn nợ nếu đầu kỳ không có dư và trong tháng chỉ có ba giao dịch trên. Nhưng muốn biết hóa đơn nào đã thanh toán, người làm sổ phải tìm được căn cứ cho lần chuyển tiền ấy.' },
+      { t: 'p', x: 'Trong UNESCO XII, trợ lý AI hỗ trợ đọc chứng từ, gợi ý mã hàng, đối tác và cách hạch toán. Giao diện 18 phân hệ đặt các bước liên quan gần nhau để kế toán có thể lần từ một khoản phải trả về hóa đơn mua và giao dịch ngân hàng.' },
+      { t: 'h2', id: 'hoa-don', x: 'Hai hóa đơn giống số tiền có bị trùng?' },
+      { t: 'p', x: 'Trong ví dụ này, nhà cung cấp giao gỗ hai lần. Kế toán nhập hóa đơn từ XML, ZIP hoặc bảng kê Excel theo định dạng hỗ trợ. Nếu lấy hóa đơn từ cổng thuế, người dùng thực hiện bước đăng nhập và xác nhận cần thiết.' },
+      { t: 'p', x: 'AI đối chiếu tên nhà cung cấp, mã số thuế và tên hàng với dữ liệu đã có. Một tên gỗ viết tắt có thể khớp với mã vật tư đã dùng tháng trước. Kế toán soát quy cách, đơn vị tính và phiếu giao hàng trước khi chấp nhận gợi ý.' },
+      { t: 'screen', src: '/huong-dan/unesco-xii-ai-tu-dong-hoa-quy-trinh-ke-toan/mua-hang.png', thumb: '/huong-dan/unesco-xii-ai-tu-dong-hoa-quy-trinh-ke-toan/mua-hang.png', w: 1150, h: 140, cap: 'Giao diện Mua hàng trong bản tích hợp UNESCO XII. Kế toán có thể mở hóa đơn mua vào, phiếu nhập kho và công nợ phải trả từ cùng một dải quy trình.' },
+      { t: 'p', x: 'Kế toán so sánh ký hiệu, số hóa đơn, ngày giao và tình trạng hủy hoặc thay thế. Hai phiếu giao hàng riêng giúp xác nhận đây là hai lần mua. Sau khi ghi nhận, xưởng có hai khoản phải trả với tổng giá trị 24 triệu đồng.' },
+      { t: 'h2', id: 'doi-chieu', x: 'Tìm đúng khoản thanh toán trên sổ phụ' },
+      { t: 'p', x: 'Khi đọc sao kê, UNESCO XII có thể gợi ý đối tác và tài khoản đối ứng dựa trên nội dung chuyển tiền cùng các giao dịch đã gắn chứng từ. Nếu phần diễn giải chỉ ghi “thanh toán tiền gỗ”, cả hai hóa đơn đều có thể khớp. Kế toán mở ủy nhiệm chi và thấy số tham chiếu của hóa đơn A.' },
+      { t: 'table', head: ['Chứng từ minh họa', 'Phải trả', 'Đã trả', 'Còn nợ'], rows: [
+        ['Hóa đơn A', '12 triệu đồng', '12 triệu đồng', '0 đồng'],
+        ['Hóa đơn B', '12 triệu đồng', '0 đồng', '12 triệu đồng']
+      ] },
+      { t: 'note', x: 'Một dòng mang cờ “Cần xác nhận” có thể đã có chứng từ. Hãy kiểm tra trạng thái hạch toán trước khi lập phiếu mới để tránh ghi cùng khoản chi hai lần.' },
+      { t: 'link', href: '/kien-thuc/sao-ke-ngan-hang-unesco-xii-ai/', x: 'Xem hướng dẫn đối chiếu sao kê ngân hàng trong UNESCO XII' },
+      { t: 'h2', id: 'ca-ky', x: 'Khi nào nên dùng AI_AUTO để rà cả kỳ?' },
+      { t: 'p', x: 'Nếu chỉ vừa nhận thêm sao kê, kế toán có thể mở mục “Các bước AI” và chọn sổ phụ trong danh sách 12 việc của tháng. Khi cần kiểm tra nhiều nghiệp vụ trước khi chốt sổ, AI_AUTO sắp xếp công việc thành chín bước xử lý theo kỳ.' },
+      { t: 'screen', src: '/huong-dan/unesco-xii-ai-tu-dong-hoa-quy-trinh-ke-toan/dieu-phoi-ca-ky.png', thumb: '/huong-dan/unesco-xii-ai-tu-dong-hoa-quy-trinh-ke-toan/dieu-phoi-ca-ky.png', w: 1346, h: 353, cap: 'Màn hình AI_AUTO cho phép chọn kỳ, rà soát số liệu và kiểm tra các điều kiện trước khi xử lý tự động.' },
+      { t: 'ol', items: [
+        'Chọn “Việc cũ” nếu đã nhập chứng từ và muốn rà phần còn thiếu. Chọn “Việc mới” khi bắt đầu một kỳ mới.',
+        'Chọn khoảng tháng, kiểm tra cách tính giá xuất kho và các tùy chọn ghi sổ. Bấm “Rà soát số liệu” để xem kế hoạch.',
+        'Sau khi kiểm tra, chọn “Thực hiện tự động”. Bổ sung tệp còn thiếu, xử lý các dòng cần xác nhận rồi rà lại kết quả.'
+      ] },
+      { t: 'screen', src: '/huong-dan/unesco-xii-ai-tu-dong-hoa-quy-trinh-ke-toan/so-do-ke-toan.png', thumb: '/huong-dan/unesco-xii-ai-tu-dong-hoa-quy-trinh-ke-toan/so-do-ke-toan.png', w: 2040, h: 1200, cap: 'Sơ đồ chín bước AI_AUTO, chia thành năm nhóm công việc kèm câu hỏi kế toán cần kiểm tra.' },
+      { t: 'p', x: 'Với xưởng nội thất, gỗ đã mua có thể vẫn còn trong kho. Muốn tính giá thành một lô bàn, kế toán phải kiểm tra lượng gỗ thực xuất, bảng công, khấu hao máy, sản lượng hoàn thành và phần còn dở dang. Nếu thiếu bảng lương, người phụ trách bổ sung tệp đúng tháng trước khi tính lại các khoản liên quan.' },
+      { t: 'h2', id: 'bao-cao', x: 'Trả lời giám đốc bằng chứng từ nào?' },
+      { t: 'p', x: 'Kế toán gửi sổ chi tiết phải trả kèm tham chiếu ủy nhiệm chi. Hóa đơn A đã thanh toán đủ, hóa đơn B còn nợ 12 triệu đồng. Khi nhà cung cấp gửi bảng đối chiếu, hai bên có thể kiểm tra theo số hóa đơn.' },
+      { t: 'screen', src: '/huong-dan/unesco-xii-ai-tu-dong-hoa-quy-trinh-ke-toan/tong-hop.png', thumb: '/huong-dan/unesco-xii-ai-tu-dong-hoa-quy-trinh-ke-toan/tong-hop.png', w: 1150, h: 140, cap: 'Phân hệ Tổng hợp có lối mở Nhật ký chung, Sổ cái và Bảng cân đối phát sinh để đối chiếu cuối kỳ.' },
+      { t: 'p', x: 'Trước khi khóa sổ, kế toán trưởng rà chênh lệch Nợ và Có, tồn kho âm, công nợ thiếu đối tượng và các bút toán kết chuyển. Khi đã kiểm tra đủ, người có quyền chọn “Duyệt xuất báo cáo & sổ”. Việc ký số và nộp hồ sơ do người được ủy quyền thực hiện theo quy trình của doanh nghiệp.' },
+      { t: 'p', x: 'Khi xem demo, hãy thử đưa vào hai hóa đơn cùng số tiền và một dòng sao kê. Yêu cầu người trình bày mở từ số dư công nợ về đúng chứng từ thanh toán để xem cách kế toán kiểm chứng gợi ý của AI.' },
+      { t: 'link', href: '/kien-thuc/unesco-xii-ai-bot-tong-erp-dich-vu-ke-toan/', x: 'Đọc tiếp cách công ty dịch vụ kế toán điều phối nhiều bộ sổ với BOT TỔNG và ERP' }
+    ]
+  },
+  {
+    slug: 'unesco-xii-ai-bot-tong-erp-dich-vu-ke-toan',
+    title: 'UNESCO XII AI kết hợp BOT TỔNG và ERP để điều hành công ty dịch vụ kế toán',
+    date: '2026-12-20',
+    topic: 'Điều hành dịch vụ kế toán',
+    description: 'Từ lúc khách hàng gửi thiếu sao kê đến khi duyệt báo cáo, xem cách ERP giao việc, BOT TỔNG điều phối và kế toán xử lý từng bộ sổ trên UNESCO XII.',
+    visualGuide: true,
+    blocks: [
+      { t: 'lead', x: 'Chín giờ sáng, hai khách hàng cùng cần báo cáo trước buổi chiều. Xưởng nội thất còn thiếu sao kê. Một công ty thương mại đã đủ hồ sơ, chỉ chờ người soát xét. Trưởng nhóm nên giao việc gì trước?' },
+      { t: 'p', x: 'Nếu cả hai bộ sổ cùng được đánh dấu “chưa xong”, trưởng nhóm khó biết nên nhắc khách gửi tài liệu hay bố trí thêm người kiểm tra. Khi phối hợp UNESCO XII AI, BOT TỔNG và ERP, nhóm có thể theo dõi nguyên nhân, người phụ trách và hạn bàn giao của từng bộ sổ.' },
+      { t: 'h2', id: 'van-phong', x: 'Từ văn phòng AI đến từng bộ sổ' },
+      { t: 'screen', src: '/huong-dan/unesco-xii-ai-bot-tong-erp-dich-vu-ke-toan/van-phong-ai.png', thumb: '/huong-dan/unesco-xii-ai-bot-tong-erp-dich-vu-ke-toan/van-phong-ai.png', w: 2070, h: 1257, cap: 'Màn hình Văn phòng AI của BOT TỔNG ở chế độ demo. Tên người, số liệu và hạn trên ảnh đều là dữ liệu mô phỏng.' },
+      { t: 'p', x: 'Trong Văn phòng AI, người quản lý chọn bàn của một kế toán để xem các công ty và công việc liên quan. Trở lại tình huống đầu ngày, trưởng nhóm có thể chuyển ngay bộ sổ công ty thương mại cho người soát xét, đồng thời giao một người liên hệ xưởng nội thất.' },
+      { t: 'table', head: ['Công cụ', 'Công việc trong ví dụ', 'Người chịu trách nhiệm'], rows: [
+        ['ERP Ánh Mai', 'Ghép khách hàng với bộ sổ, giao kỳ làm việc và đặt hạn.', 'Trưởng nhóm phân công và theo dõi.'],
+        ['BOT TỔNG', 'Kiểm tra điều kiện chạy, báo phần còn thiếu và hỗ trợ kiểm tra lại.', 'Người điều hành xem lý do và quyết định cách xử lý.'],
+        ['UNESCO XII AI', 'Đọc chứng từ, đối chiếu ngân hàng, kiểm tra số dư và lập báo cáo.', 'Kế toán phụ trách xác minh nghiệp vụ.']
+      ] },
+      { t: 'h2', id: 'thieu-sao-ke', x: 'Khách thiếu sao kê, kế toán vẫn làm được gì?' },
+      { t: 'p', x: 'Trên ERP, trưởng nhóm ghi rõ kỳ, tài khoản ngân hàng cần bổ sung, người liên hệ và thời điểm cần phản hồi. Việc được chuyển sang “Chờ hồ sơ”. Hạn nội bộ và hạn giao khách vẫn cần được theo dõi riêng.' },
+      { t: 'screen', src: '/huong-dan/unesco-xii-ai-bot-tong-erp-dich-vu-ke-toan/dieu-hanh-erp.png', thumb: '/huong-dan/unesco-xii-ai-bot-tong-erp-dich-vu-ke-toan/dieu-hanh-erp.png', w: 1075, h: 308, cap: 'Trích bảng công việc ERP Ánh Mai với dữ liệu mẫu. Cột Nhóm phân biệt việc thiếu dữ liệu với việc chờ quyết định.' },
+      { t: 'p', x: 'Trong lúc chờ, kế toán có thể soát hóa đơn chưa hạch toán, kiểm tra mã vật tư và tìm phiếu nhập cho các mặt hàng đang âm kho. Riêng khoản chi mua gỗ 12 triệu đồng, kế toán đề nghị khách gửi thêm ủy nhiệm chi vì có hai hóa đơn cùng giá trị.' },
+      { t: 'note', x: '“Anh chị vui lòng gửi sao kê tháng 11 và ủy nhiệm chi khoản 12 triệu đồng mua gỗ trước 11 giờ hôm nay để bên em xác định hóa đơn đã thanh toán.”' },
+      { t: 'h2', id: 'chay-lai', x: 'Khi đã nhận tệp, BOT TỔNG chạy lại phần nào?' },
+      { t: 'p', x: 'Kế toán kiểm tra đúng tài khoản, đúng kỳ và đủ các trang sao kê. Trong mục “Theo dõi tiến độ”, thao tác “Đã làm xong” đưa bước cần kiểm tra lại vào lịch xử lý nếu bộ sổ thuộc phạm vi đã cho phép. Với sổ ngoài phạm vi này, người có quyền chủ động cho chạy lại.' },
+      { t: 'screen', src: '/huong-dan/unesco-xii-ai-bot-tong-erp-dich-vu-ke-toan/so-do-dieu-hanh.png', thumb: '/huong-dan/unesco-xii-ai-bot-tong-erp-dich-vu-ke-toan/so-do-dieu-hanh.png', w: 2040, h: 1200, cap: 'Quy trình xử lý sổ thiếu sao kê. ERP ghi nhận việc cần bổ sung, BOT TỔNG kiểm tra lại và người duyệt xem kết quả trên ERP.' },
+      { t: 'p', x: 'Nếu khách yêu cầu làm gấp, người điều hành có thể dùng mục “Làm gấp” và nhập tên doanh nghiệp cùng kỳ cần xử lý. Trước khi chạy, người điều hành xem lại bộ sổ mà BOT nhận diện và kiểm tra trạm có đang bận hay không. Nếu công việc dừng, nhóm xem nguyên nhân để xử lý tiếp.' },
+      { t: 'h2', id: 'ban-giao', x: 'Ai quyết định báo cáo đủ điều kiện bàn giao?' },
+      { t: 'p', x: 'Khi sao kê đã khớp, người soát xét vẫn cần kiểm tra các khoản còn vướng. Chẳng hạn, nếu vật tư còn âm kho thì việc đối chiếu ngân hàng thành công mới giải quyết được một phần hồ sơ của xưởng.' },
+      { t: 'ol', items: [
+        'Kế toán phụ trách đối chiếu hóa đơn với chứng từ, sổ tiền gửi với sao kê và số dư chi tiết với sổ cái.',
+        'Người soát xét xem kết quả hậu kiểm của BOT, mở tài liệu liên quan và ghi kết luận cho từng khoản chênh lệch.',
+        'Người duyệt trên ERP xác nhận kết quả hoặc trả lại kèm lý do, người xử lý và hạn kiểm tra lại.'
+      ] },
+      { t: 'p', x: 'Cuối ngày, trưởng nhóm có thể trả lời cụ thể cho từng khách. Công ty thương mại đã nhận báo cáo sau khi được duyệt. Xưởng nội thất đã xác định được hóa đơn còn nợ, còn phiếu nhập kho cần bổ sung trước khi chốt giá thành.' },
+      { t: 'note', x: 'Tình huống và số liệu trên ảnh dùng để minh họa. Mức tự động hóa phụ thuộc phiên bản, quyền trên từng sổ, liên kết với ERP và cấu hình trạm xử lý. Người có thẩm quyền vẫn quyết định việc duyệt, ký và bàn giao.' },
+      { t: 'link', href: '/unesco-xii-ai/dich-vu-ke-toan/', x: 'Xem bộ hướng dẫn phối hợp giữa công ty dịch vụ kế toán và khách hàng' },
+      { t: 'link', href: '/kien-thuc/unesco-xii-ai-tu-dong-hoa-quy-trinh-ke-toan/', x: 'Xem cách UNESCO XII AI đối chiếu hai hóa đơn cùng giá trị' }
+    ]
+  },
   ...(visualArticles as Article[]),
   ...(monthlyArticles as Article[]),
   ...(customerArticles as Article[]),

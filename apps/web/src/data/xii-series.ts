@@ -27,6 +27,8 @@ const lessonRefs = [
   { slug: 'doc-trang-thai-xu-ly-unesco-xii-ai', roles: ['manager', 'accountant'], stage: 'Đọc trạng thái', minutes: 6 },
   { slug: 'ra-soat-nhieu-bo-so-qua-dem-unesco-xii-ai', roles: ['manager', 'accountant'], stage: 'Rà soát nhiều bộ sổ', minutes: 6 },
   { slug: 'nhat-ky-ai-doi-chieu-ket-qua-unesco-xii-ai', roles: ['manager', 'accountant'], stage: 'Nhật ký và bàn giao', minutes: 6 },
+  { slug: 'unesco-xii-ai-tu-dong-hoa-quy-trinh-ke-toan', roles: ['accountant', 'customer'], stage: 'Từ hóa đơn đến báo cáo', minutes: 4 },
+  { slug: 'unesco-xii-ai-bot-tong-erp-dich-vu-ke-toan', roles: ['manager', 'accountant'], stage: 'Điều hành nhiều bộ sổ', minutes: 4 },
   ...visualGuide.map(({slug,roles,minutes}) => ({slug,roles,minutes,stage:'Hướng dẫn bằng ảnh thật'})),
 ];
 export const xiiLessons = lessonRefs.map((ref, index) => {
