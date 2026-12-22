@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD391",
-    "goi":  "GD391",
+    "ten":  "GD392",
+    "goi":  "GD392",
     "ngay":  "22/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261222_GD391.zip",
-    "sha256":  "b4be540e8983f55167a2406e58a9bfeb1f893313c751bf9a95d06823ced3c2f8",
-    "kich_thuoc":  45928461,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261222_GD392.zip",
+    "sha256":  "3986f9819875703eb1fc07654ee69cd213f325c254d9da2d41f63efddb216c94",
+    "kich_thuoc":  45928444,
     "co_exe":  true,
     "bat_buoc":  true,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Điều chuyển nhân viên giữa bộ phận theo tháng; quản trị dùng được AI trên mọi máy; sửa đọc tờ khai hải quan bị treo; kiểm hoá đơn chặt hơn trước khoá sổ, kê khai; chặn tính giá xuất kho khi kỳ chưa đủ số liệu; lập lại phiếu kết chuyển thành phẩm"
+                    "Màn Phụ cấp: nhân viên điều chuyển bộ phận giữa năm hiện đúng phụ cấp các tháng trước, không ghi đè số 0, không sinh dòng phụ cấp trùng tháng"
                 ],
     "so_tep":  1265,
     "tep_trong_goi":  [
@@ -3703,7 +3703,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "2851bfbcd91e9856f88790c0a58e046dce8476e6dc41c68ecefdba4be55d04aa"
+                              "sha256":  "b47af0b2a1e618a069faa063d9f0fe566fb604aef4ef24e1ee480e2603b69692"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6328,7 +6328,7 @@
                           {
                               "duong_dan":  "Unesco.NET.exe",
                               "kich_thuoc":  35183616,
-                              "sha256":  "d42342ab4cfea684233f51f707b99a28c61a3ab46f62751f1750b75b850fee79"
+                              "sha256":  "ef034caca0736d3eb47c497438308c1dd3af3d464badcb2fab204cc12ecfcf01"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
