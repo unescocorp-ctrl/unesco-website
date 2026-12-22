@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD392",
-    "goi":  "GD392",
-    "ngay":  "22/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261222_GD392.zip",
-    "sha256":  "3986f9819875703eb1fc07654ee69cd213f325c254d9da2d41f63efddb216c94",
-    "kich_thuoc":  45928444,
+    "ten":  "GD393",
+    "goi":  "GD393",
+    "ngay":  "23/12/2026",
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261223_GD393.zip",
+    "sha256":  "82d8c5a5c312a80cfe70c143eeb7625c05b15b0eae7c04e60ac52719f9fce702",
+    "kich_thuoc":  45955004,
     "co_exe":  true,
     "bat_buoc":  true,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Màn Phụ cấp: nhân viên điều chuyển bộ phận giữa năm hiện đúng phụ cấp các tháng trước, không ghi đè số 0, không sinh dòng phụ cấp trùng tháng"
+                    "Chi lương tiền mặt nhiều lần: tạm ứng dưới 5 triệu bội 500.000 theo mốc 7/10/15/20, chỉ lập kế hoạch chờ chi, nút Đã chi ghi phiếu theo ngày thật và chặn quỹ tiền mặt âm; thêm đối chiếu Theo sổ phụ từng người từng tháng"
                 ],
     "so_tep":  1265,
     "tep_trong_goi":  [
@@ -3703,7 +3703,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "b47af0b2a1e618a069faa063d9f0fe566fb604aef4ef24e1ee480e2603b69692"
+                              "sha256":  "bc014b509212c8dbdea17e368f5c584aeda785f8c20ded26d8af7490de4eab3a"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -4042,8 +4042,8 @@
                           },
                           {
                               "duong_dan":  "AIHoaDon/tham_so_nam.txt",
-                              "kich_thuoc":  14873,
-                              "sha256":  "d323805d5b6498dd100172a92535efcba05ddb7c1e61b5d122c9261a9a403c1f"
+                              "kich_thuoc":  15756,
+                              "sha256":  "9a9c752b4b1fe9582ef40bb4c29105c5f8c6f85fbb3821efd5b0dbca75a3fbc5"
                           },
                           {
                               "duong_dan":  "AIHoaDon/thu_mua_tu_ban.py",
@@ -6327,8 +6327,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35183616,
-                              "sha256":  "ef034caca0736d3eb47c497438308c1dd3af3d464badcb2fab204cc12ecfcf01"
+                              "kich_thuoc":  35260928,
+                              "sha256":  "156c55d8ae1756de3df6213460a30b29bef00296709a7d1679f3c57518194409"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
