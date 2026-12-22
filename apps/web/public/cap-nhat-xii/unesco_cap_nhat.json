@@ -1,19 +1,19 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD390",
-    "goi":  "GD390",
-    "ngay":  "20/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261220_GD390.zip",
-    "sha256":  "6378393b93ea02fbf89a2e68c482f2a230655281fce659cb7ecf7ca098193b21",
-    "kich_thuoc":  45912236,
+    "ten":  "GD391",
+    "goi":  "GD391",
+    "ngay":  "22/12/2026",
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261222_GD391.zip",
+    "sha256":  "b4be540e8983f55167a2406e58a9bfeb1f893313c751bf9a95d06823ced3c2f8",
+    "kich_thuoc":  45928461,
     "co_exe":  true,
     "bat_buoc":  true,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Sua giao dien man chung tu chi phi: hang nut nam gon trong cua so, hang o nhap dong deu nhau"
+                    "Điều chuyển nhân viên giữa bộ phận theo tháng; quản trị dùng được AI trên mọi máy; sửa đọc tờ khai hải quan bị treo; kiểm hoá đơn chặt hơn trước khoá sổ, kê khai; chặn tính giá xuất kho khi kỳ chưa đủ số liệu; lập lại phiếu kết chuyển thành phẩm"
                 ],
-    "so_tep":  1263,
+    "so_tep":  1265,
     "tep_trong_goi":  [
                           {
                               "duong_dan":  "AIHoaDon/ai_auto_dieu_phoi.py",
@@ -3387,8 +3387,8 @@
                           },
                           {
                               "duong_dan":  "AIHoaDon/htkk_mau_moi.py",
-                              "kich_thuoc":  8465,
-                              "sha256":  "d0e335c474852a17c5e3d51750875d81b528be50e4221e7a6a53d11ba0bb9b43"
+                              "kich_thuoc":  8454,
+                              "sha256":  "b22cea850ef8cdbdcd9842e48a8ce5b1b16fe1950a2c60b94b13c6ade3a5d2e5"
                           },
                           {
                               "duong_dan":  "AIHoaDon/htkk_mo_to_khai.ps1",
@@ -3626,6 +3626,11 @@
                               "sha256":  "cbe749cd3b54f20ed9eb08dc2a3421b943e9f9605114b081c802334b6797bec3"
                           },
                           {
+                              "duong_dan":  "AIHoaDon/ma_in_chung_ban.json",
+                              "kich_thuoc":  1343,
+                              "sha256":  "82302e250eb628e60bcb65e760824db6b5035c73c10470d8e49df05fe370002f"
+                          },
+                          {
                               "duong_dan":  "AIHoaDon/mau/DINH_MUC_NVL_MAU.xlsx",
                               "kich_thuoc":  6668,
                               "sha256":  "8d13136ddf4ff74a9cbeed5f3215b19083c758a516c964cdb08182d7a7c3255a"
@@ -3698,7 +3703,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "aa7451acf35d196340222f2b7fb36a2bbfe581cd62bc3e7d190d0eb2a61530b5"
+                              "sha256":  "2851bfbcd91e9856f88790c0a58e046dce8476e6dc41c68ecefdba4be55d04aa"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -4087,8 +4092,8 @@
                           },
                           {
                               "duong_dan":  "AIHoaDon/tool_htkk_unesco.py",
-                              "kich_thuoc":  168634,
-                              "sha256":  "889280c0374784b0113d0faec19c3ccc759b57dee3a478b9c248a366a077bfdb"
+                              "kich_thuoc":  169016,
+                              "sha256":  "5d378ab3195bc1b1c4a6c4afadaee8b694d081b441ae13b60f3cfd76c4236c48"
                           },
                           {
                               "duong_dan":  "AIHoaDon/tool_so_phu_unesco.py",
@@ -4209,6 +4214,11 @@
                               "duong_dan":  "AIHoaDon/yeu_cau_python.txt",
                               "kich_thuoc":  148,
                               "sha256":  "0b705ea68ff4f78428d2a0107988db7ef6cbe00a3906d1fa1800d83a0849cb77"
+                          },
+                          {
+                              "duong_dan":  "BAT_AI.txt",
+                              "kich_thuoc":  203,
+                              "sha256":  "dd8690777db11de99f36361ebf258cd6bd5bb0f27e62847b485459b01af5b06b"
                           },
                           {
                               "duong_dan":  "CListview.dll",
@@ -6317,8 +6327,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35136000,
-                              "sha256":  "c45ef2f1ca4a40c46099864426a81b98ada9703e1677482c16d0239dfe11811b"
+                              "kich_thuoc":  35183616,
+                              "sha256":  "d42342ab4cfea684233f51f707b99a28c61a3ab46f62751f1750b75b850fee79"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
