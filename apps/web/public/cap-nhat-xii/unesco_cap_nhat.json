@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD393",
-    "goi":  "GD393",
+    "ten":  "GD394",
+    "goi":  "GD394",
     "ngay":  "23/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261223_GD393.zip",
-    "sha256":  "82d8c5a5c312a80cfe70c143eeb7625c05b15b0eae7c04e60ac52719f9fce702",
-    "kich_thuoc":  45955004,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261223_GD394.zip",
+    "sha256":  "807660d75068d4ec9218e2aa1d4f7228dc50e4d069e7c9cc9b78a0f582ee0d72",
+    "kich_thuoc":  46286809,
     "co_exe":  true,
     "bat_buoc":  true,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Chi lương tiền mặt nhiều lần: tạm ứng dưới 5 triệu bội 500.000 theo mốc 7/10/15/20, chỉ lập kế hoạch chờ chi, nút Đã chi ghi phiếu theo ngày thật và chặn quỹ tiền mặt âm; thêm đối chiếu Theo sổ phụ từng người từng tháng"
+                    "Xem và in tờ khai thuế giá trị gia tăng ra màn xem trước, thêm nút chuyển sang HTKK; chống ghi trùng hoá đơn bán đã có chứng từ tay; sổ phụ nhận phiếu đã lập; hoá đơn mua nhận tờ khai hàng nhập khẩu; báo sao kê chưa nạp được; kiểm trước kết chuyển; quản trị mở điều khiển màn hình tự động"
                 ],
     "so_tep":  1265,
     "tep_trong_goi":  [
@@ -3703,7 +3703,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "bc014b509212c8dbdea17e368f5c584aeda785f8c20ded26d8af7490de4eab3a"
+                              "sha256":  "3a3f3c8ecc48a90d89edfcc0712b4d0bff05ff333112cf0650f7832069dee297"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6327,8 +6327,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35260928,
-                              "sha256":  "156c55d8ae1756de3df6213460a30b29bef00296709a7d1679f3c57518194409"
+                              "kich_thuoc":  35622400,
+                              "sha256":  "f63028e56599247ab0d0dd401c899339cc45c1bef0d701fbbc4d386d343aef95"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
