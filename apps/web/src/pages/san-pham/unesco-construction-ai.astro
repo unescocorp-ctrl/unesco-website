@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import ModelVideo from '../../components/ModelVideo.astro';
 import ConstructionWorkflowDemo from '../../components/ConstructionWorkflowDemo.astro';
 import { url, quoteUrl } from '../../utils/url';
 const title = 'UNESCO Construction AI – Quản lý xây dựng và nội ngoại thất';
@@ -27,6 +28,7 @@ const showTrialDownload = false;
           <small>Giao diện điều hành · Dữ liệu mẫu <span>Mở demo ↗</span></small>
         </a>
       </section>
+      <section class="uc-film" id="video" aria-label="Phim mô hình xây dựng" style="margin:40px 0"><ModelVideo slug="bot-tong-xay-dung" model="xay-dung" note="Phim quay BOT TỔNG trong UNESCO XII, không phải giao diện bấm thử 2.2." /></section>
       <section class="uc-ui-release" aria-label="Giao diện bấm thử 2.2">
         <div><div class="uc-label">Giao diện bấm thử 2.2 · Dữ liệu mẫu</div><h2>Từ bản vẽ đúng đến lệnh được kiểm soát</h2><p>Thử tiếp nhận TB-01 V3, đánh giá 8 tấm đã cắt theo V2, duyệt ngân sách làm lại và phát hành lệnh mới. Nhật ký thi công cần đối chiếu bản hiện hành và kiểm tra khắc phục an toàn trước khi xác nhận.</p><p>Luồng mua hàng, giá thành, phụ lục, nghiệm thu và thu tiền tiếp tục dùng chung phiên tài chính. Các khoản làm lại trong kịch bản bản vẽ được theo dõi riêng, chưa tự ghi thành chi phí kế toán.</p><small>Bản giao diện chạy trên trình duyệt và lưu trên thiết bị; AI đang dùng quy tắc mẫu, chưa kết nối API hay tài khoản thật. Bản Windows 1.2.0 có phạm vi riêng.</small></div>
         <div class="uc-links"><a class="uc-primary" href={url(demo+'#M18')}>Thử hồ sơ và đội tiếp nhận ↗</a><a href={url(demo+'#M10')}>Thử xưởng và lệnh V3 ↗</a><a href={url(demo+'#M07')}>Thử nhật ký và an toàn ↗</a>{showTrialDownload && <a href={url('/san-pham/unesco-construction-ui-2.2.zip')} download>Tải ZIP dùng trên máy ↓</a>}</div>

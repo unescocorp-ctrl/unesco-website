@@ -172,6 +172,25 @@ function bindAimSample(hub) {
   button.onclick=()=>{show();dialog.showModal();};
 }
 
+// Phim của từng mô hình: [tên tệp, tiêu đề, thời lượng, mô tả, tệp phim riêng, ảnh bìa riêng].
+const AIM_PHIM_GHI_CHU = 'Phim quay BOT TỔNG trong UNESCO XII với công ty và số liệu trình diễn. Có lời đọc, phụ đề in trên hình.';
+const AIM_PHIM = {
+  'san-xuat': ['bot-tong-san-xuat', 'BOT TỔNG cho doanh nghiệp sản xuất', '15:42', 'Điều hành mỗi ngày, theo một đơn hàng qua từng công đoạn, kiểm soát người và việc, kiểm soát sổ và nối sang kế toán. ' + AIM_PHIM_GHI_CHU],
+  'xay-dung': ['bot-tong-xay-dung', 'BOT TỔNG cho doanh nghiệp xây dựng', '8:29', 'Sơ đồ quy trình, số liệu từng công trình, kiểm soát sổ và nối sang kế toán. ' + AIM_PHIM_GHI_CHU],
+  'thuong-mai': ['bot-tong-thuong-mai', 'BOT TỔNG cho doanh nghiệp thương mại', '8:39', 'Sơ đồ quy trình, số liệu từng khâu mua – kho – bán, kiểm soát sổ và nối sang kế toán. ' + AIM_PHIM_GHI_CHU],
+  'cung-ung-ban-le': ['bot-tong-thuong-mai', 'BOT TỔNG cho chuỗi cung ứng và bán lẻ', '8:39', 'Quy trình cung ứng và bán lẻ có AI, số liệu từng khâu mua – kho – bán, kiểm soát sổ và nối sang kế toán. Dùng chung phim với mô hình Thương mại. ' + AIM_PHIM_GHI_CHU],
+  'unesco-hotel-restaurant-ai': ['bot-tong-khach-san-nha-hang', 'BOT TỔNG cho khách sạn và nhà hàng', '7:01', 'Sơ đồ quy trình, số liệu từng bộ phận, kiểm soát sổ và nối sang kế toán. ' + AIM_PHIM_GHI_CHU],
+  'dich-vu-ke-toan': ['bot-tong-dich-vu-ke-toan', 'BOT TỔNG cho công ty dịch vụ kế toán', '3:30', 'Giao việc cho đội AI, hoá đơn, sổ phụ, lương, kho, kết chuyển, báo cáo và tờ khai; kế toán duyệt phần cần phán đoán. Phim quay trên phần mềm với công ty và số liệu trình diễn. Có lời đọc, phụ đề in trên hình.'],
+  'dich-vu-bao-ve': ['', 'UNESCO Security: từ hồ sơ đến từng ca trực', '', 'Demo quy trình quản lý dịch vụ bảo vệ với dữ liệu minh họa, có lời đọc tiếng Việt.', '../san-pham/unesco-security/media/unesco-security-demo.mp4', '../san-pham/unesco-security/assets/video-poster.jpg'],
+  'unesco-sale': ['unesco-sale-huong-dan', 'Hướng dẫn sử dụng UNESCO SALE', '1:39', 'Hàng hóa và kho, bán tại quầy, chứng từ, công nợ, sổ sách và dùng trên điện thoại. Phụ đề in trên hình.'],
+};
+function aimPhim(id) {
+  const p = AIM_PHIM[id];
+  if (!p) return '';
+  const tep = p[4] || '../videos/' + p[0] + '.mp4', bia = p[5] || '../videos/' + p[0] + '.webp';
+  return `<section class="aim-section" id="aimPhim" aria-labelledby="aimPhimTitle"><header class="aim-section-head"><p class="aim-eyebrow">PHIM THEO MÔ HÌNH${p[2] ? ' · ' + esc(p[2]) : ''}</p><h3 id="aimPhimTitle">${esc(p[1])}</h3><p>${esc(p[3])}</p></header><video controls playsinline preload="none" width="1280" height="720" poster="${esc(bia)}" aria-label="${esc('Phim: ' + p[1])}" style="display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:16px;background:#0b2d3f"><source src="${esc(tep)}" type="video/mp4">Trình duyệt chưa hỗ trợ phim. <a href="${esc(tep)}">Tải phim</a>.</video></section>`;
+}
+
 function aiModelsPage() {
   if (typeof vp23Huy3D === 'function') vp23Huy3D();
   const models = aimEntries(), model = aimCurrentModel();
@@ -221,6 +240,7 @@ function aiModelsPage() {
       <div class="aim-tools"><a class="btn" href="../san-pham/unesco-sale/#video">Video hướng dẫn sử dụng</a>
         <a class="btn" href="../kien-thuc/huong-dan-su-dung-unesco-sale/">Đọc hướng dẫn</a>
         <a class="btn" href="${href('cung-ung-ban-le')}">Quy trình điều hàng giữa hai cửa hàng</a></div>
+      ${aimPhim('unesco-sale')}
       <nav class="aim-next" aria-label="Chuyển mô hình"><a href="${href(models[number - 2]?.id || 'thuong-mai')}">← ${esc(models[number - 2]?.shortTitle || 'Thương mại')}</a>
         <a href="${href('cung-ung-ban-le')}">Chuỗi cung ứng &amp; Bán lẻ →</a></nav>
     </article></div>`;
@@ -230,6 +250,7 @@ function aiModelsPage() {
         ${aimLauncher(model)}
       </header>
       <div class="aim-tools">${model.id === 'xay-dung' ? '<a class="btn primary" href="../san-pham/unesco-construction-ai/#thu-nghiem">Thử dự báo lãi gộp</a>' : ''}${model.id === 'thuong-mai' ? `<a class="btn primary" href="${href('unesco-sale')}">Thử bán hàng với UNESCO SALE →</a>` : ''}${model.demo?.duty ? `<a class="btn" href="${esc(model.demo.duty)}">${ic('shield')} Xem màn hình ca trực →</a>` : ''}<button type="button" class="btn" data-aim-read>${ic('book')} Đọc phân tích</button></div>
+      ${aimPhim(model.id)}
       ${model.id === 'dich-vu-bao-ve' ? `<section class="aim-security-demo" aria-labelledby="aimDemoTitle"><div class="aim-security-copy"><p class="aim-eyebrow">TRẢI NGHIỆM PHẦN MỀM</p><h3 id="aimDemoTitle">UNESCO Security</h3><p>Khám phá trung tâm điều hành, nhân sự, lịch trực, theo dõi ca và báo cáo ngay trên web.</p></div><dl class="aim-demo-stats" aria-label="Số liệu minh họa trong demo"><div><dt>Ca cần bố trí</dt><dd>26</dd></div><div><dt>Ca đã bố trí</dt><dd>24<span>/26</span></dd></div><div><dt>Ca đã xác minh</dt><dd>19<span>/26</span></dd></div></dl></section>` : ''}
       ${model.id === 'unesco-hotel-restaurant-ai' ? `<figure class="hotel-dashboard">
         <a href="../unesco-hotel-ai/demo/?module=0" aria-label="Mở màn hình chính với 13 phân hệ"><img src="../unesco-hotel-ai/detail/1350-0.png" width="1350" height="960" decoding="async" alt="Màn hình điều hành UNESCO Hotel &amp; Restaurant AI gồm sơ đồ phòng và 13 phân hệ"></a>

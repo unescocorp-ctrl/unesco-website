@@ -108,7 +108,7 @@ export const products: Product[] = [
     points: ['Đặt mua phần thiếu, nhập theo lô và phân ca', 'Kiểm soát QC, xử lý lại và giao hàng từng phần', 'Đối chiếu phiếu thu, công nợ và giá thành'],
     note: 'Dữ liệu mẫu lưu trên trình duyệt; trợ lý theo quy tắc.',
     href: '/san-pham/unesco-san-xuat-ai/', demo: '/san-pham/unesco-san-xuat-ai/demo/',
-    media: { img: '/san-pham/unesco-san-xuat-ai/process-brown.svg', alt: 'Sơ đồ quy trình UNESCO SẢN XUẤT AI với 11 công đoạn' },
+    media: { img: '/san-pham/unesco-san-xuat-ai/process-brown.svg', alt: 'Sơ đồ quy trình UNESCO SẢN XUẤT AI với 11 công đoạn', video: '/videos/bot-tong-san-xuat.mp4' },
   },
   {
     id: 'unesco-security', name: 'UNESCO SECURITY', family: 'chuyen-nganh', badge: 'Demo và tài liệu',
@@ -134,7 +134,7 @@ export const products: Product[] = [
     tagline: hotel.summary, points: hotel.features,
     note: 'Dùng thử ngay trên trình duyệt với dữ liệu mẫu.',
     href: '/unesco-hotel-ai/', demo: '/unesco-hotel-ai/demo/',
-    media: { img: '/unesco-hotel-ai/detail/1350-0.png', alt: 'Tổng quan vận hành nhà hàng và khách sạn', width: 1350, height: 960 },
+    media: { img: '/unesco-hotel-ai/detail/1350-0.png', alt: 'Tổng quan vận hành nhà hàng và khách sạn', width: 1350, height: 960, video: '/videos/bot-tong-khach-san-nha-hang.mp4' },
   },
   {
     id: 'unesco-construction-ai', name: 'UNESCO Construction AI', family: 'chuyen-nganh', badge: 'Đang phát triển',
@@ -143,7 +143,7 @@ export const products: Product[] = [
     points: ['Đối chiếu nhật ký với kế hoạch đã duyệt', 'Cảnh báo công nợ và dự báo lỗ gộp', 'Kiểm tra phiên bản tự động, phê duyệt nghiệp vụ theo vai trò'],
     note: 'Bản thử nghiệm sử dụng dữ liệu mẫu',
     href: '/san-pham/unesco-construction-ai/', demo: '/san-pham/unesco-construction-demo.html',
-    media: { img: '/san-pham/unesco-construction-main.jpg', alt: 'UNESCO Construction AI với số liệu minh họa tại Nhà phố An Phú', width: 1440, height: 960 },
+    media: { img: '/san-pham/unesco-construction-main.jpg', alt: 'UNESCO Construction AI với số liệu minh họa tại Nhà phố An Phú', width: 1440, height: 960, video: '/videos/bot-tong-xay-dung.mp4' },
   },
 ];
 

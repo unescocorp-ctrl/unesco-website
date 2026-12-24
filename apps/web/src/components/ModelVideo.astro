@@ -1,0 +1,28 @@
+---
+/** Phim BOT TỔNG của một mô hình ngành, dùng trên trang sản phẩm. */
+import VideoPlayer from './VideoPlayer.astro';
+import { videoBySlug } from '../data/videos';
+import { url } from '../utils/url';
+interface Props { slug: string; model: string; note?: string }
+const { slug, model, note } = Astro.props;
+const video = videoBySlug(slug)!;
+---
+<div class="model-video">
+  <div class="model-video-text">
+    <span class="eyebrow">Phim theo mô hình · {video.duration}</span>
+    <h2>{video.title}</h2>
+    <p>{video.desc}</p>
+    {note && <p>{note}</p>}
+    <p class="model-video-links"><a href={url(`/unesco-ai-auto/#/mo_hinh_ai?nganh=${model}`)}>Xem mô hình AI →</a><a href={url(`/video/${slug}/`)}>Mở trang phim →</a></p>
+  </div>
+  <div class="model-video-player"><VideoPlayer video={video} /></div>
+</div>
+<style>
+  .model-video{max-width:1040px;margin:0 auto}
+  .model-video h2{margin:8px 0 10px}
+  .model-video-text p{margin:0 0 10px}
+  .model-video-links{display:flex;flex-wrap:wrap;gap:8px 24px;font-weight:700}
+  .model-video-links a{display:inline-flex;align-items:center;min-height:44px}
+  .model-video-player{border-radius:16px;overflow:hidden;background:#123b52}
+  .model-video-player :global(video){display:block;width:100%;height:auto}
+</style>

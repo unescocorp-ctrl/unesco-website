@@ -1,4 +1,5 @@
 ---
+import ModelVideo from '../../../components/ModelVideo.astro';
 import DeferredVideoPoster from '../../../components/DeferredVideoPoster.astro';
 import { imagePreview } from '../../../utils/image-preview';
 import ErpIntegration from "../../../components/ErpIntegration.astro";
@@ -91,6 +92,8 @@ const roles: [string, string][] = [
     <div class="section-head"><div><span class="eyebrow">Tính năng</span><h2>Tính năng nổi bật</h2></div></div>
     <div class="grid grid-3">{features.map((x) => <div class="card"><h3>{x[0]}</h3><p class="muted" style="margin:0">{x[1]}</p></div>)}</div>
   </div></section>
+
+  <section class="section" id="phim-mo-hinh"><div class="container"><ModelVideo slug="bot-tong-dich-vu-ke-toan" model="dich-vu-ke-toan" note="Phim quay BOT TỔNG và phần mềm kế toán UNESCO; giao diện ERP UNESCO xem ở video hướng dẫn bên dưới." /></div></section>
 
   <section class="section surface-soft" id="video"><div class="container">
     <div class="section-head"><div><span class="eyebrow">Video hướng dẫn</span><h2>Giới thiệu 9 màn hình ERP UNESCO</h2></div><p>Video 1 phút 15 giây, không có lời đọc, chú thích in trên hình. Giao diện mô phỏng và dữ liệu mẫu; phần AI trong giao diện này chưa kết nối mô hình AI hoặc dữ liệu ERP thật. Xem thêm <a href={url('/kien-thuc/huong-dan-su-dung-erp-unesco/')}>bài hướng dẫn chi tiết</a>.</p></div>

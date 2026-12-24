@@ -33,7 +33,7 @@ export type Video = {
   youtube: string;    // mã video YouTube (không bắt buộc)
 };
 
-export const videoTopics = ['Tổng quan', 'Hoá đơn & chứng từ', 'Hải quan', 'Ngân hàng & công nợ', 'Báo cáo & thuế', 'Giá thành', 'Trợ lý AI', 'Công cụ miễn phí', 'Bán hàng', 'Dịch vụ kế toán'] as const;
+export const videoTopics = ['Tổng quan', 'Hoá đơn & chứng từ', 'Hải quan', 'Ngân hàng & công nợ', 'Báo cáo & thuế', 'Giá thành', 'Trợ lý AI', 'Công cụ miễn phí', 'Bán hàng', 'Dịch vụ kế toán', 'Theo mô hình ngành'] as const;
 export type VideoTopic = (typeof videoTopics)[number];
 
 const v = (slug: string, topic: VideoTopic, title: string, duration: string, desc: string, youtube = ''): Video => ({
@@ -78,6 +78,17 @@ export const videos: Video[] = [
     'Quay trực tiếp trên phần mềm: màn hình Tổng quan, màn hình chính Sổ sách báo cáo với AI Assistant, AI tự động điều phối kế toán, giá thành có AI, tờ khai hải quan, sổ phụ và nhật ký. Dữ liệu là bộ sổ của chính UNESCO.'),
   v('erp-unesco-huong-dan', 'Dịch vụ kế toán', 'Giới thiệu giao diện ERP UNESCO – quản lý công ty dịch vụ kế toán', '1:15',
     'Giới thiệu 9 màn hình bằng giao diện mô phỏng và dữ liệu mẫu. Video không có lời đọc, chú thích in trên hình; phần AI trong giao diện này chưa kết nối mô hình AI hoặc dữ liệu ERP thật.'),
+  // Phim BOT TỔNG theo từng mô hình ngành: quay trên UNESCO XII, công ty và số liệu trình diễn, phụ đề in trên hình.
+  v('bot-tong-san-xuat', 'Theo mô hình ngành', 'BOT TỔNG cho doanh nghiệp sản xuất', '15:42',
+    'Điều hành mỗi ngày, theo một đơn hàng qua từng công đoạn, kiểm soát người và việc, kiểm soát sổ rồi nối sang kế toán. Quay trên UNESCO XII với công ty và số liệu trình diễn; có lời đọc, phụ đề in trên hình.'),
+  v('bot-tong-xay-dung', 'Theo mô hình ngành', 'BOT TỔNG cho doanh nghiệp xây dựng', '8:29',
+    'Sơ đồ quy trình xây dựng, đọc số liệu từng công trình, kiểm soát sổ và nối sang kế toán. Quay trên UNESCO XII với công ty và số liệu trình diễn; có lời đọc, phụ đề in trên hình.'),
+  v('bot-tong-thuong-mai', 'Theo mô hình ngành', 'BOT TỔNG cho thương mại, cung ứng và bán lẻ', '8:39',
+    'Sơ đồ quy trình cung ứng và bán lẻ, số liệu từng khâu mua – kho – bán, kiểm soát sổ và nối sang kế toán. Quay trên UNESCO XII với công ty và số liệu trình diễn; có lời đọc, phụ đề in trên hình.'),
+  v('bot-tong-khach-san-nha-hang', 'Theo mô hình ngành', 'BOT TỔNG cho khách sạn và nhà hàng', '7:01',
+    'Sơ đồ quy trình khách sạn – nhà hàng, số liệu từng bộ phận, kiểm soát sổ và nối sang kế toán. Quay trên UNESCO XII với công ty và số liệu trình diễn; có lời đọc, phụ đề in trên hình.'),
+  v('bot-tong-dich-vu-ke-toan', 'Theo mô hình ngành', 'BOT TỔNG cho công ty dịch vụ kế toán', '3:30',
+    'Giao việc cho đội AI, tải và hạch toán hoá đơn, kế toán duyệt sổ phụ, khấu hao, lương, giá xuất kho, kết chuyển, báo cáo và tờ khai. Quay trên phần mềm với công ty và số liệu trình diễn; có lời đọc, phụ đề in trên hình.'),
 ];
 
 export const videoBySlug = (slug: string) => videos.find((x) => x.slug === slug);
