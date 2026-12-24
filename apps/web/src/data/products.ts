@@ -126,7 +126,7 @@ export const products: Product[] = [
     points: ['Kiểm tra trùng lịch và thời gian bàn giao phòng', 'Đối chiếu điện nước, tiền thuê và tiền cọc', 'Giao việc cho nhân viên và kiểm tra kết quả dọn phòng'],
     note: 'Bản demo dùng dữ liệu mẫu và trợ lý AI theo kịch bản.',
     href: '/san-pham/unesco-property-ai/', demo: '/san-pham/unesco-property-ai/demo/',
-    media: { img: '/san-pham/unesco-property-ai/cover.svg', alt: 'UNESCO PROPERTY AI với ba cơ sở lưu trú minh họa', width: 1280, height: 720 },
+    media: { img: '/san-pham/unesco-property-ai/cover.svg', alt: 'UNESCO PROPERTY AI với ba cơ sở lưu trú minh họa', width: 1280, height: 720, video: '/videos/unesco-property-ai-huong-dan.mp4' },
   },
   {
     id: 'unesco-hotel-restaurant-ai', name: 'UNESCO HOTEL & RESTAURANT AI',

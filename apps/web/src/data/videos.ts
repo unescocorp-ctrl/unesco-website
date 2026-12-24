@@ -89,6 +89,8 @@ export const videos: Video[] = [
     'Sơ đồ quy trình khách sạn – nhà hàng, số liệu từng bộ phận, kiểm soát sổ và nối sang kế toán. Quay trên UNESCO XII với công ty và số liệu trình diễn; có lời đọc, phụ đề in trên hình.'),
   v('bot-tong-dich-vu-ke-toan', 'Theo mô hình ngành', 'BOT TỔNG cho công ty dịch vụ kế toán', '3:30',
     'Giao việc cho đội AI, tải và hạch toán hoá đơn, kế toán duyệt sổ phụ, khấu hao, lương, giá xuất kho, kết chuyển, báo cáo và tờ khai. Quay trên phần mềm với công ty và số liệu trình diễn; có lời đọc, phụ đề in trên hình.'),
+  v('unesco-property-ai-huong-dan', 'Theo mô hình ngành', 'UNESCO PROPERTY AI: một ca trực căn hộ, nhà trọ và homestay', '3:28',
+    'Đi hết một ca trực: phòng trống, giao phòng homestay đúng giờ, thu nợ nhà trọ, chuyển phòng căn hộ, điện nước và bàn giao ca. Quay trên bản thử 2.3.0 với dữ liệu minh họa. Có lời đọc, phụ đề in trên hình.'),
 ];
 
 export const videoBySlug = (slug: string) => videos.find((x) => x.slug === slug);
