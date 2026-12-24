@@ -1,4 +1,4 @@
-/* 03/12/2026 gói «Văn phòng AI Ánh Mai 2.3» hợp nhất vào BOT TỔNG (phiên b8a89762).
+/* 03/12/2026 gói «Văn phòng AI UNESCO 2.3» hợp nhất vào BOT TỔNG (phiên b8a89762).
    Chủ DN: «Làm hết đi, 13 mục này ẩn tạm thời, riêng mục 10 tài liệu…» → 27 / 39 mục hiện, 12 mục ẩn tạm (VP23_AN). 06/12/2026: hiện đủ 39 mục + 42 robot, mục/robot chưa có nguồn gắn nhãn «Chưa có nội dung».
    Các màn: #/mo_hinh_ai (mô hình hệ thống), #/nghiep_vu (danh mục nghiệp vụ), #/doi_ngu (đội ngũ robot), #/tai_lieu (tài liệu máy đã lập – QT + KTT).
    Robot chỉ là nhân vật giao diện: rê chuột / chạm chỉ làm robot chào, không gửi lệnh nào. Trạng thái lấy từ số liệu thật
@@ -12,7 +12,7 @@ const VP23_RB_AN = new Set(['CSKH', 'MessageDelivery', 'TicketCoordinator']);
 // 06/12/2026 chủ DN «Đồng ý, làm thật» (sắp xếp giao diện theo sơ đồ điều phối và kiểm soát chất lượng) – LỚP PHỦ,
 // không sửa vp23_du_lieu.js (tệp sinh tự động): thêm robot BOT kiểm soát (vai 43 «QualityControl» của gói 2.4, hình CSS vàng – đỏ
 // ở vp_robot.css), mục 40 «Kiểm soát chất lượng», chuyển mục 24/30 sang «Báo cáo & bàn giao», 33/40 sang «Kiểm soát chất lượng».
-const VP23_QC = {id: 'QualityControl', name: 'BOT Kiểm soát Ánh Mai', nickname: 'Tinh Anh', department: 'Kiểm soát chất lượng',
+const VP23_QC = {id: 'QualityControl', name: 'BOT Kiểm soát UNESCO', nickname: 'Tinh Anh', department: 'Kiểm soát chất lượng',
   greeting: 'Em giúp anh chị kiểm tra từng bộ sổ và lần theo bằng chứng của sai lệch.',
   gesture: 'Nâng kính kiểm tra, chỉ vào dòng cần soát xét rồi vẫy tay chào', expression: 'Mắt tập trung, nghiêng đầu khi thiếu căn cứ; chờ người soát xét',
   capabilityNote: 'Kiểm soát từng khách, sổ, kỳ: tiến độ, đúng hạn, chất lượng, tuân thủ. Kết quả có bằng chứng, cần người soát xét – không tự sửa sổ.',
@@ -114,7 +114,7 @@ function vp23Pose(s) {
   return 'idle';
 }
 function vp23Robot(id, co = 'medium', tt = 'idle', chon = false) {
-  const p = VP23_RB.get(id) || {family: 'leaf', accessory: 'ledger', variant: 0, name: 'AI Ánh Mai'}, pose = vp23Pose(tt), mo = !vp23Giam();
+  const p = VP23_RB.get(id) || {family: 'leaf', accessory: 'ledger', variant: 0, name: 'AI UNESCO'}, pose = vp23Pose(tt), mo = !vp23Giam();
   return `<span class="am-avatar" aria-hidden="true" data-agent-id="${esc(id)}" data-name="${esc(p.name)}" data-size="${co}" data-status="${tt}" data-pose="${pose}" data-greeting="false" data-engaged="false" data-selected="${chon}" data-interactive="true" data-motion="${mo ? 'on' : 'off'}" data-suspended="false">
     <span class="am-robot-wrap" data-family="${p.family}" data-accessory="${p.accessory}" data-variant="${p.variant}" data-pose="${pose}" data-active="${mo && (chon || tt === 'running')}">
       <span class="am-platform"></span><span class="am-ground-glow"></span>
@@ -181,7 +181,7 @@ document.addEventListener('visibilitychange', () => document.documentElement.cla
 function vp23Dau(idRobot, tieuDe, loi, them) {
   const p = VP23_RB.get(idRobot) || {};
   return `<section class="vp23-dau" data-robot-interactive>${vp23Robot(idRobot, 'large', 'idle')}
-    <div class="vp23-dau-chu"><small>VĂN PHÒNG AI ÁNH MAI</small><h1>${esc(tieuDe)}</h1><p>${esc(loi)}</p>
+    <div class="vp23-dau-chu"><small>VĂN PHÒNG AI UNESCO</small><h1>${esc(tieuDe)}</h1><p>${esc(loi)}</p>
       <p class="vp23-bong">«${esc(p.greeting || '')}» <span>— ${esc(p.nickname || '')}, ${esc(p.name || '')}</span></p>${them || ''}</div></section>`;
 }
 async function vp23Tai() { await Promise.allSettled([vpTai(), ksTomTai()]); /* không có số: thẻ không ghi số */ }
@@ -405,12 +405,12 @@ async function vp23DoiNgu(tuyChon = {}) {
       <p class="subtle" style="margin:-4px 0 8px;font-size:12.5px">Kinh doanh, chăm sóc khách, sáng tạo, sản phẩm: phần lớn chưa có nguồn dữ liệu thật trên BOT TỔNG – vẫn hiện để đủ đội ngũ.</p>
       <div class="vp23-doi">${ngoai.map(r => the(r, VP23_NGOAI)).join('')}</div></section>` : '');
   const chip = [...VP23_BUOC.filter(b => b.rb.length).map(b => [b.ten, b.rb.length]), ...(ngoai.length ? [[VP23_NGOAI, ngoai.length]] : [])];
-  // 06/12/2026 chủ DN «đổi bằng hình đính kèm»: đầu màn là ảnh banner Đội ngũ AI UNESCO XII – Ánh Mai (vp_robot.css .vp23-banner); số thật để dòng dưới.
+  // 06/12/2026 chủ DN «đổi bằng hình đính kèm»: đầu màn là ảnh banner Đội ngũ AI UNESCO XII (vp_robot.css .vp23-banner); số thật để dòng dưới.
   // Dùng chung dữ liệu, sơ đồ và thẻ robot để hai màn luôn giữ cùng quy trình.
   const dau = moHinh
     ? `<div class="page-head vp23-model-head"><div><h1>MÔ HÌNH HỆ THỐNG AI</h1><p>Luồng điều phối, xử lý nghiệp vụ, kiểm soát và phê duyệt.</p></div><div class="head-actions"><button type="button" class="btn" data-go="doi_ngu">${ic('users')} Xem Đội ngũ AI</button></div></div>
        <p class="vp23-banner-loi vp23-model-intro">Theo dõi đầy đủ quy trình ① → ⑦, các nhánh trả xử lý và bằng chứng. Bấm robot hoặc «Robot của bước» để xem chi tiết bên dưới.</p>`
-    : `<div class="vp23-banner" role="img" aria-label="Đội ngũ AI UNESCO XII – Hỗ trợ vận hành toàn diện Công ty dịch vụ kế toán Ánh Mai"></div>
+    : `<div class="vp23-banner" role="img" aria-label="Đội ngũ AI UNESCO XII – Hỗ trợ vận hành toàn diện công ty dịch vụ kế toán"></div>
        <p class="vp23-banner-loi">Đủ ${ds.length} robot xếp theo dây chuyền quy trình ① → ⑦; ${noi} robot nối thẳng với việc tự động của BOT TỔNG${lam ? `, ${lam} đang làm` : ''}, ${chua} robot chưa có nội dung để cuối màn.</p>`;
   return (tuyChon.embedded ? '' : dau) + soDo +
     `<div class="vp23-cong"><div class="chips vp23-loc" role="group" aria-label="Lọc theo bước"><button type="button" data-vp23-pb="" aria-pressed="${!VP23_PB}">Tất cả · ${ds.length}</button>${chip.map(([p, n]) => `<button type="button" data-vp23-pb="${esc(p)}" aria-pressed="${VP23_PB === p}">${esc(p)} · ${n}</button>`).join('')}</div></div>

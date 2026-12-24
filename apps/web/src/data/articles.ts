@@ -118,13 +118,13 @@ export const articles: Article[] = [
       { t: 'screen', src: '/huong-dan/unesco-xii-ai-bot-tong-erp-dich-vu-ke-toan/van-phong-ai.png', thumb: '/huong-dan/unesco-xii-ai-bot-tong-erp-dich-vu-ke-toan/van-phong-ai.png', w: 2070, h: 1257, cap: 'Màn hình Văn phòng AI của BOT TỔNG ở chế độ demo. Tên người, số liệu và hạn trên ảnh đều là dữ liệu mô phỏng.' },
       { t: 'p', x: 'Trong Văn phòng AI, người quản lý chọn bàn của một kế toán để xem các công ty và công việc liên quan. Trở lại tình huống đầu ngày, trưởng nhóm có thể chuyển ngay bộ sổ công ty thương mại cho người soát xét, đồng thời giao một người liên hệ xưởng nội thất.' },
       { t: 'table', head: ['Công cụ', 'Công việc trong ví dụ', 'Người chịu trách nhiệm'], rows: [
-        ['ERP Ánh Mai', 'Ghép khách hàng với bộ sổ, giao kỳ làm việc và đặt hạn.', 'Trưởng nhóm phân công và theo dõi.'],
+        ['ERP UNESCO', 'Ghép khách hàng với bộ sổ, giao kỳ làm việc và đặt hạn.', 'Trưởng nhóm phân công và theo dõi.'],
         ['BOT TỔNG', 'Kiểm tra điều kiện chạy, báo phần còn thiếu và hỗ trợ kiểm tra lại.', 'Người điều hành xem lý do và quyết định cách xử lý.'],
         ['UNESCO XII AI', 'Đọc chứng từ, đối chiếu ngân hàng, kiểm tra số dư và lập báo cáo.', 'Kế toán phụ trách xác minh nghiệp vụ.']
       ] },
       { t: 'h2', id: 'thieu-sao-ke', x: 'Khách thiếu sao kê, kế toán vẫn làm được gì?' },
       { t: 'p', x: 'Trên ERP, trưởng nhóm ghi rõ kỳ, tài khoản ngân hàng cần bổ sung, người liên hệ và thời điểm cần phản hồi. Việc được chuyển sang “Chờ hồ sơ”. Hạn nội bộ và hạn giao khách vẫn cần được theo dõi riêng.' },
-      { t: 'screen', src: '/huong-dan/unesco-xii-ai-bot-tong-erp-dich-vu-ke-toan/dieu-hanh-erp.png', thumb: '/huong-dan/unesco-xii-ai-bot-tong-erp-dich-vu-ke-toan/dieu-hanh-erp.png', w: 1075, h: 308, cap: 'Trích bảng công việc ERP Ánh Mai với dữ liệu mẫu. Cột Nhóm phân biệt việc thiếu dữ liệu với việc chờ quyết định.' },
+      { t: 'screen', src: '/huong-dan/unesco-xii-ai-bot-tong-erp-dich-vu-ke-toan/dieu-hanh-erp.png', thumb: '/huong-dan/unesco-xii-ai-bot-tong-erp-dich-vu-ke-toan/dieu-hanh-erp.png', w: 1075, h: 308, cap: 'Trích bảng công việc ERP UNESCO với dữ liệu mẫu. Cột Nhóm phân biệt việc thiếu dữ liệu với việc chờ quyết định.' },
       { t: 'p', x: 'Trong lúc chờ, kế toán có thể soát hóa đơn chưa hạch toán, kiểm tra mã vật tư và tìm phiếu nhập cho các mặt hàng đang âm kho. Riêng khoản chi mua gỗ 12 triệu đồng, kế toán đề nghị khách gửi thêm ủy nhiệm chi vì có hai hóa đơn cùng giá trị.' },
       { t: 'note', x: '“Anh chị vui lòng gửi sao kê tháng 11 và ủy nhiệm chi khoản 12 triệu đồng mua gỗ trước 11 giờ hôm nay để bên em xác định hóa đơn đã thanh toán.”' },
       { t: 'h2', id: 'chay-lai', x: 'Khi đã nhận tệp, BOT TỔNG chạy lại phần nào?' },

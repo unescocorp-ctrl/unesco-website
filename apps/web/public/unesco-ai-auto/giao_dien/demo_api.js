@@ -119,13 +119,13 @@
 #demoChao .chinh{background:#1f7a3a;color:#fff}#demoChao .phu{background:#eef3ec;color:#1f4d2b;margin-left:8px}
 #demoChao .nho{font-size:12px;color:#5a6d5e}</style>
 <div class="hop"><h1>BOT TỔNG – bản xem thử</h1>
-<p>Giao diện điều hành kế toán tự động của <b>Ánh Mai</b>. Mọi công ty, mã số thuế, con số trong bản này đều là <b>dữ liệu giả</b> để trình diễn.</p>
+<p>Giao diện điều hành kế toán tự động của <b>UNESCO</b>. Mọi công ty, mã số thuế, con số trong bản này đều là <b>dữ liệu giả</b> để trình diễn.</p>
 <div class="dai">Mọi thao tác chỉ mô phỏng, không ghi vào sổ nào; tải lại trang là về trạng thái ban đầu.</div>
 <form id="demoLienHe"><p><b>Để lại thông tin liên hệ</b> <span class="nho">(không bắt buộc – để chúng tôi tư vấn thêm)</span></p>
 <div class="hang"><div><label for="dlTen">Họ và tên</label><input id="dlTen" autocomplete="name"></div><div><label for="dlCty">Công ty</label><input id="dlCty" autocomplete="organization"></div></div>
 <div class="hang"><div><label for="dlDt">Điện thoại</label><input id="dlDt" inputmode="tel" autocomplete="tel"></div><div><label for="dlMail">Thư điện tử</label><input id="dlMail" type="email" autocomplete="email"></div></div>
 <label for="dlNc">Anh/chị quan tâm điều gì?</label><textarea id="dlNc" rows="2" placeholder="Ví dụ: tự động hạch toán hoá đơn, kiểm soát chất lượng sổ…"></textarea>
-<label class="dongy"><input type="checkbox" id="dlDy"><span>Tôi đồng ý để Ánh Mai lưu thông tin trên và liên hệ lại. Có thể rút lại bất kỳ lúc nào.</span></label>
+<label class="dongy"><input type="checkbox" id="dlDy"><span>Tôi đồng ý để UNESCO lưu thông tin trên và liên hệ lại. Có thể rút lại bất kỳ lúc nào.</span></label>
 <p class="nho" id="dlTb"></p>
 <button class="chinh" type="submit">Gửi và vào xem thử</button><button class="phu" type="button" id="dlBo">Vào xem ngay, không để lại thông tin</button></form></div>`;
     document.body.appendChild(el);

@@ -120,7 +120,7 @@
 .am-avatar[data-interactive="false"]{pointer-events:none}
 @media(prefers-reduced-motion:reduce){.am-avatar *,.am-avatar *:before,.am-avatar *:after{animation:none!important;transition:none!important}}
 
-/* ===== 03/12/2026 BOT TỔNG: màn Nghiệp vụ AI / Đội ngũ AI / Tài liệu (gói Văn phòng AI Ánh Mai 2.3) ===== */
+/* ===== 03/12/2026 BOT TỔNG: màn Nghiệp vụ AI / Đội ngũ AI / Tài liệu (gói Văn phòng AI UNESCO 2.3) ===== */
 .vp23-dau{display:flex;gap:18px;align-items:center;border:1px solid var(--theme-border,#9BBDA0);border-radius:18px;padding:14px 22px 14px 8px;margin-bottom:14px;
   background:radial-gradient(circle at 8% 50%,#fff 0,#fff 18%,transparent 46%),linear-gradient(120deg,var(--theme-soft,#F3FAEF) 0%,#fff 46%,#FFF8E3 78%,#EAF3FF 100%);box-shadow:0 10px 24px -20px #12402a}
 .vp23-dau .am-avatar[data-size="large"]{width:170px;height:186px;--avatar-scale:.77}
@@ -317,7 +317,7 @@
 /* 06/12/2026 nút «Xác nhận» trong hộp ô Cần người */
 .btn.xac-nhan{background:linear-gradient(180deg,#1DB863,#0A7F42);color:#fff;border-color:#0A7F42;font-weight:800}.btn.xac-nhan:hover{filter:brightness(1.07)}.btn.xac-nhan .ic{color:#fff}
 
-/* 06/12/2026 chủ DN: đầu màn Đội ngũ AI thay bằng ảnh banner «Đội ngũ AI UNESCO XII – Ánh Mai» (gốc: giao_dien\doi_ngu_banner.webp; nhúng thẳng vì máy chủ chỉ phát tệp trong danh sách, khỏi khởi động lại) */
+/* 06/12/2026 chủ DN: đầu màn Đội ngũ AI thay bằng ảnh banner «Đội ngũ AI UNESCO XII» (gốc: giao_dien\doi_ngu_banner.webp; nhúng thẳng vì máy chủ chỉ phát tệp trong danh sách, khỏi khởi động lại) */
 .vp23-banner{display:block;width:100%;aspect-ratio:2000/667;border-radius:16px;border:1px solid #d9eadf;box-shadow:0 6px 18px rgba(10,80,40,.10);background:#fff url(doi_ngu_banner.webp) center/cover no-repeat;margin:0 0 10px}
 .vp23-banner-loi{margin:0 0 14px;font-size:13px;color:#3d5247}
 
@@ -346,7 +346,7 @@
 .vs-rbi b{font-size:10px;line-height:1.05;text-align:center;color:#1d4a2a;font-weight:700}
 .nav-gap{height:8px;margin:4px 12px;border-top:1px solid rgba(120,140,170,.25)}.nav-gap:first-child{display:none}
 
-/* ẩn logo rail 09/12: chủ DN bỏ logo Ánh Mai trên thanh menu */
+/* ẩn logo rail 09/12: chủ DN bỏ logo cũ trên thanh menu */
 #rail .brand .am-logo{display:block}
 
 /* Pause decorative robot animation outside the viewport or in a hidden tab. */

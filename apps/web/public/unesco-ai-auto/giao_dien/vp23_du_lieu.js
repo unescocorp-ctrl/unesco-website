@@ -1,4 +1,4 @@
-/* Sinh tự động 03/12/2026 từ gói VAN_PHONG_AI_ANH_MAI_2_3 (Design/SCREEN_SPEC.json, AGENT_SCREEN_MATRIX.json, robotProfiles.ts).
+/* Sinh tự động 03/12/2026 từ gói VAN_PHONG_AI_2_3 (Design/SCREEN_SPEC.json, AGENT_SCREEN_MATRIX.json, robotProfiles.ts).
    Chỉ là danh mục hiển thị: tên, lời chào, hình robot. Trạng thái việc lấy từ dữ liệu thật của BOT TỔNG. Không sửa tay – chạy lại vp23_sinh_du_lieu.py. */
 'use strict';
 const VP23_ROBOT = [

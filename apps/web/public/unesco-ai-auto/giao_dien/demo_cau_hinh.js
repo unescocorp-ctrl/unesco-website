@@ -13,7 +13,7 @@ window.DEMO_CAU_HINH = {
 /* 15/12/2026 chủ DN: «tạm ẩn toàn bộ menu này … chỉ cho xem demo khi có xác nhận» – «Chỉ bản demo», «Ẩn trên web», «là ở đây» (www.unescosoft.com/unesco-ai-auto).
  * Mặc định ẩn nhóm Điều phối, Khách hàng, Báo cáo và bàn giao + Trung tâm cần xử lý, Trạm và kết nối, Vai trò và quyền.
  * Còn hiện nhóm đầu (Mô hình hệ thống AI, Đội ngũ AI, Văn phòng AI, Nghiệp vụ AI, Kiểm soát chất lượng).
- * Mở: nút «Mở toàn bộ demo» → khách nhập MÃ XEM DEMO Ánh Mai gửi sau khi xác nhận → đủ menu MO_PHUT phút, chỉ thẻ trình duyệt đó.
+ * Mở: nút «Mở toàn bộ demo» → khách nhập MÃ XEM DEMO UNESCO gửi sau khi xác nhận → đủ menu MO_PHUT phút, chỉ thẻ trình duyệt đó.
  * Chỉ giữ dấu băm (MA_XEM_SHA256). Trang tĩnh, số liệu giả: chọn người được xem, không phải lớp bảo mật.
  * Đặt ở tệp này (không thêm tệp) vì optimize-public.mjs đòi đúng 19 script. Móc trong app.js: veNav lọc demoAn(k) + demoNavHtml(); ve() gọi demoChan().
  */
@@ -27,7 +27,7 @@ window.DEMO_CAU_HINH = {
   window.demoAn = function (k) { return !daMo() && AN.indexOf(k) >= 0; };
   window.demoChan = function () {
     if (daMo() || typeof ROUTE === 'undefined' || AN.indexOf(ROUTE.man) < 0) return false;
-    if (typeof toast === 'function') toast('Phần này chỉ mở khi Ánh Mai xác nhận – bấm «Mở toàn bộ demo» ở cuối menu.');
+    if (typeof toast === 'function') toast('Phần này chỉ mở khi UNESCO xác nhận – bấm «Mở toàn bộ demo» ở cuối menu.');
     location.hash = '#/van_phong';
     return true;
   };
@@ -49,12 +49,12 @@ window.DEMO_CAU_HINH = {
   function hopMo() {
     var coMa = /^[0-9a-f]{64}$/i.test(CH().MA_XEM_SHA256 || ''), phut = +(CH().MO_PHUT || 5);
     var than = coMa
-      ? '<p>Các phần <b>Điều phối, Khách hàng, Báo cáo và bàn giao</b> chỉ mở khi Ánh Mai đã xác nhận anh/chị. Nhập <b>mã xem demo</b> nhân viên Ánh Mai gửi:</p>' +
+      ? '<p>Các phần <b>Điều phối, Khách hàng, Báo cáo và bàn giao</b> chỉ mở khi UNESCO đã xác nhận anh/chị. Nhập <b>mã xem demo</b> nhân viên UNESCO gửi:</p>' +
         '<p><input id="demoMa" type="text" autocomplete="off" spellcheck="false" style="width:100%;text-transform:uppercase" aria-label="Mã xem demo" placeholder="XXXX-XXXX-XXXX"></p>' +
-        '<p class="subtle">Mở trong ' + phut + ' phút, chỉ ở thẻ trình duyệt này. Chưa có mã: để lại thông tin liên hệ, Ánh Mai sẽ xác nhận và gửi mã.</p>' +
+        '<p class="subtle">Mở trong ' + phut + ' phút, chỉ ở thẻ trình duyệt này. Chưa có mã: để lại thông tin liên hệ, UNESCO sẽ xác nhận và gửi mã.</p>' +
         '<div class="actions"><button class="btn" type="button" data-demo-huy="1">Đóng</button><button class="btn primary solid" type="button" id="demoXacNhan">Mở</button></div>'
-      : '<p>Các phần <b>Điều phối, Khách hàng, Báo cáo và bàn giao</b> đang tạm ẩn và chỉ mở khi Ánh Mai xác nhận.</p>' +
-        '<p class="subtle">Anh/chị để lại thông tin liên hệ, Ánh Mai sẽ liên hệ để mở phần này.</p>' +
+      : '<p>Các phần <b>Điều phối, Khách hàng, Báo cáo và bàn giao</b> đang tạm ẩn và chỉ mở khi UNESCO xác nhận.</p>' +
+        '<p class="subtle">Anh/chị để lại thông tin liên hệ, UNESCO sẽ liên hệ để mở phần này.</p>' +
         '<div class="actions"><button class="btn" type="button" data-demo-huy="1">Đóng</button></div>';
     modal('Mở toàn bộ demo', than);
     var nut = document.getElementById('demoXacNhan'); if (!nut) return;
@@ -63,7 +63,7 @@ window.DEMO_CAU_HINH = {
       nut.disabled = true;
       bam(o.value.toUpperCase()).then(function (x) { return x === CH().MA_XEM_SHA256.toLowerCase(); }, function () { return false; }).then(function (dung) {
         nut.disabled = false;
-        if (!dung) { if (typeof toast === 'function') toast('Mã chưa đúng – liên hệ Ánh Mai để nhận mã.'); o.select(); return; }
+        if (!dung) { if (typeof toast === 'function') toast('Mã chưa đúng – liên hệ UNESCO để nhận mã.'); o.select(); return; }
         try { sessionStorage.setItem(KHOA, String(Date.now() + phut * 60000)); } catch (e) {}
         dongHop(); lamMoi();
         if (typeof toast === 'function') toast('Đã mở toàn bộ demo trong ' + phut + ' phút.');

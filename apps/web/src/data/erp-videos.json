@@ -3,8 +3,8 @@
     "slug": "erp-xii-tong-quan",
     "title": "ERP UNESCO kết nối UNESCO XII: bắt đầu từ đâu?",
     "topic": "Dịch vụ kế toán",
-    "duration": "0:59",
-    "durationSeconds": 58.676938,
+    "duration": "0:56",
+    "durationSeconds": 56.25,
     "desc": "Phân biệt vai trò ERP và UNESCO XII, chuẩn bị kết nối và theo dõi một kỳ kế toán. Video minh họa quy trình, có lời đọc và phụ đề.",
     "src": "/videos/erp-xii/erp-xii-tong-quan.mp4",
     "poster": "/videos/erp-xii/erp-xii-tong-quan.webp",
@@ -20,21 +20,21 @@
       {
         "title": "Một quy trình, hai vai trò",
         "start": 0,
-        "text": "ERP UNESCO, còn được biết đến là ERP Ánh Mai, điều hành công ty dịch vụ kế toán. UNESCO mười hai xử lý nghiệp vụ trong bộ sổ của từng khách hàng. Video này minh họa quy trình kết nối; thao tác cụ thể phụ thuộc phiên bản đã triển khai."
+        "text": "ERP UNESCO điều hành công ty dịch vụ kế toán. UNESCO mười hai xử lý nghiệp vụ trong bộ sổ của từng khách hàng. Video này minh họa quy trình kết nối; thao tác cụ thể phụ thuộc phiên bản đã triển khai."
       },
       {
         "title": "Chuẩn bị đúng trước khi giao việc",
-        "start": 16.137,
+        "start": 13.713,
         "text": "Trước tiên, ghép đúng khách hàng với bộ sổ, kiểm tra quyền truy cập và trạng thái máy xử lý. Sao lưu dữ liệu trước thao tác ghi. Lần chạy đầu nên dùng bộ sổ mẫu hoặc bản sao đã được cho phép, rồi đối chiếu kết quả."
       },
       {
         "title": "Từ giao việc đến kết quả",
-        "start": 29.957,
+        "start": 27.533,
         "text": "Trong Điều hành sổ sách, chọn khách hàng, kỳ và các bước cần thực hiện. Chạy kiểm tra trước khi gửi lệnh. Sau đó theo dõi từng bước và mở dữ liệu kết quả. Khi chưa đủ điều kiện, kế toán xử lý phần cần người rồi kiểm tra lại."
       },
       {
         "title": "Hai luồng cần theo dõi riêng",
-        "start": 44.367,
+        "start": 41.943,
         "text": "Sổ kế toán của khách hàng và công nợ phí dịch vụ của công ty kế toán là hai luồng riêng. Một lệnh xử lý thành công không chứng minh phí đã được phát hành hoặc tiền đã thu. Xem bài chuẩn bị kết nối và toàn bộ lộ trình trên website UNESCO."
       }
     ]

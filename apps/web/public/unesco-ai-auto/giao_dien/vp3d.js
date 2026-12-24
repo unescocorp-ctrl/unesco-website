@@ -1,4 +1,4 @@
-/* 03/12/2026 chủ DN «Tải 3d»: văn phòng 3D của gói «Văn phòng AI Ánh Mai 2.3» (OfficeScene.vue) chuyển sang JavaScript thuần.
+/* 03/12/2026 chủ DN «Tải 3d»: văn phòng 3D của gói «Văn phòng AI UNESCO 2.3» (OfficeScene.vue) chuyển sang JavaScript thuần.
    three.js 0.187.0 tải từ registry.npmjs.org, sha512 khớp package-lock của gói (E:\KY THUAT\VAN PHONG\THREE_0_187_0_TAI_VE).
    Chỉ là cảnh minh hoạ: rê chuột / chạm làm robot chào, bấm tên chỉ chọn thẻ bên dưới – không gửi lệnh nào.
    Trạng thái (đang làm / chờ người / chờ việc) do vp23.js truyền vào từ dữ liệu thật. Máy không dựng được WebGL → báo và giữ danh sách. */
@@ -19,7 +19,7 @@ export function dung(host, ds, tt, chon) {
   let hovered = '', touched = '', touchTimer, positions = [];
   const robots = new Map(), rings = new Map(), targets = [], materials = new Map(), geometries = new Map(), eyePointer = new THREE.Vector2();
   host.innerHTML = `<div class="v3-wrap"><div class="v3-canvas"></div><div class="v3-labels"></div>
-    <div class="v3-top"><div class="v3-brand"><img src="giao_dien/logo.png" alt=""><div><strong>VĂN PHÒNG AI ÁNH MAI</strong><span>${ds.length} robot · theo việc thật của BOT TỔNG</span></div></div>
+    <div class="v3-top"><div class="v3-brand"><img src="giao_dien/unesco_logo.png" alt=""><div><strong>VĂN PHÒNG AI UNESCO</strong><span>${ds.length} robot · theo việc thật của BOT TỔNG</span></div></div>
       <div class="v3-tools"><label class="v3-motion"><input type="checkbox" ${chuyenDong ? 'checked' : ''}> Chuyển động nhẹ</label><button type="button" class="v3-reset" title="Góc nhìn ban đầu" aria-label="Góc nhìn ban đầu">⟲</button></div></div>
     <div class="v3-greet" hidden></div><span class="v3-hint">Trỏ tới để làm quen · Kéo để xoay · Chạm tên để chọn</span></div>`;
   const wrap = host.firstElementChild, canvasHost = wrap.querySelector('.v3-canvas'), labelsEl = wrap.querySelector('.v3-labels'), greetEl = wrap.querySelector('.v3-greet');
@@ -109,7 +109,7 @@ export function dung(host, ds, tt, chon) {
     box(w, .26, .21, green, room, 0, .2, -d / 2 + .03); box(.21, .26, d, green, room, -w / 2 + .03, .2, 0);
     const glass = new THREE.MeshStandardMaterial({color: MAU.ice, transparent: true, opacity: .38, roughness: .18, metalness: .15, depthWrite: false});
     for (let x = -w / 2 + 2.5; x < w / 2 - 1; x += 3.2) { box(2.9, 2.35, .07, glass, room, x, 2.06, -d / 2 + .13); box(.055, 2.45, .11, blue, room, x - 1.48, 2.06, -d / 2 + .2); box(2.95, .055, .11, blue, room, x, .86, -d / 2 + .2); }
-    const back = sign('VĂN PHÒNG AI ÁNH MAI', Math.min(16, w - .8), 1.1, room, true); if (back) back.position.set(0, 2.2, -d / 2 + .24);
+    const back = sign('VĂN PHÒNG AI UNESCO', Math.min(16, w - .8), 1.1, room, true); if (back) back.position.set(0, 2.2, -d / 2 + .24);
     zones.forEach(z => {
       const dir = z.key === 'direction';
       box(z.width - .2, .025, z.depth - .2, material(dir ? 0xe9f3ec : 0xedf3f4), room, z.x, .025, z.z); box(z.width - .2, .035, .045, dir ? gold : blue, room, z.x, .045, z.z - z.depth / 2 + .1);
@@ -192,7 +192,7 @@ export function dung(host, ds, tt, chon) {
     scene = new THREE.Scene(); scene.background = new THREE.Color(MAU.white);
     renderer = new THREE.WebGLRenderer({antialias: true, powerPreference: 'low-power'}); renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
     renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap; renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.1;
-    renderer.domElement.setAttribute('role', 'img'); renderer.domElement.setAttribute('aria-label', 'Văn phòng AI Ánh Mai 3D. Trỏ tới robot để làm quen; danh sách robot ở bên dưới.');
+    renderer.domElement.setAttribute('role', 'img'); renderer.domElement.setAttribute('aria-label', 'Văn phòng AI UNESCO 3D. Trỏ tới robot để làm quen; danh sách robot ở bên dưới.');
     canvasHost.appendChild(renderer.domElement);
     camera = new THREE.OrthographicCamera(-25, 25, 20, -20, .1, 200); controls = new OrbitControls(camera, renderer.domElement);
     Object.assign(controls, {enablePan: false, enableDamping: false, minZoom: .7, maxZoom: 2.4, minPolarAngle: .35, maxPolarAngle: 1.13, minAzimuthAngle: -.7, maxAzimuthAngle: 1}); controls.addEventListener('change', cameraChanged);

@@ -1,4 +1,4 @@
-/* BOT TỔNG – giao diện Ánh Mai (29/11/2026).
+/* BOT TỔNG – giao diện UNESCO (29/11/2026).
    Luồng: Tổng quan → Hàng đợi → Duyệt đối chiếu sổ phụ → Nhật ký (+ Trạm và kết nối giữ đèn, nút cũ).
    API cũ: /api/trang_thai, /api/bao_cao, /api/bam, /api/dot, /api/dang_nhap. API mới: /api/v2/*. */
 'use strict';
@@ -38,8 +38,8 @@ const ky = s => s ? s.slice(5, 7) + '/' + s.slice(0, 4) : '';
 const luc = s => s ? String(s).replace('T', ' ').slice(0, 16) : '';
 
 /* ---------------- Sáu bộ màu ánh kim ---------------- */
-// 01/12/2026 chủ DN: thêm «Ánh Mai AI» theo màu logo, nền sáng – mặc định khi chưa chọn màu
-const THEMES = [['anhmai','Ánh Mai AI'],['emerald','Xanh lá'],['blue','Xanh lam'],['teal','Xanh ngọc'],['gold','Vàng kim'],['violet','Tím thạch anh'],['copper','Đồng ánh kim']];
+// 01/12/2026 chủ DN: thêm «UNESCO AI» theo màu logo, nền sáng – mặc định khi chưa chọn màu
+const THEMES = [['anhmai','UNESCO AI'],['emerald','Xanh lá'],['blue','Xanh lam'],['teal','Xanh ngọc'],['gold','Vàng kim'],['violet','Tím thạch anh'],['copper','Đồng ánh kim']];
 const THEME_KEY = 'anhmai.bot.theme';
 let themeNow = 'anhmai';
 function themeRead() { try { const v = localStorage.getItem(THEME_KEY); return THEMES.some(t => t[0] === v) ? v : 'anhmai'; } catch (e) { return themeNow; } }
@@ -1151,7 +1151,7 @@ function scrTram() {
   const den = (TT && TT.den) || []; let nhom = '', h = '';
   den.forEach(x => { if (x.nhom !== nhom) { nhom = x.nhom; h += `<tr><th colspan="3">${esc(nhom)}</th></tr>`; } h += `<tr><td>${esc(x.ten)}</td><td>${pill({TOT:'OK', VANG:'CHO_DUYET', HONG:'LOI', XAM:'BO_QUA'}[x.muc]).replace('Thành công', 'Tốt').replace('Chờ duyệt', 'Cần chú ý')}</td><td class="subtle">${esc(x.noi)}</td></tr>`; });
   const nut = [['chay_bot_dieu_hanh','Chạy ngay BOT điều hành'],['bat_erp','Bật ERP nền'],['bat_cau_noi','Bật cầu nối sổ sách'],['bat_host','Bật Host ghi XII'],['khoi_dong_lai_host','Khởi động lại Host'],['mo_tram','Mở đăng nhập TRẠM ERP trên máy']];
-  return `<div class="page-head"><div><h1>Trạm và kết nối</h1><p>ERP Ánh Mai, cổng di động, cầu nối sổ, Host ghi UNESCO XII, trạm UNESCO XII, BOT điều hành. Thao tác theo quyền quản trị.</p></div></div>
+  return `<div class="page-head"><div><h1>Trạm và kết nối</h1><p>ERP UNESCO, cổng di động, cầu nối sổ, Host ghi UNESCO XII, trạm UNESCO XII, BOT điều hành. Thao tác theo quyền quản trị.</p></div></div>
     <div class="board"><section class="panel"><div class="table-wrap"><table class="data-table"><tbody>${h}</tbody></table></div></section>
     <section class="panel"><div class="panel-head"><h2>Thao tác</h2></div><div style="padding:14px 18px;display:grid;gap:8px">${nut.map(([k, t]) => `<button class="btn" data-nut="${k}" ${coQuyen('he_thong.nut') ? '' : 'disabled title="Chỉ quản trị viên"'}>${esc(t)}</button>`).join('')}
     <p class="subtle">Trạm UNESCO XII cần người ở máy gõ mật khẩu – bot không gõ hộ. Giao diện cũ vẫn mở ở <a href="/cu">/cu</a>.</p></div></section></div>`;
@@ -1163,7 +1163,7 @@ document.addEventListener('click', async e => {
 
 function scrSau(ten) {
   return `<div class="page-head"><div><h1>${esc(ten)}</h1><p>Chưa tích hợp ở vòng này (luồng đầu: Tổng quan → Hàng đợi → Duyệt đối chiếu → Nhật ký).</p></div></div>
-    <div class="note-box warn">Trạng thái: <b>Chưa đủ đầu vào</b>. Xem mẫu thiết kế trong gói ANH_MAI_BOT_6_MAU_ANH_KIM. Hành động tiếp: tích hợp ở vòng sau.</div>`;
+    <div class="note-box warn">Trạng thái: <b>Chưa đủ đầu vào</b>. Hành động tiếp: tích hợp ở vòng sau.</div>`;
 }
 
 /* ---------------- 01/12/2026 4 màn «Quản lý» (trước là «Vòng sau») – CHỈ ĐỌC, API ở bot_vong_sau.py ---------------- */
@@ -1457,9 +1457,9 @@ function vsRobot(ng) {
       <i class="vs-aimg" style="--i:${aiI[a.ma] === undefined ? i % 6 : aiI[a.ma]}" aria-hidden="true"></i><span class="vs-mon">${a.dang_lam ? '<i class="vp-pulse"></i>' : ''}${esc(VS_MAN[a.ma] || a.vai)}</span></div>`).join('');
   const hanNgay = (han.nhan.match(/hạn (\d\d\/\d\d)/) || [])[1] || '';
   return `<div class="vp">
-    <section class="vs" aria-label="Văn phòng AI Ánh Mai">
+    <section class="vs" aria-label="Văn phòng AI UNESCO">
       <div class="vs-wall">
-        <div class="vs-brand"><img src="giao_dien/logo.png" alt="" width="58" height="58"><div><h1>VĂN PHÒNG AI ÁNH MAI</h1><i class="vs-swoosh"></i>
+        <div class="vs-brand"><img src="giao_dien/unesco_logo.png" alt="" width="58" height="58"><div><h1>VĂN PHÒNG AI UNESCO</h1><i class="vs-swoosh"></i>
           <p>Chào ${esc(d.toi.ten)} · ${esc(d.toi.vai_tro)} · số bàn theo báo cáo tổng ${esc(luc(d.bao_cao.luc))}</p></div></div>
         <div class="vs-led" role="group" aria-label="Bảng số liệu">
           <div><b class="num" style="color:#1B59F3">${so(t.so_cty)}</b><small>Công ty${d.khach_ngung ? ' · ' + so(d.khach_ngung) + ' ngừng' : ''}</small></div>

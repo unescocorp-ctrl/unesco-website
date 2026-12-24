@@ -130,7 +130,7 @@
     return {toi: {ten: G.TOI.ten, vai_tro: G.TOI.ten_vai_tro, nguoi: G.TOI.nguoi}, tong: t.tong, ban: t.ban, thang_moc: MOC, viec_nang: viecNang(), doi_ai: doiAi(), cho_nguoi: cho, so_cho_nguoi: cho.length,
       su_kien: SU_KIEN, tien_do_dot: {dot: d0.dot, trang_thai: d0.trang_thai, tom_tat: d0.tom_tat, o_xong: d0.o_xong, o_du_kien: d0.o_du_kien, tu_ky: d0.tu_ky, den_ky: d0.den_ky, viec: d0.viec},
       dot_dang_chay: G.DOT.some(x => x.trang_thai === 'DANG_CHAY'),
-      he_thong: {erp: {ok: true, noi: 'ERP Ánh Mai đang chạy (bản demo)'}, xii: {ok: true, noi: 'Máy chủ ghi sổ XII nối được (bản demo)'}},
+      he_thong: {erp: {ok: true, noi: 'ERP UNESCO đang chạy (bản demo)'}, xii: {ok: true, noi: 'Máy chủ ghi sổ XII nối được (bản demo)'}},
       bao_cao: {luc: G.luc(95)}, khach_ngung: 2};
   });
   G.dang_ky('/api/v2/van_phong/ban', qs => {
@@ -283,8 +283,8 @@
 
   // ---------------------------------------------------------------- đèn Trạm (demo_api.js hiện trả den: [] cho /api/trang_thai – xem báo cáo; dữ liệu để sẵn ở đây)
   G.DEN = [
-    {nhom: 'ERP Ánh Mai', ten: 'ERP nền', muc: 'TOT', noi: 'Đang chạy, trả lời trong 0,2 giây'},
-    {nhom: 'ERP Ánh Mai', ten: 'Cổng di động', muc: 'TOT', noi: 'Sẵn sàng'},
+    {nhom: 'ERP UNESCO', ten: 'ERP nền', muc: 'TOT', noi: 'Đang chạy, trả lời trong 0,2 giây'},
+    {nhom: 'ERP UNESCO', ten: 'Cổng di động', muc: 'TOT', noi: 'Sẵn sàng'},
     {nhom: 'Sổ kế toán', ten: 'Cầu nối sổ sách', muc: 'VANG', noi: 'Lần trước báo lỗi hết thời gian chờ, đã tự thử lại'},
     {nhom: 'Sổ kế toán', ten: 'Máy chủ ghi sổ XII', muc: 'TOT', noi: 'Nối được, 10 sổ mở'},
     {nhom: 'Sổ kế toán', ten: 'Trạm UNESCO XII', muc: 'XAM', noi: 'Chờ người đăng nhập trên máy'},

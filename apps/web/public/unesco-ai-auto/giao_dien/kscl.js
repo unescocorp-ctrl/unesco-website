@@ -16,7 +16,7 @@ const ksDiem = v => v == null ? '–' : Number(v).toLocaleString('vi-VN', {maxim
   if (document.getElementById('ksclCss')) return;
   const s = document.createElement('style'); s.id = 'ksclCss';
   s.textContent = `.ks-head{border-radius:14px;padding:16px 18px;margin:0 0 14px;color:#fff8e6;background:linear-gradient(120deg,#7a1414 0%,#a3201b 45%,#c8961e 100%);box-shadow:0 4px 14px #7a141433;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
-.ks-head h1{margin:0;font-size:22px;letter-spacing:.5px;color:#fff3c4}.ks-head p{margin:3px 0 0;color:#ffe9b0;font-size:13px}.ks-head .ks-logo{width:46px;height:46px;border-radius:10px;background:#fff8e6 url(giao_dien/logo.png) center/80% no-repeat;flex:none}
+.ks-head h1{margin:0;font-size:22px;letter-spacing:.5px;color:#fff3c4}.ks-head p{margin:3px 0 0;color:#ffe9b0;font-size:13px}.ks-head .ks-logo{width:46px;height:46px;border-radius:10px;background:#fff8e6 url(giao_dien/unesco_logo.png) center/80% no-repeat;flex:none}
 .ks-head .ks-ctl{margin-left:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap}.ks-head select,.ks-head input{border-radius:7px;border:1px solid #e9c46a;padding:5px 8px}.ks-head .btn{color:#7a1414;background:#fff8e6;border-color:#e9c46a}.ks-head label{color:#fff3c4}
 .ks-cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:0 0 14px}@media(max-width:900px){.ks-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .ks-card{border:1px solid #e9c46a;border-radius:11px;background:linear-gradient(180deg,#fffaf0,#fff);padding:10px 12px;text-align:left;cursor:pointer}.ks-card b{display:block;font-size:24px;color:#7a1414}.ks-card small{color:#7b6a4a}
@@ -57,7 +57,7 @@ async function ksclMan() {
   const the = (tab, mau, gt, ten, phu) => `<button class="ks-card" data-ks-tab="${tab}" data-ks-mau="${mau}"><small>${esc(ten)}</small><b>${gt}</b><small>${esc(phu)}</small></button>`;
   const tre = (d.lich_han || []).filter(m => m.muc === 'QUA_HAN' && m.so_con_lai).length, sap = (d.lich_han || []).filter(m => m.muc === 'SAP_HAN' && m.so_con_lai).length;
   const rb = typeof vp23Robot === 'function' ? `<span class="ks-rb" data-robot-interactive>${vp23Robot('QualityControl', 'small', d.tong && d.tong.do ? 'review_required' : 'idle')}</span>` : '<span class="ks-logo" aria-hidden="true"></span>';
-  return `<div class="ks-head">${rb}<div><h1>BOT KIỂM SOÁT ÁNH MAI</h1>
+  return `<div class="ks-head">${rb}<div><h1>BOT KIỂM SOÁT UNESCO</h1>
       <p>Điều phối cùng BOT TỔNG · tiến độ – đúng hạn – chất lượng – tuân thủ · ${d.xem_het ? 'toàn bộ sổ' : 'sổ của tôi'}</p></div>
       <div class="ks-ctl"><label>Kỳ <select id="ksKy">${(d.cac_ky || []).map(k => `<option value="${k}" ${k === d.ky ? 'selected' : ''}>${ky(k)}</option>`).join('')}</select></label>
       <button class="btn" id="ksLai">${ic('refresh')} Làm mới</button></div></div>
