@@ -43,17 +43,22 @@
   "/banner/unesco-classic-1999-v2.webp": {
     "width": 1398,
     "height": 1089,
-    "bytes": 129988,
+    "bytes": 143888,
     "variants": [
       {
-        "src": "/media/previews/unesco-classic-1999-v2-bb873afa37-480.webp",
+        "src": "/media/previews/unesco-classic-1999-v2-134665eecd-480.webp",
         "width": 480,
-        "bytes": 34436
+        "bytes": 33508
       },
       {
-        "src": "/media/previews/unesco-classic-1999-v2-bb873afa37-960.webp",
+        "src": "/media/previews/unesco-classic-1999-v2-134665eecd-960.webp",
         "width": 960,
-        "bytes": 95544
+        "bytes": 92600
+      },
+      {
+        "src": "/media/previews/unesco-classic-1999-v2-134665eecd-1280.webp",
+        "width": 1280,
+        "bytes": 129024
       }
     ]
   },
@@ -1948,17 +1953,22 @@
   "/screenshots/ai-danh-sach-hoa-don.webp": {
     "width": 1600,
     "height": 900,
-    "bytes": 147966,
+    "bytes": 187356,
     "variants": [
       {
-        "src": "/media/previews/ai-danh-sach-hoa-don-87d53b8dce-480.webp",
+        "src": "/media/previews/ai-danh-sach-hoa-don-6042dc5d69-480.webp",
         "width": 480,
-        "bytes": 35744
+        "bytes": 34974
       },
       {
-        "src": "/media/previews/ai-danh-sach-hoa-don-87d53b8dce-960.webp",
+        "src": "/media/previews/ai-danh-sach-hoa-don-6042dc5d69-960.webp",
         "width": 960,
-        "bytes": 101076
+        "bytes": 97594
+      },
+      {
+        "src": "/media/previews/ai-danh-sach-hoa-don-6042dc5d69-1280.webp",
+        "width": 1280,
+        "bytes": 140650
       }
     ]
   },
@@ -2169,39 +2179,44 @@
   "/screenshots/hd-ket-qua-tai.webp": {
     "width": 1600,
     "height": 900,
-    "bytes": 81840,
+    "bytes": 100320,
     "variants": [
       {
-        "src": "/media/previews/hd-ket-qua-tai-a2b1b0c163-480.webp",
+        "src": "/media/previews/hd-ket-qua-tai-4427c041a4-480.webp",
         "width": 480,
-        "bytes": 20042
+        "bytes": 19784
       },
       {
-        "src": "/media/previews/hd-ket-qua-tai-a2b1b0c163-960.webp",
+        "src": "/media/previews/hd-ket-qua-tai-4427c041a4-960.webp",
         "width": 960,
-        "bytes": 53340
+        "bytes": 51306
       },
       {
-        "src": "/media/previews/hd-ket-qua-tai-a2b1b0c163-1280.webp",
+        "src": "/media/previews/hd-ket-qua-tai-4427c041a4-1280.webp",
         "width": 1280,
-        "bytes": 74682
+        "bytes": 72842
       }
     ]
   },
   "/screenshots/hd-tai-hang-loat.webp": {
     "width": 1600,
     "height": 900,
-    "bytes": 89778,
+    "bytes": 107230,
     "variants": [
       {
-        "src": "/media/previews/hd-tai-hang-loat-1427c8687f-480.webp",
+        "src": "/media/previews/hd-tai-hang-loat-696da5cc66-480.webp",
         "width": 480,
-        "bytes": 22794
+        "bytes": 22308
       },
       {
-        "src": "/media/previews/hd-tai-hang-loat-1427c8687f-960.webp",
+        "src": "/media/previews/hd-tai-hang-loat-696da5cc66-960.webp",
         "width": 960,
-        "bytes": 61236
+        "bytes": 58202
+      },
+      {
+        "src": "/media/previews/hd-tai-hang-loat-696da5cc66-1280.webp",
+        "width": 1280,
+        "bytes": 81342
       }
     ]
   },
@@ -2752,36 +2767,36 @@
     ]
   },
   "/video/cshhl-poster.jpg": {
-    "width": 1600,
-    "height": 850,
-    "bytes": 113356,
+    "width": 1280,
+    "height": 720,
+    "bytes": 55151,
     "variants": [
       {
-        "src": "/media/previews/cshhl-poster-a65edd8f3c-480.webp",
+        "src": "/media/previews/cshhl-poster-4bd2f3ac1f-480.webp",
         "width": 480,
-        "bytes": 14568
+        "bytes": 9524
       },
       {
-        "src": "/media/previews/cshhl-poster-a65edd8f3c-960.webp",
+        "src": "/media/previews/cshhl-poster-4bd2f3ac1f-960.webp",
         "width": 960,
-        "bytes": 43830
+        "bytes": 21934
       },
       {
-        "src": "/media/previews/cshhl-poster-a65edd8f3c-1280.webp",
+        "src": "/media/previews/cshhl-poster-4bd2f3ac1f-1280.webp",
         "width": 1280,
-        "bytes": 66800
+        "bytes": 29272
       }
     ]
   },
   "/videos/cong-no-ma-qr.webp": {
     "width": 1280,
     "height": 720,
-    "bytes": 29736,
+    "bytes": 25458,
     "variants": [
       {
-        "src": "/media/previews/cong-no-ma-qr-472f29507f-480.webp",
+        "src": "/media/previews/cong-no-ma-qr-3f6f682ead-480.webp",
         "width": 480,
-        "bytes": 13576
+        "bytes": 10884
       }
     ]
   },
@@ -2907,120 +2922,120 @@
   "/videos/gioi-thieu-unesco-ai.webp": {
     "width": 1280,
     "height": 720,
-    "bytes": 35910,
+    "bytes": 43544,
     "variants": [
       {
-        "src": "/media/previews/gioi-thieu-unesco-ai-79d8a441ee-480.webp",
+        "src": "/media/previews/gioi-thieu-unesco-ai-5838022dc6-480.webp",
         "width": 480,
-        "bytes": 17556
+        "bytes": 19684
       }
     ]
   },
   "/videos/m01-tong-quan.webp": {
     "width": 1280,
     "height": 720,
-    "bytes": 29732,
+    "bytes": 25878,
     "variants": [
       {
-        "src": "/media/previews/m01-tong-quan-2b1d0a762a-480.webp",
+        "src": "/media/previews/m01-tong-quan-08943565ad-480.webp",
         "width": 480,
-        "bytes": 13730
+        "bytes": 11990
       }
     ]
   },
   "/videos/m02-tai-hoa-don.webp": {
     "width": 1280,
     "height": 720,
-    "bytes": 28738,
+    "bytes": 31500,
     "variants": [
       {
-        "src": "/media/previews/m02-tai-hoa-don-8ba51d6dbd-480.webp",
+        "src": "/media/previews/m02-tai-hoa-don-ac52b1b9e6-480.webp",
         "width": 480,
-        "bytes": 12520
+        "bytes": 14538
       }
     ]
   },
   "/videos/m03-danh-sach-hoa-don.webp": {
     "width": 1280,
     "height": 720,
-    "bytes": 31334,
+    "bytes": 28756,
     "variants": [
       {
-        "src": "/media/previews/m03-danh-sach-hoa-don-e0d4b0accb-480.webp",
+        "src": "/media/previews/m03-danh-sach-hoa-don-ee820e5f22-480.webp",
         "width": 480,
-        "bytes": 15078
+        "bytes": 13602
       }
     ]
   },
   "/videos/m04-tu-dong-xu-ly.webp": {
     "width": 1280,
     "height": 720,
-    "bytes": 37816,
+    "bytes": 32260,
     "variants": [
       {
-        "src": "/media/previews/m04-tu-dong-xu-ly-b9f0e44c89-480.webp",
+        "src": "/media/previews/m04-tu-dong-xu-ly-ae8f5ca765-480.webp",
         "width": 480,
-        "bytes": 18722
+        "bytes": 15386
       }
     ]
   },
   "/videos/m05-so-phu-ngan-hang.webp": {
     "width": 1280,
     "height": 720,
-    "bytes": 30544,
+    "bytes": 29300,
     "variants": [
       {
-        "src": "/media/previews/m05-so-phu-ngan-hang-a43dc8a96d-480.webp",
+        "src": "/media/previews/m05-so-phu-ngan-hang-bb059a42d3-480.webp",
         "width": 480,
-        "bytes": 14760
+        "bytes": 13572
       }
     ]
   },
   "/videos/m06-bao-cao-nhat-ky.webp": {
     "width": 1280,
     "height": 720,
-    "bytes": 29944,
+    "bytes": 25304,
     "variants": [
       {
-        "src": "/media/previews/m06-bao-cao-nhat-ky-85a2c1dec6-480.webp",
+        "src": "/media/previews/m06-bao-cao-nhat-ky-74b1e99fd1-480.webp",
         "width": 480,
-        "bytes": 14602
+        "bytes": 11660
       }
     ]
   },
   "/videos/m07-gia-thanh.webp": {
     "width": 1280,
     "height": 720,
-    "bytes": 33226,
+    "bytes": 21990,
     "variants": [
       {
-        "src": "/media/previews/m07-gia-thanh-4a36f1c60d-480.webp",
+        "src": "/media/previews/m07-gia-thanh-eefb8b083f-480.webp",
         "width": 480,
-        "bytes": 16682
+        "bytes": 10118
       }
     ]
   },
   "/videos/m08-tro-ly-ai.webp": {
     "width": 1280,
     "height": 720,
-    "bytes": 29140,
+    "bytes": 32022,
     "variants": [
       {
-        "src": "/media/previews/m08-tro-ly-ai-8104d1d8b0-480.webp",
+        "src": "/media/previews/m08-tro-ly-ai-ec1d02b022-480.webp",
         "width": 480,
-        "bytes": 13076
+        "bytes": 14900
       }
     ]
   },
   "/videos/to-khai-hai-quan.webp": {
     "width": 1280,
     "height": 720,
-    "bytes": 27698,
+    "bytes": 24624,
     "variants": [
       {
-        "src": "/media/previews/to-khai-hai-quan-d930f54a44-480.webp",
+        "src": "/media/previews/to-khai-hai-quan-05e21c7405-480.webp",
         "width": 480,
-        "bytes": 12294
+        "bytes": 11274
       }
     ]
   },
