@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD395",
-    "goi":  "GD395",
-    "ngay":  "23/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261223_GD395.zip",
-    "sha256":  "2efbbf73af91756aca18d8845135bd10c213a5e9bc7590d8333bb1eb17c488d3",
-    "kich_thuoc":  46287164,
+    "ten":  "GD396",
+    "goi":  "GD396",
+    "ngay":  "26/12/2026",
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261226_GD396.zip",
+    "sha256":  "a29ed3f6a9ac614de31a93e51942d1627c8ecd72a04b0c8e5f52afe68951629d",
+    "kich_thuoc":  46287207,
     "co_exe":  true,
     "bat_buoc":  true,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Xem và in tờ khai thuế giá trị gia tăng mở thẳng màn xem trước; soát rủi ro hoá đơn chỉ hỏi khi bấm Chuyển sang HTKK"
+                    "Cập nhật danh sách chế độ kế toán theo Thông tư 99"
                 ],
     "so_tep":  1265,
     "tep_trong_goi":  [
@@ -67,8 +67,8 @@
                           },
                           {
                               "duong_dan":  "AIHoaDon/ambctc/so.py",
-                              "kich_thuoc":  10929,
-                              "sha256":  "8881d61a75790960c3d4974a843d6b68772d670b84f21f8aba40b7f7029b4c64"
+                              "kich_thuoc":  10943,
+                              "sha256":  "a7e86f0969e6d4ddb09fd66968a7ed8d1cb4b916a3a3321c98dea5f2e0cb4541"
                           },
                           {
                               "duong_dan":  "AIHoaDon/ambctc/sqlio.py",
@@ -3703,7 +3703,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "b9f6f307fd0a023492184897b2a8e08b1f79bc7a6d91cd3feb44477dceaa8b2d"
+                              "sha256":  "8e776114e45e2c6594ed51673f54b6d866c8979d8161fa8c0e0d5b906c214509"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6328,7 +6328,7 @@
                           {
                               "duong_dan":  "Unesco.NET.exe",
                               "kich_thuoc":  35623936,
-                              "sha256":  "bff0098087ea0f3e6fa77a2014b93da07e5e1a09205ea8dfbc0a9f5820fdeddf"
+                              "sha256":  "0a989ba04378bc8db4f529c328988830772a20af8e810195e520e618617f400e"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
