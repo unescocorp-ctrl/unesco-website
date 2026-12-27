@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD396",
-    "goi":  "GD396",
-    "ngay":  "26/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261226_GD396.zip",
-    "sha256":  "a29ed3f6a9ac614de31a93e51942d1627c8ecd72a04b0c8e5f52afe68951629d",
-    "kich_thuoc":  46287207,
+    "ten":  "GD397",
+    "goi":  "GD397",
+    "ngay":  "27/12/2026",
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261227_GD397.zip",
+    "sha256":  "0d9fdf4699a00b7320ae7d055fd56be7bafb97889e040de98055ae26af4610a6",
+    "kich_thuoc":  46288801,
     "co_exe":  true,
     "bat_buoc":  true,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Cập nhật danh sách chế độ kế toán theo Thông tư 99"
+                    "Hoá đơn mua vào: nguyên liệu ghi đúng kho nguyên liệu; ưu tiên mã hàng kế toán vẫn dùng cho từng nhà cung cấp"
                 ],
     "so_tep":  1265,
     "tep_trong_goi":  [
@@ -3703,7 +3703,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "8e776114e45e2c6594ed51673f54b6d866c8979d8161fa8c0e0d5b906c214509"
+                              "sha256":  "ae229fd45390c637992006fa1f8fdcad4220eee3d443d9898939ed3eb0e4e220"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6327,8 +6327,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35623936,
-                              "sha256":  "0a989ba04378bc8db4f529c328988830772a20af8e810195e520e618617f400e"
+                              "kich_thuoc":  35628032,
+                              "sha256":  "2b33f57fab839597dfe4f533078155f334eea7f7d01a108ec8f001921bddf011"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
