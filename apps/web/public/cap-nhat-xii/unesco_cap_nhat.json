@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD400",
-    "goi":  "GD400",
-    "ngay":  "29/12/2026",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261229_GD400.zip",
-    "sha256":  "8b820b26313bed75da0b3ead8f19207fe236896d4a0358c7e6ebe0220d698aa4",
-    "kich_thuoc":  46300297,
+    "ten":  "GD401",
+    "goi":  "GD401",
+    "ngay":  "31/12/2026",
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20261231_GD401.zip",
+    "sha256":  "bb419a4f09437d3f384d0ab6d81e73755d7ee08093c0882782827b84f3eef791",
+    "kich_thuoc":  46526202,
     "co_exe":  true,
     "bat_buoc":  true,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Phân quyền sửa, xoá chứng từ theo cấp người dùng; thêm danh sách chứng từ đã xoá và khôi phục chứng từ"
+                    "Báo cáo lãi lỗ khớp số kết chuyển trên sổ; màn theo dõi máy làm việc hiện chi tiết từng hoá đơn, chứng từ và tổng kết; thêm màn so bảng kê với hoá đơn gốc; kết chuyển, giá thành kiểm tháng trước đã xong; sửa lập phiếu thu mua của cá nhân"
                 ],
     "so_tep":  1265,
     "tep_trong_goi":  [
@@ -3703,7 +3703,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "9f9134fceab252f4c167045cb5a36ac0d2c5da65b63d4199bb15bc2f804a3b0f"
+                              "sha256":  "151438d55731649e319534dcf6e5bf294a604c2acb4f0b1ce2b6ea18a4fd1729"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6327,8 +6327,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  35663872,
-                              "sha256":  "7f4f0d7c28ac25ff61eee5c32caedff711094c4679d8451ea279864ced5e9ea8"
+                              "kich_thuoc":  36308480,
+                              "sha256":  "ab10fd4fbcc4512ad4bcc9c418d7828ba51580c41225cd68e87de3bb87045a03"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
