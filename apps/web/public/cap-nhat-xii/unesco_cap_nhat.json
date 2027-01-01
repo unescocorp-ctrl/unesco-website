@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD404",
-    "goi":  "GD404",
+    "ten":  "GD405",
+    "goi":  "GD405",
     "ngay":  "01/01/2027",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20270101_GD404.zip",
-    "sha256":  "dd1b8ad43b41fdc9ec00fa3b45116923c71692f78d7a253162f8d010c33ccc13",
-    "kich_thuoc":  49023353,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20270101_GD405.zip",
+    "sha256":  "15edfe05494be8d10a7b97c5c65645ce5938ee0c1d955b77f848c32a44564f0c",
+    "kich_thuoc":  49069581,
     "co_exe":  true,
     "bat_buoc":  true,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Màn Sàn thương mại điện tử đọc thẳng tệp Shopee, TikTok, tự nhận ngày và sàn, gợi ý mã hàng; chống lập trùng hoá đơn điện tử; logo mới ở màn đăng nhập"
+                    "Màn Sàn thương mại điện tử: trang Đơn hàng làm lại, xem được nhiều dòng hơn, lọc và tìm nhanh; sửa lỗi tính giá xuất kho xong vẫn báo giá cũ"
                 ],
     "so_tep":  1266,
     "tep_trong_goi":  [
@@ -3703,7 +3703,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "0356d58f07f98592b42d539113d330c58a00e3db09193dd7aa8a8bc8ee3fdf70"
+                              "sha256":  "4602edd8f6d3a75319872b9116d4fe5a4c43871ac0e5a59e66e0de115d5b2b96"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6332,8 +6332,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  39093248,
-                              "sha256":  "825cb9b8426399772a3c65a960a82befb10ee278e6c065aec210df3f4e01124f"
+                              "kich_thuoc":  39213056,
+                              "sha256":  "8c7d2e80c5c61a71c1a9fb09b09387b001fbf3d1bbb6ba584af03d54b69fdd29"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
