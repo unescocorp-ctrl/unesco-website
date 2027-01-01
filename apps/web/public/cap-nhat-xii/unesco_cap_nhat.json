@@ -1,17 +1,17 @@
 {
     "loai":  "unesco_cap_nhat",
     "san_pham":  "UNESCO_XII",
-    "ten":  "GD403",
-    "goi":  "GD403",
+    "ten":  "GD404",
+    "goi":  "GD404",
     "ngay":  "01/01/2027",
-    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20270101_GD403.zip",
-    "sha256":  "b1442be1b3d1918a1414010707395faaf6c5dba6227aa800f479bb34b1c5860f",
-    "kich_thuoc":  48961085,
+    "tep":  "GOI_CAP_NHAT_KHACH_UNESCO_XII_20270101_GD404.zip",
+    "sha256":  "dd1b8ad43b41fdc9ec00fa3b45116923c71692f78d7a253162f8d010c33ccc13",
+    "kich_thuoc":  49023353,
     "co_exe":  true,
     "bat_buoc":  true,
     "exe":  "Unesco.NET.exe",
     "ghi_chu":  [
-                    "Thay logo mới ở màn hình chính"
+                    "Màn Sàn thương mại điện tử đọc thẳng tệp Shopee, TikTok, tự nhận ngày và sàn, gợi ý mã hàng; chống lập trùng hoá đơn điện tử; logo mới ở màn đăng nhập"
                 ],
     "so_tep":  1266,
     "tep_trong_goi":  [
@@ -3703,7 +3703,7 @@
                           {
                               "duong_dan":  "AIHoaDon/phien_ban_goi.txt",
                               "kich_thuoc":  117,
-                              "sha256":  "6e740347631581d1408d9e5b9dd7cb6fe30ddd17bc33402c1fe95c85b94f1e73"
+                              "sha256":  "0356d58f07f98592b42d539113d330c58a00e3db09193dd7aa8a8bc8ee3fdf70"
                           },
                           {
                               "duong_dan":  "AIHoaDon/qtt_tncn.py",
@@ -6332,8 +6332,8 @@
                           },
                           {
                               "duong_dan":  "Unesco.NET.exe",
-                              "kich_thuoc":  38903296,
-                              "sha256":  "65a9056cd1987aa9c2cb64138ade07fe4f60f1793672eb50d36d728586723ab0"
+                              "kich_thuoc":  39093248,
+                              "sha256":  "825cb9b8426399772a3c65a960a82befb10ee278e6c065aec210df3f4e01124f"
                           },
                           {
                               "duong_dan":  "UnescoConnect.dll",
